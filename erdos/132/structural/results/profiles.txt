@@ -1,0 +1,55 @@
+profiles: exact integer checks, n = 3..400
+  check 1+2: kmax(n) = n//2 and profile existence iff k <= n//2: OK
+  sharpened: exactly-one-rare forces k = n//2 exactly (n = 3..400)
+  and then n <= g(k) is automatic since g(k) >= 2k+1 >= n,
+  so the size bound n <= g(k) is VACUOUS in every counterexample.
+  n even, k = n/2: forced profile (1, n+1, ..., n+1)
+    verified for all even n <= 400
+  n odd, k = (n-1)/2: m_D <= (n+3)/2; equality forces n+1 classes
+    verified for all odd n <= 400
+  n   C(n,2)  k   m_D range        extremal profile at k=n//2
+   4       6   1  [1, 4]
+   4       6   2  [1, 1]  <-- forced at k=n//2: [1, 5]
+
+   5      10   1  [1, 5]
+   5      10   2  [1, 4]  <-- forced at k=n//2: [4, 6]
+
+   6      15   1  [1, 6]
+   6      15   2  [1, 6]
+   6      15   3  [1, 1]  <-- forced at k=n//2: [1, 7, 7]
+
+   7      21   1  [1, 7]
+   7      21   2  [1, 7]
+   7      21   3  [1, 5]  <-- forced at k=n//2: [5, 8, 8]
+
+   8      28   1  [1, 8]
+   8      28   2  [1, 8]
+   8      28   3  [1, 8]
+   8      28   4  [1, 1]  <-- forced at k=n//2: [1, 9, 9, 9]
+
+   9      36   1  [1, 9]
+   9      36   2  [1, 9]
+   9      36   3  [1, 9]
+   9      36   4  [1, 6]  <-- forced at k=n//2: [6, 10, 10, 10]
+
+  10      45   1  [1, 10]
+  10      45   2  [1, 10]
+  10      45   3  [1, 10]
+  10      45   4  [1, 10]
+  10      45   5  [1, 1]  <-- forced at k=n//2: [1, 11, 11, 11, 11]
+
+  11      55   1  [1, 11]
+  11      55   2  [1, 11]
+  11      55   3  [1, 11]
+  11      55   4  [1, 11]
+  11      55   5  [1, 7]  <-- forced at k=n//2: [7, 12, 12, 12, 12]
+
+  12      66   1  [1, 12]
+  12      66   2  [1, 12]
+  12      66   3  [1, 12]
+  12      66   4  [1, 12]
+  12      66   5  [1, 12]
+  12      66   6  [1, 1]  <-- forced at k=n//2: [1, 13, 13, 13, 13, 13]
+
+  n=4 glued triangles: profile [5, 1], rare classes = 1
+  (n=4 is the only profile at k=2 with m_D=1: the example is extremal)

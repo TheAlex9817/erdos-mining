@@ -1,0 +1,11 @@
+regular polygons m=3..200: every class is rare (count <= n); odd m: all classes have exactly n=m pairs
+n=4 glued triangles: squared-distance classes {1: 5, 3: 1}, rare classes [1]
+hexagon+centre: n=7, k=3, profile [3, 6, 12], rare classes [3, 6] (two!)
+collinear arithmetic progressions n=3..60: every class has n-j <= n-1 pairs, all rare
+circle, 12 rational points: 65 classes, largest multiplicity 2 <= n=12
+grid 2x2: n= 4, k= 2, rare= 2, classes>n= 0, max mult=4
+grid 3x3: n= 9, k= 5, rare= 4, classes>n= 1, max mult=12
+grid 4x4: n=16, k= 9, rare= 6, classes>n= 3, max mult=24
+grid 5x5: n=25, k=14, rare= 9, classes>n= 5, max mult=48
+grid 6x6: n=36, k=19, rare=12, classes>n= 7, max mult=80
+grid 7x7: n=49, k=26, rare=15, classes>n=11, max mult=120
