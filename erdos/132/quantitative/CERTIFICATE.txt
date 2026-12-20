@@ -1,0 +1,32 @@
+==========================================================================
+Erdos #132 quantitative line -- exact certificate
+==========================================================================
+
+[1] pair counting (exact rational arithmetic)
+    Lemma 1 vs brute force over all profiles: 79 (n,k) cases OK
+    corollary k >= floor(n/2)+s: 2000990 (n,s) cases OK
+    odd-n tight profiles R=2: 99 n values OK
+    even-n boundary profiles R=3: 98 n values OK
+    kmax identity (one rare class): 197 n values OK
+
+[2] structured convex families (exact)
+    regular                 116 rows OK
+    regular_minus_vertex    115 rows OK
+    polygon_plus_center      57 rows OK
+    cyclic                    3 rows OK
+    triangular_caps           4 rows OK
+    classified_small         11 rows OK
+    triangular caps (r2, n, k, R, N, max multiplicity, max-n):
+        r2=    2401  n= 11 k=  15 R=  14 N=1  max m=  15  max m - n =   4
+        r2=  117649  n= 15 k=  23 R=  22 N=1  max m=  21  max m - n =   6
+        r2= 5764801  n= 19 k=  30 R=  29 N=1  max m=  27  max m - n =   8
+        r2=  405769  n= 31 k=  81 R=  80 N=1  max m=  45  max m - n =  14
+
+[3] exhaustive convex lattice enumeration
+    n=4 g=3:   1038 convex sets, k in [2,6], min R=2, max popular classes N=0
+    n=5 g=3:    848 convex sets, k in [4,8], min R=4, max popular classes N=0
+    n=6 g=4:   8760 convex sets, k in [5,12], min R=5, max popular classes N=0
+    n=7 g=4:   2772 convex sets, k in [6,13], min R=6, max popular classes N=0
+    n=8 g=5:  21745 convex sets, k in [6,18], min R=6, max popular classes N=0
+
+CERTIFICATE OK

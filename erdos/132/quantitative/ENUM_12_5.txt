@@ -1,0 +1,72 @@
+n= 4 g=3: convex sets=   1038  k in [2,6]  min R=2  max N=0
+        R distribution: {2: 20, 3: 82, 4: 432, 5: 352, 6: 152}
+        min-R example profile: (4, 2)
+        max-N example profile: (4, 2)
+n= 5 g=3: convex sets=    848  k in [4,8]  min R=4  max N=0
+        R distribution: {4: 56, 5: 96, 6: 392, 7: 216, 8: 88}
+        min-R example profile: (4, 2, 2, 2)
+        max-N example profile: (4, 2, 2, 2)
+n= 6 g=3: convex sets=    292  k in [5,9]  min R=5  max N=0
+        R distribution: {5: 14, 6: 46, 7: 104, 8: 104, 9: 24}
+        min-R example profile: (4, 4, 4, 2, 1)
+        max-N example profile: (4, 4, 4, 2, 1)
+n= 7 g=3: convex sets=     24  k in [6,8]  min R=6  max N=0
+        R distribution: {6: 8, 7: 4, 8: 12}
+        min-R example profile: (6, 3, 3, 3, 3, 3)
+        max-N example profile: (4, 4, 4, 3, 2, 2, 2)
+n= 8 g=3: convex sets=      1  k in [6,6]  min R=6  max N=0
+        R distribution: {6: 1}
+        min-R example profile: (8, 4, 4, 4, 4, 4)
+        max-N example profile: (8, 4, 4, 4, 4, 4)
+n= 4 g=4: convex sets=   7398  k in [2,6]  min R=2  max N=0
+        R distribution: {2: 50, 3: 284, 4: 1848, 5: 3160, 6: 2056}
+        min-R example profile: (4, 2)
+        max-N example profile: (4, 2)
+n= 5 g=4: convex sets=  11628  k in [4,10]  min R=4  max N=0
+        R distribution: {4: 180, 5: 516, 6: 2548, 7: 3432, 8: 3832, 9: 1024, 10: 96}
+        min-R example profile: (4, 2, 2, 2)
+        max-N example profile: (4, 2, 2, 2)
+n= 6 g=4: convex sets=   8760  k in [5,12]  min R=5  max N=0
+        R distribution: {5: 50, 6: 266, 7: 644, 8: 1772, 9: 2532, 10: 2432, 11: 968, 12: 96}
+        min-R example profile: (4, 4, 4, 2, 1)
+        max-N example profile: (4, 4, 4, 2, 1)
+n= 7 g=4: convex sets=   2772  k in [6,13]  min R=6  max N=0
+        R distribution: {6: 40, 7: 16, 8: 128, 9: 372, 10: 664, 11: 1080, 12: 456, 13: 16}
+        min-R example profile: (6, 3, 3, 3, 3, 3)
+        max-N example profile: (4, 4, 3, 2, 2, 2, 1, 1, 1, 1)
+n= 8 g=4: convex sets=    331  k in [6,13]  min R=6  max N=0
+        R distribution: {6: 5, 8: 2, 9: 34, 10: 46, 11: 140, 12: 80, 13: 24}
+        min-R example profile: (8, 4, 4, 4, 4, 4)
+        max-N example profile: (5, 4, 4, 3, 2, 2, 2, 2, 2, 1, 1)
+n= 9 g=4: convex sets=      4  k in [11,11]  min R=11  max N=0
+        R distribution: {11: 4}
+        min-R example profile: (6, 4, 4, 4, 4, 4, 2, 2, 2, 2, 2)
+        max-N example profile: (6, 4, 4, 4, 4, 4, 2, 2, 2, 2, 2)
+n= 4 g=5: convex sets=  35727  k in [2,6]  min R=2  max N=0
+        R distribution: {2: 105, 3: 746, 4: 5836, 5: 15000, 6: 14040}
+        min-R example profile: (4, 2)
+        max-N example profile: (4, 2)
+n= 5 g=5: convex sets=  91052  k in [4,10]  min R=4  max N=0
+        R distribution: {4: 448, 5: 1736, 6: 9916, 7: 21952, 8: 33592, 9: 19384, 10: 4024}
+        min-R example profile: (4, 2, 2, 2)
+        max-N example profile: (4, 2, 2, 2)
+n= 6 g=5: convex sets= 117660  k in [5,15]  min R=5  max N=0
+        R distribution: {5: 134, 6: 906, 7: 2832, 8: 9376, 9: 19540, 10: 33384, 11: 31544, 12: 15408, 13: 4152, 14: 376, 15: 8}
+        min-R example profile: (4, 4, 4, 2, 1)
+        max-N example profile: (4, 4, 4, 2, 1)
+n= 7 g=5: convex sets=  73656  k in [6,17]  min R=6  max N=0
+        R distribution: {6: 120, 7: 72, 8: 652, 9: 2152, 10: 5636, 11: 13000, 12: 18568, 13: 18112, 14: 11008, 15: 3728, 16: 536, 17: 72}
+        min-R example profile: (6, 3, 3, 3, 3, 3)
+        max-N example profile: (4, 4, 3, 2, 2, 2, 1, 1, 1, 1)
+n= 8 g=5: convex sets=  21745  k in [6,18]  min R=6  max N=0
+        R distribution: {6: 15, 7: 2, 8: 26, 9: 166, 10: 360, 11: 1364, 12: 2720, 13: 4760, 14: 5580, 15: 4424, 16: 1848, 17: 464, 18: 16}
+        min-R example profile: (8, 4, 4, 4, 4, 4)
+        max-N example profile: (5, 4, 4, 3, 2, 2, 2, 2, 2, 1, 1)
+n= 9 g=5: convex sets=   2528  k in [11,18]  min R=11  max N=0
+        R distribution: {11: 32, 12: 132, 13: 404, 14: 556, 15: 668, 16: 632, 17: 96, 18: 8}
+        min-R example profile: (6, 4, 4, 4, 4, 4, 2, 2, 2, 2, 2)
+        max-N example profile: (6, 4, 4, 4, 4, 4, 2, 2, 2, 2, 2)
+n=10 g=5: convex sets=     92  k in [12,16]  min R=12  max N=0
+        R distribution: {12: 4, 13: 12, 14: 28, 15: 20, 16: 28}
+        min-R example profile: (8, 6, 6, 4, 4, 4, 4, 2, 2, 2, 2, 1)
+        max-N example profile: (6, 4, 4, 4, 4, 4, 4, 4, 4, 2, 2, 2, 1)
