@@ -1,0 +1,37 @@
+Erdos #132 -- window n <= 13 : key outputs
+==========================================
+(reproduce with:  cd erdos/132/window && sh run_all.sh)
+
+Exact lens case counts (even n = 2k), counts.py
+  k=2 n= 4  raw 1            orbits 1
+  k=3 n= 6  raw 70           orbits 16
+  k=4 n= 8  raw 18564        orbits 870
+  k=5 n=10  raw 10518300     orbits 111949
+  k=6 n=12  raw 10272278170  orbits 21539758
+
+Complete gauge canonicalisation of the k=5 covering set (lensc dedup 4)
+  970582 covering cases -> 111949 unique orbits  (= Burnside, group 96)
+
+(10,5) Python engine (validated lens.py), 50 random reps, cap 20000, eps 30
+  233874 nodes, 0 capped, 0 survivor, mean 5.22 s/case -> 6.76 CPU-days
+
+(10,5) C engine (lensc.c), all 111949 orbits, cap 200000, eps 40, 16 threads
+  baseline   : nodes=471459807 capped=69 survivor_cases=207 elapsed=388.0s
+  +HP prune  : nodes=301027475 capped=61 survivor_cases=67  elapsed=237.3s
+  decided    : 111673 (baseline) / 111821 (+HP) ; none solved
+  survivor boxes: all at the degenerate corner u ~ (1,1,0,0) up to relabelling
+
+(12,6) C engine, 50 random raw k=6 cases, cap 200000, eps 40, 16 threads
+  nodes=986032 (19721/case), 0 capped, 0 survivor, elapsed=2.5s
+  (not run over the 21539758 orbits)
+
+Odd pairs: admissible profiles and anchored case orbits
+  (11,5): 27 profiles, m_D in 1..7,  q<=6, group 96,  orbits 25301183
+  (13,6): 42 profiles, m_D in 1..8,  q<=7, group 480, orbits 6247808710
+  (n=9 validation: q<=5, group 24, orbits 129313 = published)
+
+Controls
+  Python engine selftest: ALL PASS (octagon positive+negative, polygons, n=4)
+  nonagon anchored control: true point inside a survivor box: True
+  C engine: k=3 2739 nodes and k=4 2504874 nodes (exactly the Python counts),
+  glued triangles and regular octagon survive, dedup 16/870/111949 = Burnside

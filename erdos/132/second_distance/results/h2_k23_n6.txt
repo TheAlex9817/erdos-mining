@@ -1,0 +1,39 @@
+n=6 profiles=36
+n=6 profile=(7, 8)       orbits=     7 infeasible=     7 feasible=  0 unknown=  0 nodes=      25  1.1s
+n=6 profile=(8, 7)       orbits=     9 infeasible=     9 feasible=  0 unknown=  0 nodes=      28  1.1s
+n=6 profile=(9, 6)       orbits=     9 infeasible=     9 feasible=  0 unknown=  0 nodes=      28  1.1s
+n=6 profile=(10, 5)      orbits=     8 infeasible=     8 feasible=  0 unknown=  0 nodes=      26  1.1s
+n=6 profile=(11, 4)      orbits=     5 infeasible=     5 feasible=  0 unknown=  0 nodes=      22  0.9s
+n=6 profile=(12, 3)      orbits=     3 infeasible=     3 feasible=  0 unknown=  0 nodes=      18  0.5s
+n=6 profile=(13, 2)      orbits=     1 infeasible=     1 feasible=  0 unknown=  0 nodes=      12  0.3s
+n=6 profile=(14, 1)      orbits=     0 infeasible=     0 feasible=  0 unknown=  0 nodes=       7  0.1s
+n=6 profile=(1, 7, 7)    orbits=    40 infeasible=    40 feasible=  0 unknown=  0 nodes=      92  15.3s
+n=6 profile=(1, 8, 6)    orbits=    39 infeasible=    38 feasible=  0 unknown=  1 nodes=      90  14.2s  OPEN=1
+    OPEN unknown (0, 1, 1, 1, 1, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2) 'positive-dimensional variety'
+n=6 profile=(1, 9, 5)    orbits=    31 infeasible=    31 feasible=  0 unknown=  0 nodes=      77  11.7s
+n=6 profile=(1, 10, 4)   orbits=    20 infeasible=    20 feasible=  0 unknown=  0 nodes=      62  7.6s
+n=6 profile=(1, 11, 3)   orbits=     8 infeasible=     8 feasible=  0 unknown=  0 nodes=      44  3.6s
+n=6 profile=(1, 12, 2)   orbits=     3 infeasible=     3 feasible=  0 unknown=  0 nodes=      27  1.2s
+n=6 profile=(1, 13, 1)   orbits=     0 infeasible=     0 feasible=  0 unknown=  0 nodes=      14  0.3s
+n=6 profile=(2, 7, 6)    orbits=   135 infeasible=   135 feasible=  0 unknown=  0 nodes=     230  36.2s
+n=6 profile=(2, 8, 5)    orbits=   121 infeasible=   121 feasible=  0 unknown=  0 nodes=     208  31.5s
+n=6 profile=(2, 9, 4)    orbits=    83 infeasible=    83 feasible=  0 unknown=  0 nodes=     160  24.4s
+n=6 profile=(2, 10, 3)   orbits=    40 infeasible=    40 feasible=  0 unknown=  0 nodes=     106  14.6s
+n=6 profile=(2, 11, 2)   orbits=    11 infeasible=    11 feasible=  0 unknown=  0 nodes=      55  4.9s
+n=6 profile=(2, 12, 1)   orbits=     1 infeasible=     1 feasible=  0 unknown=  0 nodes=      24  1.2s
+n=6 profile=(3, 7, 5)    orbits=   292 infeasible=   292 feasible=  0 unknown=  0 nodes=     425  46.9s
+n=6 profile=(3, 8, 4)    orbits=   219 infeasible=   219 feasible=  0 unknown=  0 nodes=     336  38.2s
+n=6 profile=(3, 9, 3)    orbits=   117 infeasible=   117 feasible=  0 unknown=  0 nodes=     216  27.4s
+n=6 profile=(3, 10, 2)   orbits=    37 infeasible=    37 feasible=  0 unknown=  0 nodes=     104  12.2s
+n=6 profile=(3, 11, 1)   orbits=     6 infeasible=     6 feasible=  0 unknown=  0 nodes=      40  2.4s
+n=6 profile=(4, 7, 4)    orbits=   415 infeasible=   415 feasible=  0 unknown=  0 nodes=     570  47.6s
+n=6 profile=(4, 8, 3)    orbits=   242 infeasible=   242 feasible=  0 unknown=  0 nodes=     372  34.4s
+n=6 profile=(4, 9, 2)    orbits=    90 infeasible=    90 feasible=  0 unknown=  0 nodes=     178  20.3s
+n=6 profile=(4, 10, 1)   orbits=    20 infeasible=    20 feasible=  0 unknown=  0 nodes=      64  4.6s
+n=6 profile=(5, 7, 3)    orbits=   378 infeasible=   378 feasible=  0 unknown=  0 nodes=     528  36.6s
+n=6 profile=(5, 8, 2)    orbits=   158 infeasible=   157 feasible=  1 unknown=  0 nodes=     260  21.8s  OPEN=1
+    OPEN feasible (2, 1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 1, 2, 1, 1) [('feasible',)]
+n=6 profile=(5, 9, 1)    orbits=    38 infeasible=    38 feasible=  0 unknown=  0 nodes=      89  6.6s
+n=6 profile=(6, 7, 2)    orbits=   221 infeasible=   221 feasible=  0 unknown=  0 nodes=     333  22.0s
+n=6 profile=(6, 8, 1)    orbits=    61 infeasible=    61 feasible=  0 unknown=  0 nodes=     118  7.4s
+n=6 profile=(7, 7, 1)    orbits=    71 infeasible=    71 feasible=  0 unknown=  0 nodes=     131  7.0s

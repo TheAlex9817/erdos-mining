@@ -1,0 +1,4 @@
+nohup: no se tendrá en cuenta la entrada
+covering set: 970582 cases  (67s)
+coarse dedup: 895924 reps  (16s)
+saved reps_k5.pkl (895924 cases)  total 86s

@@ -1,0 +1,7 @@
+nohup: no se tendrá en cuenta la entrada
+PASS interval - 20000 random interval trials, failures=0
+PASS matching - 2000 random matching instances, mismatches=0
+PASS cases - k=2 generated=1 orbits=1 burnside=1; k=3 generated=23 orbits=16 burnside=16; k=4 generated=3372 orbits=870 burnside=870
+PASS controls - glued triangles (n=4) survive=True box contains u=1/3: True; k=3 regular 2k-gon survives with a box containing sin^2(pi t/2k): True; k=4 regular 2k-gon survives with a box containing sin^2(pi t/2k): True; octagon case at its own u against (1,9,9,9) pruned: True
+PASS raw_k3 - 70 raw k=3 cases, nodes=8616, bad=0
+ALL PASS

@@ -1,0 +1,11 @@
+nohup: no se tendrá en cuenta la entrada
+Anchored cases for odd n = 2k+1 (diameter pair fixed)
+k  n  qmax  group  orbits(q<=qmax)
+ 2  5    3     4  11
+ 3  7    4     8  924
+ 4  9    5    24  129313  [published 129313]
+ 5 11    6    96  25301183
+ 6 13    7   480  6247808710
+
+For comparison: the completed n=9 search used all 129,313 orbits
+(16 profiles, about one hour on 16 cores).

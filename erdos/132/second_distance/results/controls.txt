@@ -1,0 +1,5 @@
+two triangles on an edge (n=4)         n=4 mults=[5, 1] m(d2)=5 H2 holds=False  expected=[5, 1] OK
+two triangles sharing a vertex (n=5)   n=5 mults=[3, 6, 1] m(d2)=6 H2 holds=False  expected=[3, 6, 1] OK
+O + rim 0,30,60,90 + P=(1,1) (n=6)     n=6 mults=[5, 8, 2] m(d2)=8 H2 holds=False  expected=[5, 8, 2] OK
+regular hexagon + centre (n=7)         n=7 mults=[12, 6, 3] m(d2)=6 H2 holds=True OK
+ALL CONTROLS OK

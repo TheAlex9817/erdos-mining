@@ -1,0 +1,11 @@
+square grids 2..20           : best (3*d2-4n, d2-n) = (-4, 0)  n=4 mults=[4, 2]
+triangular patches 1..8      : best (3*d2-4n, d2-n) = (-16, -3)  n=7 mults=[8, 6, 2, 4, 1]
+rectangles a,b<=10           : best (3*d2-4n, d2-n) = (-4, 0)  n=4 mults=[4, 2]
+4x4 grid                     : best (3*d2-4n, d2-n) = (-6, 0)  n=6 mults=[3, 2, 2, 6, 2]
+    57954 subsets scanned
+5x5 grid                     : best (3*d2-4n, d2-n) = (-6, 0)  n=6 mults=[3, 2, 2, 6, 2]
+    1739375 subsets scanned
+tri patch r=2                : best (3*d2-4n, d2-n) = (-6, 0)  n=6 mults=[2, 4, 2, 6, 1]
+    245480 subsets scanned
+tri patch r=3                : best (3*d2-4n, d2-n) = (-6, 0)  n=6 mults=[2, 4, 2, 6, 1]
+    12620256 subsets scanned

@@ -1,0 +1,7 @@
+N=12 centre=0 sizes=range(6, 13): 2510 subsets, best (3*m(d2)-4n, m(d2)-n)=(-6, 0)
+N=12 centre=1 sizes=range(5, 13): 3302 subsets, best (3*m(d2)-4n, m(d2)-n)=(-10, -1)
+N=18 centre=0 sizes=range(6, 13): 236912 subsets, best (3*m(d2)-4n, m(d2)-n)=(-6, 0)
+N=18 centre=1 sizes=range(5, 13): 245480 subsets, best (3*m(d2)-4n, m(d2)-n)=(-3, 1)
+   example n=6 mults=[4, 3, 7, 1] subset=(0, 1, 2, 3, 4)
+N=20 centre=0 sizes=range(6, 13): 888896 subsets, best (3*m(d2)-4n, m(d2)-n)=(-9, -1)
+N=20 centre=1 sizes=range(5, 13): 904400 subsets, best (3*m(d2)-4n, m(d2)-n)=(-9, -1)
