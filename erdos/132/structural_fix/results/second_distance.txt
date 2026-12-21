@@ -1,0 +1,65 @@
+Second largest distance: exact data
+
+A. exact algebraic controls (Q(sqrt 3))
+two triangles sharing a vertex     n= 5 k= 3 mults=[3, 6, 1] rare=2  m(d2)=6  H2:FAILS
+      squared-distance classes: [('(2)+(-1)r3', 3), ('(1)+(0)r3', 6), ('(2)+(0)r3', 1)]
+      -> m(d2) = 6 > n = 5: H2(5) is FALSE (still two rare classes)
+two triangles glued on an edge     n= 4 k= 2 mults=[5, 1] rare=1  m(d2)=5  H2:FAILS
+      -> n = 4: the unique counterexample, H2 fails (5 > 4)
+regular hexagon + centre           n= 7 k= 3 mults=[12, 6, 3] rare=2  m(d2)=6  H2:ok
+
+B. regular N-gons and N-gons with centre (combinatorial, exact)
+   N = 3..200: m(d2) = N = n for every N >= 4 (H2 holds with
+   equality); with the centre n = N+1 and every class <= N+1
+   except N in {6,12,18} where one class has exactly 2N pairs.
+
+C. lattice families
+square grid 2x2                    n=  4 k= 2 maxmult=   4 m(d2)=   4 rare=  2  H2:ok
+square grid 3x3                    n=  9 k= 5 maxmult=  12 m(d2)=   8 rare=  4  H2:ok
+square grid 4x4                    n= 16 k= 9 maxmult=  24 m(d2)=   8 rare=  6  H2:ok
+square grid 5x5                    n= 25 k=14 maxmult=  48 m(d2)=   8 rare=  9  H2:ok
+square grid 6x6                    n= 36 k=19 maxmult=  80 m(d2)=   8 rare= 12  H2:ok
+square grid 7x7                    n= 49 k=26 maxmult= 120 m(d2)=   8 rare= 15  H2:ok
+square grid 8x8                    n= 64 k=33 maxmult= 168 m(d2)=   8 rare= 20  H2:ok
+square grid 9x9                    n= 81 k=41 maxmult= 224 m(d2)=   8 rare= 23  H2:ok
+square grid 10x10                  n=100 k=50 maxmult= 288 m(d2)=   8 rare= 29  H2:ok
+square grid 11x11                  n=121 k=60 maxmult= 360 m(d2)=   8 rare= 34  H2:ok
+square grid 12x12                  n=144 k=70 maxmult= 456 m(d2)=   8 rare= 42  H2:ok
+square grid 13x13                  n=169 k=82 maxmult= 568 m(d2)=   8 rare= 46  H2:ok
+square grid 14x14                  n=196 k=93 maxmult= 692 m(d2)=   8 rare= 51  H2:ok
+square grid 15x15                  n=225 k=105 maxmult= 828 m(d2)=   8 rare= 58  H2:ok
+square grid 16x16                  n=256 k=119 maxmult= 976 m(d2)=   8 rare= 66  H2:ok
+square grid 17x17                  n=289 k=134 maxmult=1136 m(d2)=   8 rare= 75  H2:ok
+square grid 18x18                  n=324 k=147 maxmult=1308 m(d2)=   8 rare= 81  H2:ok
+square grid 19x19                  n=361 k=164 maxmult=1512 m(d2)=   8 rare= 90  H2:ok
+square grid 20x20                  n=400 k=179 maxmult=1744 m(d2)=   8 rare= 99  H2:ok
+square grid 21x21                  n=441 k=197 maxmult=1992 m(d2)=   8 rare=107  H2:ok
+square grid 22x22                  n=484 k=215 maxmult=2256 m(d2)=   8 rare=117  H2:ok
+square grid 23x23                  n=529 k=234 maxmult=2536 m(d2)=   8 rare=128  H2:ok
+square grid 24x24                  n=576 k=251 maxmult=2832 m(d2)=   8 rare=138  H2:ok
+square grid 25x25                  n=625 k=272 maxmult=3144 m(d2)=   8 rare=148  H2:ok
+rectangle 2x5                      n= 10 k= 8 maxmult=  13 m(d2)=   2 rare=  7  H2:ok
+rectangle 3x4                      n= 12 k= 8 maxmult=  17 m(d2)=   4 rare=  6  H2:ok
+rectangle 3x5                      n= 15 k=11 maxmult=  22 m(d2)=   4 rare=  8  H2:ok
+rectangle 4x6                      n= 24 k=16 maxmult=  44 m(d2)=   4 rare= 11  H2:ok
+rectangle 5x8                      n= 40 k=28 maxmult=  90 m(d2)=   4 rare= 19  H2:ok
+rectangle 6x10                     n= 60 k=41 maxmult= 152 m(d2)=   4 rare= 29  H2:ok
+triangular patch r=1               n=  7 k= 5 maxmult=   8 m(d2)=   4 rare=  4  H2:ok
+triangular patch r=2               n= 19 k=14 maxmult=  32 m(d2)=   4 rare= 11  H2:ok
+triangular patch r=3               n= 37 k=26 maxmult=  84 m(d2)=   4 rare= 20  H2:ok
+triangular patch r=4               n= 61 k=41 maxmult= 160 m(d2)=   4 rare= 29  H2:ok
+triangular patch r=5               n= 91 k=60 maxmult= 260 m(d2)=   4 rare= 40  H2:ok
+triangular patch r=6               n=127 k=82 maxmult= 384 m(d2)=   4 rare= 55  H2:ok
+   (all lattice families: H2 holds)
+
+D. exhaustive small subsets (H2 and one-rare checks)
+   4x4 grid       n= 4:    1820 subsets, H2 failures      0, one-rare 0, min rare 2
+   4x4 grid       n= 5:    4368 subsets, H2 failures      0, one-rare 0, min rare 3
+   4x4 grid       n= 6:    8008 subsets, H2 failures      0, one-rare 0, min rare 3
+   4x4 grid       n= 7:   11440 subsets, H2 failures      0, one-rare 0, min rare 3
+   5x5 grid       n= 5:   53130 subsets, H2 failures      0, one-rare 0, min rare 3
+   5x5 grid       n= 6:  177100 subsets, H2 failures      0, one-rare 0, min rare 3
+   tri patch r=2  n= 5:   11628 subsets, H2 failures      0, one-rare 0, min rare 3
+   tri patch r=2  n= 6:   27132 subsets, H2 failures      0, one-rare 0, min rare 3
+
+Done.

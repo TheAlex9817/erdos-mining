@@ -1,0 +1,9 @@
+tri r=2        n=10 k=5:     392 solutions,    10285 nodes,  15 profiles, exactly-one-rare: NONE
+tri r=2        n=11 k=5:      72 solutions,     7279 nodes,   3 profiles, exactly-one-rare: NONE
+tri r=2        n=12 k=6:      67 solutions,    10694 nodes,   7 profiles, exactly-one-rare: NONE
+tri r=3        n=10 k=5:    1717 solutions,   123471 nodes,  15 profiles, exactly-one-rare: NONE
+tri r=3        n=11 k=5:     312 solutions,   111784 nodes,   3 profiles, exactly-one-rare: NONE
+tri r=3        n=12 k=6:     494 solutions,   359871 nodes,   8 profiles, exactly-one-rare: NONE
+tri r=3        n=13 k=6:       8 solutions,   316390 nodes,   1 profiles, exactly-one-rare: NONE
+
+Done.

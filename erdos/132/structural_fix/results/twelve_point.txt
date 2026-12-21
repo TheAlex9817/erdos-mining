@@ -1,0 +1,28 @@
+12-point 5-distance subsets of the triangular patch r=2:
+   6 solutions, 4590 nodes
+   profile by increasing distance: (24, 15, 12, 12, 3)          x6  rare=3
+   -> (12,5): the unique maximum has 3 rare classes; no
+      counterexample with n=12, k=5 (given Shinohara's uniqueness).
+
+subsets of the unique 12-point set that keep exactly 5 distances:
+   n=10: 14 profiles with 5 distances
+      (14, 10, 8, 10, 3)           x3    rare=4
+      (15, 9, 8, 10, 3)            x6    rare=4
+      (15, 10, 9, 9, 2)            x6    rare=4
+      (16, 9, 9, 8, 3)             x3    rare=4
+      (16, 10, 8, 9, 2)            x6    rare=4
+      (17, 10, 8, 8, 2)            x6    rare=4
+      (18, 10, 8, 7, 2)            x6    rare=4
+      (13, 9, 8, 12, 3)            x3    rare=3
+      exactly-one-rare: NONE
+   n=11: 3 profiles with 5 distances
+      (20, 12, 10, 10, 3)          x3    rare=3
+      (21, 13, 10, 9, 2)           x6    rare=3
+      (18, 12, 10, 12, 3)          x3    rare=2
+      exactly-one-rare: NONE
+
+all 5-distance subsets of the triangular patch r=2 (evidence):
+   n=10: 392 solutions, 10285 nodes, 15 profiles, exactly-one-rare: NONE
+   n=11: 72 solutions, 7279 nodes, 3 profiles, exactly-one-rare: NONE
+
+Done.
