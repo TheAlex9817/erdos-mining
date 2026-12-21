@@ -1,0 +1,26 @@
+Evidence for k = 5 (n = 10), NOT a certificate
+==============================================
+
+Case space (exact):
+  raw label subsets     C(32,8) = 10 518 300
+  gauge orbits                 111 949      (burnside_orbits(5))
+  generated covering set       970 582      (enumerate_cases(5))
+
+Measured cost per case (one core, cap = 20000 nodes, eps_bits = 30):
+  command: python3 search.py 5 20000 30 nocm 50
+  result : first 50 cases (lexicographic), 144 230 nodes, 0 capped,
+           0 survivor cases, 234 s
+           => 4.7 s per case
+
+Extrapolation: 111 949 orbits x 4.7 s = 6.1 CPU-days (single core),
+0.38 days on 16 cores -- not run to completion in this session.
+
+The 16-core machine makes a full k=5 run a multi-hour job; the k=4 run
+(0.74 s per case on average) already needs about 42 minutes.  For k = 6 the orbit
+count is 21 539 758 and the per-case cost is larger still, so the exact
+lens search does not scale.
+
+The Cayley-Menger prune was also sampled on k=5: 20 cases with it did not
+finish in 6 minutes (the same 20 cases take about 94 s without it), so it is
+at least 4x slower per case at this dimension (210 four-tuples per box) and
+does not change the conclusion.

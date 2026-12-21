@@ -1,0 +1,36 @@
+nohup: no se tendrá en cuenta la entrada
+k=4 n=8 cases=3372 cap=200000 eps_bits=40 cm=False
+progress 100/3372 nodes=44460 caps=0 surv=0 24s
+progress 200/3372 nodes=91496 caps=0 surv=0 49s
+progress 300/3372 nodes=139030 caps=0 surv=0 75s
+progress 400/3372 nodes=196976 caps=0 surv=0 108s
+progress 500/3372 nodes=265894 caps=0 surv=0 147s
+progress 600/3372 nodes=337406 caps=0 surv=0 188s
+progress 700/3372 nodes=403728 caps=0 surv=0 226s
+progress 800/3372 nodes=472000 caps=0 surv=0 265s
+progress 900/3372 nodes=535902 caps=0 surv=0 300s
+progress 1000/3372 nodes=603840 caps=0 surv=0 337s
+progress 1100/3372 nodes=672140 caps=0 surv=0 375s
+progress 1200/3372 nodes=739284 caps=0 surv=0 414s
+progress 1300/3372 nodes=801530 caps=0 surv=0 449s
+progress 1400/3372 nodes=867426 caps=0 surv=0 486s
+progress 1500/3372 nodes=931940 caps=0 surv=0 522s
+progress 1600/3372 nodes=997770 caps=0 surv=0 561s
+progress 1700/3372 nodes=1063922 caps=0 surv=0 597s
+progress 1800/3372 nodes=1122042 caps=0 surv=0 628s
+progress 1900/3372 nodes=1183084 caps=0 surv=0 664s
+progress 2000/3372 nodes=1245120 caps=0 surv=0 704s
+progress 2100/3372 nodes=1326202 caps=0 surv=0 755s
+progress 2200/3372 nodes=1421682 caps=0 surv=0 826s
+progress 2300/3372 nodes=1519972 caps=0 surv=0 991s
+progress 2400/3372 nodes=1627254 caps=0 surv=0 1129s
+progress 2500/3372 nodes=1728768 caps=0 surv=0 1288s
+progress 2600/3372 nodes=1824640 caps=0 surv=0 1443s
+progress 2700/3372 nodes=1907366 caps=0 surv=0 1575s
+progress 2800/3372 nodes=1993516 caps=0 surv=0 1715s
+progress 2900/3372 nodes=2078602 caps=0 surv=0 1850s
+progress 3000/3372 nodes=2171424 caps=0 surv=0 1990s
+progress 3100/3372 nodes=2268312 caps=0 surv=0 2140s
+progress 3200/3372 nodes=2365316 caps=0 surv=0 2290s
+progress 3300/3372 nodes=2447690 caps=0 surv=0 2420s
+SUMMARY k=4 cases=3372 nodes=2504874 caps=0 survivor_cases=0 elapsed=2511.8s
