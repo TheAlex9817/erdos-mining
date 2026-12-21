@@ -1,0 +1,5 @@
+copies: 5040 distinct: 5040
+every copy is S(5,6,12): True
+profile: [(0, 144), (12, 2574), (24, 1760), (36, 495), (60, 66)] sum: 5039
+copies disjoint from copy 0: 144
+pairs of disjoint copies that are themselves disjoint: 0

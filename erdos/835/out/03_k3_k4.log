@@ -1,0 +1,7 @@
+k=3 DSATUR with 4 colors: colorable=False nodes=13 (alpha=4 => 20>4*4 unSAT by counting)
+k=4: copies of S(3,4,8)=AG(3,2): 30
+k=4: partitions of the 70 4-subsets into 5 copies of AG(3,2): 0
+Fano planes on 7 points: 30
+large sets LS(2,3,7) (5 disjoint Fano planes partitioning 35 triples): 0
+reduction check (a) every SQS(8) link is Fano: True
+reduction check (b) every Fano extends to SQS(8) with that link: True

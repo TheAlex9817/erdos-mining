@@ -1,0 +1,5 @@
+one W_12 is a design: (True, None)
+blocks: 132
+copies found: 5040  time: 0.48 s
+closed under generators (=> complete): True
+all entries are S(5,6,12): True

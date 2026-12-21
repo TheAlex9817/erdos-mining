@@ -1,0 +1,4 @@
+copies: 5040
+intersection profile |W' cap W_1|: [(0, 144), (12, 2574), (24, 1760), (36, 495), (60, 66)]
+SOLUTION: None
+nodes: 253 time: 0.0 s
