@@ -1,0 +1,8 @@
+OK  square n=4 k=2: feasible ('rational point', (Fraction(2, 1),))
+OK  pentagon n=5 k=2: feasible [('feasible',)]
+OK  hexagon+centre n=7 k=3: feasible ('rational point', (Fraction(3, 1), Fraction(4, 1)))
+OK  nonagon-6 n=6 k=4: unknown positive-dimensional variety
+OK  K3 equidistant: unknown no 3x3 minors
+OK  K4 equidistant: infeasible 1 in the ideal of 3x3 minors
+OK  K5 equidistant: infeasible 1 in the ideal of 3x3 minors
+ALL OK

@@ -1,0 +1,4 @@
+PASS interval  - 30000 random interval triples, failures {'mul': 0, 'sq': 0, 'sqrt': 0}
+PASS matching  - 2000 random matching instances, 0 disagreements
+PASS cases     - orbit count == Burnside
+ALL PASS

@@ -1,0 +1,18 @@
+cases: 129313  (0.8s)
+(15, 10, 10, 1): cases=1416 runs=4248 pruned=4248 survivor=0 cap=0 nodes=539846 15.0s
+(14, 11, 10, 1): cases=1416 runs=8496 pruned=8496 survivor=0 cap=0 nodes=1095590 31.8s
+(14, 10, 10, 2): cases=10740 runs=32220 pruned=32220 survivor=0 cap=0 nodes=3614874 105.4s
+(13, 12, 10, 1): cases=1416 runs=8496 pruned=8496 survivor=0 cap=0 nodes=1102180 32.3s
+(13, 11, 11, 1): cases=1416 runs=4248 pruned=4248 survivor=0 cap=0 nodes=554000 15.9s
+(13, 11, 10, 2): cases=10740 runs=64440 pruned=64440 survivor=0 cap=0 nodes=7300388 208.4s
+(13, 10, 10, 3): cases=36271 runs=108813 pruned=108813 survivor=0 cap=0 nodes=9087149 268.9s
+(12, 12, 11, 1): cases=1416 runs=4248 pruned=4248 survivor=0 cap=0 nodes=556292 16.4s
+(12, 12, 10, 2): cases=10740 runs=32220 pruned=32220 survivor=0 cap=0 nodes=3659368 107.3s
+(12, 11, 11, 2): cases=10740 runs=32220 pruned=32220 survivor=0 cap=0 nodes=3673196 101.7s
+(12, 11, 10, 3): cases=36271 runs=217626 pruned=217626 survivor=0 cap=0 nodes=18286314 518.3s
+(12, 10, 10, 4): cases=73035 runs=219105 pruned=219105 survivor=0 cap=0 nodes=14630995 404.8s
+(11, 11, 11, 3): cases=36271 runs=36271 pruned=36271 survivor=0 cap=0 nodes=3055901 86.9s
+(11, 11, 10, 4): cases=73035 runs=219105 pruned=219105 survivor=0 cap=0 nodes=14681005 412.3s
+(11, 10, 10, 5): cases=107627 runs=322881 pruned=322881 survivor=0 cap=0 nodes=18055089 501.4s
+(10, 10, 10, 6): cases=129313 runs=129313 pruned=129313 survivor=0 cap=0 nodes=6680497 186.1s
+total 3015.5s

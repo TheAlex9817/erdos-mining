@@ -1,0 +1,47 @@
+# Erdős #132, n = 9 -- key outputs
+
+## self-tests (selftest.py)
+PASS interval  - 30000 random interval triples, failures {'mul': 0, 'sq': 0, 'sqrt': 0}
+PASS matching  - 2000 random matching instances, 0 disagreements
+PASS cases     - orbit count == Burnside
+ALL PASS
+
+## Gram controls (test_gram9.py)
+OK  square n=4 k=2: feasible ('rational point', (Fraction(2, 1),))
+OK  pentagon n=5 k=2: feasible [('feasible',)]
+OK  hexagon+centre n=7 k=3: feasible ('rational point', (Fraction(3, 1), Fraction(4, 1)))
+OK  nonagon-6 n=6 k=4: unknown positive-dimensional variety
+OK  K3 equidistant: unknown no 3x3 minors
+OK  K4 equidistant: infeasible 1 in the ideal of 3x3 minors
+OK  K5 equidistant: infeasible 1 in the ideal of 3x3 minors
+ALL OK
+
+## Fourier-Motzkin soundness (test_fm_n9.py)
+FM test done: 400 systems, 10 with a rational point, unsound cases: 0
+
+## anchored positive control (control_nonagon.py)
+nonagon case: ((0, 2, -1), (0, 3, 1), (1, 1, -1), (1, 2, 1), (2, 0, -1), (2, 1, 1), (3, 0, 1))
+base: [4, 4, 4, 3]  (hand count (4,4,4,3))
+true (u,v,w) ~ (0.120615, 0.426022, 0.773318)
+counts=(9, 9, 9, 9) eps=20: nodes=747 survivors=6
+   true point inside a survivor box: True
+counts=(9, 9, 9, 9) eps=40: nodes=1357 survivors=5
+counts=(10, 10, 10, 6) eps=40: nodes=239 survivors=0
+
+## profile decisions (decide_profiles.py)
+(15, 10, 10, 1): cases=1416 runs=4248 pruned=4248 survivor=0 cap=0 nodes=539846 15.0s
+(14, 11, 10, 1): cases=1416 runs=8496 pruned=8496 survivor=0 cap=0 nodes=1095590 31.8s
+(14, 10, 10, 2): cases=10740 runs=32220 pruned=32220 survivor=0 cap=0 nodes=3614874 105.4s
+(13, 12, 10, 1): cases=1416 runs=8496 pruned=8496 survivor=0 cap=0 nodes=1102180 32.3s
+(13, 11, 11, 1): cases=1416 runs=4248 pruned=4248 survivor=0 cap=0 nodes=554000 15.9s
+(13, 11, 10, 2): cases=10740 runs=64440 pruned=64440 survivor=0 cap=0 nodes=7300388 208.4s
+(13, 10, 10, 3): cases=36271 runs=108813 pruned=108813 survivor=0 cap=0 nodes=9087149 268.9s
+(12, 12, 11, 1): cases=1416 runs=4248 pruned=4248 survivor=0 cap=0 nodes=556292 16.4s
+(12, 12, 10, 2): cases=10740 runs=32220 pruned=32220 survivor=0 cap=0 nodes=3659368 107.3s
+(12, 11, 11, 2): cases=10740 runs=32220 pruned=32220 survivor=0 cap=0 nodes=3673196 101.7s
+(12, 11, 10, 3): cases=36271 runs=217626 pruned=217626 survivor=0 cap=0 nodes=18286314 518.3s
+(12, 10, 10, 4): cases=73035 runs=219105 pruned=219105 survivor=0 cap=0 nodes=14630995 404.8s
+(11, 11, 11, 3): cases=36271 runs=36271 pruned=36271 survivor=0 cap=0 nodes=3055901 86.9s
+(11, 11, 10, 4): cases=73035 runs=219105 pruned=219105 survivor=0 cap=0 nodes=14681005 412.3s
+(11, 10, 10, 5): cases=107627 runs=322881 pruned=322881 survivor=0 cap=0 nodes=18055089 501.4s
+(10, 10, 10, 6): cases=129313 runs=129313 pruned=129313 survivor=0 cap=0 nodes=6680497 186.1s

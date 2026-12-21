@@ -1,0 +1,6 @@
+profile (10, 10, 10, 6)
+  v=1 orbits=1 0.0s
+  v=2 orbits=4 0.0s
+  v=3 orbits=20 0.0s
+  v=4 orbits=276 0.2s
+  v=5 orbits=10616 17.5s

@@ -1,0 +1,7 @@
+nonagon case: ((0, 2, -1), (0, 3, 1), (1, 1, -1), (1, 2, 1), (2, 0, -1), (2, 1, 1), (3, 0, 1))
+base: [4, 4, 4, 3]  (hand count (4,4,4,3))
+true (u,v,w) ~ (0.120615, 0.426022, 0.773318)
+counts=(9, 9, 9, 9) eps=20: nodes=747 survivors=6
+   true point inside a survivor box: True
+counts=(9, 9, 9, 9) eps=40: nodes=1357 survivors=5
+counts=(10, 10, 10, 6) eps=40: nodes=239 survivors=0
