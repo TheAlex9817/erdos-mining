@@ -1,0 +1,14 @@
+{
+  "M": 33,
+  "K": 1000000000,
+  "Lmax": 2000000,
+  "node_limit": 200000,
+  "per_set_seconds": 20.0,
+  "sets": 193,
+  "unsat": 193,
+  "sat": 0,
+  "timeout": 0,
+  "total_nodes": 134761,
+  "elapsed_s": 166.09,
+  "witness": null
+}

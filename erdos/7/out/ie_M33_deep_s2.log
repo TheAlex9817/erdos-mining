@@ -1,0 +1,10 @@
+{
+  "unknown_input": 255,
+  "rerun": 32,
+  "counts": {
+    "unsat": 30,
+    "unknown": 2
+  },
+  "timeout_ms": 60000,
+  "seconds": 961.85
+}

@@ -1,0 +1,18 @@
+{
+  "M": 33,
+  "K": 1000000000,
+  "Lmax": null,
+  "timeout_ms": 5000,
+  "shard": 0,
+  "shards": 4,
+  "critical_sets": 1729,
+  "checked": 433,
+  "counts": {
+    "unsat": 362,
+    "unknown": 71
+  },
+  "max_lcm_checked": 1504203675975,
+  "enum_seconds": 0.19,
+  "total_seconds": 2249.55,
+  "witness": null
+}

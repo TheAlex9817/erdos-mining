@@ -1,0 +1,68 @@
+{
+  "critical_M15": {
+    "fast": 1,
+    "brute": 1,
+    "equal": true
+  },
+  "critical_M21": {
+    "fast": 17,
+    "brute": 17,
+    "equal": true
+  },
+  "critical_M33": {
+    "fast": 1729,
+    "brute": 1729,
+    "equal": true
+  },
+  "family_M33_all": {
+    "family": "odd distinct moduli <= 33",
+    "expected": 1729,
+    "counts": {
+      "unsat": 1729
+    },
+    "problems": [],
+    "ok": true
+  },
+  "family_M45_K10": {
+    "family": "odd distinct moduli <= 45, k <= 10",
+    "expected": 13286,
+    "counts": {
+      "unsat": 8800,
+      "unknown": 1154,
+      "missing": 3332
+    },
+    "problems": [],
+    "ok": false
+  },
+  "family_M45_L2e6": {
+    "family": "odd distinct moduli <= 45, lcm <= 2e6",
+    "expected": 1554,
+    "counts": {
+      "unsat": 780,
+      "unknown": 454,
+      "missing": 320
+    },
+    "problems": [],
+    "ok": false
+  },
+  "M21_timeouts_resolved_by_IE": {
+    "sets": [
+      {
+        "moduli": [
+          3,
+          5,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21
+        ],
+        "ie_verdict": "unsat"
+      }
+    ],
+    "ok": true
+  },
+  "ALL_OK": false
+}
