@@ -1,0 +1,10 @@
+cases: 870  eps_bits: 40  cap: 400000
+progress 99
+progress 199
+progress 299
+progress 399
+progress 499
+progress 599
+progress 699
+progress 799
+cases with survivors: 0 elapsed 726.5
