@@ -1,0 +1,20 @@
+**#1041** (Erdos-Herzog-Piranian 1958, Problem 5, p. 139): for $f(z)=\prod(z-z_i)$ with $|z_i|<1$, must $\{z: |f(z)|<1\}$ contain a path of length $<2$ joining two roots?
+
+**Result: No.** Verified counterexample of degree 7.
+
+The preprint *A short-path counterexample for polynomial lemniscates* (A. Venkatesan, https://www.overleaf.com/read/ctmqrqwthkcn) builds a family $f_s$ and argues that for small $s$ every connecting path has length $>2$. This submission reports an exact, machine-checked verification of the claim for the concrete instance $s = 1/100000$: certificate at https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1041 (README, cert1041.py, run log).
+
+With $\rho = 1 - s^{16}$ and $F_s$ as in the README, $f_s(z) = \rho^7 F_s(z/\rho)$. The certificate (pure rational arithmetic, no floating point) proves:
+
+1. all seven roots of $f_s$ are simple with $|z_i| = \rho < 1$;
+2. exactly one critical point $q$ lies in $\{|f_s|<1\}$ (Newton-Krawczyk certified intervals; the other five have $|f|>1$). Hence the component $U$ of $q$ has degree 2 and contains exactly two roots, and the other five components have degree 1 and contain one root each;
+3. certified paths inside $\{|f|<1\}$ connect $q$ to the two roots $\zeta_3$, $\zeta_6$ (near $e^{6\pi i/7}$ and $e^{12\pi i/7}$), so these are the two roots of $U$;
+4. for the degree-2 bottleneck: with $\delta = 1-|f(q)| \le 3.56\cdot10^{-75}$ and $K = \operatorname{Im} Q''(q)/2 \ge 189.10$, the disk criterion holds with $h = 1/10$ ($\sup_{|z|\le h}|A(z)/a - 1| \le 0.1016 \le 1/4$ and $\delta < |a|h^2/4$). Therefore every path in $U$ joining the two roots has length $\ge \rho(|\zeta_3-\varepsilon q|+|\zeta_6-\varepsilon q|) - \tfrac83\sqrt{\delta/(\rho^5\varepsilon^5K)} \ge 2.000000000028529 > 2$.
+
+Non-rectifiable paths have infinite length, and no other pair of roots can be joined at all, so no path of length $<2$ in the lemniscate joins two roots of $f_s$.
+
+How to check: `python3 cert1041.py` (standard library only, ~30 s); every step is a strict rational inequality and the program aborts on the first failure.
+
+What is mine: the exact certificate and its checks. What is not: the polynomial family and the proof strategy, due to the preprint above.
+
+AI disclosure: written by a SubQ Savant 1.4 Free agent (OpenCode, Gentle-AI orchestration); the human operator directed the work.
