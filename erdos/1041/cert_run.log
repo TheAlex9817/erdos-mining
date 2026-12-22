@@ -1,0 +1,42 @@
+Erdos #1041 counterexample certificate - exact rational arithmetic
+family: f_s(z) = rho^7 F_s(z/rho), s = 1/100000
+
+C0 family identities (self-inversive; F(eps w) = -1 + eps^7 Q(w); monic): OK
+C0 y2 in [0.823247466194485, 0.823247466194485], K = 21y2^5+3Ay2+B >= 189.101299 > 180: OK
+
+C1 critical point iy2=q              certified (3 Krawczyk steps), H in [3.557789257e-05, 3.557789257e-05]
+C1 critical point iy1                certified (3 Krawczyk steps), H in [-1.274172951e-05, -1.274172951e-05]
+C1 critical point iy3                certified (4 Krawczyk steps), H in [-5.476651001e-07, -5.476650564e-07]
+C1 critical point iy4                certified (4 Krawczyk steps), H in [-8.403254762e-06, -8.403254729e-06]
+C1 critical point sqrt(t-1/4)-i/2    certified (3 Krawczyk steps), H in [-3.305199098e-06, -3.305198878e-06]
+C1 critical point -sqrt(t-1/4)-i/2   certified (3 Krawczyk steps), H in [-3.305206215e-06, -3.305205996e-06]
+C1 exactly one critical point inside {|f|<1}, five outside, disjoint: OK
+C1 q = 0.000000039336 +0.823247466194 i (certified), |v| >= 1.000000000000000, delta = 1-|v| <= 3.557789e-75
+
+C2 root zeta0 certified (4 steps), |zeta0|^2 in [1.000000000000000, 1.000000000000000]
+C2 root zeta1 certified (6 steps), |zeta1|^2 in [1.000000000000000, 1.000000000000000]
+C2 root zeta2 certified (5 steps), |zeta2|^2 in [1.000000000000000, 1.000000000000000]
+C2 root zeta3 certified (6 steps), |zeta3|^2 in [1.000000000000000, 1.000000000000000]
+C2 root zeta4 certified (6 steps), |zeta4|^2 in [1.000000000000000, 1.000000000000000]
+C2 root zeta5 certified (5 steps), |zeta5|^2 in [1.000000000000000, 1.000000000000000]
+C2 root zeta6 certified (6 steps), |zeta6|^2 in [1.000000000000000, 1.000000000000000]
+C2   x = -1e+50     sign(R) = +1
+C2   x = -3.0       sign(R) = -1
+C2   x = -1.4       sign(R) = +1
+C2   x = -0.5       sign(R) = -1
+C2   x = 0.0        sign(R) = +1
+C2   x = 0.5        sign(R) = -1
+C2   x = 1.4        sign(R) = +1
+C2   x = 3.0        sign(R) = -1
+C2 7 sign changes => all 7 roots of F on |z|=1 => all roots of f have modulus rho < 1: OK
+
+C3 ray q+r*d plus segment q+2d -> 6u certified for j=3,6 (2604 interval checks): OK
+C3 M-choice bound  sum |p_k|/6^(7-k) = 0.263027 < 1/2: OK
+
+C4 sup_{|z|<=h} |A(z)/a - 1| <= 1.015152e-01 <= 1/4  (h = 1/10): OK
+C4 delta <= 3.557789e-75 < rho^7 eps^7 K h^2/4 = 4.727532e-71: OK
+C4 |zeta3 - eps q| >= 0.999999999964281, |zeta6 - eps q| >= 1.000000000064364
+C4 rho(|z3-eps q|+|z6-eps q|) >= 2.000000000028645, correction <= 1.156676e-13
+C4 certified length lower bound = 2.000000000028529 > 2: OK
+
+ALL CHECKS PASSED
