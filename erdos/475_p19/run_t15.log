@@ -1,0 +1,2 @@
+# mar 22 dic 2026 12:41:38 CET cmd: ./valid_order2 19 15 15 5000000000 1 > cert19_t15.txt
+./valid_order2 19 15 15 5000000000 1 > cert19_t15.txt  197,72s user 0,00s system 99% cpu 3:17,82 total

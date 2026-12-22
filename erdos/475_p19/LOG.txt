@@ -1,0 +1,50 @@
+# Log: Erdos #475, p=19, t=13,14,15 (modo orbitas)
+# Ensamblado: mar 22 dic 2026 12:45:09 CET
+# Directorio: erdos/475_p19
+# Compilador: g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+
+## Compilacion
+$ g++ -O2 -o valid_order2 valid_order2.cpp
+
+## t=13 (ya decidido; reverificado contra el certificado de survey/, solo lectura)
+$ python3 verify_order_cert2.py 19 13 ../survey/cert19_orbits.txt 1
+VERIFIED ORBITS p=19 t=13: 476 representantes con ordenacion valida; cubierta completa de 476 orbitas de 8568 conjuntos
+
+## t=14
+# mar 22 dic 2026 12:37:43 CET cmd: ./valid_order2 19 14 14 5000000000 1 > cert19_t14.txt
+./valid_order2 19 14 14 5000000000 1 > cert19_t14.txt  212,52s user 0,01s system 99% cpu 3:32,71 total
+p=19 t=14 reps=172 fails=0 unknown=0 maxnodes=170767241
+DONE p=19 total=172 fails=0 unknown=0 maxnodes=170767241
+
+## t=15
+# mar 22 dic 2026 12:41:38 CET cmd: ./valid_order2 19 15 15 5000000000 1 > cert19_t15.txt
+./valid_order2 19 15 15 5000000000 1 > cert19_t15.txt  197,72s user 0,00s system 99% cpu 3:17,82 total
+p=19 t=15 reps=46 fails=0 unknown=0 maxnodes=961597501
+DONE p=19 total=46 fails=0 unknown=0 maxnodes=961597501
+
+## Verificacion independiente de los certificados (modo orbitas)
+$ python3 verify_order_cert2.py 19 14 cert19_t14.txt 1
+VERIFIED ORBITS p=19 t=14: 172 representantes con ordenacion valida; cubierta completa de 172 orbitas de 3060 conjuntos
+$ python3 verify_order_cert2.py 19 15 cert19_t15.txt 1
+VERIFIED ORBITS p=19 t=15: 46 representantes con ordenacion valida; cubierta completa de 46 orbitas de 816 conjuntos
+
+## Recuento de orbitas por Burnside
+$ python3 burnside.py
+t=13: sum_c Fix(c) = 8568, orbitas = 8568/18 = 476
+t=14: sum_c Fix(c) = 3096, orbitas = 3096/18 = 172
+t=15: sum_c Fix(c) = 828, orbitas = 828/18 = 46
+
+## Test adversarial: certificados corruptos deben ser RECHAZADOS
+== bad_sum.txt
+exit=1
+AssertionError: ('repeat', [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], [13, 4, 5, 9, 3, 12, 11, 7, 6, 10, 14, 2, 8, 1])
+== bad_missing.txt
+exit=1
+AssertionError: ('orbit mismatch', 171, 172)
+== bad_dup.txt
+exit=1
+AssertionError: ('duplicate', (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+
+## Reproducibilidad
+t=14: IDENTICAL a survey
+t=15: IDENTICAL a survey
