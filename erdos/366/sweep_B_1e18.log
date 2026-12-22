@@ -1,4 +1,4 @@
 mode B: bound 1000000000000000000
   3-full m generated: 7181136 entries, 4480253 distinct
   witnesses: 0
-elapsed: 54.51 s CPU
+elapsed: 51.94 s CPU

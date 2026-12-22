@@ -1,0 +1,5 @@
+N=400000000
+sieve_spotcheck_mismatches=0/1000
+signatures=399999998 distinct_hash=381941077 duplicated_hash_values=17507696 n_in_duplicated_hash_classes=35566617
+exact_collisions=0
+elapsed_sieve=14.70s elapsed_search=271.90s
