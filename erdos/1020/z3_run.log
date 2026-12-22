@@ -1,0 +1,22 @@
+nohup: no se tendrá en cuenta la entrada
+===== n=13 =====
+# n=13 r=4 k=3 edges=715 matchings=75075 shifted=1 A=330 B=385 Frankl=440
+check >= lo: sat
+MODEL size 385
+certificate written to z3_family_13_4_3.txt
+check >= 386: unsat
+CERT-SOLVER ex = 385
+===== n=14 =====
+# n=14 r=4 k=3 edges=1001 matchings=525525 shifted=1 A=330 B=506 Frankl=572
+check >= lo: sat
+MODEL size 506
+certificate written to z3_family_14_4_3.txt
+check >= 507: unsat
+CERT-SOLVER ex = 506
+===== n=15 =====
+# n=15 r=4 k=3 edges=1365 matchings=2627625 shifted=1 A=330 B=650 Frankl=728
+check >= lo: sat
+MODEL size 650
+certificate written to z3_family_15_4_3.txt
+check >= 651: unsat
+CERT-SOLVER ex = 650
