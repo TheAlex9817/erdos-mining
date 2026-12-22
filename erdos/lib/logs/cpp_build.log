@@ -1,0 +1,8 @@
+make: se entra en el directorio '/home/alexis/Documentos/git/General/erdos/lib/tests'
+rm -f test_bitset_graph test_exact test_parallel test_stats
+g++ -O2 -std=c++17 -Wall -Wextra -Werror -pthread -I../include -o test_bitset_graph test_bitset_graph.cpp
+g++ -O2 -std=c++17 -Wall -Wextra -Werror -pthread -I../include -o test_exact test_exact.cpp
+g++ -O2 -std=c++17 -Wall -Wextra -Werror -pthread -I../include -o test_parallel test_parallel.cpp
+g++ -O2 -std=c++17 -Wall -Wextra -Werror -pthread -I../include -o test_stats test_stats.cpp
+make: se sale del directorio '/home/alexis/Documentos/git/General/erdos/lib/tests'
+build_exit=0

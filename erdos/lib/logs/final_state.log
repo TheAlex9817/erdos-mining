@@ -1,0 +1,44 @@
+== files ==
+./examples/verify813_witness.cpp
+./include/erdos/bitset_graph.hpp
+./include/erdos/exact.hpp
+./include/erdos/parallel.hpp
+./include/erdos/stats.hpp
+./logs/cpp_build.log
+./logs/cpp_tests.log
+./logs/duplicates.log
+./logs/example_813.log
+./logs/example_build.log
+./logs/final_state.log
+./logs/header_check.log
+./logs/preflight.log
+./logs/python_tests.log
+./logs/sanitizers.log
+./logs/smoke.log
+./py/test_verify_common.py
+./py/verify_common.py
+./README.md
+./tests/check.hpp
+./tests/Makefile
+./tests/test_bitset_graph.cpp
+./tests/test_exact.cpp
+./tests/test_parallel.cpp
+./tests/test_stats.cpp
+== git status erdos/lib ==
+?? erdos/lib/
+== entries outside erdos/lib (pre-existing, not touched by this task) ==
+ M erdos/132/n9/results_all.json
+ M erdos/7/out/ie_M45_K10_s0.jsonl
+ M erdos/7/out/ie_M45_K10_s1.jsonl
+ M erdos/7/out/ie_M45_K10_s2.jsonl
+ M erdos/7/out/ie_M45_K10_s3.jsonl
+ M erdos/7/out/ie_M45_K10_s4.jsonl
+ M erdos/7/out/ie_M45_K10_s5.jsonl
+ M erdos/7/out/ie_M45_K10_s6.jsonl
+ M erdos/7/out/ie_M45_K10_s7.jsonl
+ M erdos/813/h18/logs/b5.log
+ M erdos/813/r18_all.txt
+ M erdos/survey/cert19_orbits.txt
+?? .atl/
+?? erdos/699/cpp/
+?? package.json

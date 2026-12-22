@@ -1,0 +1,5 @@
+  379 include/erdos/bitset_graph.hpp
+  263 include/erdos/exact.hpp
+  154 include/erdos/parallel.hpp
+  123 include/erdos/stats.hpp
+  919 total

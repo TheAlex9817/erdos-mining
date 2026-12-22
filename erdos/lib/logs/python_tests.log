@@ -1,0 +1,23 @@
+test_mutations_of_e17 (test_verify_common.AdversarialTests.test_mutations_of_e17) ... ok
+test_brute_force_random (test_verify_common.InvariantTests.test_brute_force_random) ... ok
+test_c5 (test_verify_common.InvariantTests.test_c5) ... ok
+test_c5_triangle_free_but_not_independent (test_verify_common.InvariantTests.test_c5_triangle_free_but_not_independent) ... ok
+test_k33 (test_verify_common.InvariantTests.test_k33) ... ok
+test_k4 (test_verify_common.InvariantTests.test_k4) ... ok
+test_path_p4 (test_verify_common.InvariantTests.test_path_p4) ... ok
+test_vacuous_k (test_verify_common.InvariantTests.test_vacuous_k) ... ok
+test_build_adjacency_rejects (test_verify_common.ParseTests.test_build_adjacency_rejects) ... ok
+test_comments_and_separators (test_verify_common.ParseTests.test_comments_and_separators) ... ok
+test_empty (test_verify_common.ParseTests.test_empty) ... ok
+test_infers_n (test_verify_common.ParseTests.test_infers_n) ... ok
+test_rejects (test_verify_common.ParseTests.test_rejects) ... ok
+test_c17_negative_control (test_verify_common.Witness813Tests.test_c17_negative_control) ... ok
+test_dropped_edge_breaks_property (test_verify_common.Witness813Tests.test_dropped_edge_breaks_property) ... ok
+test_e17 (test_verify_common.Witness813Tests.test_e17) ... ok
+test_e18k6 (test_verify_common.Witness813Tests.test_e18k6) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.041s
+
+OK
+python_exit=0

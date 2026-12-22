@@ -1,0 +1,38 @@
+== 993 vs 993_24 verify.py ==
+== md5 of the lensc family ==
+49c00deab44817d4edcf41d31ebeaf16  ../132/window_close/lensc2.c
+d44bb03bdd8f5632fd119230d547e982  ../132/window_close/lensc3.c
+6f2ceca043a7d5071e94b428a8f960ba  ../132/window_close/lensc.c
+79f2e87be0c6c7a74636697745a5b10a  ../132/window_prune/lensc4.c
+d2f6b359c9b83de49137c28a18aa0c49  ../132/window_prune/lensc5.c
+d44bb03bdd8f5632fd119230d547e982  ../132/window_prune/lensc_base.c
+7dd92ae98b5b273e4d20ce23fc1fa97e  ../132/window_opt/lensc_muls.c
+a88c003212d17abcf810f5bc78cdcd63  ../132/window_opt/lensc_opt3.c
+f649202ad4b88bd0b0257c5e66fde5bf  ../132/window_opt/lensc_opt.c
+d2f6b359c9b83de49137c28a18aa0c49  ../132/window_opt/lensc_ref.c
+79ddb6042518435c07050b965ffcae54  ../132/window_audit/lensc_audit.c
+== clique-prune occurrences per file ==
+../132/window_close/lensc2.c:0
+../132/window_close/lensc3.c:1
+../132/window_close/lensc.c:0
+../132/window_prune/lensc4.c:1
+../132/window_prune/lensc5.c:1
+../132/window_prune/lensc_base.c:1
+../132/window_opt/lensc_muls.c:1
+../132/window_opt/lensc_opt3.c:1
+../132/window_opt/lensc_opt.c:1
+../132/window_opt/lensc_ref.c:1
+../132/window_audit/lensc_audit.c:1
+== files mentioning hasTriangleIn ==
+../813/h18/search813_k
+../813/h18/search813_k.c
+../813/h18/search_extend.js
+== python helper duplicates ==
+../813/h18/verify_h18.py:35:def has_triangle_in(adj, S):
+../813/h18/verify_h18.py:68:def alpha(adj, n):
+../993/verify.py:67:def prufer_tree(seq, n):
+../993/verify.py:85:def ahu_key(edges, n):
+../993/verify.py:94:def indep_poly(edges, n):
+../993_24/verify.py:67:def prufer_tree(seq, n):
+../993_24/verify.py:85:def ahu_key(edges, n):
+../993_24/verify.py:94:def indep_poly(edges, n):

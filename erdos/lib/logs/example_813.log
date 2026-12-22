@@ -1,0 +1,21 @@
+== witnesses ==
+ok   E17: every 7-set contains a triangle (bad7 == 0)
+ok   E17: no K5
+ok   E17: no K6
+ok   E17: alpha == 3
+ok   E18K6: every 7-set contains a triangle (bad7 == 0)
+ok   E18K6: contains K5
+ok   E18K6: no K6
+ok   E18K6: alpha == 3
+== adversarial controls (each corrupted witness must be rejected) ==
+ok   remove 0-1  bad7=1 K5=0 -> REJECTED
+ok   remove 1-8  bad7=25 K5=0 -> REJECTED
+ok   remove 12-14  bad7=48 K5=0 -> REJECTED
+ok   add 0-7  bad7=0 K5=1 -> REJECTED
+ok   add 0-8  bad7=0 K5=1 -> REJECTED
+ok   add 0-9  bad7=0 K5=1 -> REJECTED
+ok   C17 garbage  bad7=19448 -> REJECTED
+== stats ==
+{"E17_alpha":3,"E17_bad7":0,"E17_edges":81,"E18_alpha":3,"E18_bad7":0,"E18_edges":98,"controls":7,"controls_rejected":7,"failures":0,"witnesses":2}
+ALL CHECKS PASSED
+run_exit=0

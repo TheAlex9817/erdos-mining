@@ -1,0 +1,11 @@
+make: se entra en el directorio '/home/alexis/Documentos/git/General/erdos/lib/tests'
+== test_bitset_graph ==
+PASS test_bitset_graph
+== test_exact ==
+PASS test_exact
+== test_parallel ==
+PASS test_parallel
+== test_stats ==
+PASS test_stats
+make: se sale del directorio '/home/alexis/Documentos/git/General/erdos/lib/tests'
+test_exit=0

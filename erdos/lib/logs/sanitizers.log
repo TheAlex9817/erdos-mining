@@ -1,0 +1,16 @@
+== test_bitset_graph ==
+/usr/bin/ld.bfd: no se puede encontrar /usr/lib64/libasan.so.8.0.0: No existe el fichero o el directorio
+collect2: error: ld devolvió el estado de salida 1
+sanitizer build failed
+== test_exact ==
+/usr/bin/ld.bfd: no se puede encontrar /usr/lib64/libasan.so.8.0.0: No existe el fichero o el directorio
+collect2: error: ld devolvió el estado de salida 1
+sanitizer build failed
+== test_parallel ==
+/usr/bin/ld.bfd: no se puede encontrar /usr/lib64/libasan.so.8.0.0: No existe el fichero o el directorio
+collect2: error: ld devolvió el estado de salida 1
+sanitizer build failed
+== test_stats ==
+/usr/bin/ld.bfd: no se puede encontrar /usr/lib64/libasan.so.8.0.0: No existe el fichero o el directorio
+collect2: error: ld devolvió el estado de salida 1
+sanitizer build failed
