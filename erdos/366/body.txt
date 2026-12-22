@@ -1,0 +1,19 @@
+Problem #366: are there any 2-full n such that n+1 is 3-full? Here m is k-full iff p | m implies p^k | m for every prime p.
+
+Result (finite exact verification, PARTIAL): there is no witness with 0 < n < 10^18. Every 3-full m <= 10^18 was generated, and m - 1 was tested exactly for 2-fullness; none passed. In the main sweep, 7,181,136 representations were generated (4,480,253 distinct 3-full candidates) and there were 0 witnesses.
+
+Method and controls: exact enumeration using the representation m = a^3 b^4 c^5 for 3-full m => every 3-full m is produced. Two independent implementations (C11 with __int128 and Python 3) share no code. Primality uses deterministic Miller-Rabin with the standard bases for n < 2^64; -Pollard-Brent factorisation is exact on found factors. Predicates were compared against a smallest-prime-factor sieve up to 10^7 (C) and 2*10^5 (Python); generated sets were compared against the sieve sets; C and Python counts agree for direction A at 10^10 (214,122) and direction B at 10^12 (41,136). A separate certifier factors witnesses by plain trial division, and documented controls (8,9), (12167,12168), (288,289) certify correctly. The reference direction up to 10^10 in the reverse orientation finds exactly (8,9) and (12167,12168).
+
+What is NOT proved: the general question whether any witness exists; the sweep stops at 10^18. This is an independent verification, not a new record: OEIS A060355 reports no further consecutive powerful pairs below 10^22, and we did not re-derive that range. The 64-bit implementation cannot exceed about 1.8*10^19 without wider arithmetic. Nothing is claimed above 10^18.
+
+How to check: clone the repository and run
+
+  cd erdos/366
+  python3 verify.py
+  gcc -O2 -std=c11 -Wall -Wextra -o sweep sweep.c
+  ./sweep check 10000000
+  ./sweep B 1000000000000000000
+
+Expected main result: "3-full m generated: 7181136 entries, 4480253 distinct", "witnesses: 0". Full method and logs are in erdos/366/REPORT.md and erdos/366/sweep_B_1e18.log.
+
+AI disclosure: the implementations, sweeps, and report were produced by AI agents in OpenCode, with an independent verifier used as a control; the human operator directed the project and approved this submission.

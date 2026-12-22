@@ -1,0 +1,4 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/850
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/850/README.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/850/erdos850.c
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/850/run_4e8.log

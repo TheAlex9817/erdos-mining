@@ -1,0 +1,5 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/699/cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/699/cpp/MINI-INFORME.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/699/cpp/search699.cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/699/cpp/run_tests.sh
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/699/cpp/logs/cy_J2000_ge_t4.json

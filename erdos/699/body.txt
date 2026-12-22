@@ -1,0 +1,17 @@
+Problem #699 (Erdős–Szekeres): for every 1 <= i < j <= n/2, does there exist a prime p >= i such that p divides gcd(C(n,i), C(n,j))?
+
+Result (verified computational partial, conditional on the literature bound n <= j^2): the exhaustive search for j <= 2000 over all 2 <= i < j <= n/2 and 4 <= n <= j^2 finds no counterexample. The total number of triples scanned for j <= 2000 is 3,993,336,333,000; 478,371,564 nodes are decided directly and the rest are eliminated by the exact prime-valuation filters, with 0 counterexamples.
+
+Method: the C++17 program implements exact p-adic valuations (Legendre/Kummer), scans every triple in the stated domain, and uses the proved filters Z/P/S/I exactly as in the Python reference implementation. The C++ engine reproduces byte-for-byte (same row SHA-256 digest) the independent Python sweep for all j <= 1000, including the p > i control, plus deterministic/checkpoint tests. For j = 2000 the rows digest is 4ad3db3d1935777388aa8013644ab7737f90f10ec6754e6ad7ac19e55e69bc02.
+
+What is NOT proved: the general conjecture for all j; the sweep stops at j = 2000 and inherits the bound n <= j^2 from the literature. j = 2000 itself has no independent Python artifact (that reference run costs about 2 hours), although the same C++ engine matches Python digests for every j <= 1000. Known cases for j <= 3i/2 or n = 2j are not from this work.
+
+How to check:
+  cd erdos/699/cpp
+  g++ -O3 -std=c++17 -pthread -o build/search699 search699.cpp
+  bash run_tests.sh
+  ./build/search699 --J 2000 --threads 4
+
+Full write-up: erdos/699/cpp/MINI-INFORME.md. The original Python report is erdos/699/README.md. The exact J = 2000 output is in erdos/699/cpp/logs/cy_J2000_ge_t4.json.
+
+AI disclosure: the code, computations, and reports were produced by AI agents in OpenCode, with independent reimplementations and verifiers used as controls; the human operator directed the project and approved this submission.

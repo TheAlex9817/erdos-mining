@@ -1,0 +1,20 @@
+Problem #850 (Erdős–Woods, k = 2): do there exist distinct positive integers x,y such that x,y have the same prime factors, x+1,y+1 have the same prime factors, and x+2,y+2 have the same prime factors? Equivalently, with S(n) = (rad(n), rad(n+1), rad(n+2)), is S injective on positive integers?
+
+Result (exact finite verification, PARTIAL): for N = 400,000,000 there is no collision among 1 <= x < y <= N - 2. All 399,999,998 signatures S(x) for x <= N - 2 are distinct. The general problem remains open.
+
+Method: sieve radicals up to N; map each signature to a 32-bit hash, radix-sort the hashes, and for every hash class with at least two entries compare all pairs using the three exact radicals. Because equal signatures imply equal hashes, every collision is in a duplicated hash class, so this is exhaustive for the range. The implementation releases the radical array before sorting and recomputes it afterwards, keeping peak memory at about 8N bytes.
+
+Controls: the built-in --selftest passes checklist checks against trial division up to 4096, pipeline-vs-brute-force comparisons with good/weak/constant hashes, and an injected collision (1000,3000) is found. An independent Python sieve up to 2*10^6 agrees. Known k = 1 pairs (75,1215) and (14,224) match offsets 0 and 1 but not offset 2, as expected. One thousand random sieve positions were checked against trial division with 0 mismatches. At N = 400,000,000 the run reports: signatures = 399999998, distinct_hash = 381941077, duplicated_hash_values = 17507696, n_in_duplicated_hash_classes = 35566617, exact_collisions = 0.
+
+What is NOT proved: a collision with y > N - 2 is not excluded; the general conjecture remains open. Only positive integers are considered and the last two positions are outside the range. The known ABC-conditional result is literature and is not used here.
+
+How to check:
+
+  cd erdos/850
+  gcc -O2 -march=native -o erdos850 erdos850.c
+  ./erdos850 --selftest
+  ./erdos850 400000000
+
+or simply bash run.sh 400000000. The result log is erdos/850/run_4e8.log; the method and controls are documented in erdos/850/README.md.
+
+AI disclosure: the code, sweeps, and report were produced by AI agents in OpenCode, with independent brute-force and trial-division controls; the human operator directed the project and approved this submission.

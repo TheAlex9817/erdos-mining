@@ -1,0 +1,5 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/366
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/366/REPORT.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/366/sweep.c
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/366/verify.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/366/sweep_B_1e18.log
