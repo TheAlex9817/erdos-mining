@@ -1,0 +1,63 @@
+
+699 | Erdős Problems
+ Forum
+ Inbox 
+ Favourites
+ Tags 
+ More
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Forum
+ Menu
+ Inbox 
+ Favourites
+ Tags 
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Go
+ Go
+ Random
+Is it true that for every $1\leq i<j\leq n/2$ there exists some prime $p\geq i$ such that\[p\mid \textrm{gcd}\left(\binom{n}{i}, \binom{n}{j}\right)?\]
+#699: [ErSz78]
+number theory | 
+binomial coefficients
+A problem of Erdős and Szekeres. A theorem of Sylvester and Schur says that for any $1\leq i\leq n/2$ there exists some prime $p>i$ which divides $\binom{n}{i}$.
+It is easy to prove (see the comments) that there are only finitely many possible $n$ which form a counterexample with any fixed $i<j$.
+Erdős and Szekeres further conjectured that $p\geq i$ can be improved to $p>i$ except in a few special cases. In particular this fails when $i=2$ and $n$ being some particular powers of $2$. They also found some counterexamples when $i=3$, but only one counterexample when $i\geq 4$:\[\textrm{gcd}\left(\binom{28}{5},\binom{28}{14}\right)=2^3\cdot 3^3\cdot 5.\]This is mentioned in problem B31 of Guy's collection [Gu04].
+Recent developments
+To help readers keep track of recent (i.e. 2026 onwards) work on this problem. Inclusion here is not an endorsement of the correctness of any claims. This is not intended to be a comprehensive record of the history of AI-generated work on this problem, but rather to record what seems most mathematically significant. I may replace links as better sources become available. If you are aware of any flaws in the proofs linked to here, please let me know.
+ This paper claims a proof that this is true if $j\leq \frac{3}{2}i$ or $n=2j$.
+Expositions (1)
+If you would like to contribute an exposition of a proof related to this problem, please message a moderator or email [email protected]
+ Written by 
+ Thomas Bloom
+ (last edited 27 Aug 2026)
+ This is an exposition of a proof of the conjecture when $j\leq 3i/2$, provided by GPT 5.6 Sol (prompted by Liam Price) in a proof claim.
+Let $v=V_i(n)$ be the part of $\binom{n}{i}$ supported on primes $\geq i$. This problem is then equivalent to asking whether it is possible for $v$ to be coprime to $\binom{n}{j}$ (for $i<j\leq n/2$).
+The main input is a result of Ecklund, Eggleton, Erdős, and Selfridge [EEES78], which proves that (with finitely many explicit exceptions) we have $v> \binom{n}{i}^{1/2}$.
+The key observation (presumably a cornerstone of the divisibility of binomial coefficients literature, although I haven't looked at this properly) is that since\[\binom{n}{i}\binom{n-i}{j-i}=\binom{n}{j}\binom{j}{i}\]if $d\mid \binom{n}{i}$ is coprime to $\binom{n}{j}$ then $d\mid \binom{j}{i}$.
+Therefore if $v$ is coprime to $\binom{n}{j}$ then by the above $v\mid \binom{j}{i}=\binom{j}{j-i}$, so using Vandermonde's identity\[v^2 \leq \binom{j}{j-i}^2<\sum_{k} \binom{j}{k}\binom{j}{2(j-i)-k}=\binom{2j}{2(j-i)}.\]Therefore, by the [EEES78] result above, in any supposed counterexample to this problem we have\[\binom{n}{i}< \binom{2j}{2(j-i)}.\]Note that this immediately implies that there are only finitely many possible 'bad $n$' for fixed $i<j$. Furthermore, if $j\leq \frac{3}{2}i$, we have $2(j-i)\leq i<j\leq n/2$ and so\[ \binom{2j}{2(j-i)}\leq \binom{2j}{i}\leq \binom{n}{i},\]a contradiction.
+ More information
+Additional thanks to: Liam Price
+This page was last edited 20 December 2026.
+ (View history) (View the LaTeX source)
+When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is:
+T. F. Bloom, Erdős Problem #699, https://www.erdosproblems.com/699, accessed 2026-12-22
+From the external database. (You can
+ help update
+ this.)
+ Formalised statement?
+ Yes
+ OEIS
+ A399402
+Archived content: 
+ Comments (9)
+ Proof claims (2)
+Previous
+Next

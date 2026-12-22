@@ -1,0 +1,59 @@
+
+398 | Erdős Problems
+ Forum
+ Inbox 
+ Favourites
+ Tags 
+ More
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Forum
+ Menu
+ Inbox 
+ Favourites
+ Tags 
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Go
+ Go
+ Random
+Are the only solutions to\[n!=x^2-1\]when $n=4,5,7$?
+#398: [ErGr80,p.77]
+number theory | 
+factorials
+The Brocard-Ramanujan conjecture. Erdős and Graham describe this as an old conjecture, and write it 'is almost certainly true but it is intractable at present'. 
+Overholt [Ov93] has shown that this has only finitely many solutions assuming a weak form of the ABC conjecture.
+There are no other solutions below $10^9$ (see the OEIS page).
+Naciri [Na25] has proved that there are only finitely many solutions if $x\pm 1$ is either $k$-free (for some $k\geq 2$) or a prime power (and Cambie explains both facts in the comments), and that if $x\pm 1$ is $7$-free then $n=4,5,7$ give the only solutions.
+Recent developments
+To help readers keep track of recent (i.e. 2026 onwards) work on this problem. Inclusion here is not an endorsement of the correctness of any claims. This is not intended to be a comprehensive record of the history of AI-generated work on this problem, but rather to record what seems most mathematically significant. I may replace links as better sources become available. If you are aware of any flaws in the proofs linked to here, please let me know.
+ The resolution of the ABC conjecture means that Overholt's result is now unconditional.
+This paper claims a proof of the original conjecture.
+Expositions (0)
+If you would like to contribute an exposition of a proof related to this problem, please message a moderator or email [email protected]
+ No proof expositions yet.
+ More information
+Additional thanks to: Alfaiz and Stijn Cambie
+This page was last edited 20 December 2026.
+ (View history) (View the LaTeX source)
+When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is:
+T. F. Bloom, Erdős Problem #398, https://www.erdosproblems.com/398, accessed 2026-12-22
+From the external database. (You can
+ help update
+ this.)
+ Formalised statement?
+ Yes
+ OEIS
+ A146968, 
+ A141399
+Archived content: 
+ Comments (10)
+ Proof claims (0)
+Previous
+Next

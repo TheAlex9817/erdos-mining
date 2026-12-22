@@ -1,0 +1,61 @@
+
+672 | Erdős Problems
+ Forum
+ Inbox 
+ Favourites
+ Tags 
+ More
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Forum
+ Menu
+ Inbox 
+ Favourites
+ Tags 
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Go
+ Go
+ Random
+Can the product of an arithmetic progression of positive integers $n,n+d,\ldots,n+(k-1)d$ of length $k\geq 4$ (with $(n,d)=1$) be a perfect power?
+#672: [Er97c][Va99,1.32]
+number theory
+Erdős believed not. Erdős and Selfridge [ErSe75] proved that the product of consecutive integers is never a perfect power.
+The theory of Pell equations implies that there are infinitely many pairs $n,d$ with $(n,d)=1$ such that $n(n+d)(n+2d)$ is a square.
+Considering the question of whether the product of an arithmetic progression of length $k$ can be equal to an $\ell$th power:
+Euler proved this is impossible when $k=4$ and $\ell=2$,
+Obláth [Ob51] proved this is impossible when $(k,l)=(5,2),(3,3),(3,4),(3,5)$.
+Marszalek [Ma85] proved that this is only possible for $k\ll_d 1$, where $d$ is the common difference of the arithmetic progression.
+Györy, Hajdu, and Saradha [GHS04] proved this is impossible for $4\leq k\leq 5$.
+Bennett, Bruin, Györy, and Hajdu [BBGH06] proved this is impossible for $4\leq k\leq 11$, and also impossible for $k$ sufficiently large depending only on the number of prime divisors of $d$.
+ Györy, Hajdu, and Pintér [GHP09] have proved this is impossible for $4\leq k\leq 34$.
+ Bennett and Siksek [BeSi20] have proved that this is impossible for all $k$ sufficiently large and $\ell > e^{10^k}$ prime.
+Jakob Führer has observed this is possible for integers in general, for example $(-6)\cdot(-1)\cdot 4\cdot 9=6^3$.
+Recent developments
+To help readers keep track of recent (i.e. 2026 onwards) work on this problem. Inclusion here is not an endorsement of the correctness of any claims. This is not intended to be a comprehensive record of the history of AI-generated work on this problem, but rather to record what seems most mathematically significant. I may replace links as better sources become available. If you are aware of any flaws in the proofs linked to here, please let me know.
+ This project claims to prove a negative answer for all $k\geq 4$.
+Expositions (0)
+If you would like to contribute an exposition of a proof related to this problem, please message a moderator or email [email protected]
+ No proof expositions yet.
+ More information
+Additional thanks to: Kevin Barreto, Dogmachine, Jakob Fuhrer, Toshiki Matsusaka, and Kyle Pratt
+This page was last edited 21 December 2026.
+ (View history) (View the LaTeX source)
+When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is:
+T. F. Bloom, Erdős Problem #672, https://www.erdosproblems.com/672, accessed 2026-12-22
+From the external database. (You can
+ help update
+ this.)
+ Formalised statement?
+ Yes
+Archived content: 
+ Comments (4)
+ Proof claims (0)
+Previous
+Next

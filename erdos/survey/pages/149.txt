@@ -1,0 +1,54 @@
+
+149 | Erdős Problems
+ Forum
+ Inbox 
+ Favourites
+ Tags 
+ More
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Forum
+ Menu
+ Inbox 
+ Favourites
+ Tags 
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Go
+ Go
+ Random
+The strong chromatic index of a graph $G$, denoted by $\mathrm{sq}(G)$, is the minimum $k$ such that the edges of $G$ can be partitioned into $k$ sets of 'strongly independent' edges, that is, such that the subgraph of $G$ induced by each set is the union of vertex-disjoint edges.
+Is it true that, for any graph $G$ with maximum degree $\Delta$,\[\mathrm{sq}(G)\leq\frac{5}{4}\Delta^2?\]
+#149: [Er88,p.81]
+graph theory
+Asked by Erdős and Nešetřil in 1985 (see [FGST89]). This is equivalent to asking whether the chromatic number of the square of the line graph $L(G)^2$ is at most $\frac{5}{4}\Delta^2$. This bound would be the best possible, as witnessed by a blowup of $C_5$, although improvements may be possible for odd $\Delta$.
+It is easy to see that $\mathrm{sq}(G)\leq 5$ when $\Delta\leq 2$: in general, the trivial bound of\[\mathrm{sq}(G)\leq 2\Delta^2-2\Delta+1\]follows from the observations that the number of neighbours of any edge of $G$ is $\leq 2\Delta^2-2\Delta$.
+This was improved to $\mathrm{sq}(G)\leq 1.998\Delta^2$ (for $\Delta$ sufficiently large) by Molloy and Reed [MoRe97]. This was improved to $1.93\Delta^2$ by Bruhn and Joos [BrJo18] and to $1.835\Delta^2$ by Bonamy, Perrett, and Postle [BPP22]. The best bound currently available is\[1.772\Delta^2,\]proved by Hurley, de Joannis de Verclos, and Kang [HJK22]. Mahdian has, in their Masters' thesis, proved an upper bound of $(2+o(1))\frac{\Delta^2}{\log \Delta}$ under the additional assumption that $G$ is $C_4$-free.
+Andersen [92] and Horák, He, and Trotter [HHT93] have independently shown that $\mathrm{sq}(G)\leq 10$ when $\Delta\leq 3$. (This is best possible, as shown e.g. by a $C_8$ with all four diagonals). Huang, Santana, and Yu [HSY18] proved that $\mathrm{sq}(G)\leq 21$ when $\Delta\leq 4$.
+Erdős and Nešetřil also asked the easier problem of whether $G$ containing at least $\tfrac{5}{4}\Delta^2$ many edges implies $G$ containing two strongly independent edges. This was proved by Chung, Gyárfás, Tuza, and Trotter [CGTT90].
+It is still open even whether the clique number of $L(G)^2$ at most $\frac{5}{4}\Delta^2$. Let $\omega=\omega(L(G)^2)$ be this clique number. Śleszyńska-Nowak [Sl16] proved $\omega \leq \frac{3}{2}\Delta^2$. Faron and Postle [FaPo19] proved $\omega\leq \frac{4}{3}\Delta^2$. Cames van Batenburg, Kang, and Pirot [CKP20] have proved $\omega\leq \frac{5}{4}\Delta^2$ under the additional assumption that $G$ is triangle-free (and $\omega\leq \Delta^2$ if $G$ is $C_5$-free).
+Expositions (0)
+If you would like to contribute an exposition of a proof related to this problem, please message a moderator or email [email protected]
+ No proof expositions yet.
+ More information
+Additional thanks to: Alfraiz, Ross Kang, David Penman, and Wouter Cames van Batenburg
+This page was last edited 10 April 2026.
+ (View history) (View the LaTeX source)
+When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is:
+T. F. Bloom, Erdős Problem #149, https://www.erdosproblems.com/149, accessed 2026-12-22
+From the external database. (You can
+ help update
+ this.)
+ Formalised statement?
+ Yes
+Archived content: 
+ Comments (4)
+ Proof claims (0)
+Previous
+Next

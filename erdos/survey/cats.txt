@@ -1,0 +1,50 @@
+===== decidable : 8
+19 [graph theory,chromatic number] Kang, Kelly, Kühn, Methuku and Osthus [KKKMO21] proved the Erdős–Faber–Lovász conjecture for all sufficiently large $n$.
+475 [number theory,additive combinatorics] Every set of nonzero residues modulo a prime $p < 8$ has a valid ordering.
+506 [geometry] Segre's observation: the lower bound $\binom{n-1}{2}$ (without the correction of [PuSm]) is already false for $n = 8$, as witnessed by the projection 
+551 [graph theory,ramsey theory] For sufficiently large $n$ and every $k\geq n$, $R(C_k,K_n)=(k-1)(n-1)+1$. Keevash, Long, and Skokan [KLS21] have proved this identity when $k\geq C\f
+556 [graph theory,ramsey theory] Benevides and Skokan [BeSk09] settled the even case for large $n$: for all sufficiently large even $n$, $$R(C_n; 3) = 2n.$$
+580 [graph theory] Komlós and Sós conjectured the generalisation that if at least $n/2$ vertices have degree at least $k$ then $G$ contains any tree with $k$ vertices. T
+742 [graph theory] **Murty-Simon Conjecture** Let $G$ be a graph on $n$ vertices with diameter $2$ such that deleting any edge increases the diameter. Is it true that $G
+848 [number theory] There exists $N₀$ such that for all $N ≥ N₀$, if $A ⊆ \{1, \dots, N\}$ satisfies that $ab + 1$ is never squarefree for all $a, b ∈ A$, then $|A| ≤ |\{
+===== falsifiable : 29
+23 [graph theory] Can every triangle-free graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?
+64 [graph theory,cycles] Consequently `erdos_64` holds for graphs of minimum degree at least $4$ and diameter at most $3$ [Te26].
+107 [geometry,convex] Let $f(n)$ be minimal such that any $f(n)$ points in $ℝ^2$, no three on a line, contain $n$ points which form the vertices of a convex $n$-gon. Prove 
+114 [polynomials,analysis] The case $n = 1$. A monic linear polynomial is $z - a$. Its lemniscate is a translate of the lemniscate of $z - 1$, and translations preserve Hausdorf
+128 [graph theory] Unconditional all-$n$ $1/39$ sparse-halves theorem for Erdős Problem 128: if every induced subgraph of $G$ on at least $\lfloor n/2 \rfloor$ vertices 
+149 [graph theory] The constant $\frac{5}{4}$ in `erdos_149` cannot be lowered: the blow-up $C_5[t]$, in which every vertex of $C_5$ is replaced by $t$ independent verti
+151 [graph theory] It is easy to see that $\tau(G)\leq n-\sqrt{n}$. We state this with $\lfloor\sqrt{n}\rfloor$: with the real square root the bound fails for a single e
+167 [graph theory] The example of $K_4$ shows that $2k$ would be best possible: $K_4$ has at most one edge disjoint triangle, but cannot be made triangle-free by removin
+242 [number theory,unit fractions] Schinzel conjectured (see [Si56]) the generalisation that, for any fixed $a$, if $n$ is sufficiently large in terms of $a$ then there exist distinct i
+287 [number theory,unit fractions] The conjecture `erdos_287` would follow for all but at most finitely many exceptions if it were known that, for all large $N$, there exists a prime $p
+375 [number theory,primes] There exists a constant `c > 0` such that for all `n`, if `k < c * (log n / (log (log n))) ^ 3 → (∀ i < k, ¬ (n + i + 1).Prime)`, then there are disti
+398 [number theory,factorials] **Brocard's Problem** Are the only solutions to $n! + 1 = m^2$ when $n=4,5,7$? Tariolle [Ta26] proved this in Lean 4.
+458 [number theory,primes] Let $\operatorname{lcm}(1, \dots, n)$ denote the least common multiple of $\{1, \dots, n\}$. Let $p_k$ be the $k$-th prime. Is it true that for all $k
+488 [number theory] Let $A$ be a finite set and $$B=\{ n \geq 1 : a\mid n\textrm{ for some }a\in A\}.$$ Is it true that, for every $m>n\geq \max(A)$, $$\frac{\lvert B\cap
+583 [graph theory] For every rational $K \ge 1$, every connected finite simple graph $G$ on $n \ge 4$ vertices whose maximum degree is at most $K$ times its average degr
+617 [graph theory] Erdős and Gyárfás [ErGy99] showed this property fails for infinitely many $r$ if we replace $r^2+1$ by $r^2$.
+628 [graph theory,chromatic number] Balogh, Kostochka, Prince, and Stiebitz [BKPS09] proved the conjecture for graphs with independence number 2.
+677 [number theory] Denote by $M(n, k)$ the least common multiple of the finite set $\{n+1, \dotsc, n+k\}$. Is it true that for all $m \geq n + k$, we get $M(m, k) \neq M
+699 [number theory,binomial coefficients] Erdős Problem 699 holds when $j^2 < n$; equivalently, every counterexample has $n \le j^2$. Erdős and Szekeres [ErSz78] showed that $\gcd\big(\binom{n
+701 [combinatorics,intersecting family] Let $\mathcal{F}$ be a family of sets closed under taking subsets (i.e. if $B\subseteq A\in\mathcal{F}$ then $B\in \mathcal{F}$). There exists some el
+723 [combinatorics] Bruck and Ryser have proved that if $n \equiv 1 (\mod 4)$ or $n \equiv 2 (\mod 4)$ then $n$ must be the sum of two squares.
+743 [graph theory] Janzer and Montgomery [JaMo24] have proved that there exists some $c>0$ such that the largest $cn$ trees can be packed into $K_n$. We state this for a
+779 [number theory,primes] Erdős expected that the least such prime satisfies $p\leq n^{O(1)}$. Since $n\geq 2$, a multiplicative constant can be absorbed into the exponent.
+982 [geometry,convex,distances] Let $n$ points of the plane lie in the annulus $R(1 - \varepsilon) \leq |p - c| \leq R(1 + \varepsilon)$ and be pairwise at distance at least $s$. If 
+993 [graph theory] 
+1020 [graph theory,hypergraphs] Let $f(n;r,k)$ be the maximal number of edges in an $r$-uniform hypergraph which contains no set of $k$ many independent edges. For all $r\geq 3$, $$f
+1041 [analysis,polynomials] Let $$ f(z) = \prod_{i=1}^{n} (z - z_i) \in \mathbb{C}[x] $$ with $|z_i| < 1$ for all $i$. Conjecture: Must there always exist a path of length less t
+1082 [geometry,distances] Let $A\subset \mathbb{R}^2$ be a set of $n$ points with no three on a line. Must there exist a single point from which there are at least $\lfloor n/2
+1160 [group theory] Question 22.18 of [BNV07] suggests the even stronger conjecture $$\sum_{n<2^m}g(n) \leq g(2^m)$$ for all sufficiently large $m$ (perhaps even as soon 
+===== verifiable : 9
+7 [number theory,covering systems] Is there a covering system all of whose moduli are odd (and greater than 1)?
+137 [number theory,powerful] Erdős [Er82c] conjectures that, if $k$ is fixed, then for all $n$ sufficiently large and all positive integers $m$, there must be at least $k$ distinc
+307 [number theory,unit fractions] A stronger machine-checked **barrier** (Bonfioli, 2026), closing the 59-prime level: any solution of Erdős 307 in fact uses at least `60` primes in to
+364 [number theory,powerful] There is no quadruple of powerful numbers, since at least one of the four numbers must be $2 \pmod{4}$, which cannot be powerful (since $2$ divides it
+366 [number theory,powerful] Are there any consecutive pairs of $3$-full integers?
+647 [number theory] Erdős says it 'seems certain' that for every $k$ there are infinitely many $n$ for which $$ \max_{n−k < m < n}(m + \tau(m)) ≤ n + 2. $$
+672 [number theory] Can the product of an arithmetic progression of positive integers $n, n + d, ..., n + (k - 1)d$ of length $k ≥ 4$, with $(n, d) = 1$, be a perfect pow
+835 [graph theory,hypergraphs] Alternative statement of Erdős Problem 835 using the chromatic number of the Johnson graph. This is equivalent to asking whether there exists $k > 2$ 
+850 [number theory,primes] Can there exist two distinct integers $x$ and $y$ such that $x,y$ have the same prime factors, $x+1,y+1$ have the same prime factors, and $x+2,y+2$ al
+===== open : 569

@@ -1,0 +1,572 @@
+total 1221 open 569
+keys number,prize,informal_status,formal_status,status,oeis,formalized,forum,tags,comments
+tags number theory:302 | graph theory:106 | ramsey theory:60 | geometry:52 | additive combinatorics:48 | primes:42 | distances:31 | analysis:28 | chromatic number:23 | sidon sets:21 | set theory:17 | hypergraphs:17 | additive basis:16 | combinatorics:16 | arithmetic progressions:15 | unit fractions:15 | divisors:14 | irrationality:14 | binomial coefficients:13 | polynomials:12 | turan number:11 | factorials:10 | cycles:10 | powerful:10 | covering systems:9
+3 :: number theory/additive combinatorics/arithmetic progressions :: OEIS:A003002,A003003,A003004,A003005 :: NOTE:Linked as the formal proof of erdos_3 in formal-conjectures (#6898). Not yet digested by a human reader, so the informal status remains open
+5 :: number theory/primes :: OEIS:A001223
+9 :: number theory/additive basis/primes :: OEIS:A006286
+10 :: number theory/additive basis/primes :: OEIS:A387053
+11 :: number theory/additive basis :: OEIS:A001220,A377587
+12 :: number theory :: OEIS:N/A
+15 :: number theory/primes :: OEIS:N/A
+17 :: number theory/primes :: OEIS:A038133
+18 :: number theory/divisors/factorials :: OEIS:A005153
+20 :: combinatorics :: OEIS:A332077
+25 :: number theory :: OEIS:N/A
+28 :: number theory/additive basis :: OEIS:N/A
+30 :: number theory/sidon sets/additive combinatorics :: OEIS:A143824,A227590,A003022
+32 :: number theory/additive basis :: OEIS:N/A
+33 :: number theory/additive basis :: OEIS:N/A
+36 :: number theory/additive combinatorics :: OEIS:A393584,possible
+39 :: number theory/sidon sets/additive combinatorics :: OEIS:N/A
+40 :: number theory/additive basis :: OEIS:N/A
+41 :: number theory/sidon sets/additive combinatorics :: OEIS:N/A
+44 :: number theory/sidon sets/additive combinatorics :: OEIS:N/A
+50 :: number theory :: OEIS:N/A
+51 :: number theory :: OEIS:A002202,A014197
+52 :: number theory/additive combinatorics :: OEIS:A263996
+60 :: graph theory/cycles :: OEIS:A006855 :: NOTE:Lean disproof of erdos_60 (formal-conjectures), miraleung/formal-conjectures-proofs at 1c0bc1e
+61 :: graph theory :: OEIS:N/A
+62 :: graph theory :: OEIS:N/A
+65 :: graph theory/cycles :: OEIS:N/A
+66 :: number theory/additive basis :: OEIS:N/A
+68 :: number theory/irrationality :: OEIS:A331373
+70 :: graph theory/ramsey theory/set theory :: OEIS:N/A
+75 :: graph theory/chromatic number :: OEIS:N/A
+77 :: graph theory/ramsey theory :: OEIS:A059442
+78 :: graph theory/ramsey theory :: OEIS:A059442
+80 :: graph theory/ramsey theory :: OEIS:N/A
+82 :: graph theory :: OEIS:A120414,A390256,A390257,A390919,A392636,A394400,A394462,A394539,A394563,A394564,A394573,A394574,A394930,A394933
+84 :: graph theory/cycles :: OEIS:A399654
+85 :: graph theory/ramsey theory :: OEIS:A006672,possible
+86 :: graph theory :: OEIS:A245762
+87 :: graph theory/ramsey theory :: OEIS:A059442,possible
+89 :: geometry/distances :: OEIS:A186704,A131628
+91 :: geometry/distances :: OEIS:A186704,possible
+98 :: geometry/distances :: OEIS:possible
+99 :: geometry/distances :: OEIS:N/A
+100 :: geometry/distances :: OEIS:N/A
+101 :: geometry :: OEIS:A006065,possible
+102 :: geometry :: OEIS:N/A
+103 :: geometry/distances :: OEIS:possible
+104 :: geometry :: OEIS:A003829
+111 :: graph theory/chromatic number/set theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/111.lean, erdos_111).
+112 :: graph theory/ramsey theory :: OEIS:A403296,A122026,possible
+117 :: group theory :: OEIS:A402698,possible
+120 :: combinatorics :: OEIS:N/A
+122 :: number theory :: OEIS:N/A
+124 :: number theory/base representations/complete sequences :: OEIS:N/A
+129 :: graph theory/ramsey theory :: OEIS:possible
+130 :: graph theory/chromatic number :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/130.lean, erdos_130).
+132 :: distances :: OEIS:N/A
+138 :: additive combinatorics :: OEIS:A005346 :: NOTE:Linked as the formal proof of erdos_138 in formal-conjectures (#6898). Not yet digested by a human reader, so the informal status remains op
+141 :: additive combinatorics/primes/arithmetic progressions :: OEIS:A006560
+142 :: additive combinatorics/arithmetic progressions :: OEIS:A003002,A003003,A003004,A003005
+145 :: number theory :: OEIS:A005117
+148 :: number theory/unit fractions :: OEIS:A076393,A006585
+153 :: sidon sets :: OEIS:N/A
+155 :: additive combinatorics/sidon sets :: OEIS:A143824,A227590,A003022
+156 :: sidon sets :: OEIS:A382397 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/156.lean, erdos_156) at 257e566.
+158 :: sidon sets :: OEIS:N/A
+159 :: graph theory/ramsey theory :: OEIS:A403258
+160 :: additive combinatorics/arithmetic progressions :: OEIS:A402186
+161 :: combinatorics/ramsey theory/discrepancy/hypergraphs :: OEIS:N/A
+162 :: combinatorics/ramsey theory/discrepancy :: OEIS:N/A
+165 :: graph theory/ramsey theory :: OEIS:A000791
+168 :: additive combinatorics :: OEIS:A004059,A057561,A094708,A386439
+169 :: additive combinatorics/arithmetic progressions :: OEIS:A005346
+170 :: additive combinatorics :: OEIS:A046693
+172 :: additive combinatorics/ramsey theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/172.lean, erdos_172).
+173 :: geometry/ramsey theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/173.lean, erdos_173).
+174 :: geometry/ramsey theory :: OEIS:N/A
+176 :: additive combinatorics/arithmetic progressions/discrepancy :: OEIS:A398541,possible
+177 :: discrepancy/arithmetic progressions :: OEIS:N/A
+181 :: graph theory/ramsey theory :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/181.lean, erdos_181).
+184 :: graph theory/cycles :: OEIS:possible :: NOTE:Linked as the formal proof of erdos_184 in formal-conjectures (#6898). Not yet digested by a human reader, so the informal status remains op
+187 :: additive combinatorics/ramsey theory/arithmetic progressions :: OEIS:N/A
+188 :: geometry/ramsey theory :: OEIS:N/A
+195 :: arithmetic progressions :: OEIS:N/A
+197 :: arithmetic progressions :: OEIS:N/A
+200 :: primes/arithmetic progressions :: OEIS:A005115
+201 :: additive combinatorics/arithmetic progressions :: OEIS:A003002,A003003,A003004,A003005,possible
+203 :: primes/covering systems :: OEIS:N/A
+208 :: number theory :: OEIS:A005117,A076259
+213 :: geometry/distances :: OEIS:N/A
+217 :: geometry/distances :: OEIS:possible
+218 :: number theory/primes :: OEIS:A333230,A333231,A064113
+222 :: number theory/squares :: OEIS:A001481,A256435
+233 :: number theory/primes :: OEIS:A074741
+234 :: number theory/primes :: OEIS:N/A
+236 :: number theory/primes :: OEIS:A039669,A109925
+238 :: number theory/primes :: OEIS:N/A
+241 :: additive combinatorics/sidon sets :: OEIS:A387704
+243 :: number theory/irrationality :: OEIS:A000058
+244 :: number theory/primes :: OEIS:N/A
+247 :: number theory/irrationality :: OEIS:N/A
+249 :: number theory/irrationality :: OEIS:A256936
+251 :: number theory/irrationality :: OEIS:A098990
+252 :: number theory/irrationality :: OEIS:A227988,A227989,A307036,A359060,possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/252.lean, erdos_252).
+254 :: number theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/254.lean, erdos_254).
+256 :: analysis :: OEIS:N/A
+257 :: irrationality :: OEIS:N/A
+260 :: irrationality :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/260.lean, erdos_260).
+261 :: number theory :: OEIS:N/A
+263 :: irrationality :: OEIS:N/A
+264 :: irrationality :: OEIS:N/A
+265 :: irrationality :: OEIS:N/A
+267 :: irrationality :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/267.lean, erdos_267).
+269 :: irrationality :: OEIS:N/A
+271 :: additive combinatorics/arithmetic progressions :: OEIS:A005487
+272 :: additive combinatorics/arithmetic progressions :: OEIS:A401861
+273 :: number theory/covering systems :: OEIS:N/A
+274 :: group theory/covering systems :: OEIS:N/A
+276 :: number theory/covering systems :: OEIS:N/A
+278 :: number theory/covering systems :: OEIS:N/A
+279 :: number theory/covering systems/primes :: OEIS:N/A
+282 :: number theory/unit fractions :: OEIS:N/A
+288 :: number theory/unit fractions :: OEIS:N/A
+289 :: number theory/unit fractions :: OEIS:N/A :: NOTE:Linked as the formal proof of erdos_289 in google-deepmind/formal-conjectures (#6781). Not yet digested by a human reader, so the informal s
+291 :: number theory/unit fractions :: OEIS:A110566 :: NOTE:Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Steinerberger’s part (ii): gcd(a_n,lcm(1,...,n))>1 infinitely often; pa
+295 :: number theory/unit fractions :: OEIS:A192881
+301 :: number theory/unit fractions :: OEIS:A390394
+302 :: number theory/unit fractions :: OEIS:A390395
+306 :: number theory/unit fractions :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/306.lean, erdos_306). Earlier not
+311 :: number theory/unit fractions :: OEIS:N/A
+312 :: number theory/unit fractions :: OEIS:N/A
+313 :: number theory/unit fractions :: OEIS:A054377
+317 :: number theory/unit fractions :: OEIS:N/A
+319 :: number theory/unit fractions :: OEIS:A402839
+322 :: number theory/powers :: OEIS:A025456,A025418
+323 :: number theory/powers :: OEIS:A004825,A004831,A004832,A004833,A004842,A004843,A004844,A004845,A004857,A004869,possible
+324 :: number theory/powers/sidon sets :: OEIS:N/A :: NOTE:Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Sidon-polynomial obstruction for degree at most two and for X^4; no res
+325 :: number theory/powers :: OEIS:A004825,A004832,A004843,A004854,A004865,possible
+326 :: number theory/additive basis :: OEIS:N/A
+327 :: number theory/unit fractions :: OEIS:A384927,A398582,A398691
+329 :: number theory/sidon sets :: OEIS:possible
+332 :: number theory :: OEIS:N/A
+334 :: number theory :: OEIS:A062241,A045535
+335 :: number theory/additive combinatorics :: OEIS:N/A
+336 :: number theory/additive basis :: OEIS:possible
+338 :: number theory/additive basis :: OEIS:N/A
+340 :: number theory/additive combinatorics/sidon sets :: OEIS:A080200,A005282,A394212
+341 :: number theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/341.lean, erdos_341).
+342 :: number theory :: OEIS:A002858,A400867
+345 :: number theory/complete sequences :: OEIS:A001661
+348 :: number theory/complete sequences :: OEIS:N/A
+349 :: number theory/complete sequences :: OEIS:N/A
+352 :: geometry :: OEIS:N/A
+354 :: number theory/complete sequences :: OEIS:N/A
+357 :: number theory :: OEIS:A364132,A364153,possible
+359 :: number theory :: OEIS:A002048
+361 :: number theory :: OEIS:possible
+365 :: number theory/powerful :: OEIS:A060355,A060859,A175155 :: NOTE:Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Classical consecutive-powerful nonsquare counterexample 12167, 12168; t
+367 :: number theory/powerful :: OEIS:A057521
+368 :: number theory :: OEIS:A074399
+371 :: number theory :: OEIS:A070089 :: NOTE:Linked as the formal proof of erdos_371 in formal-conjectures (#6898). Not yet digested by a human reader, so the informal status remains op
+373 :: number theory/factorials :: OEIS:A003135
+374 :: number theory :: OEIS:A388851,A387184,A389117,A389148,A387186,A392333
+376 :: number theory/binomial coefficients/base representations :: OEIS:A030979
+377 :: number theory/binomial coefficients :: OEIS:N/A
+382 :: number theory :: OEIS:A388850
+383 :: number theory :: OEIS:N/A
+385 :: number theory :: OEIS:A322292,A322293
+386 :: number theory/binomial coefficients :: OEIS:A280992
+388 :: number theory :: OEIS:N/A
+389 :: number theory :: OEIS:A375071
+390 :: number theory/factorials :: OEIS:A193429 :: NOTE:Machine-checked against Mathlib; bridged to the Formal Conjectures statement. Not yet digested by a human reader, so the informal status rem
+393 :: number theory/factorials :: OEIS:A388302
+394 :: number theory :: OEIS:A344005 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/394.lean, erdos_394.parts.i, erdo
+396 :: number theory/binomial coefficients :: OEIS:A375077
+400 :: number theory/factorials :: OEIS:A400979,A400980,A400981,A400982,possible
+404 :: number theory/factorials :: OEIS:N/A
+406 :: number theory/base representations :: OEIS:N/A
+408 :: number theory/iterated functions :: OEIS:A049108 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/408.lean, erdos_408.parts.i, erdo
+409 :: number theory/iterated functions :: OEIS:A039651,A229487
+410 :: number theory/iterated functions :: OEIS:A007497,possible
+411 :: number theory/iterated functions :: OEIS:A383044,possible
+412 :: number theory/iterated functions :: OEIS:A007497,A051572
+413 :: number theory/iterated functions :: OEIS:A005236,A400430
+414 :: number theory/iterated functions :: OEIS:A064491,A401545
+415 :: number theory :: OEIS:possible
+416 :: number theory :: OEIS:A264810
+417 :: number theory :: OEIS:A264810,A061070
+420 :: number theory :: OEIS:N/A
+422 :: number theory :: OEIS:A005185
+423 :: number theory :: OEIS:A005243
+424 :: number theory :: OEIS:A005244 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/424.lean, erdos_424).
+425 :: number theory/sidon sets :: OEIS:A400464
+428 :: number theory/primes :: OEIS:N/A
+430 :: number theory :: OEIS:A322293,possible
+431 :: number theory/primes :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/431.lean, erdos_431).
+432 :: number theory :: OEIS:N/A
+436 :: number theory :: OEIS:A000445,possible
+445 :: number theory :: OEIS:N/A
+450 :: number theory/divisors :: OEIS:N/A
+451 :: number theory :: OEIS:A386620
+452 :: number theory :: OEIS:A400378
+454 :: number theory/primes :: OEIS:A389676,A389677
+455 :: number theory :: OEIS:N/A
+456 :: number theory :: OEIS:A034694,A061026,A398758,A402157
+460 :: number theory :: OEIS:N/A
+461 :: number theory/primes :: OEIS:A401328
+462 :: number theory/primes :: OEIS:A032742,possible
+463 :: number theory/primes :: OEIS:A401176,possible
+467 :: number theory :: OEIS:N/A
+468 :: number theory/divisors :: OEIS:A167485,A387502,A387503
+470 :: number theory/divisors :: OEIS:A006037,A002975
+472 :: number theory :: OEIS:A389713,possible
+478 :: number theory/factorials :: OEIS:A210184
+479 :: number theory :: OEIS:A036236,A015919,A050259,A015921,A006521,A006517,A015940
+483 :: number theory/additive combinatorics/ramsey theory :: OEIS:A030126
+486 :: number theory/primitive sets :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/486.lean, erdos_486).
+489 :: number theory :: OEIS:A005117,A076259 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/489.lean, erdos_489).
+495 :: diophantine approximation/number theory :: OEIS:N/A
+500 :: graph theory/hypergraphs/turan number :: OEIS:A140462
+503 :: geometry/distances :: OEIS:A175769
+507 :: geometry :: OEIS:N/A
+508 :: geometry/ramsey theory :: OEIS:N/A
+509 :: analysis/polynomials :: OEIS:N/A :: NOTE:Registered as PALOMAR-2026-12-19-000181.
+510 :: analysis :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/510.lean, erdos_510).
+513 :: analysis :: OEIS:N/A
+514 :: analysis :: OEIS:N/A
+517 :: analysis :: OEIS:N/A
+520 :: number theory/probability :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/520.lean, erdos_520).
+521 :: analysis/polynomials/probability :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/521.lean, erdos_521).
+522 :: analysis/polynomials/probability :: OEIS:N/A :: NOTE:Theorem Erdos522.erdos_522 (Lean 4.34.0, Mathlib 5ed2965; axioms propext, Classical.choice, Quot.sound). Paper proof: S. Kawada, doi:10.5281
+524 :: analysis/probability/polynomials :: OEIS:N/A :: NOTE:Palomar entry PALOMAR-2026-12-09-000027 proves the sharp upper envelope and exact deterministic constant lower envelope for erdos_524 in for
+528 :: geometry :: OEIS:A387897,A156816
+529 :: geometry/probability :: OEIS:N/A
+530 :: number theory/sidon sets :: OEIS:A143824,possible
+531 :: number theory/ramsey theory :: OEIS:possible
+535 :: number theory :: OEIS:possible
+536 :: number theory :: OEIS:A401118
+538 :: number theory :: OEIS:N/A
+539 :: number theory/additive combinatorics :: OEIS:possible
+544 :: graph theory/ramsey theory :: OEIS:A000791
+545 :: graph theory/ramsey theory :: OEIS:A059442,possible
+550 :: graph theory/ramsey theory :: OEIS:N/A :: NOTE:Lean 4 formalisation accompanying E. Li, arXiv:2606.23659v2; exported theorem Erdos550.erdos_550. Independently rebuilt from a clean clone (
+552 :: graph theory/ramsey theory :: OEIS:A006672
+554 :: graph theory/ramsey theory :: OEIS:A003323
+555 :: graph theory/ramsey theory :: OEIS:A389313,possible
+558 :: graph theory/ramsey theory :: OEIS:possible
+560 :: graph theory/ramsey theory :: OEIS:possible
+561 :: graph theory/ramsey theory :: OEIS:N/A
+562 :: graph theory/ramsey theory/hypergraphs :: OEIS:possible
+563 :: graph theory/ramsey theory/hypergraphs :: OEIS:N/A
+564 :: graph theory/ramsey theory/hypergraphs :: OEIS:possible
+566 :: graph theory/ramsey theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/566.lean, erdos_566) at 257e566.
+567 :: graph theory/ramsey theory :: OEIS:N/A
+568 :: graph theory/ramsey theory :: OEIS:N/A
+569 :: graph theory/ramsey theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/569.lean, erdos_569) at 257e566.
+572 :: graph theory/turan number/cycles :: OEIS:A402872
+573 :: graph theory/turan number :: OEIS:A006856 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/573.lean, erdos_573) at 257e566.
+576 :: graph theory/turan number :: OEIS:A402951
+579 :: graph theory/turan number :: OEIS:N/A
+584 :: graph theory/cycles :: OEIS:N/A
+585 :: graph theory/cycles :: OEIS:A402994,possible
+588 :: geometry :: OEIS:A006065,A008997 :: NOTE:Lean proof for every fixed k ≥ 4 at https://github.com/tokengr1nder/Erdos588/blob/aebd8ab627eee5789942ed4939baf9f8d441126b/Submission/E101/O
+589 :: geometry :: OEIS:possible
+592 :: set theory/ramsey theory :: OEIS:N/A
+593 :: set theory/graph theory/hypergraphs/chromatic number :: OEIS:N/A
+596 :: graph theory/ramsey theory/set theory :: OEIS:N/A
+597 :: graph theory/ramsey theory/set theory :: OEIS:N/A
+598 :: set theory/ramsey theory :: OEIS:N/A
+600 :: graph theory :: OEIS:A400028,possible
+602 :: combinatorics/set theory :: OEIS:N/A
+604 :: geometry/distances :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/604.lean, erdos_604).
+609 :: graph theory/ramsey theory :: OEIS:possible
+611 :: graph theory :: OEIS:N/A
+612 :: graph theory :: OEIS:N/A
+614 :: graph theory :: OEIS:A400809,A400627,A400628
+616 :: graph theory :: OEIS:N/A
+620 :: graph theory :: OEIS:A403071 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/620.lean, erdos_620) at 257e566.
+624 :: combinatorics :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/624.lean, erdos_624) at 257e566.
+626 :: graph theory/chromatic number/cycles :: OEIS:possible
+627 :: graph theory/chromatic number :: OEIS:possible
+629 :: graph theory/chromatic number :: OEIS:possible
+634 :: geometry :: OEIS:A005792,possible
+635 :: number theory :: OEIS:A403639
+638 :: graph theory/ramsey theory :: OEIS:N/A
+640 :: graph theory/chromatic number :: OEIS:N/A
+642 :: graph theory/cycles :: OEIS:A400041,possible
+643 :: graph theory/hypergraphs :: OEIS:A006855,possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/643.lean, erdos_643.parts.i, erdo
+644 :: combinatorics :: OEIS:possible
+653 :: geometry/distances :: OEIS:possible
+654 :: geometry/distances :: OEIS:possible
+655 :: geometry/distances :: OEIS:possible :: NOTE:Linked as the formal proof of erdos_655 in google-deepmind/formal-conjectures (#4190): a disproof of the literal statement via the regular n
+657 :: geometry/distances :: OEIS:possible
+660 :: geometry/distances/convex :: OEIS:possible
+661 :: geometry/distances :: OEIS:A186704,possible
+662 :: geometry/distances :: OEIS:N/A
+663 :: number theory :: OEIS:A391668
+665 :: combinatorics :: OEIS:N/A
+667 :: graph theory/ramsey theory :: OEIS:N/A
+668 :: geometry/distances :: OEIS:A385657
+669 :: geometry :: OEIS:A003035,A006065,A008997,possible
+670 :: geometry/distances :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/670.lean, erdos_670).
+671 :: analysis :: OEIS:N/A
+675 :: number theory :: OEIS:A401757
+676 :: number theory :: OEIS:A390181,in progress
+679 :: number theory :: OEIS:N/A
+680 :: number theory/primes :: OEIS:N/A
+681 :: number theory/primes :: OEIS:A389680
+683 :: number theory/primes/binomial coefficients :: OEIS:A006530,A074399,A121359,possible
+684 :: number theory/primes/binomial coefficients :: OEIS:A392019,possible
+685 :: number theory/primes/binomial coefficients :: OEIS:N/A
+686 :: number theory :: OEIS:N/A
+687 :: number theory :: OEIS:A048670,A058989
+688 :: number theory :: OEIS:N/A
+689 :: number theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/689.lean, erdos_689).
+691 :: number theory :: OEIS:N/A
+693 :: number theory/divisors :: OEIS:A391118,possible
+695 :: number theory :: OEIS:A061092
+700 :: number theory/binomial coefficients :: OEIS:A091963,A402267,A402268,possible
+704 :: graph theory/geometry/chromatic number :: OEIS:N/A
+706 :: graph theory/chromatic number :: OEIS:possible
+708 :: number theory :: OEIS:possible
+709 :: number theory :: OEIS:possible
+710 :: number theory :: OEIS:A390246
+711 :: number theory :: OEIS:A390246,possible
+712 :: graph theory/turan number/hypergraphs :: OEIS:A403844,possible
+713 :: graph theory/turan number :: OEIS:N/A
+714 :: graph theory/turan number :: OEIS:A400308
+719 :: graph theory/hypergraphs :: OEIS:possible
+724 :: combinatorics :: OEIS:A001438 :: NOTE:Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): An explicit pair of orthogonal Latin squares of order 10; neither the g
+725 :: combinatorics :: OEIS:A001009 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/725.lean, erdos_725) at 257e566.
+726 :: number theory :: OEIS:N/A
+727 :: number theory/factorials :: OEIS:A002503,A343507,A389396
+731 :: number theory/binomial coefficients :: OEIS:A006197
+734 :: combinatorics :: OEIS:possible
+738 :: graph theory/chromatic number :: OEIS:N/A
+749 :: additive combinatorics :: OEIS:N/A
+757 :: geometry/distances/sidon sets :: OEIS:possible
+761 :: graph theory/chromatic number :: OEIS:N/A
+766 :: graph theory/turan number :: OEIS:possible
+768 :: number theory :: OEIS:A001034,A352287
+769 :: number theory/geometry :: OEIS:A014544,possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/769.lean, erdos_769).
+770 :: number theory :: OEIS:A263647,possible
+773 :: number theory/sidon sets/squares :: OEIS:A390813
+774 :: number theory :: OEIS:N/A
+776 :: combinatorics :: OEIS:possible
+778 :: graph theory :: OEIS:N/A
+782 :: number theory :: OEIS:N/A
+786 :: number theory :: OEIS:A143301,possible
+787 :: additive combinatorics :: OEIS:A403678
+788 :: additive combinatorics :: OEIS:A401830
+789 :: additive combinatorics :: OEIS:possible
+790 :: additive combinatorics :: OEIS:possible
+791 :: additive combinatorics :: OEIS:A066063
+792 :: additive combinatorics :: OEIS:A403580
+796 :: number theory :: OEIS:A401834 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/796.lean, erdos_796).
+802 :: graph theory :: OEIS:N/A
+805 :: graph theory :: OEIS:possible
+809 :: graph theory/ramsey theory :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/809.lean, erdos_809).
+810 :: graph theory/ramsey theory :: OEIS:possible
+811 :: graph theory/ramsey theory :: OEIS:possible
+812 :: graph theory/ramsey theory :: OEIS:A059442
+813 :: graph theory :: OEIS:possible
+817 :: additive combinatorics :: OEIS:A399720 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/817.lean, erdos_817).
+819 :: additive combinatorics :: OEIS:A400702
+820 :: number theory :: OEIS:A263647
+821 :: number theory :: OEIS:A014197 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/821.lean, erdos_821).
+824 :: number theory :: OEIS:A401252 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/824.lean, erdos_824).
+826 :: number theory :: OEIS:N/A
+827 :: geometry :: OEIS:possible
+828 :: number theory :: OEIS:N/A
+829 :: number theory :: OEIS:A025455,A025468,possible
+830 :: number theory :: OEIS:A259180
+831 :: geometry :: OEIS:possible
+836 :: graph theory/hypergraphs/chromatic number :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/836.lean, erdos_836.parts.i, erdo
+837 :: graph theory/hypergraphs :: OEIS:N/A
+838 :: geometry/convex :: OEIS:possible
+839 :: number theory :: OEIS:N/A
+840 :: additive combinatorics/sidon sets :: OEIS:N/A
+849 :: number theory/binomial coefficients :: OEIS:A003016,A003015,A059233,A098565,A090162,A180058,A182237
+852 :: number theory/primes :: OEIS:A001223,A053597,A078515
+853 :: number theory/primes :: OEIS:A001223,A390769
+854 :: number theory :: OEIS:A389839,A048670
+855 :: number theory/primes :: OEIS:A023193
+856 :: number theory :: OEIS:possible
+859 :: number theory/divisors :: OEIS:N/A
+860 :: number theory/primes :: OEIS:A048670,A058989
+864 :: number theory/sidon sets/additive combinatorics :: OEIS:A389182
+866 :: number theory/additive combinatorics :: OEIS:possible
+870 :: number theory/additive basis :: OEIS:N/A
+872 :: number theory/primitive sets :: OEIS:in progress
+873 :: number theory :: OEIS:N/A
+875 :: additive combinatorics :: OEIS:N/A
+876 :: additive combinatorics :: OEIS:N/A
+878 :: number theory :: OEIS:A339378,possible
+879 :: number theory :: OEIS:A186736 :: NOTE:Part (ii) answered negatively in Lean (for large n every optimal set has only elements with at most 2 distinct prime factors): https://githu
+881 :: number theory/additive basis :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/881.lean, erdos_881).
+883 :: number theory/graph theory :: OEIS:N/A
+885 :: number theory/divisors :: OEIS:N/A
+886 :: number theory/divisors :: OEIS:N/A
+887 :: number theory/divisors :: OEIS:N/A
+889 :: number theory :: OEIS:A401013,A401014,possible
+890 :: number theory/primes :: OEIS:N/A
+891 :: number theory :: OEIS:N/A
+892 :: number theory/primitive sets :: OEIS:N/A
+893 :: number theory/divisors :: OEIS:A046801,A401468
+901 :: combinatorics/hypergraphs :: OEIS:A392185
+902 :: graph theory :: OEIS:A362137
+906 :: analysis/iterated functions :: OEIS:N/A
+911 :: graph theory/ramsey theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/911.lean, erdos_911).
+912 :: number theory/factorials :: OEIS:A071626
+913 :: number theory :: OEIS:A359747
+917 :: graph theory/chromatic number :: OEIS:N/A
+919 :: graph theory/chromatic number :: OEIS:N/A
+928 :: number theory :: OEIS:A006530
+929 :: number theory :: OEIS:A058989,A048670,A049300,possible
+930 :: number theory :: OEIS:N/A
+931 :: number theory :: OEIS:N/A
+932 :: number theory :: OEIS:A387864,A387863
+933 :: number theory :: OEIS:A401022
+934 :: graph theory :: OEIS:possible
+935 :: number theory/powerful :: OEIS:A057521,A389244,possible
+936 :: number theory/powerful :: OEIS:A146968,possible
+938 :: number theory/powerful :: OEIS:A001694,A076446,possible
+939 :: number theory/powerful :: OEIS:A297867,A036966,possible
+940 :: number theory/powerful :: OEIS:possible
+942 :: number theory/powerful :: OEIS:A119241,A119242
+943 :: number theory/powerful :: OEIS:A085252,A085253,A085255
+944 :: graph theory/chromatic number :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/944.lean, erdos_944).
+945 :: number theory/divisors :: OEIS:possible,A048892
+949 :: ramsey theory :: OEIS:N/A
+950 :: number theory/primes :: OEIS:N/A
+951 :: number theory :: OEIS:N/A
+952 :: number theory :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/952.lean, erdos_952).
+953 :: geometry/distances :: OEIS:N/A
+954 :: number theory :: OEIS:A390642
+955 :: number theory :: OEIS:possible
+956 :: geometry/distances/convex :: OEIS:possible
+959 :: geometry/distances :: OEIS:N/A
+961 :: number theory :: OEIS:A213253
+962 :: number theory :: OEIS:A327909
+963 :: number theory :: OEIS:A401005
+968 :: number theory :: OEIS:A387591 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/968.lean, erdos_968).
+969 :: number theory :: OEIS:A013928
+970 :: number theory :: OEIS:A048669 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/970.lean, erdos_970).
+971 :: number theory :: OEIS:A226521
+972 :: number theory :: OEIS:N/A
+973 :: analysis :: OEIS:N/A :: NOTE:Theorem Erdos973.Palomar.not_erdos_973, formalizing the negative resolution via the residual-polynomial method of arXiv:2608.02043 (PALOMAR-
+975 :: number theory/divisors/polynomials :: OEIS:A147807,possible
+976 :: number theory :: OEIS:N/A
+978 :: number theory :: OEIS:possible
+979 :: number theory :: OEIS:A385316,A401035,possible
+983 :: number theory :: OEIS:A400042,possible
+985 :: number theory :: OEIS:A002233,A219429,A103309,possible
+995 :: analysis/discrepancy :: OEIS:N/A :: NOTE:Palomar entry PALOMAR-2026-12-09-000007 proves the negation of erdos_995 in formal-conjectures (#9822). Not yet digested by a human reader, 
+996 :: analysis :: OEIS:N/A
+1002 :: analysis/diophantine approximation :: OEIS:N/A
+1003 :: number theory :: OEIS:A001274
+1004 :: number theory :: OEIS:A079008,possible
+1011 :: graph theory :: OEIS:possible
+1013 :: graph theory/chromatic number :: OEIS:A292528
+1016 :: graph theory/cycles :: OEIS:A105206
+1017 :: graph theory :: OEIS:possible
+1029 :: graph theory/ramsey theory :: OEIS:A059442
+1030 :: graph theory/ramsey theory :: OEIS:A000791,A059442
+1032 :: graph theory/chromatic number :: OEIS:possible
+1033 :: graph theory :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1033.lean, erdos_1033).
+1035 :: graph theory :: OEIS:possible
+1038 :: analysis :: OEIS:N/A
+1039 :: analysis/polynomials :: OEIS:N/A
+1040 :: analysis :: OEIS:N/A
+1045 :: analysis :: OEIS:N/A
+1049 :: irrationality :: OEIS:N/A
+1052 :: number theory :: OEIS:A002827
+1053 :: number theory :: OEIS:A007539
+1054 :: number theory/divisors :: OEIS:A167485 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1054.lean, erdos_1054.parts.i, er
+1055 :: number theory/primes :: OEIS:A005113
+1056 :: number theory :: OEIS:A060427
+1057 :: number theory :: OEIS:A006931
+1059 :: number theory/primes :: OEIS:A064152
+1060 :: number theory :: OEIS:A327153
+1061 :: number theory :: OEIS:A110177,possible
+1062 :: number theory :: OEIS:A038372 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1062.lean, erdos_1062.parts.ii).
+1063 :: number theory :: OEIS:A389360
+1065 :: number theory :: OEIS:A074781,A339465
+1066 :: graph theory/planar graphs :: OEIS:possible
+1068 :: graph theory/set theory/chromatic number :: OEIS:N/A
+1070 :: geometry :: OEIS:possible
+1072 :: number theory :: OEIS:A073944,A072937,A154554
+1073 :: number theory :: OEIS:A256519
+1074 :: number theory :: OEIS:A063980,A064164
+1075 :: hypergraphs :: OEIS:N/A
+1083 :: geometry/distances :: OEIS:A186704,possible
+1084 :: geometry/distances :: OEIS:A045945,A047932,possible
+1085 :: geometry/distances :: OEIS:A186705,possible
+1086 :: geometry/distances :: OEIS:possible
+1087 :: geometry/distances :: OEIS:possible
+1088 :: geometry :: OEIS:possible
+1093 :: number theory/binomial coefficients :: OEIS:N/A
+1094 :: number theory/binomial coefficients :: OEIS:N/A
+1095 :: number theory/binomial coefficients :: OEIS:A003458
+1097 :: number theory/additive combinatorics :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1097.lean, erdos_1097) at 257e566
+1100 :: number theory/divisors :: OEIS:A325864,possible
+1101 :: number theory :: OEIS:N/A
+1103 :: number theory :: OEIS:A392164
+1104 :: graph theory/chromatic number :: OEIS:A292528
+1106 :: number theory :: OEIS:A194259,A194260
+1107 :: number theory/powerful :: OEIS:A056828,A392342,A392343,A401477,A401478,possible
+1108 :: number theory/factorials :: OEIS:A051761,A115645,A025494
+1109 :: number theory :: OEIS:A392164,A392165
+1110 :: number theory :: OEIS:A401291 :: NOTE:Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Erdős–Lewin representability for the pair {2,3}; other-pair questions r
+1111 :: graph theory :: OEIS:possible :: NOTE:Chenghua Liu and Boning Meng, A disproof of the El-Zahar-Erdős conjecture, arXiv:2611.24735 (2026), https://arxiv.org/abs/2611.24735. Lean f
+1112 :: additive combinatorics :: OEIS:N/A
+1113 :: number theory/covering systems :: OEIS:A076336
+1117 :: analysis :: OEIS:N/A
+1120 :: analysis :: OEIS:N/A
+1122 :: number theory :: OEIS:N/A
+1131 :: analysis/polynomials :: OEIS:N/A
+1132 :: analysis/polynomials :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1132.lean, erdos_1132.parts.i, er
+1133 :: analysis/polynomials :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1133.lean, erdos_1133).
+1135 :: number theory/iterated functions :: OEIS:A006370,A008908
+1137 :: number theory/primes :: OEIS:A083550,A005250
+1139 :: number theory/primes :: OEIS:A037143,A101041 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1139.lean, erdos_1139).
+1142 :: number theory/primes :: OEIS:A039669
+1143 :: number theory/primes :: OEIS:N/A
+1144 :: number theory/probability :: OEIS:N/A :: NOTE:Palomar entry PALOMAR-2026-12-19-000057 (saasom/Erdos1144, Erdos1144.erdos_1144) proves almost-sure positive unboundedness of the normalized
+1145 :: additive combinatorics/additive basis :: OEIS:N/A
+1146 :: number theory :: OEIS:A003586
+1150 :: analysis/polynomials :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1150.lean, erdos_1150).
+1151 :: analysis/polynomials :: OEIS:N/A
+1152 :: analysis/polynomials :: OEIS:N/A
+1155 :: graph theory :: OEIS:N/A
+1156 :: graph theory/chromatic number :: OEIS:N/A
+1157 :: hypergraphs/turan number :: OEIS:possible
+1158 :: hypergraphs/turan number :: OEIS:possible
+1159 :: combinatorics :: OEIS:N/A
+1162 :: group theory :: OEIS:A005432,possible
+1163 :: group theory :: OEIS:N/A
+1167 :: set theory/ramsey theory :: OEIS:N/A
+1170 :: set theory/ramsey theory :: OEIS:N/A
+1172 :: set theory/ramsey theory :: OEIS:N/A
+1173 :: set theory/combinatorics :: OEIS:N/A :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1173.lean, erdos_1173).
+1175 :: set theory/chromatic number :: OEIS:N/A
+1177 :: set theory/chromatic number/hypergraphs :: OEIS:N/A
+1178 :: graph theory/hypergraphs :: OEIS:N/A
+1181 :: number theory :: OEIS:A053669,A053670,A053671,A053672,A053673,A053674,possible
+1182 :: graph theory/ramsey theory :: OEIS:A403237,A403238 :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1182.lean, erdos_1182.parts.i, er
+1183 :: combinatorics/ramsey theory :: OEIS:possible
+1184 :: number theory/primes :: OEIS:A401209
+1186 :: additive combinatorics/arithmetic progressions :: OEIS:A121385,possible
+1188 :: number theory/covering systems :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1188.lean, erdos_1188).
+1189 :: number theory/covering systems :: OEIS:possible
+1191 :: additive combinatorics/sidon sets :: OEIS:possible
+1192 :: additive combinatorics/additive basis :: OEIS:possible
+1194 :: additive combinatorics/additive basis/sidon sets :: OEIS:possible
+1199 :: additive combinatorics/ramsey theory :: OEIS:possible
+1200 :: number theory/primes :: OEIS:possible
+1201 :: number theory/primes :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1201.lean, erdos_1201).
+1203 :: number theory :: OEIS:possible
+1204 :: number theory :: OEIS:A008407,A023193,A135311,possible
+1206 :: number theory/sidon sets :: OEIS:A401479
+1207 :: geometry/distances :: OEIS:possible
+1208 :: geometry/distances :: OEIS:A193838,A271490,possible
+1209 :: number theory :: OEIS:possible
+1210 :: number theory :: OEIS:possible
+1212 :: number theory/primes :: OEIS:possible :: NOTE:Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/1212.lean, erdos_1212).
+1218 :: ramsey theory/set theory :: OEIS:N/A
+1220 :: ramsey theory/set theory :: OEIS:N/A :: NOTE:Lean 4 / Mathlib proof (commit 9cb81ff, standard axioms) that ZFC does not prove the affirmative answer, via a model with lambda = beth_{c^+
+1221 :: analysis/distribution :: OEIS:N/A

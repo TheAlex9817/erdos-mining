@@ -1,0 +1,472 @@
+### 7
+$25
+Is there a distinct covering system all of whose moduli are odd?
+#7: [Er57][Er61][Er65][Er65b][Er73][ErGr80][Er82e][Er90][Er95,p.166][Er96b][Er97][Er97c][Er97e]
+number theory | 
+covering systems
+Asked by Erdős and Selfridge (sometimes also with Schinzel). They also asked whether there can be a covering system such that all the moduli are odd and squarefree. The answer to this stronger question is no, proved by Balister, Bollobás, Morris, Sahasrabudhe, and Tiba [BBMST22].
+Hough and Nielsen [HoNi19] proved that at least one modulus must be divisible by either $2$ or $3$. A simpler proof of this fact was provided by Balister, Bollobás, Morris, Sahasrabudhe, and Tiba [BBMST22], who also prove that if an odd covering system exists then the least common multiple of its moduli must be divisible by $9$ or $15$.
+Selfridge has shown (as reported in [Sc67]) that such a covering system exists if a covering system exists with moduli $n_1,\ldots,n_k$ such that no $n_i$ divides any other $n_j$ (but the latter has been shown not to exist, see [586]).
+Filaseta, Ford, and Konyagin [FFK00] report that Erdős, 'convinced that an odd covering does exist, offered \$25 for a proof that no odd covering exists; Selfridge, convinced (at that point) that no odd covering exists, offered \$300 for the first explicit example...no award was promised to someone who gave a non-constructive proof that an odd
+
+### 19
+$500
+If $G$ is an edge-disjoint union of $n$ copies of $K_n$ then is $\chi(G)=n$?
+#19: [Er76b,p.171][Er76c,p.9][Er78,p.29][Er81][Er90][Er92b][Er93,p.341][Er95][Er97c][Er97d][Er97f][Va99,3.57]
+graph theory | 
+chromatic number
+Conjectured by Erdős, Faber, and Lovász (apparently 'at a party in Boulder, Colarado in September 1972' [Er81]). 
+Kahn [Ka92] proved that $\chi(G)\leq (1+o(1))n$ (for which Erdős gave him a 'consolation prize' of \$100). Hindman [Hi81] proved the conjecture for $n<10$. Various special cases have been established by Romero and Sáchez-Arroyo [RoSa07], Araujo-Pardo and Vázquez-Ávila [ArVa16], and Alesandroi [Al21].
+Kang, Kelly, Kühn, Methuku, and Osthus [KKKMO21] have proved the answer is yes for all sufficiently large $n$.
+In [Er97d] Erdős asks how large $\chi(G)$ can be if instead of asking for the copies of $K_n$ to be edge disjoint we only ask for their intersections to be triangle free, or to contain at most one edge.
+In [Er93] Erdős and Füredi conjecture the generalisation that if $G$ is the union of $n$ copies of $K_n$, which pairwise intersect in at most $k$ vertices, then $\chi(G)\leq kn$. This has been proved for all sufficiently large $n$ (not depending on $k$) by Kang, Kelly, Kühn, Methuku, and Osthus [KKKMO24]. Furthermore, Horák and Tuza [HoTu90] proved that if $\chi(G) \leq n^{3/2}$ if $G$ is the union of $n$ copies of $K_n$, and hence this conj
+
+### 23
+Can every triangle-free graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?
+#23: [Er71][EFPS88][Er90][Er93,p.343][Er97b][Er97f]
+graph theory
+The blow-up of $C_5$ shows that this would be the best possible. The best known bound is due to Balogh, Clemen, and Lidicky [BCL21], who proved that deleting at most $1.064n^2$ edges suffices.
+In [Er92b] Erdős asks, more generally, if a graph on $(2k+1)n$ vertices in which every odd cycle has size $\geq 2k+1$ can be made bipartite by deleting at most $n^2$ edges.
+This problem is #58 in Extremal Graph Theory in the graphs problem collection.
+
+### 64
+$1000
+Does every finite graph with minimum degree at least 3 contain a cycle of length $2^k$ for some $k\geq 2$?
+#64: [Er93,p.343][Er94b][Er95,p.174][Er96][Er97b][Er97c]
+graph theory | 
+cycles
+Conjectured by Erdős and Gyárfás, who believed the answer must be negative, and in fact for every $r$ there must be a graph of minimum degree at least $r$ without a cycle of length $2^k$ for any $k\geq 2$.
+This was solved in the affirmative if the minimum degree is larger than some absolute constant by Liu and Montgomery [LiMo20] (therefore disproving the above stronger conjecture of Erdős and Gyárfás). Liu and Montgomery prove a much stronger result: if the average degree of $G$ is sufficiently large then there is some large integer $\ell$ such that for every even integer $m\in [(\log \ell)^8,\ell]$, $G$ contains a cycle of length $m$.
+An infinite tree with minimum degree $3$ shows that the answer is trivially false for infinite graphs.
+The conjecture has been confirmed for various families of graphs; see the comment by Alfaiz for a list.
+This problem is #69 in Extremal Graph Theory in the graphs problem collection.
+
+### 107
+$500
+Let $f(n)$ be minimal such that any $f(n)$ points in $\mathbb{R}^2$, no three on a line, contain $n$ points which form the vertices of a convex $n$-gon. Prove that $f(n)=2^{n-2}+1$.
+#107: [Er61,p.245][Er75f,p.106][Er81][Er82e][Er83c][Er95,p.184][Er97c][Er97e][Va99,4.66]
+geometry | 
+convex
+The Erdős-Klein-Szekeres 'Happy Ending' problem. The problem originated in 1931 when Klein observed that $f(4)=5$. Turán and Makai showed $f(5)=9$. Erdős and Szekeres proved the bounds\[2^{n-2}+1\leq f(n)\leq \binom{2n-4}{n-2}+1.\]([ErSz60] and [ErSz35] respectively). There were several improvements of the upper bound, but all of the form $4^{(1+o(1))n}$, until Suk [Su17] proved\[f(n) \leq 2^{(1+o(1))n}.\]The current best bound is due to Holmsen, Mojarrad, Pach, and Tardos [HMPT20], who prove\[f(n) \leq 2^{n+O(\sqrt{n\log n})}.\]In [Er97e] Erdős clarifies that the \$500 is for a proof, and only offers \$100 for a disproof. Graham [Gr04] offers \$1000 for a proof.
+This problem is #1 in Ramsey Theory in the graphs problem collection.
+See also [216], [651], and [838].
+
+### 114
+$250
+If $p(z)\in\mathbb{C}[z]$ is a monic polynomial of degree $n$ then is the length of the curve $\{ z\in \mathbb{C} : \lvert p(z)\rvert=1\}$ maximised when $p(z)=z^n-1$?
+#114: [EHP58,p.142][Er61,p.247][Ha74][Er82e][Er90][Er97f][Va99,2.35]
+polynomials | 
+analysis
+A problem of Erdős, Herzog, and Piranian [EHP58]. It is also listed as Problem 4.10 in [Ha74], where it is attributed to Erdős.
+In [Va99] it is just aked whether the length is at most $2n+O(1)$. This is true, as a consequence of result of Tao [Ta25] below.
+Let the maximal length of such a curve be denoted by $f(n)$.
+The length of the curve when $p(z)=z^n-1$ is $2n+O(1)$, and hence the conjecture implies in particular that $f(n)=2n+O(1)$.
+Dolzhenko [Do61] proved $f(n) \leq 4\pi n$, but few were aware of this work.
+Pommerenke [Po61] proved $f(n)\ll n^2$.
+Borwein [Bo95] proved $f(n)\ll n$ (Borwein was unaware of Dolzhenko's earlier work). The prize of \$250 is reported by Borwein [Bo95].
+Eremenko and Hayman [ErHa99] proved the full conjecture when $n=2$, and $f(n)\leq 9.173n$ for all $n$.
+Danchenko [Da07] proved $f(n)\leq 2\pi n$.
+Fryntov and Nazarov [FrNa09] proved that $z^n-1$ is a local maximiser, and solved this problem asymptotically, proving that\[f(n)\leq 2n+O(n^{7/8}).\]
+ Tao [Ta25] has proved that $p(z)=z^n-1$ is the unique (up to rotation and translation) maximiser for all sufficiently large $n$.
+Erdős, Herzog
+
+### 128
+$250
+Let $G$ be a graph with $n$ vertices such that every induced subgraph on $\geq \lfloor n/2\rfloor$ vertices has more than $n^2/50$ edges. Must $G$ contain a triangle?
+#128: [Er93,p.344][ErRo93][Er97b]
+graph theory
+A problem of Erdős and Rousseau. The constant $50$ would be best possible as witnessed by a blow-up of $C_5$ or the Petersen graph. 
+Erdős, Faudree, Rousseau, and Schelp [EFRS94] proved that this is true with $50$ replaced by $16$. More generally, they prove that, for any $0<\alpha<1$, if every set of $\geq \alpha n$ vertices contains $>\alpha^3n^2/2$ edges then $G$ contains a triangle.
+Krivelevich [Kr95] has proved this with $n/2$ replaced by $3n/5$ (and $50$ replaced by $25$).
+Keevash and Sudakov [KeSu06] have proved this under the additional assumption that either $G$ has at most $n^2/12$ edges, or that $G$ has at least $n^2/5$ edges. Norin and Yepremyan [NoYe15] proved that this is true if $G$ has at least $(1/5-c)n^2$ edges, for some constant $c>0$.
+Razborov [Ra22] proved this is true if $\frac{1}{50}$ is replaced by $\frac{27}{1024}$.
+This problem is #61 in Extremal Graph Theory in the graphs problem collection.
+
+### 137
+We say that $N$ is powerful if whenever $p\mid N$ we also have $p^2\mid N$. Let $k\geq 3$. Can the product of any $k$ consecutive positive integers ever be powerful?
+#137: [ErGr80][Er82c,p.28][Er97c]
+number theory | 
+powerful
+Conjectured by Erdős and Selfridge. There are infinitely many $n$ such that $n(n+1)$ is powerful (see [364]). Erdős and Selfridge [ErSe75] proved that the product of $k\geq 3$ consecutive positive integers can never be a perfect power. Erdős remarked that this 'seems hopeless at present'.
+In [Er82c] he further conjectures that, if $k$ is fixed and $n$ is sufficiently large, then, for all $m$, there must be at least $k$ distinct primes $p$ such that\[p\mid m(m+1)\cdots (m+n)\]and yet $p^2$ does not divide the right-hand side.
+See also [364].
+
+### 149
+The strong chromatic index of a graph $G$, denoted by $\mathrm{sq}(G)$, is the minimum $k$ such that the edges of $G$ can be partitioned into $k$ sets of 'strongly independent' edges, that is, such that the subgraph of $G$ induced by each set is the union of vertex-disjoint edges.
+Is it true that, for any graph $G$ with maximum degree $\Delta$,\[\mathrm{sq}(G)\leq\frac{5}{4}\Delta^2?\]
+#149: [Er88,p.81]
+graph theory
+Asked by Erdős and Nešetřil in 1985 (see [FGST89]). This is equivalent to asking whether the chromatic number of the square of the line graph $L(G)^2$ is at most $\frac{5}{4}\Delta^2$. This bound would be the best possible, as witnessed by a blowup of $C_5$, although improvements may be possible for odd $\Delta$.
+It is easy to see that $\mathrm{sq}(G)\leq 5$ when $\Delta\leq 2$: in general, the trivial bound of\[\mathrm{sq}(G)\leq 2\Delta^2-2\Delta+1\]follows from the observations that the number of neighbours of any edge of $G$ is $\leq 2\Delta^2-2\Delta$.
+This was improved to $\mathrm{sq}(G)\leq 1.998\Delta^2$ (for $\Delta$ sufficiently large) by Molloy and Reed [MoRe97]. This was improved to $1.93\Delta^2$ by Bruhn and Joos [BrJo18] and to $1.835\Delta^2$ by Bonamy, Perrett, and Postle [BPP22]. The best bound currently available is\[1.772\Delta^2,\]proved by Hurley, de Joannis de Verclos, and Kang [HJK22]. Mahdian has, in their Masters' thesis, proved an upper bo
+
+### 151
+For a graph $G$ let $\tau(G)$ denote the minimal number of vertices that include at least one from each maximal clique of $G$ on at least two vertices (sometimes called the clique transversal number).
+Let $H(n)$ be maximal such that every triangle-free graph on $n$ vertices contains an independent set on $H(n)$ vertices.
+If $G$ is a graph on $n$ vertices then is\[\tau(G)\leq n-H(n)?\]
+#151: [Er88,p.82][EGT92,p.280]
+graph theory
+It is easy to see that $\tau(G) \leq n-\sqrt{n}$. Note also that if $G$ is triangle-free then trivially $\tau(G)\leq n-H(n)$.
+This is listed in [Er88] as a problem of Erdős and Gallai, who were unable to make progress even assuming $G$ is $K_4$-free. There Erdős remarked that this conjecture is 'perhaps completely wrongheaded'. 
+It later appeared as Problem 1 in [EGT92].
+The general behaviour of $\tau(G)$ is the subject of [610].
+
+### 167
+If $G$ is a graph with at most $k$ edge disjoint triangles then can $G$ be made triangle-free after removing at most $2k$ edges?
+#167: [Er88]
+graph theory
+A problem of Tuza. It is trivial that $G$ can be made triangle-free after removing at most $3k$ edges. The examples of $K_4$ and $K_5$ show that $2k$ would be best possible.
+The trivial bound of $\leq 3k$ was improved to $\leq (3-\frac{3}{23}+o(1))k$ by Haxell [Ha99].
+Kahn and Park [KaPa22] have proved this is true for random graphs.
+
+### 242
+For every $n>2$ there exist distinct integers $1\leq x<y<z$ such that\[\frac{4}{n} = \frac{1}{x}+\frac{1}{y}+\frac{1}{z}.\]
+#242: [Er50c][Er61][Er79][ErGr80][Va99,1.13]
+number theory | 
+unit fractions
+The Erdős-Straus conjecture. Perhaps the first place it appears in the literature is in a paper of Obláth [Ob50] (submitted in 1948), which describes it as a conjecture of Erdős.
+The existence of a representation of $4/n$ as the sum of at most four distinct unit fractions follows trivially from a greedy algorithm.
+Schinzel conjectured (see [Si56]) the generalisation that, for any fixed $a$, if $n$ is sufficiently large in terms of $a$ then there exist distinct integers $1\leq x<y<z$ such that\[\frac{a}{n} = \frac{1}{x}+\frac{1}{y}+\frac{1}{z}.\]When $a=5$ this conjecture is due to Sierpiński [Si56]. For more background and results on this generalisation see Pomerance and Weingartner [PoWe25].
+It suffices to prove this when $n$ is prime. This has been verified for all $n\leq 10^{18}$ [MiDu25]. 
+There are many partial results, some of which are listed below.
+Obláth [Ob50] noted it is true if $n+1$ is divisible by a prime $\equiv 3\pmod{4}$. This implies almost all $n$ have the required decomposition.
+ Arguing via parametric solutions, Mordell [Mo69] proved it is true for all $n$ except those congruent to one of $\{1,121,169,289,361,529\}$ modulo $840$.
+ Terzi [Te71] extended this to
+
+### 287
+Let $k\geq 2$. Is it true that, for any distinct integers $1<n_1<\cdots <n_k$ such that\[1=\frac{1}{n_1}+\cdots+\frac{1}{n_k}\]we must have $\max(n_{i+1}-n_i)\geq 3$?
+#287: [ErGr80,p.33][Va99,1.15]
+number theory | 
+unit fractions
+The example $1=\frac{1}{2}+\frac{1}{3}+\frac{1}{6}$ shows that $3$ would be best possible here. The lower bound of $\geq 2$ is equivalent to saying that $1$ is not the sum of reciprocals of consecutive integers, proved by Erdős [Er32]. 
+This conjecture would follow for all but at most finitely many exceptions if it were known that, for all large $N$, there exists a prime $p\in [N,2N]$ such that $\frac{p+1}{2}$ is also prime.
+
+### 307
+Are there two finite sets of primes $P,Q$ such that\[1=\left(\sum_{p\in P}\frac{1}{p}\right)\left(\sum_{q\in Q}\frac{1}{q}\right)?\]
+#307: [ErGr80]
+number theory | 
+unit fractions
+Asked by Barbeau [Ba76]. Can this be done if we drop the requirement that all $p\in P$ are prime and just ask for them to be relatively coprime, and similarly for $Q$?
+Cambie has found several examples when this weakened version is true. For example,\[1=\left(1+\frac{1}{5}\right)\left(\frac{1}{2}+\frac{1}{3}\right)\]and\[1=\left(1+\frac{1}{41}\right)\left(\frac{1}{2}+\frac{1}{3}+\frac{1}{7}\right).\]There are no examples known of the weakened coprime version if we insist that $1\not\in P\cup Q$.
+It is easy to see that, if $P$ and $Q$ are sets of primes, then $P$ and $Q$ are disjoint, and $\sum_{p\in P\cup Q}\frac{1}{p}\geq 2$, whence $\lvert P\cup Q\rvert \geq 60$.
+
+### 364
+Are there any triples of consecutive positive integers all of which are powerful (i.e. if $p\mid n$ then $p^2\mid n$)? 
+#364: [Er76d][ErGr80,p.68]
+number theory | 
+powerful
+Erdős originally asked Mahler whether there are infinitely many pairs of consecutive powerful numbers, but Mahler immediately observed that the answer is yes from the infinitely many solutions to the Pell equation $x^2=8y^2+1$. 
+This conjecture was also made by Mollin and Walsh [MoWa86]. Erdős [Er76d] believed the answer to this question is no, and in fact if $n_k$ is the $k$th powerful number then\[n_{k+2}-n_k > n_k^c\]for some constant $c>0$. The ABC conjecture implies there are only finitely many such triples.
+It is trivial that there are no quadruples of consecutive powerful numbers since one must be $2\pmod{4}$. 
+Chan [Ch25] has shown there are no triples $n-1,n,n+1$ of powerful numbers with $n$ a cube and $n-1,n+1$ both of the shape $p^3x^2$ for some prime $p$ and integer $x$. She [Sh25] has proved there are no triples with $n$ a cube and both $n-1,n+1$ of the shape $p^2x^3$ with $p$ a prime.
+By OEIS A076445 there are no such $n$ for $n<7.38\times 10^{28}$.
+See also [137], [365], and [938].
+
+### 366
+Are there any $2$-full $n$ such that $n+1$ is $3$-full? That is, if $p\mid n$ then $p^2\mid n$ and if $p\mid n+1$ then $p^3\mid n+1$. 
+#366: [Er76d,p.31][ErGr80,p.68]
+number theory | 
+powerful
+Erdős originally asked Mahler whether there are infinitely many pairs of consecutive powerful numbers, but Mahler immediately observed that the answer is yes from the infinitely many solutions to the Pell equation $x^2=8y^2+1$. 
+Note that $8$ is 3-full and $9$ is $2$-full. Erdős and Graham asked if this is the only pair of such consecutive integers. Stephan has observed that $12167=23^3$ and $12168=2^33^213^2$ (a pair already known to Golomb [Go70]) is another example, but (by OEIS A060355) there are no other examples for $n<10^{22}$.
+In [Er76d] Erdős asks the weaker question of whether there are any consecutive pairs of $3$-full integers (which is also discussed in problem B16 of Guy's collection [Gu04]).
+
+### 375
+Is it true that for any $n,k\geq 1$, if $n+1,\ldots,n+k$ are all composite then there are distinct primes $p_1,\ldots,p_k$ such that $p_i\mid n+i$ for $1\leq i\leq k$?
+#375: [Er72][Er73][ErGr80,p.71]
+number theory | 
+primes
+Note this is trivial when $k\leq 2$. Originally conjectured by Grimm [Gr69]. This is a very difficult problem, since it in particular implies $p_{n+1}-p_n <p_n^{1/2-c}$ for some constant $c>0$, in particular resolving Legendre's conjecture.
+Grimm proved that this is true if $k\ll \log n/\log\log n$. Erdős and Selfridge improved this to $k\leq (1+o(1))\log n$. Ramachandra, Shorey, and Tijdeman [RST75] have improved this to\[k\ll\left(\frac{\log n}{\log\log n}\right)^3.\]Laishram and Shorey [LaSh06] have verified this is true, for all $k\geq 1$, for all $n\leq 1.9\times 10^{10}$. 
+See also [860]. This is problem B32 in Guy's collection [Gu04].
+
+### 398
+Are the only solutions to\[n!=x^2-1\]when $n=4,5,7$?
+#398: [ErGr80,p.77]
+number theory | 
+factorials
+The Brocard-Ramanujan conjecture. Erdős and Graham describe this as an old conjecture, and write it 'is almost certainly true but it is intractable at present'. 
+Overholt [Ov93] has shown that this has only finitely many solutions assuming a weak form of the ABC conjecture.
+There are no other solutions below $10^9$ (see the OEIS page).
+Naciri [Na25] has proved that there are only finitely many solutions if $x\pm 1$ is either $k$-free (for some $k\geq 2$) or a prime power (and Cambie explains both facts in the comments), and that if $x\pm 1$ is $7$-free then $n=4,5,7$ give the only solutions.
+
+### 458
+Let $[1,\ldots,n]$ denote the least common multiple of $\{1,\ldots,n\}$. Is it true that, for all $k\geq 1$,\[[1,\ldots,p_{k+1}-1]< p_k[1,\ldots,p_k]?\]
+#458: [ErGr80,p.91]
+number theory | 
+primes
+Erdős and Graham write this is 'almost certainly' true, but the proof is beyond our ability, for (at least) two reasons:
+Firstly, one has to rule out the possibility of many primes $q$ such that $p_k<q^2<p_{k+1}$. There should be at most one such $q$, which would follow from $p_{k+1}-p_k<p_k^{1/2}$, which is essentially the notorious Legendre's conjecture.
+ The small primes also cause trouble.
+
+### 475
+Let $p$ be a prime. Given any finite set $A\subseteq \mathbb{F}_p\backslash \{0\}$, is there always a rearrangement $A=\{a_1,\ldots,a_t\}$ such that all partial sums $\sum_{1\leq k\leq m}a_{k}$ are distinct, for all $1\leq m\leq t$?
+#475: [Er73][ErGr80]
+number theory | 
+additive combinatorics
+A problem of Graham, who proved it when $t=p-1$. A similar conjecture was made for arbitrary abelian groups by Alspach. Such an ordering is often called a valid ordering.
+This has been proved for $t\leq 12$ (see Costa and Pellegrini [CoPe20] and the references therein) and for $p-3\leq t\leq p-1$ (see Hicks, Ollis, and Schmitt [HOS19] and the references therein).
+This has been proved for all sufficiently large primes; this is a consequence of four different types of result, each of which handles (using different methods) a different range of size of $A$.
+ The small $A$ case: Kravitz [Kr24] proved this for\[t \leq \frac{\log p}{\log\log p}.\](This was independently earlier observed by Will Sawin in a MathOverflow post.)
+Bedert and Kravitz [BeKr24] improved this to the range\[t \leq e^{c(\log p)^{1/4}}\]for some constant $c>0$, and Costa and Della Fiore [CoDe26] have further improved this to\[t \leq e^{c(\log p)^{1/3}}.\]
+ The medium $A$ case: Pham and Sauermann [PhSa26] proved this, for any $0<\alpha<1$, for all\[ 1 \ll_\alpha t\leq p^{1-\alpha}.\]
+ The large $A$ case: Bedert, Bucić, Kravit
+
+### 488
+Let $A\subset \mathbb{N}$ be finite and, for any $x$, let\[m_A(x)=\frac{\lvert \{ 1\leq n\leq x: a\mid n\textrm{ for some }a\in A\}\rvert}{x}.\]Is it true that, for every $n_2>n_1\geq \max(A)$,\[m_A(n_2)< 2m_A(n_1)?\]
+#488: [Er61,p.236][Er66,p.150][Er80,p.112]
+number theory
+The constant $2$ would be the best possible here, as witnessed by taking $A=\{a\}$, when\[m_A(2a)=\frac{1}{a}\textrm{ and }m_A(2a-1)=\frac{1}{2a-1}.\]This problem is also discussed in problem E5 of Guy's collection [Gu04].
+In [Er61] this problem is as stated above, but with $a\mid n$ replaced by $a\nmid n$. This is most likely a typo (especially since the problem is also given as stated above in [Er66]). There have been several counterexamples given for this alternate problem. Cambie has observed that, if $A$ is the set of primes bounded above by $n$ then\[m_A(2n)=\frac{\pi(2n)-\pi(n)+1}{2n}\sim \frac{1}{2\log n}\]while\[m_A(n)=\frac{1}{n}.\]Further concrete counterexamples, found by Alexeev and Aristotle, are given in the comments section.
+
+### 506
+What is the minimum number of circles determined by any $n$ points in $\mathbb{R}^2$, not all on a circle?
+#506: [Er61,p.245]
+geometry
+There is clearly some non-degeneracy condition intended here - probably either that not all the points are on a line, or the stronger condition that no three points are on a line.
+This was resolved by Elliott [El67], who claimed that (assuming not all points are on a circle or a line), provided $n>393$, the points determine at least $\binom{n-1}{2}$ distinct circles. There was an error, observed by Purdy and Smith [PuSm], who noted that Elliott's proof actually gives a lower bound of\[\binom{n-1}{2}+1-\left\lfloor\frac{n-1}{2}\right\rfloor,\]again for all $n>393$. This is best possible, as witnessed by a circle with $n-1$ points and a single point off the circle. This corrected lower bound was also reported by Bálint and Bálintová [BaBa94], although without any explanation.
+The problem appears to remain open for small $n$. Segre observed that projecting a cube onto a plane shows that the lower bound $\binom{n-1}{2}$ is false for $n=8$.
+See also [104] and [831].
+
+### 551
+Prove that\[R(C_k,K_n)=(k-1)(n-1)+1\]for $k\geq n\geq 3$ (except when $n=k=3$).
+#551: [EFRS78]
+graph theory | 
+ramsey theory
+Asked by Erdős, Faudree, Rousseau, and Schelp, who also ask for the smallest value of $k$ such that this identity holds (for fixed $n$). They also ask, for fixed $n$, what is the minimum value of $R(C_k,K_n)$?
+This identity was proved for $k>n^2-2$ by Bondy and Erdős [BoEr73]. Nikiforov [Ni05] extended this to $k\geq 4n+2$.
+Keevash, Long, and Skokan [KLS21] have proved this identity when $k\geq C\frac{\log n}{\log\log n}$ for some constant $C$, thus establishing the conjecture for sufficiently large $n$.
+This problem is #18 in Ramsey Theory in the graphs problem collection.
+
+### 556
+Let $R_3(G)$ denote the minimal $m$ such that if the edges of $K_m$ are $3$-coloured then there must be a monochromatic copy of $G$. Show that\[R_3(C_n) \leq 4n-3.\]
+#556: [Er81][Er81c]
+graph theory | 
+ramsey theory
+A problem of Bondy and Erdős. This inequality is best possible for odd $n$. 
+Luczak [Lu99] has shown that $R_3(C_n)\leq (4+o(1))n$ for all $n$, and in fact $R_3(C_n)\leq 3n+o(n)$ for even $n$.
+Kohayakawa, Simonovits, and Skokan [KSS05] proved this conjecture when $n$ is sufficiently large and odd. Benevides and Skokan [BeSk09] proved that if $n$ is sufficiently large and even then $R_3(C_n)=2n$.
+This problem is #25 in Ramsey Theory in the graphs problem collection.
+
+### 580
+Let $G$ be a graph on $n$ vertices such that at least $n/2$ vertices have degree at least $n/2$. Must $G$ contain every tree on at most $n/2$ vertices?
+#580: [EFLS95]
+graph theory
+A conjecture of Erdős, Füredi, Loebl, and Sós. Ajtai, Komlós, and Szemerédi [AKS95] proved an asymptotic version, where at least $(1+\epsilon)n/2$ vertices have degree at least $(1+\epsilon)n/2$ (and $n$ is sufficiently large depending on $\epsilon$).
+Zhao [Zh11] has proved this conjecture holds for all sufficiently large $n$. 
+Komlós and Sós conjectured the generalisation that if at least $n/2$ vertices have degree at least $k$ then $G$ contains any tree with $k$ vertices.
+This problem is #57 in Extremal Graph Theory in the graphs problem collection.
+
+### 583
+Every connected graph on $n$ vertices can be partitioned into at most $\lceil n/2\rceil$ edge-disjoint paths.
+#583: [Er71,p.101]
+graph theory
+A problem of Erdős and Gallai. If we drop the edge-disjoint condition then this conjecture was proved by Fan [Fa02].
+There are many partial results towards this conjecture. We list some highlights below; $G$ is an arbitrary connected graph on $n$ vertices.
+ Lovász [Lo68] proved that $G$ can be partitioned into at most $\lfloor n/2\rfloor$ edge-disjoint paths and cycles, and hence into at most $n-1$ paths. This also implies the original conjecture if $G$ has at most one vertex of even degree. 
+ Chung [Ch78] proved that $G$ can be partitioned into at most $\lceil n/2\rceil$ edge-disjoint trees.
+ Pyber [Py96] proved that $G$ can be covered by at most $n/2+O(n^{3/4})$ paths (that may not be edge-disjoint).
+ Pyber [Py96] also proved the original conjecture if the subgraph induced by vertices of even degree is a forest.
+ Bonamy and Perrett [BoPe19] proved the conjecture if $G$ has maximum degree $\leq 5$.
+ Blanché, Bonamy, and Bonichon [BBB21] proved this conjecture if $G$ is planar.
+ Anto and Basavaraju [AnBa23] proved the conjecture if $G$ is $2$-degenerate (every subgraph has a vertex of degree $\leq 2$).
+ Chu, Fan, and Zhou [CFZ26] proved the conjecture if the subgraph induced by vertices of even degree is $K_m$ for some $m\leq 15$ and $n$ 
+
+### 617
+Let $r\geq 3$. If the edges of $K_{r^2+1}$ are $r$-coloured then there exist $r+1$ vertices with at least one colour missing on the edges of the induced $K_{r+1}$.
+#617: [ErGy99][Er99]
+graph theory
+In other words, there is no balanced colouring. A conjecture of Erdős and Gyárfás [ErGy99], who proved it for $r=3$ and $r=4$ (and observed it is false for $r=2$), and showed this property fails for infinitely many $r$ if we replace $r^2+1$ by $r^2$.
+
+### 628
+Let $G$ be a graph with chromatic number $k$ containing no $K_k$. If $a,b\geq 2$ and $a+b=k+1$ then must there exist two disjoint subgraphs of $G$ with chromatic numbers $\geq a$ and $\geq b$ respectively?
+#628: [Er68b]
+graph theory | 
+chromatic number
+This property is sometimes called being $(a,b)$-splittable. A question of Erdős and Lovász (often called the Erdős-Lovász Tihany conjecture). Erdős [Er68b] originally asked about $a=b=3$ which was proved by Brown and Jung [BrJu69] (who in fact prove that $G$ must contain two vertex disjoint odd cycles).
+Balogh, Kostochka, Prince, and Stiebitz [BKPS09] have proved the full conjecture for quasi-line graphs and graphs with independence number $2$.
+For more partial results in this direction see the comprehensive survey of this problem by Song [So22].
+This problem is #85 in Coloring, Packing, and Covering in the graphs problem collection.
+
+### 647
+$44
+Let $\tau(n)$ count the number of divisors of $n$. Is there some $n>24$ such that\[\max_{m<n}(m+\tau(m))\leq n+2?\]
+#647: [Er79][Er79d][Er80,p.107][Er92e][Er95c]
+number theory
+A problem of Erdős and Selfridge. This is true for $n=24$. The $n+2$ is best possible here since\[\max(\tau(n-1)+n-1,\tau(n-2)+n-2)\geq n+2.\]In [Er79] Erdős says 'it is extremely doubtful' that there are infinitely many such $n$, and in fact suggets that\[\lim_{n\to \infty}\max_{m<n}(\tau(m)+m-n)=\infty.\]In [Er79d] Erdős says it 'seems certain' that for every $k$ there are infinitely many $n$ for which\[\max_{n-k<m<n}(m+\tau(m))\leq n+2,\]but 'this is hopeless with our present methods', although it follows from Schinzel's Hypothesis H.
+In [Er92e] Erdős offered £25 for an example of such an $n>24$. He wrote 'I am being rather stingy but we old people are stingy.' (This has been converted to \$44 using approximate 1992 exchange rates.)
+Tao has observed in the comments that, since $\tau(m)$ is similar to $2^{\omega(m)}$, this problem is similar to (but slightly weaker than) the first part of [679], but much stronger than [413] or [248].
+See also [413].
+
+### 672
+Can the product of an arithmetic progression of positive integers $n,n+d,\ldots,n+(k-1)d$ of length $k\geq 4$ (with $(n,d)=1$) be a perfect power?
+#672: [Er97c][Va99,1.32]
+number theory
+Erdős believed not. Erdős and Selfridge [ErSe75] proved that the product of consecutive integers is never a perfect power.
+The theory of Pell equations implies that there are infinitely many pairs $n,d$ with $(n,d)=1$ such that $n(n+d)(n+2d)$ is a square.
+Considering the question of whether the product of an arithmetic progression of length $k$ can be equal to an $\ell$th power:
+Euler proved this is impossible when $k=4$ and $\ell=2$,
+Obláth [Ob51] proved this is impossible when $(k,l)=(5,2),(3,3),(3,4),(3,5)$.
+Marszalek [Ma85] proved that this is only possible for $k\ll_d 1$, where $d$ is the common difference of the arithmetic progression.
+Györy, Hajdu, and Saradha [GHS04] proved this is impossible for $4\leq k\leq 5$.
+Bennett, Bruin, Györy, and Hajdu [BBGH06] proved this is impossible for $4\leq k\leq 11$, and also impossible for $k$ sufficiently large depending only on the number of prime divisors of $d$.
+ Györy, Hajdu, and Pintér [GHP09] have proved this is impossible for $4\leq k\leq 34$.
+ Bennett and Siksek [BeSi20] have proved that this is impossible for all $k$ sufficiently large and $\ell > e^{10^k}$ prime.
+Jakob Führer has observed this is possible for integers in general, for example
+
+### 677
+Let $M(n,k)=[n+1,\ldots,n+k]$ be the least common multiple of $\{n+1,\ldots,n+k\}$.
+Is it true that for all $m\geq n+k$\[M(n,k) \neq M(m,k)?\]
+#677: [Er79][Er79d][ErGr80]
+number theory
+The Thue-Siegel theorem implies that, for fixed $k$, there are only finitely many $m,n$ such that $m\geq n+k$ and $M(n,k)=M(m,k)$.
+In general, how many solutions does $M(n,k)=M(m,l)$ have when $m\geq n+k$ and $l>1$? Erdős expects very few (and none when $l\geq k$). 
+The only solutions Erdős knew were $M(4,3)=M(13,2)$ and $M(3,4)=M(19,2)$. 
+In [Er79d] Erdős conjectures the stronger fact that (aside from a finite number of exceptions) if $k>2$ and $m\geq n+k$ then $\prod_{i\leq k}(n+i)$ and $\prod_{i\leq k}(m+i)$ cannot have the same set of prime factors.
+See also [678], [686], and [850].
+This is discussed in problem B35 of Guy's collection [Gu04].
+
+### 699
+Is it true that for every $1\leq i<j\leq n/2$ there exists some prime $p\geq i$ such that\[p\mid \textrm{gcd}\left(\binom{n}{i}, \binom{n}{j}\right)?\]
+#699: [ErSz78]
+number theory | 
+binomial coefficients
+A problem of Erdős and Szekeres. A theorem of Sylvester and Schur says that for any $1\leq i\leq n/2$ there exists some prime $p>i$ which divides $\binom{n}{i}$.
+It is easy to prove (see the comments) that there are only finitely many possible $n$ which form a counterexample with any fixed $i<j$.
+Erdős and Szekeres further conjectured that $p\geq i$ can be improved to $p>i$ except in a few special cases. In particular this fails when $i=2$ and $n$ being some particular powers of $2$. They also found some counterexamples when $i=3$, but only one counterexample when $i\geq 4$:\[\textrm{gcd}\left(\binom{28}{5},\binom{28}{14}\right)=2^3\cdot 3^3\cdot 5.\]This is mentioned in problem B31 of Guy's collection [Gu04].
+
+### 701
+Let $\mathcal{F}$ be a family of sets closed under taking subsets (i.e. if $B\subseteq A\in\mathcal{F}$ then $B\in \mathcal{F}$). There exists some element $x$ such that whenever $\mathcal{F}'\subseteq \mathcal{F}$ is an intersecting subfamily we have\[\lvert \mathcal{F}'\rvert \leq \lvert \{ A\in \mathcal{F} : x\in A\}\rvert.\]
+#701: [Er81,p.26]
+combinatorics | 
+intersecting family
+A problem of Chvátal [Ch74], who proved it replacing the closed under subsets condition with the (stronger) condition that, assuming all sets in $\mathcal{F}$ are subsets of $\{1,\ldots,n\}$, whenever $A\in \mathcal{F}$ and there is an injection $f:B\to A$ such that $x\leq f(x)$ for all $x\in B$, then $B\in \mathcal{F}$.
+Sterboul [St74] proved this when, letting $\mathcal{G}$ be the maximal sets (under inclusion) in $\mathcal{F}$, all sets in $\mathcal{G}$ have the same size, $\lvert A\cap B\rvert\leq 1$ for all $A\neq B\in \mathcal{G}$, and at least two sets in $\mathcal{G}$ have non-empty intersection.
+Frankl and Kupavskii [FrKu23] have proved this when $\mathcal{F}$ has covering number $2$.
+Borg [Bo11] has proposed a weighted generalisation of this conjecture, which he proves under certain additional assumptions.
+
+### 723
+If there is a finite projective plane of order $n$ then must $n$ be a prime power?
+A finite projective plane of order $n$ is a collection of subsets of $\{1,\ldots,n^2+n+1\}$ of size $n+1$ such that every pair of elements is contained in exactly one set.
+#723: [Er81]
+combinatorics
+These always exist if $n$ is a prime power. This conjecture has been proved for $n\leq 11$, but it is open whether there exists a projective plane of order $12$.
+Bruck and Ryser [BrRy49] have proved that if $n\equiv 1\pmod{4}$ or $n\equiv 2\pmod{4}$ then $n$ must be the sum of two squares. For example, this rules out $n=6$ or $n=14$. The case $n=10$ was ruled out by computer search [La97].
+
+### 742
+Let $G$ be a graph on $n$ vertices with diameter $2$, such that deleting any edge increases the diameter of $G$. Is it true that $G$ has at most $n^2/4$ edges?
+#742: [Er81]
+graph theory
+A conjecture of Murty and Plesnik (see [CaHa79]) (although Füredi credits this conjecture to Murty and Simon, and further mentions that Erdős told him that the conjecture goes back to Ore in the 1960s). The complete bipartite graph shows that this would be best possible.
+This is true (for sufficiently large $n$) and was proved by Füredi [Fu92].
+
+### 743
+Let $T_2,\ldots,T_n$ be a collection of trees such that $T_k$ has $k$ vertices. Can we always write $K_n$ as the edge disjoint union of the $T_k$?
+#743: [Er81]
+graph theory
+A conjecture of Gyárfás, known as the tree packing conjecture.
+Gyárfás and Lehel [GyLe78] proved that this holds if all but at most $2$ of the trees are stars, or if all the trees are stars or paths. Fishburn [Fi83] proved this for $n\leq 9$. Bollobás [Bo83] proved that the smallest $\lfloor n/\sqrt{2}\rfloor$ many trees can always be packed greedily into $K_n$.
+Joos, Kim, Kühn, and Osthus [JKKO19] proved that this conjecture holds when the trees have bounded maximum degree. Allen, Böttcher, Clemens, Hladky, Piguet, and Taraz [ABCHPT21] proved that this conjecture holds when all the trees have maximum degree $\leq c\frac{n}{\log n}$ for some constant $c>0$.
+Janzer and Montgomery [JaMo24] have proved that there exists some $c>0$ such that the largest $cn$ trees can be packed into $K_n$.
+
+### 779
+Let $n> 1$ and $p_1<\cdots<p_n$ denote the first $n$ primes. Let $P=\prod_{1\leq i\leq n}p_i$. Does there always exist some prime $p$ with $p_n<p<P$ such that $P+p$ is prime?
+#779: [Gu83]
+number theory | 
+primes
+A problem of Deaconescu. Erdős expects that the least such prime is much smaller than $P$, and in fact satisfies $p\leq n^{O(1)}$. Deaconescu has verified this conjecture for $n\leq 1000$. 
+With the usual heuristic, we expect that $P+p$ is prime with 'probability' $\approx 1/\log P$, and hence the chance that this fails is $\ll (1-1/\log P)^{P-p_n}\ll \exp(-n^{-cn})$, using $P=n^{(1+o(1))n}$. As Cambie points out, 'the chances of failing are ridiculously small'.
+
+### 835
+Does there exist a $k>2$ such that the $k$-sized subsets of $\{1,\ldots,2k\}$ can be coloured with $k+1$ colours such that for every $A\subset \{1,\ldots,2k\}$ with $\lvert A\rvert=k+1$ all $k+1$ colours appear among the $k$-sized subsets of $A$?
+#835: [Er74d,p.283]
+graph theory | 
+hypergraphs
+A problem of Erdős and Rosenfeld. This is trivially possible for $k=2$. They were not sure about $k=6$.
+This is equivalent to asking whether there exists $k>2$ such that the chromatic number of the Johnson graph $J(2k,k)$ is $k+1$ (it is always at least $k+1$ and at most $2k$). The chromatic numbers listed at this website show that this is false for $3\leq k\leq 8$.
+
+### 848
+Is the maximum size of a set $A\subseteq \{1,\ldots,N\}$ such that $ab+1$ is never squarefree (for all $a,b\in A$) achieved by taking those $n\equiv 7\pmod{25}$?
+#848: [Er92b,p.239]
+number theory
+A problem of Erdős and Sárközy. 
+van Doorn has sent the following argument which shows\[\lvert A\rvert \leq (0.108\cdots+o(1))N.\]The condition implies, in particular, that $a^2+1$ is divisible by $p^2$ for some prime $p$ for all $a\in A$. Furthermore, $a^2+1\equiv 0\pmod{p^2}$ has either $2$ or $0$ solutions, according to whether $p\equiv 1\pmod{4}$ or $p\equiv 3\pmod{4}$. It follows that every $a\in A$ belongs to one of $2$ residue classes for some prime $p\equiv 1\pmod{4}$, and hence, as $N\to \infty$,\[\frac{\lvert A\rvert}{N}\leq 2\sum_{p\equiv 1\pmod{4}}\frac{1}{p^2}\approx 0.108.\]Weisenberg has noted that this proof in fact gives the slightly better constant of $\approx 0.105$ (see the comments section).
+This was solved for all sufficiently large $N$ by Sawhney in this note. In fact, Sawhney proves something slightly stronger, that there exists some constant $c>0$ such that if $\lvert A\rvert \geq (\frac{1}{25}-c)N$ and $N$ is large then $A$ is contained in either $\{ n\equiv 7\pmod{25}\}$ or $\{n\equiv 18\pmod{25}\}$. 
+See also [844].
+
+### 850
+Can there exist two distinct integers $x$ and $y$ such that $x,y$ have the same prime factors, $x+1,y+1$ have the same prime factors, and $x+2,y+2$ also have the same prime factors?
+#850: [Er63,Problem 60][Er80f][Er96b]
+number theory | 
+primes
+This is sometimes known as the Erdős-Woods conjecture.
+For just $x,y$ and $x+1,y+1$ one can take\[x=2(2^r-1)\]and\[y = x(x+2).\]Erdős also asked whether there are any other examples. Makowski [Ma68] observed that $x=75$ and $y=1215$ is another example, since\[75 = 3\cdot 5^2 \textrm{ and }1215 = 3^5\cdot 5\]while\[76 = 2^2\cdot 19\textrm{ and }1216 = 2^6\cdot 19.\](This example was also found independently by Matthew Bolan, and by Dubickas, who posed it as part of the 2024 team selection test in Lithuania.) No other examples are known. This sequence is listed as A343101 at the OEIS.
+Shorey and Tijdeman [ShTi16] have shown that, assuming a strong form of the ABC conjecture due to Baker, then the answer to the original problem is no.
+See also [677]. 
+The case of $x,y$ and $x+1,y+1$ appeared as Problem 1 in the Third Benelux Mathematical Olympiad 2011. 
+This problem is discussed in problem B19 of Guy's collection [Gu04].
+
+### 982
+If $n$ distinct points in $\mathbb{R}^2$ form a convex polygon then some vertex has at least $\lfloor \frac{n}{2}\rfloor$ different distances to other vertices.
+#982: [Er46b][Er75f,p.100][Er87b,p.175][ErFi94]
+geometry | 
+convex | 
+distances
+The regular polygon shows that $\lfloor n/2\rfloor$ is the best possible here. Fishburn in fact conjectures that if $R(x)$ counts the number of distinct distances from $x$ then\[\sum_{x\in A}R(x) \geq \binom{n}{2}.\]This would be implied if there was a vertex such that no three vertices of the polygon are equally distant to it, which was originally also conjectured by Erdős [Er46b], but this is false (see [97]).
+Let $f(n)$ be the maximal number of such distances that are guaranteed. Moser [Mo52] proved that\[f(n) \geq \left\lceil\frac{n}{3}\right\rceil.\]This was improved by Erdős and Fishburn [ErFi94] to\[f(n) \geq \left\lfloor \frac{n}{3}+1\right\rfloor,\]then\[f(n) \geq \left\lceil \frac{13n-6}{36}\right\rceil\]by Dumitrescu [Du06b], and most recently\[f(n) \geq \left(\frac{13}{36}+\frac{1}{22701}\right)n-O(1)\]by Nivasch, Pach, Pinchasi, and Zerbib [NPPZ13].
+In [Er46b] Erdős makes the even stronger conjecture that on every convex curve there exists a point $p$ such that every circle with centre $p$ intersects the curve in at most $2$ points. Bárány and Roldán-Pensado [BaRo13] noted that the boundary of any acute triangle is a counterexam
+
+### 993
+The independent set sequence of any tree or forest is unimodal.
+In other words, if $i_k(G)$ counts the number of independent sets of vertices of size $k$ in a graph $G$, and $T$ is any tree or forest, then for some $m\geq 0$
+$$i_{0}(T)\leq i_{1}(T)\leq\cdots\leq i_{m}(T)\geq i_{m+1}(T)\geq i_{m+2}(T)\geq\cdots.$$
+#993: [AMSE87]
+graph theory
+A question of Alavi, Malde, Schwenk, and Erdős [AMSE87], who showed that this is false for general graphs $G$ (in fact every possible pattern of inequalities is achieved by some graph).
+The sequence which counts the number of independent sets of edges of a given size was proved to be unimodal (for any graph) by Schwenk [Sc81]. In [AMSE87] they also ask whether every possible unimodal pattern of inequalities is achieved by some graph.
+
+### 1020
+Let $f(n;r,k)$ be the maximal number of edges in an $r$-uniform hypergraph which contains no set of $k$ many independent edges. 
+For all $r\geq 3$,\[f(n;r,k)=\max\left(\binom{rk-1}{r}, \binom{n}{r}-\binom{n-k+1}{r}\right).\]
+#1020: [Er65d][Er71,p.103]
+graph theory | 
+hypergraphs
+Erdős and Gallai [ErGa59] proved this is true when $r=2$ (when $r=2$ this also follows from the Erdős-Ko-Rado theorem).
+The conjectured form of $f(n;r,k)$ is the best possible, as witnessed by two examples: all $r$-edges on a set of $rk-1$ many vertices, and all edges on a set of $n$ vertices which contain at least one element of a fixed set of $k-1$ vertices. 
+Frankl [Fr87] proved $f(n;r,k) \leq (k-1)\binom{n-1}{r-1}$.
+This is sometimes known as the Erdős matching conjecture. Note that the second term in the maximum dominates when $n\geq (r+1)k$. There are many partial results towards this, establishing the conjecture in different ranges. These can be separated into two regimes. For small $n$:
+The conjecture is trivially true if $n<kr$.
+Kleitman [Kl68] when $n=kr$.
+Frankl [Fr17] when\[kr \leq n\leq k\left(r+\frac{1}{2r^{2r+1}}\right).\]
+Kolupaev and Kupavskii [KoKu23] when $r\geq 5$, $k>101r^3$, and\[kr \leq n < k\left(r+\frac{1}{100r}\right).\]
+For large $n$:
+Erdős [Er65d] when $n>kc_r$ (where $c_r$ depends on $r$ in some unspecified fashion).
+ Frankl and Füredi [Fr87] when $n>100 k^2r$.
+ Bollobás, Da
+
+### 1041
+Let $f(z)=\prod_{i=1}^n(z-z_i)\in \mathbb{C}[z]$ with $\lvert z_i\rvert < 1$ for all $i$. 
+Must there always exist a path of length less than $2$ in\[\{z: \lvert f(z)\rvert < 1\}\]which connects two of the roots of $f$?
+#1041: [EHP58,p.139]
+analysis | 
+polynomials
+A problem of Erdős, Herzog, and Piranian [EHP58], who proved that this set always has a connected component containing at least two of the roots.
+
+### 1082
+Let $A\subset \mathbb{R}^2$ be a set of $n$ points with no three on a line. Does $A$ determine at least $\lfloor n/2\rfloor$ distinct distances? In fact, must there exist a single point from which there are at least $\lfloor n/2\rfloor$ distinct distances?
+#1082: [Er75f,p.101][Er87b][Er97e]
+geometry | 
+distances
+A conjecture of Szemerédi, who proved this with $n/2$ replaced by $n/3$. More generally, Szemerédi gave a simple proof that if there are no $k$ points on a line then some point determines $\gg n/k$ distinct distances (a weak inverse result to the distinct distance problem [89]).
+This is a stronger form of [93]. The second question is a stronger form of [982].
+Szemerédi's proof is unpublished, but given in [Er75f].
+In [Er75f] Erdős asks whether, given $n$ points in $\mathbb{R}^3$ with no three on a line, do they determine $\gg n$ distances? Altman proved the answer is yes if the points form the vertices of a convex polyhedron (see [660] for a stronger form of this), and Szemerédi proved the answer is yes if there are no four points on a plane.
+The second stronger question has a negative answer: there is a construction of $8$ points such that each point has exactly three distinct distances to the others. This first appeared in the literature in a paper of Erdős and Fishburn [ErFi97b], where they credit the construction to Harborth. This configuration is studied in detail 
+
+### 1160
+Let $g(n)$ denote the number of groups of order $n$. If $n\leq 2^m$ then $g(n)\leq g(2^m)$.
+#1160: [Va99,5.71]
+group theory
+This is listed as an open problem (Question 22.16) in [BNV07], which reports it as a 'quite natural conjecture, whose origin we have been unable to trace satisfactorily. We have heard it attributed at various times to various people, such as Paul Erdős and Graham Higman.'
+Question 22.18 of [BNV07] suggests the even stronger conjecture\[\sum_{n<2^m}g(n) \leq g(2^m)\]for all sufficiently large $m$ (perhaps even as soon as $m\geq 7$).
+Pantelidakis [Pa03] proved that the original conjecture is true if $n$ is odd and $m\geq 3619$.

@@ -1,0 +1,60 @@
+
+364 | Erdős Problems
+ Forum
+ Inbox 
+ Favourites
+ Tags 
+ More
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Forum
+ Menu
+ Inbox 
+ Favourites
+ Tags 
+ FAQ
+ Prizes
+ Problem Lists
+ Definitions
+ Links
+ Go
+ Go
+ Random
+Are there any triples of consecutive positive integers all of which are powerful (i.e. if $p\mid n$ then $p^2\mid n$)? 
+#364: [Er76d][ErGr80,p.68]
+number theory | 
+powerful
+Erdős originally asked Mahler whether there are infinitely many pairs of consecutive powerful numbers, but Mahler immediately observed that the answer is yes from the infinitely many solutions to the Pell equation $x^2=8y^2+1$. 
+This conjecture was also made by Mollin and Walsh [MoWa86]. Erdős [Er76d] believed the answer to this question is no, and in fact if $n_k$ is the $k$th powerful number then\[n_{k+2}-n_k > n_k^c\]for some constant $c>0$. The ABC conjecture implies there are only finitely many such triples.
+It is trivial that there are no quadruples of consecutive powerful numbers since one must be $2\pmod{4}$. 
+Chan [Ch25] has shown there are no triples $n-1,n,n+1$ of powerful numbers with $n$ a cube and $n-1,n+1$ both of the shape $p^3x^2$ for some prime $p$ and integer $x$. She [Sh25] has proved there are no triples with $n$ a cube and both $n-1,n+1$ of the shape $p^2x^3$ with $p$ a prime.
+By OEIS A076445 there are no such $n$ for $n<7.38\times 10^{28}$.
+See also [137], [365], and [938].
+Recent developments
+To help readers keep track of recent (i.e. 2026 onwards) work on this problem. Inclusion here is not an endorsement of the correctness of any claims. This is not intended to be a comprehensive record of the history of AI-generated work on this problem, but rather to record what seems most mathematically significant. I may replace links as better sources become available. If you are aware of any flaws in the proofs linked to here, please let me know.
+ The proof of the ABC conjecture makes the existence of only finitely many such triples unconditional. A claimed proof of the full fact that there are no triples of consecutive powerful numbers can be found here.
+Expositions (0)
+If you would like to contribute an exposition of a proof related to this problem, please message a moderator or email [email protected]
+ No proof expositions yet.
+ More information
+Additional thanks to: Alfaiz, Stijn Cambie, Zachary Chase, Yuchen Li, and Desmond Weisenberg
+This page was last edited 20 December 2026.
+ (View history) (View the LaTeX source)
+When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is:
+T. F. Bloom, Erdős Problem #364, https://www.erdosproblems.com/364, accessed 2026-12-22
+From the external database. (You can
+ help update
+ this.)
+ Formalised statement?
+ Yes
+ OEIS
+ A060355, 
+ A076445
+Archived content: 
+ Comments (5)
+ Proof claims (0)
+Previous
+Next

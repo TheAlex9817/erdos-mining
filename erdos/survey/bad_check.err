@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/alexis/Documentos/git/General/erdos/survey/verify_order_cert.py", line 19, in <module>
+    assert len(set(sums)) == t_, ('repeat', A, ORD, sums)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('repeat', [13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], [12, 13, 11, 10, 9, 7, 6, 3, 4, 8, 1, 2, 5], [12, 8, 2, 12, 4, 11, 0, 3, 7, 15, 16, 1, 6])
