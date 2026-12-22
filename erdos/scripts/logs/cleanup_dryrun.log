@@ -1,0 +1,96 @@
+=== cleanup_repo: DRY-RUN (repository: /home/alexis/Documentos/git/General) ===
+Erdos subtree: erdos
+
+--- (a) tracked binaries / bytecode: 78 ---
+  erdos/1020/__pycache__/check_shifting.cpython-315.pyc
+  erdos/1020/emc_exact
+  erdos/132/__pycache__/search132.cpython-315.pyc
+  erdos/132/general_growth/scripts/__pycache__/exactlib.cpython-315.pyc
+  erdos/132/n7/__pycache__/enumerate_n7.cpython-315.pyc
+  erdos/132/n7/__pycache__/exact.cpython-315.pyc
+  erdos/132/n7/__pycache__/gram.cpython-315.pyc
+  erdos/132/n7/__pycache__/groebner.cpython-315.pyc
+  erdos/132/n7/__pycache__/test_gram.cpython-315.pyc
+  erdos/132/n7/__pycache__/verify_n7.cpython-315.pyc
+  erdos/132/n8/__pycache__/n8core.cpython-315.pyc
+  erdos/132/n8/__pycache__/n8search.cpython-315.pyc
+  erdos/132/quantitative/scripts/__pycache__/convex_families.cpython-315.pyc
+  erdos/132/quantitative/scripts/__pycache__/counting_certificate.cpython-315.pyc
+  erdos/132/quantitative/scripts/__pycache__/enumerate_convex.cpython-315.pyc
+  erdos/132/quantitative/scripts/__pycache__/lib132.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/closure.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/enumerate_6.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/enumerate_n7.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/exact.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/exact_util.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/gram.cpython-315.pyc
+  erdos/132/second_distance/scripts/__pycache__/groebner.cpython-315.pyc
+  erdos/132/structural/scripts/__pycache__/exactmath.cpython-315.pyc
+  erdos/132/structural_even/__pycache__/lens.cpython-315.pyc
+  erdos/132/structural_fix/scripts/__pycache__/maximal_sets.cpython-315.pyc
+  erdos/132/window_audit/lensc_audit
+  erdos/132/window_close/__pycache__/twodist.cpython-315.pyc
+  erdos/132/window_close/cliquetest
+  erdos/132/window_close/lensc2
+  erdos/132/window_close/lensc3
+  erdos/132/window_close/lensc_nohp
+  erdos/132/window_opt/lensc_check3
+  erdos/132/window_opt/lensc_opt3
+  erdos/132/window_opt/lensc_ref
+  erdos/23/blowup
+  erdos/23/brute
+  erdos/23/tfg
+  erdos/23/verify
+  erdos/366/sweep
+  erdos/475_p19/valid_order2
+  erdos/699/src/__pycache__/search699.cpython-315.pyc
+  erdos/7/src/__pycache__/certify.cpython-315.pyc
+  erdos/7/src/__pycache__/count_candidates.cpython-315.pyc
+  erdos/7/src/__pycache__/oddcover.cpython-315.pyc
+  erdos/7/src/__pycache__/resolve_unknowns.cpython-315.pyc
+  erdos/7/src/__pycache__/search_ie.cpython-315.pyc
+  erdos/7/src/__pycache__/validate.cpython-315.pyc
+  erdos/7/src/__pycache__/z3_cover.cpython-315.pyc
+  erdos/813/brute
+  erdos/813/h18/__pycache__/verify_h18.cpython-315.pyc
+  erdos/813/h18/search813_k
+  erdos/813/search813
+  erdos/835/out/w12_enum
+  erdos/835/src/__pycache__/common.cpython-315.pyc
+  erdos/850/erdos850
+  erdos/993/trees_scan
+  erdos/993_22/trees_scan2
+  erdos/993_24/trees_scan3
+  erdos/993_24/trees_scan3_mut
+  erdos/survey/search647
+  erdos/survey/valid_order
+  erdos/survey/valid_order2
+  erdos/tools/bin/cadical
+  erdos/tools/bin/cake_lpr
+  erdos/tools/bin/cake_lsr
+  erdos/tools/bin/compress
+  erdos/tools/bin/decompress
+  erdos/tools/bin/drat-trim
+  erdos/tools/bin/gapless
+  erdos/tools/bin/lrat-check
+  erdos/tools/vendor/cake_lpr-master/cake_lpr
+  erdos/tools/vendor/cake_lpr-master/cake_lsr
+  erdos/tools/vendor/drat-trim-05.22.2023/compress
+  erdos/tools/vendor/drat-trim-05.22.2023/decompress
+  erdos/tools/vendor/drat-trim-05.22.2023/drat-trim
+  erdos/tools/vendor/drat-trim-05.22.2023/gapless
+  erdos/tools/vendor/drat-trim-05.22.2023/lrat-check
+
+--- (b) tracked blobs larger than 20 MB ---
+        57MB  erdos/132/window_audit/cert_128.txt
+        57MB  erdos/132/window_audit/corrupted/bad_box.txt
+        57MB  erdos/132/window_audit/corrupted/bad_drop.txt
+        57MB  erdos/132/window_audit/corrupted/bad_reason.txt
+
+--- (c) Paseo terminals ---
+  Cannot be listed or closed from bash. Recommended: one terminal per active
+  task, close terminals of finished tasks from the Paseo UI, and run long
+  jobs in the background with logs + PID (scripts/run_job.sh) instead of a
+  permanent monitor terminal.
+
+DRY-RUN: nothing changed. Re-run with --apply to untrack (a) (files stay on disk).

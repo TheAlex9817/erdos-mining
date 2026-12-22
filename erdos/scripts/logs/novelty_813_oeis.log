@@ -1,0 +1,27 @@
+=== novelty check: Erdos #813 ===
+root: /home/alexis/Documentos/git/General/erdos   mode: online
+
+[page] survey/pages/813.txt: found (52 non-empty lines)
+  title: 813 | Erdős Problems
+  last edited: 20 December 2026
+  OEIS: possible
+  claim note: This project claims a proof of $h(n) \gg n^{8/19}$.
+[problem-db] problems.yaml: entry found
+  status: open (last update 2025-08-31)
+  informal: open   formal: unformalized
+  OEIS: possible   tags: graph theory
+[formal-conjectures] survey/fc @ d4399c9: 1 match(es)
+  - survey/fc/FormalConjectures/ErdosProblems/813.lean (file name, theorem erdos_813)
+[local-dir] 813/: 2 submission slug(s)
+  - edxz4p: 813/response.html:548
+  - k9dzjz: 813/h18/MINI-INFORME.md:118
+[submissions.jsonl] 1 entry(ies)
+  - #813 edxz4p status=queued verdict=None (line 4)
+[oeis] https://oeis.org/search?q=A000055&fmt=json: cached
+  - A000055: Number of trees with n unlabeled nodes.
+  - A157904: INVERT transform of A000055.
+  - A052471: Number of noncaterpillar trees on n nodes (A000055-A005418).
+  - A157905: Triangle read by rows, T(n,k) = A000055(n-k) * (A157904 * 0^(n-k)).
+  - A336042: Numbers k such that A000055(k) is divisible by k.
+
+VERDICT: references found (page, problem-db, formal-conjectures, local-dir, submissions.jsonl, oeis)

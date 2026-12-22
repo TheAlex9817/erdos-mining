@@ -1,0 +1,7 @@
+dry-run: no command executed
+  cwd:      /home/alexis/Documentos/git/General/erdos
+  log_dir:  scripts/logs
+  command:  bash -c echo\ never
+  timeout:  none
+  threads:  unchanged (OMP_NUM_THREADS=unset)
+  git:      91ddc92

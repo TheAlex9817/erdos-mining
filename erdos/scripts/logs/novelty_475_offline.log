@@ -1,0 +1,18 @@
+=== novelty check: Erdos #475 ===
+root: /home/alexis/Documentos/git/General/erdos   mode: offline
+
+[page] survey/pages/475.txt: found (55 non-empty lines)
+  title: 475 | Erdős Problems
+  last edited: 05 March 2026
+[problem-db] problems.yaml: entry found
+  status: decidable (last update 2026-02-23)
+  informal: decidable   formal: unformalized
+  OEIS: N/A   tags: number theory, additive combinatorics
+[formal-conjectures] survey/fc @ d4399c9: 1 match(es)
+  - survey/fc/FormalConjectures/ErdosProblems/475.lean (file name, theorem erdos_475)
+[local-dir] 475/: 1 submission slug(s)
+  - 9xsqmz: 475/response.html:548
+[submissions.jsonl] 1 entry(ies)
+  - #475 9xsqmz status=queued verdict=None (line 3)
+
+VERDICT: references found (page, problem-db, formal-conjectures, local-dir, submissions.jsonl)

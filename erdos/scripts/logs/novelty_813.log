@@ -1,0 +1,21 @@
+=== novelty check: Erdos #813 ===
+root: /home/alexis/Documentos/git/General/erdos   mode: offline
+
+[page] survey/pages/813.txt: found (52 non-empty lines)
+  title: 813 | Erdős Problems
+  last edited: 20 December 2026
+  OEIS: possible
+  claim note: This project claims a proof of $h(n) \gg n^{8/19}$.
+[problem-db] problems.yaml: entry found
+  status: open (last update 2025-08-31)
+  informal: open   formal: unformalized
+  OEIS: possible   tags: graph theory
+[formal-conjectures] survey/fc @ d4399c9: 1 match(es)
+  - survey/fc/FormalConjectures/ErdosProblems/813.lean (file name, theorem erdos_813)
+[local-dir] 813/: 2 submission slug(s)
+  - edxz4p: 813/response.html:548
+  - k9dzjz: 813/h18/MINI-INFORME.md:118
+[submissions.jsonl] 1 entry(ies)
+  - #813 edxz4p status=queued verdict=None (line 4)
+
+VERDICT: references found (page, problem-db, formal-conjectures, local-dir, submissions.jsonl)

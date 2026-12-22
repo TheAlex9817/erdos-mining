@@ -1,0 +1,3 @@
+run_job: exit=3 duration=0.010s
+  log:      scripts/logs/20261222T212912Z_test_fail_2115470.log
+  manifest: scripts/logs/20261222T212912Z_test_fail_2115470.manifest.json

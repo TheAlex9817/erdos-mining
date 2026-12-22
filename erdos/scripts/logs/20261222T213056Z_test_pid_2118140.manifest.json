@@ -1,0 +1,20 @@
+{
+  "run_id": "20261222T213056Z_test_pid_2118140",
+  "argv": ["sleep", "1"],
+  "command": "sleep 1",
+  "cwd": "/home/alexis/Documentos/git/General/erdos",
+  "start_utc": "2026-12-22T21:30:56Z",
+  "end_utc": "2026-12-22T21:30:57Z",
+  "duration_ms": 1012,
+  "duration_human": "1.012s",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": null,
+  "host": {"hostname": "fedora", "user": "alexis", "nproc": "16", "numa_nodes": "1"},
+  "threads": {"OMP_NUM_THREADS": null},
+  "git": {"root": "/home/alexis/Documentos/git/General", "sha": "91ddc92b7247b0ec94ae43c21e0dbe1011063a0d", "short": "91ddc92", "dirty": true},
+  "log_file": "scripts/logs/20261222T213056Z_test_pid_2118140.log",
+  "stats_file": "scripts/logs/20261222T213056Z_test_pid_2118140.time.txt",
+  "peak_rss_kb": 2376,
+  "peak_rss_human": "2.3 MB"
+}

@@ -1,0 +1,24 @@
+# Local artifacts of the Erdos workspace.
+# Keep sources, certificates, reports and logs tracked; ignore caches and
+# build products only.
+
+# Python caches / bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Cached results and build products
+*.pkl
+*.o
+*.so
+*.a
+*.tmp
+core
+.pytest_cache/
+
+# PID files of long-running jobs (see scripts/run_job.sh)
+logs/*.pid
+scripts/logs/*.pid
+
+# Cached network responses from novelty_check.py
+survey/webcache/

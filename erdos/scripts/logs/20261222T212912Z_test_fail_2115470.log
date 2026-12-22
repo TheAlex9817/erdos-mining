@@ -1,0 +1,7 @@
+# run_job.sh run_id=20261222T212912Z_test_fail_2115470
+# started=2026-12-22T21:29:12Z host=fedora user=alexis
+# cwd=/home/alexis/Documentos/git/General/erdos
+# git=91ddc92
+# command: bash -c echo\ boom\ \>\&2\;\ exit\ 3
+
+boom

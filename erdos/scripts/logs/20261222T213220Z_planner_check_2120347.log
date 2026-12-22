@@ -1,0 +1,7 @@
+# run_job.sh run_id=20261222T213220Z_planner_check_2120347
+# started=2026-12-22T21:32:20Z host=fedora user=alexis
+# cwd=/home/alexis/Documentos/git/General/erdos
+# git=91ddc92
+# command: bash -c echo\ OK
+
+OK

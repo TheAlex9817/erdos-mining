@@ -1,0 +1,8 @@
+[PASS] cwd inside Erdos workspace: /home/alexis/Documentos/git/General/erdos (root: /home/alexis/Documentos/git/General/erdos)
+[PASS] subdirectory is writable: /home/alexis/Documentos/git/General/erdos/scripts
+[PASS] tool available: gcc (/usr/bin/gcc)
+[PASS] tool available: g++ (/usr/bin/g++)
+[PASS] tool available: python3 (/home/linuxbrew/.linuxbrew/bin/python3)
+[PASS] tool available: node (/home/linuxbrew/.linuxbrew/bin/node)
+[INFO] optional tools present: make git timeout curl z3
+PASS: environment ready (13 ms)

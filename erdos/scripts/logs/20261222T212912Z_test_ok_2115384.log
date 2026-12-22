@@ -1,0 +1,8 @@
+# run_job.sh run_id=20261222T212912Z_test_ok_2115384
+# started=2026-12-22T21:29:12Z host=fedora user=alexis
+# cwd=/home/alexis/Documentos/git/General/erdos
+# git=91ddc92
+# command: bash -c echo\ hello\ from\ job\;\ sleep\ 0.3\;\ echo\ done
+
+hello from job
+done
