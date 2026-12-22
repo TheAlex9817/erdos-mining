@@ -1,0 +1,2 @@
+cc -O2 basis_ffi.c cake_lpr.S -o cake_lpr
+cc -O2 basis_ffi.c cake_lsr.S -o cake_lsr

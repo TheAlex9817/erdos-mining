@@ -1,0 +1,19 @@
+PASS: binary present: bin/cadical
+PASS: binary present: bin/drat-trim
+PASS: binary present: bin/cake_lpr
+PASS: cadical returns UNSAT (20) on unsat_small
+PASS: drat-trim verified unsat_small.drat
+PASS: drat-trim -L elaborated unsat_small.lrat
+PASS: cake_lpr verified unsat_small.lrat
+PASS: cadical returns SAT (10) on sat_small
+PASS: cadical returns UNSAT (20) on php_5_4
+PASS: drat-trim verified php_5_4.drat
+PASS: drat-trim -L elaborated php_5_4.lrat
+PASS: cake_lpr verified php_5_4.lrat
+PASS: cadical returns UNSAT (20) on k4_3col
+PASS: drat-trim verified k4_3col.drat
+PASS: drat-trim -L elaborated k4_3col.lrat
+PASS: cake_lpr verified k4_3col.lrat
+PASS: drat-trim rejects a truncated php_5_4 proof (negative control)
+
+summary: 17 passed, 0 failed

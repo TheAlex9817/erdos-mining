@@ -1,0 +1,4 @@
+c small SAT: (x1 or x2) and (not x1 or x2)  -> x2 = true
+p cnf 2 2
+1 2 0
+-1 2 0
