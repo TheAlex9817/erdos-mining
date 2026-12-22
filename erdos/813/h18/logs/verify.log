@@ -1,0 +1,12 @@
+== witnesses ==
+E17   {'n': 17, 'edges': 81, 'bad7': 0, 'K5': False, 'K6': False, 'alpha': 3}
+E18K6 {'n': 18, 'edges': 98, 'bad7': 0, 'K5': True, 'K6': False, 'alpha': 3}
+== adversarial controls (each corrupted witness must be rejected) ==
+remove 0-1      bad7=    1 K5=False -> REJECTED
+remove 1-8      bad7=   25 K5=False -> REJECTED
+remove 12-14    bad7=   48 K5=False -> REJECTED
+add 0-7         bad7=    0 K5=True  -> REJECTED
+add 0-8         bad7=    0 K5=True  -> REJECTED
+add 0-9         bad7=    0 K5=True  -> REJECTED
+C17 garbage     bad7=19448 K5=False -> REJECTED
+ALL CHECKS PASSED

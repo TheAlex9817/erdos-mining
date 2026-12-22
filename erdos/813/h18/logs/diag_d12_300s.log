@@ -1,0 +1,15 @@
+nohup: no se tendrá en cuenta la entrada
+TIMEOUT nodes=8561664 sols=0 time=300.02s
+level 0: dfs=1 Xvalid=1
+level 1: dfs=1 Xvalid=1
+level 2: dfs=1 Xvalid=2
+level 3: dfs=1 Xvalid=4
+level 4: dfs=1 Xvalid=8
+level 5: dfs=2 Xvalid=16
+level 6: dfs=4 Xvalid=28
+level 7: dfs=25 Xvalid=980
+level 8: dfs=973 Xvalid=44604
+level 9: dfs=44604 Xvalid=1528900
+level 10: dfs=1528869 Xvalid=6489422
+level 11: dfs=6489422 Xvalid=497760
+level 12: dfs=497760 Xvalid=0

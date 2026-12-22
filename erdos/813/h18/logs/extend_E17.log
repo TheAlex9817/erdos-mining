@@ -1,0 +1,3 @@
+E17: triangle-free 6-sets = 289
+extension to 18: numX = 0 complete = true nodes = 1283 nT = 289
+RESULT: E17 does not extend to any K5-free 18-vertex witness (exhaustive).
