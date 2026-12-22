@@ -1,0 +1,28 @@
+{
+  "J": 20,
+  "cases_total": 33630,
+  "checked": 475,
+  "counterexample_count": 4,
+  "counterexamples": [
+    {"g": "12", "i": 3, "j": 5, "n": 10},
+    {"g": "8", "i": 2, "j": 6, "n": 16},
+    {"g": "36", "i": 3, "j": 14, "n": 28},
+    {"g": "1080", "i": 5, "j": 14, "n": 28}
+  ],
+  "elapsed_s": 0.000,
+  "elapsed_sweep_s": 0.000,
+  "engine": "prime-valuations",
+  "filters": true,
+  "mult": 1,
+  "n_max": 400,
+  "n_range": [4, 400],
+  "nodes_decided": 475,
+  "prime_tests": 640,
+  "pruned_I": 483,
+  "pruned_P": 10287,
+  "pruned_S": 22385,
+  "rows_digest_sha256": "afcb741010a53e473261a35d19e849b1064303be2f9fa2d8f828f72b1cc2d3c9",
+  "threads": 1,
+  "triples_total": 33630,
+  "variant": "gt"
+}

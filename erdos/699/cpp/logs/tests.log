@@ -1,0 +1,56 @@
+== build (g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)) ==
+
+== 1. selftest: valuation identity, SHA-256 vectors, bignum, controls ==
+PASS sieve: primes <= 30
+PASS prev_prime_array
+PASS largest_prime_factor_array
+PASS ceil_sqrt exact on 1..100000
+PASS binom_divisible == (v_p(C(n,k)) > 0) for n,k <= 300
+PASS BigNat: 2^64
+PASS BigNat: 999999937^2
+PASS sha256("")
+PASS sha256("abc")
+PASS sha256(56-byte vector)
+PASS gcd(C(28,5),C(28,14)) = 1080
+PASS gcd(C(10,6),C(10,7)) = 30
+PASS gcd(C(4,1),C(4,4)) = 1 (ge counterexample)
+SELFTEST OK
+
+== 2. exact reproduction of the Python rows digests and counters ==
+OK   logs/cy_sweep_J100_ge.json == ../out/sweep_J100_ge.json
+OK   logs/cy_sweep_J200_ge.json == ../out/sweep_J200_ge.json
+OK   logs/cy_sweep_J500_ge.json == ../out/sweep_J500_ge.json
+OK   logs/cy_cross_J100_gt.json == ../out/cross_J100_gt.json
+OK   logs/cy_sweep_J100_mult2_ge.json == ../out/sweep_J100_mult2_ge.json
+OK   logs/cy_sweep_J100_mult3_ge.json == ../out/sweep_J100_mult3_ge.json
+
+== 3. p>i control: exactly the four known counterexamples (j <= 100) ==
+OK   gt control counterexamples: [(10, 3, 5, '12'), (16, 2, 6, '8'), (28, 3, 14, '36'), (28, 5, 14, '1080')]
+
+== 4. filters vs brute force (no P/S/I), J = 20, 50, 100 ==
+SAME   triples_total counterexamples  [logs/cy_J20_gt_brute.json vs logs/cy_J20_gt.json]
+SAME   triples_total counterexamples  [logs/cy_J50_ge_brute.json vs ../out/cross_J50_ge_brute.json]
+SAME   triples_total counterexamples  [logs/cy_J50_gt_brute.json vs ../out/cross_J50_gt_brute.json]
+SAME   triples_total counterexamples  [logs/cy_J100_ge_brute.json vs ../out/cross_J100_ge_brute.json]
+SAME   triples_total counterexamples  [logs/cy_J100_gt_brute.json vs ../out/cross_J100_gt_brute.json]
+
+== 5. decide() vs the original Python decide(), 400 random triples ==
+decide cross-check: 400 triples x 2 variants, 0 mismatches
+
+== 6. literal domain i<j<=n: (4,1,4) first, (10,6,7) with g=30 ==
+OK   first: (4,1,4) g=1; (10,6,7) g=30 present
+total: 828 counterexamples in the literal domain i<j<=n<=30
+
+== 7. exhaustive audit with full factorization, j <= 16 ==
+audit: 14400 triples with j <= 16, every gcd fully factored, no counterexample
+
+== 8. determinism: 4 threads == 1 thread (J = 200) ==
+OK   logs/cy_sweep_J200_ge_t4.json == logs/cy_sweep_J200_ge.json
+
+== 9. range checkpointing: split [4,10000] in two ranges, merge ==
+OK   logs/cy_sweep_J100_merged.json == ../out/sweep_J100_ge.json
+
+== 10. main run J = 1000 (the Python artifact took 507.74 s) ==
+OK   logs/cy_sweep_J1000_ge.json == ../out/sweep_J1000_ge.json
+
+ALL TESTS PASSED

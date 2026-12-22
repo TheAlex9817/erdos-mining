@@ -1,0 +1,23 @@
+{
+  "J": 200,
+  "cases_total": 393363300,
+  "checked": 520287,
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "elapsed_s": 0.018,
+  "elapsed_sweep_s": 0.018,
+  "engine": "prime-valuations",
+  "filters": true,
+  "mult": 1,
+  "n_max": 40000,
+  "n_range": [4, 40000],
+  "nodes_decided": 520287,
+  "prime_tests": 920333,
+  "pruned_I": 1539344,
+  "pruned_P": 89733645,
+  "pruned_S": 301570024,
+  "rows_digest_sha256": "174bd3f4757a026c5783d9882640aa6f337120b71a01532ee4ed21f19ac4829f",
+  "threads": 4,
+  "triples_total": 393363300,
+  "variant": "ge"
+}
