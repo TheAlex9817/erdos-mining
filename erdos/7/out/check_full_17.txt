@@ -1,0 +1,2 @@
+M=17 moduli=[3, 5, 7, 9, 11, 13, 15, 17] L=765765 sum=1.080623951212 nodes=2279 timed_out=False time_s=1.850
+UNSAT: no odd covering system with all moduli <= 17

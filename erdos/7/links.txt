@@ -1,0 +1,5 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/7
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/7/BOUND17.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/7/src/check_full.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/7/src/oddcover.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/7/out/check_full_17.txt

@@ -1,0 +1,22 @@
+Problem #7 (Erdős–Selfridge): does there exist a covering system of Z with distinct odd moduli > 1?
+
+Result (exact finite verification, PARTIAL): there is no covering system of Z with distinct odd moduli all at most 17. The full problem remains open.
+
+Reduction to one set: let T_17 = {3,5,7,9,11,13,15,17}. If any subset S of T_17 covers Z, then T_17 covers Z by assigning arbitrary residues to the extra moduli. Hence absence of a covering with modulus set T_17 rules out every odd covering system with moduli <= 17.
+
+Computation: the exact bitset backtracking solver in src/oddcover.py was run on T_17 (lcm 765765, sum 1/m = 1.080623951212...), branching on the lowest uncovered residue with exact integer arithmetic. Output:
+  M=17 moduli=[3, 5, 7, 9, 11, 13, 15, 17] L=765765 sum=1.080623951212 nodes=2279 timed_out=False time_s=1.850
+  UNSAT: no odd covering system with all moduli <= 17
+
+Controls: oddcover.py selftest: 18 checks, 0 failures; validate.py: 34 cases, 0 mismatches between brute force, bitset backtracking and inclusion-exclusion, including a SAT witness re-verified exhaustively.
+
+How to check:
+  cd erdos/7
+  python3 src/oddcover.py selftest
+  python3 src/validate.py
+  python3 src/check_full.py 17
+Output log: out/check_full_17.txt. Write-up: BOUND17.md.
+
+What is NOT proved: the general problem; no claim is made for moduli >= 19 or unbounded moduli.
+
+AI disclosure: code, computation, and report were produced by AI agents in OpenCode; the human operator directed the project and approved this submission.
