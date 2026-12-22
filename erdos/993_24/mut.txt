@@ -1,0 +1,13 @@
+n= 1 rooted=1(kept) free=1 expected_free=1 uni=1 bi=0 oeis_free=1 time=0.00s
+n= 2 rooted=1(kept) free=1 expected_free=1 uni=0 bi=1 oeis_free=1 time=0.00s
+n= 3 rooted=2(kept) free=1 expected_free=1 uni=1 bi=0 oeis_free=1 time=0.00s
+n= 4 rooted=4(kept) free=2 expected_free=2 uni=1 bi=1 oeis_free=2 time=0.00s
+n= 5 rooted=9(kept) free=3 expected_free=3 uni=2 bi=1 oeis_free=3 time=0.00s
+n= 6 rooted=16(kept) free=6 expected_free=6 uni=3 bi=3 oeis_free=6 time=0.00s
+n= 7 rooted=25(kept) free=11 expected_free=11 uni=7 bi=4 oeis_free=11 time=0.00s
+n= 8 rooted=12(kept) free=23 expected_free=23 uni=12 bi=11 oeis_free=23 time=0.00s
+COUNTEREXAMPLE tree n=8 poly=1 2 1 2 
+  centre branches:
+trees:   COUNTEREXAMPLE FOUND
+pool: 14 rooted trees, arena 0.00 GiB, peak RSS so far 0.01 GiB
+total time=0.00s  peak RSS=0.01 GiB

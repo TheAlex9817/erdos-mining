@@ -1,0 +1,54 @@
+n= 1 rooted=1(kept) free=1 expected_free=1 uni=1 bi=0 oeis_free=1 time=0.00s
+n= 2 rooted=1(kept) free=1 expected_free=1 uni=0 bi=1 oeis_free=1 time=0.00s
+n= 3 rooted=2(kept) free=1 expected_free=1 uni=1 bi=0 oeis_free=1 time=0.00s
+n= 4 rooted=4(kept) free=2 expected_free=2 uni=1 bi=1 oeis_free=2 time=0.00s
+n= 5 rooted=9(kept) free=3 expected_free=3 uni=2 bi=1 oeis_free=3 time=0.00s
+n= 6 rooted=20(kept) free=6 expected_free=6 uni=3 bi=3 oeis_free=6 time=0.00s
+n= 7 rooted=48(kept) free=11 expected_free=11 uni=7 bi=4 oeis_free=11 time=0.00s
+n= 8 rooted=115(kept) free=23 expected_free=23 uni=12 bi=11 oeis_free=23 time=0.00s
+n= 9 rooted=286(kept) free=47 expected_free=47 uni=27 bi=20 oeis_free=47 time=0.00s
+n=10 rooted=719(kept) free=106 expected_free=106 uni=55 bi=51 oeis_free=106 time=0.00s
+n=11 rooted=1842(kept) free=235 expected_free=235 uni=127 bi=108 oeis_free=235 time=0.00s
+n=12 rooted=4766(kept) free=551 expected_free=551 uni=284 bi=267 oeis_free=551 time=0.00s
+n=13 rooted=12486(kept) free=1301 expected_free=1301 uni=682 bi=619 oeis_free=1301 time=0.01s
+n=14 rooted=32961(kept) free=3159 expected_free=3159 uni=1618 bi=1541 oeis_free=3159 time=0.02s
+n=15 rooted=87384(kept) free=7741 expected_free=7741 uni=3979 bi=3762 oeis_free=7741 time=0.04s
+n=16 rooted=229019(kept) free=19320 expected_free=19320 uni=9823 bi=9497 oeis_free=19320 time=0.08s
+n=17 rooted=577582(kept) free=48629 expected_free=48629 uni=24722 bi=23907 oeis_free=48629 time=0.19s
+n=18 rooted=1360090(kept) free=123867 expected_free=123867 uni=62651 bi=61216 oeis_free=123867 time=0.43s
+n=19 rooted=2965541(kept) free=317955 expected_free=317955 uni=160744 bi=157211 oeis_free=317955 time=0.96s
+n=20 rooted=6249453(kept) free=823065 expected_free=823065 uni=415146 bi=407919 oeis_free=823065 time=2.13s
+n=21 rooted=13641933(kept) free=2144505 expected_free=2144505 uni=1081107 bi=1063398 oeis_free=2144505 time=4.85s
+n=22 rooted=31002014(kept) free=5623756 expected_free=5623756 uni=2831730 bi=2792026 oeis_free=5623756 time=11.47s
+n=23 rooted=71909762(kept) free=14828074 expected_free=14828074 uni=7462542 bi=7365532 oeis_free=14828074 time=27.76s
+n=24 rooted=19764010(kept) free=39299897 expected_free=39299897 uni=19764010 bi=19535887 oeis_free=39299897 time=38.39s
+trees:   all trees in range unimodal
+pool: 1393747 rooted trees, arena 0.12 GiB, peak RSS so far 4.10 GiB
+forests (multisets of free trees, 63242256 types):
+  n= 1 forests=1 expected=1 OK
+  n= 2 forests=2 expected=2 OK
+  n= 3 forests=3 expected=3 OK
+  n= 4 forests=6 expected=6 OK
+  n= 5 forests=10 expected=10 OK
+  n= 6 forests=20 expected=20 OK
+  n= 7 forests=37 expected=37 OK
+  n= 8 forests=76 expected=76 OK
+  n= 9 forests=153 expected=153 OK
+  n=10 forests=329 expected=329 OK
+  n=11 forests=710 expected=710 OK
+  n=12 forests=1601 expected=1601 OK
+  n=13 forests=3658 expected=3658 OK
+  n=14 forests=8599 expected=8599 OK
+  n=15 forests=20514 expected=20514 OK
+  n=16 forests=49905 expected=49905 OK
+  n=17 forests=122963 expected=122963 OK
+  n=18 forests=307199 expected=307199 OK
+  n=19 forests=775529 expected=775529 OK
+  n=20 forests=1977878 expected=1977878 OK
+  n=21 forests=5086638 expected=5086638 OK
+  n=22 forests=13184156 expected=13184156 OK
+  n=23 forests=34402932 expected=34402932 OK
+  n=24 forests=90328674 expected=90328674 OK
+forest sweep time=7.75s
+forests: all forests in range unimodal
+total time=46.46s  peak RSS=4.44 GiB
