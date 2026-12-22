@@ -1,0 +1,9 @@
+k3             EQUAL  rc=0/0  lines=1
+k4             EQUAL  rc=0/0  lines=1
+undecided128   EQUAL  rc=0/0  lines=1
+glued          EQUAL  rc=2/2  lines=2
+octagon        EQUAL  rc=2/2  lines=2
+sample300      EQUAL  rc=0/0  lines=1
+case298        EQUAL  rc=0/0  lines=1
+k6_50          EQUAL  rc=0/0  lines=1
+EQUIVALENCE: PASS

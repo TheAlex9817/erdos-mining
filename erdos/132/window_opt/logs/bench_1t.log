@@ -1,0 +1,5 @@
+k6_50-1t ref  SUMMARY cases=50 nodes=452348 capped=0 survivor_cases=0 threads=1 cap=200000 eps_bits=40 elapsed=6.9s
+k6_50-1t opt3 SUMMARY cases=50 nodes=452348 capped=0 survivor_cases=0 threads=1 cap=200000 eps_bits=40 elapsed=2.7s
+k6_50-1t opt3 SUMMARY cases=50 nodes=452348 capped=0 survivor_cases=0 threads=1 cap=200000 eps_bits=40 elapsed=2.7s
+k6_50-1t opt3 SUMMARY cases=50 nodes=452348 capped=0 survivor_cases=0 threads=1 cap=200000 eps_bits=40 elapsed=2.6s
+sample300-16t lensc3 SUMMARY cases=300 nodes=4855042 capped=0 survivor_cases=0 threads=16 cap=200000 eps_bits=40 elapsed=6.2s
