@@ -1,0 +1,46 @@
+n= 1 rooted=1 free=1 expected_free=1 centre_rooted=1 oeis_rooted=1 oeis_free=1 time=0.00s
+n= 2 rooted=1 free=1 expected_free=1 centre_rooted=2 oeis_rooted=1 oeis_free=1 time=0.00s
+n= 3 rooted=2 free=1 expected_free=1 centre_rooted=3 oeis_rooted=2 oeis_free=1 time=0.00s
+n= 4 rooted=4 free=2 expected_free=2 centre_rooted=5 oeis_rooted=4 oeis_free=2 time=0.00s
+n= 5 rooted=9 free=3 expected_free=3 centre_rooted=9 oeis_rooted=9 oeis_free=3 time=0.00s
+n= 6 rooted=20 free=6 expected_free=6 centre_rooted=16 oeis_rooted=20 oeis_free=6 time=0.00s
+n= 7 rooted=48 free=11 expected_free=11 centre_rooted=31 oeis_rooted=48 oeis_free=11 time=0.00s
+n= 8 rooted=115 free=23 expected_free=23 centre_rooted=61 oeis_rooted=115 oeis_free=23 time=0.00s
+n= 9 rooted=286 free=47 expected_free=47 centre_rooted=128 oeis_rooted=286 oeis_free=47 time=0.00s
+n=10 rooted=719 free=106 expected_free=106 centre_rooted=276 oeis_rooted=719 oeis_free=106 time=0.00s
+n=11 rooted=1842 free=235 expected_free=235 centre_rooted=619 oeis_rooted=1842 oeis_free=235 time=0.00s
+n=12 rooted=4766 free=551 expected_free=551 centre_rooted=1417 oeis_rooted=4766 oeis_free=551 time=0.01s
+n=13 rooted=12486 free=1301 expected_free=1301 centre_rooted=3337 oeis_rooted=12486 oeis_free=1301 time=0.02s
+n=14 rooted=32973 free=3159 expected_free=3159 centre_rooted=7989 oeis_rooted=32973 oeis_free=3159 time=0.04s
+n=15 rooted=87811 free=7741 expected_free=7741 centre_rooted=19492 oeis_rooted=87811 oeis_free=7741 time=0.09s
+n=16 rooted=235381 free=19320 expected_free=19320 centre_rooted=48194 oeis_rooted=235381 oeis_free=19320 time=0.21s
+n=17 rooted=634847 free=48629 expected_free=48629 centre_rooted=120730 oeis_rooted=634847 oeis_free=48629 time=0.60s
+n=18 rooted=1721159 free=123867 expected_free=123867 centre_rooted=305527 oeis_rooted=1721159 oeis_free=123867 time=1.59s
+n=19 rooted=4688676 free=317955 expected_free=317955 centre_rooted=780693 oeis_rooted=4688676 oeis_free=317955 time=4.55s
+n=20 rooted=12826228 free=823065 expected_free=823065 centre_rooted=2010958 oeis_rooted=12826228 oeis_free=823065 time=12.44s
+n=21 rooted=35221832 free=2144505 expected_free=2144505 centre_rooted=5218861 oeis_rooted=35221832 oeis_free=2144505 time=38.24s
+forests (multisets of free trees, 3490529 types):
+  n= 1 forests=1 expected=1 OK
+  n= 2 forests=2 expected=2 OK
+  n= 3 forests=3 expected=3 OK
+  n= 4 forests=6 expected=6 OK
+  n= 5 forests=10 expected=10 OK
+  n= 6 forests=20 expected=20 OK
+  n= 7 forests=37 expected=37 OK
+  n= 8 forests=76 expected=76 OK
+  n= 9 forests=153 expected=153 OK
+  n=10 forests=329 expected=329 OK
+  n=11 forests=710 expected=710 OK
+  n=12 forests=1601 expected=1601 OK
+  n=13 forests=3658 expected=3658 OK
+  n=14 forests=8599 expected=8599 OK
+  n=15 forests=20514 expected=20514 OK
+  n=16 forests=49905 expected=49905 OK
+  n=17 forests=122963 expected=122963 OK
+  n=18 forests=307199 expected=307199 OK
+  n=19 forests=775529 expected=775529 OK
+  n=20 forests=1977878 expected=1977878 OK
+  n=21 forests=5086638 expected=5086638 OK
+forest sweep time=0.45s
+trees:   all trees in range unimodal
+forests: all forests in range unimodal

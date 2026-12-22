@@ -1,0 +1,25 @@
+n= 1 rooted=1 free=1 expected_free=1 centre_rooted=1 oeis_rooted=1 oeis_free=1 time=0.00s
+n= 2 rooted=1 free=1 expected_free=1 centre_rooted=2 oeis_rooted=1 oeis_free=1 time=0.00s
+n= 3 rooted=2 free=1 expected_free=1 centre_rooted=3 oeis_rooted=2 oeis_free=1 time=0.00s
+n= 4 rooted=4 free=2 expected_free=2 centre_rooted=5 oeis_rooted=4 oeis_free=2 time=0.00s
+n= 5 rooted=9 free=3 expected_free=3 centre_rooted=9 oeis_rooted=9 oeis_free=3 time=0.00s
+n= 6 rooted=20 free=6 expected_free=6 centre_rooted=16 oeis_rooted=20 oeis_free=6 time=0.00s
+n= 7 rooted=48 free=11 expected_free=11 centre_rooted=31 oeis_rooted=48 oeis_free=11 time=0.00s
+n= 8 rooted=115 free=23 expected_free=23 centre_rooted=61 oeis_rooted=115 oeis_free=23 time=0.00s
+n= 9 rooted=286 free=47 expected_free=47 centre_rooted=128 oeis_rooted=286 oeis_free=47 time=0.00s
+n=10 rooted=719 free=106 expected_free=106 centre_rooted=276 oeis_rooted=719 oeis_free=106 time=0.01s
+forests (multisets of free trees, 201 types):
+  n= 1 forests=1 expected=1 OK
+  n= 2 forests=2 expected=2 OK
+  n= 3 forests=3 expected=3 OK
+  n= 4 forests=6 expected=6 OK
+  n= 5 forests=10 expected=10 OK
+  n= 6 forests=20 expected=20 OK
+  n= 7 forests=37 expected=37 OK
+  n= 8 forests=76 expected=76 OK
+  n= 9 forests=153 expected=153 OK
+  n=10 forests=329 expected=329 OK
+forest sweep time=0.00s
+trees:   all trees in range unimodal
+forests: all forests in range unimodal
+SELFTEST OK
