@@ -1,0 +1,60 @@
+Exhaustive verification for Erdős #128, finite form, n <= 14
+================================================================
+
+Premise checked: G is triangle-free on n vertices (geng -t enumerates every
+triangle-free graph, one per isomorphism class).
+Conclusion checked: some vertex subset V' with 2|V'|+1 >= n spans at most
+n^2/50 edges, i.e. 50*e(V') <= n^2.  Since e(V') is monotone, only |V'| =
+floor(n/2) has to be examined.
+
+generator: nauty 2.9.3 `geng -t`      checker: check128.c
+
+n   triangle-free graphs   graphs checked   skipped by edge bound   counterexamples
+8                 410              410            0                      0
+9                1897             1897            0                      0
+10              12172            12172            0                      0
+11             105071           105071            0                      0
+12            1262180          1262180            0                      0
+13           20797002         12527022      8269980                      0
+14          467871369        463832500      4038869                      0
+
+(counts for n <= 14 are OEIS A006785; n = 13 and n = 14 were restricted to
+e >= 21 and e >= 18 respectively, see run_exhaustive.sh for the averaging
+argument that justifies the restriction)
+
+Commands (GENG=/path/to/nauty2_9_3/geng):
+  for n in 8 9 10 11 12; do $GENG -t -q $n | ./check128; done
+  $GENG -t -q 13 21:42 | ./check128
+  for i in $(seq 0 15); do $GENG -t -q 14 18:49 $i/16 | ./check128 & done; wait
+
+Observed output:
+  checked 410 graphs, 0 counterexamples
+  checked 1897 graphs, 0 counterexamples
+  checked 12172 graphs, 0 counterexamples
+  checked 105071 graphs, 0 counterexamples
+  checked 1262180 graphs, 0 counterexamples
+  checked 12527022 graphs, 0 counterexamples
+  checked 463832500 graphs, 0 counterexamples
+  (the n = 14 line is the sum over the 16 geng res/mod parts)
+
+Controls
+--------
+1. The geng counts 410, 1897, 12172, 105071, 1262180, 20797002 reproduce the
+   published values of OEIS A006785 (number of triangle-free graphs), which
+   checks the generator invocation.
+2. verify_independent.py is a from-scratch Python implementation (own graph6
+   decoder, itertools-based subset enumeration, set-based adjacency).
+   `geng -t -q 10 | python3 verify_independent.py` reports
+   "checked 12172 graphs, 0 counterexamples", and its exact minimum for every
+   one of the 12172 graphs agrees with the C checker's exact minimum
+   (early-exit disabled in the C code for that comparison).
+3. `python3 verify_independent.py --selftest` decodes K4 from graph6 and
+   checks that the 5-cycle blow-up C5[2] and the Petersen graph are
+   triangle-free on 10 vertices with minimum half-set edge count exactly
+   2 = 10^2/50.  C5[2] is the extremal example: the constant 1/50 is attained.
+
+Limitation
+----------
+This is finite evidence, not a proof of the conjecture: it rules out
+counterexamples with at most 14 vertices only.  n = 15 has 14232552452
+triangle-free graphs (OEIS A006785), too many for exhaustive enumeration here.

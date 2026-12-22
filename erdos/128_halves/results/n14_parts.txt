@@ -1,0 +1,1 @@
+n=14: checked 463832500 graphs in 16 parts, 0 counterexamples

@@ -1,0 +1,9 @@
+Erdős #128 ($250): exhaustive search for a counterexample up to n = 14
+
+Exact statement worked on (Formal Conjectures, ErdosProblems/128.lean): for every finite graph G on n vertices, if every vertex set V' with 2|V'|+1 >= n satisfies 50*e(G[V']) > n^2, then G contains a triangle. Equivalently: every triangle-free graph on n vertices has some V' with 2|V'|+1 >= n spanning at most n^2/50 edges.
+
+Result (PARTIAL): there is no counterexample with n <= 14. Exact exhaustive search over all triangle-free graphs, one per isomorphism class (nauty geng -t, 2.9.3): 410, 1897, 12172, 105071, 1262180, 12527022, 463832500 graphs checked for n = 8..14, with 0 counterexamples. For n = 13, 14 the enumeration is restricted to e >= 21 and e >= 18; this is lossless because a counterexample must have e*C(n-2,m-2) >= r*C(n,m) by averaging over all m-subsets, where m = floor(n/2) and r = floor(n^2/50)+1.
+
+How to check: directory 128_halves/ in the linked repository contains check128.c, an independent Python verifier (its own graph6 decoder and a different subset enumeration; the exact per-graph minima of the two implementations agree on all 12172 graphs at n = 10), run_exhaustive.sh, and results/summary.txt with the exact commands and counts. The generated graph counts match OEIS A006785. A selftest checks the K4 graph6 decoding and that C5[2] and the Petersen graph are triangle-free with minimum exactly 2 = 10^2/50, so the constant is attained.
+
+What is not mine: the conjecture itself and the published bounds (e.g. Razborov's 27/1024). This computation does not settle the problem; it only excludes counterexamples with at most 14 vertices (n = 15 already has 14,232,552,452 triangle-free graphs).
