@@ -1,0 +1,32 @@
+12-point 5-distance: saved profile (24, 15, 12, 12, 3) verified
+  subsets of size 11:
+    n=11 k= 5:    12 subsets  N in [2,3]  s in [0,0]  W-FALSE=12 (convex 0, of 0)  onerare=0  lens=0
+  subsets of size 10:
+    n=10 k= 5:    66 subsets  N in [1,2]  s in [0,0]  W-FALSE=66 (convex 0, of 0)  onerare=0  lens=0
+
+13-point 6-distance: saved profile (24, 18, 15, 12, 6, 3) verified
+  subsets of size 12:
+    n=12 k= 6:    13 subsets  N in [2,3]  s in [0,0]  W-FALSE=13 (convex 0, of 0)  onerare=0  lens=0
+  subsets of size 11:
+    n=11 k= 6:    78 subsets  N in [2,2]  s in [1,1]  W-FALSE=78 (convex 0, of 0)  onerare=0  lens=0
+
+9-point 4-distance A: saved profile (16, 9, 7, 4) verified
+  subsets of size 8:
+    n= 8 k= 4:     9 subsets  N in [1,1]  s in [0,0]  W-FALSE=9 (convex 0, of 0)  onerare=0  lens=0
+  subsets of size 7:
+    n= 7 k= 3:     1 subsets  N in [1,1]  s in [0,0]  W-FALSE=1 (convex 0, of 0)  onerare=0  lens=0
+    n= 7 k= 4:    35 subsets  N in [0,1]  s in [1,1]  W-FALSE=0 (convex 0, of 0)  onerare=0  lens=0
+
+9-point 4-distance B: saved profile (15, 9, 6, 6) verified
+  subsets of size 8:
+    n= 8 k= 4:     9 subsets  N in [1,1]  s in [0,0]  W-FALSE=9 (convex 0, of 0)  onerare=0  lens=0
+  subsets of size 7:
+    n= 7 k= 4:    36 subsets  N in [0,1]  s in [1,1]  W-FALSE=0 (convex 0, of 0)  onerare=0  lens=0
+
+5-point 3-distance: saved profile (4, 4, 2) verified
+  subsets of size 4:
+    n= 4 k= 2:     1 subsets  N in [0,0]  s in [0,0]  W-FALSE=0 (convex 0, of 1)  onerare=0  lens=0
+    n= 4 k= 3:     4 subsets  N in [0,0]  s in [1,1]  W-FALSE=0 (convex 0, of 0)  onerare=0  lens=0
+  subsets of size 3:
+    n= 3 k= 2:    10 subsets  N in [0,0]  s in [1,1]  W-FALSE=0 (convex 0, of 8)  onerare=0  lens=0
+

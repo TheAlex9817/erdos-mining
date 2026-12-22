@@ -1,0 +1,57 @@
+F1 regular N-gon (convex): W holds with equality R = k = floor(N/2)
+F1 regular 5-gon           n=  5 k=  2 R=  2 N= 0 s=  0 maxm=  5 conv=y   W
+F1 regular 6-gon           n=  6 k=  3 R=  3 N= 0 s=  0 maxm=  6 conv=y   W
+F1 regular 7-gon           n=  7 k=  3 R=  3 N= 0 s=  0 maxm=  7 conv=y   W
+F1 regular 8-gon           n=  8 k=  4 R=  4 N= 0 s=  0 maxm=  8 conv=y   W
+F1 regular 9-gon           n=  9 k=  4 R=  4 N= 0 s=  0 maxm=  9 conv=y   W
+F1 regular 10-gon          n= 10 k=  5 R=  5 N= 0 s=  0 maxm= 10 conv=y   W
+F1 regular 11-gon          n= 11 k=  5 R=  5 N= 0 s=  0 maxm= 11 conv=y   W
+F1 regular 12-gon          n= 12 k=  6 R=  6 N= 0 s=  0 maxm= 12 conv=y   W
+F1 regular 13-gon          n= 13 k=  6 R=  6 N= 0 s=  0 maxm= 13 conv=y   W
+F1 regular 20-gon          n= 20 k= 10 R= 10 N= 0 s=  0 maxm= 20 conv=y   W
+F1 regular 50-gon          n= 50 k= 25 R= 25 N= 0 s=  0 maxm= 50 conv=y   W
+F1 regular 100-gon         n=100 k= 50 R= 50 N= 0 s=  0 maxm=100 conv=y   W
+F1 regular 199-gon         n=199 k= 99 R= 99 N= 0 s=  0 maxm=199 conv=y   W
+F1 regular 200-gon         n=200 k=100 R=100 N= 0 s=  0 maxm=200 conv=y   W
+F2 regular N-gon minus one vertex (convex)
+F2 6-gon - vertex          n=  5 k=  3 R=  3 N= 0 s=  1 maxm=  4 conv=y   W
+F2 8-gon - vertex          n=  7 k=  4 R=  4 N= 0 s=  1 maxm=  6 conv=y   W
+F2 10-gon - vertex         n=  9 k=  5 R=  5 N= 0 s=  1 maxm=  8 conv=y   W
+F2 12-gon - vertex         n= 11 k=  6 R=  6 N= 0 s=  1 maxm= 10 conv=y   W
+F2 14-gon - vertex         n= 13 k=  7 R=  7 N= 0 s=  1 maxm= 12 conv=y   W
+F2 20-gon - vertex         n= 19 k= 10 R= 10 N= 0 s=  1 maxm= 18 conv=y   W
+F2 50-gon - vertex         n= 49 k= 25 R= 25 N= 0 s=  1 maxm= 48 conv=y   W
+F2 100-gon - vertex        n= 99 k= 50 R= 50 N= 0 s=  1 maxm= 98 conv=y   W
+F2 120-gon - vertex        n=119 k= 60 R= 60 N= 0 s=  1 maxm=118 conv=y   W
+F3 regular N-gon plus centre (NOT convex)
+F3 6-gon + centre          n=  7 k=  3 R=  2 N= 1 s=  0 maxm= 12 conv=n   W-FALSE
+F3 8-gon + centre          n=  9 k=  5 R=  5 N= 0 s=  1 maxm=  8 conv=n   W
+F3 12-gon + centre         n= 13 k=  6 R=  5 N= 1 s=  0 maxm= 24 conv=n   W-FALSE
+F3 18-gon + centre         n= 19 k=  9 R=  8 N= 1 s=  0 maxm= 36 conv=n   W-FALSE
+F3 20-gon + centre         n= 21 k= 11 R= 11 N= 0 s=  1 maxm= 20 conv=n   W
+F3 60-gon + centre         n= 61 k= 30 R= 29 N= 1 s=  0 maxm=120 conv=n   W-FALSE
+F3 120-gon + centre        n=121 k= 60 R= 59 N= 1 s=  0 maxm=240 conv=n   W-FALSE
+    F3 fails W for N in: [6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120]
+F4 m x m square grid (NOT convex)
+F4 2x2 grid                n=  4 k=  2 R=  2 N= 0 s=  0 maxm=  4 conv=n   W
+F4 3x3 grid                n=  9 k=  5 R=  4 N= 1 s=  1 maxm= 12 conv=n   W
+F4 4x4 grid                n= 16 k=  9 R=  6 N= 3 s=  1 maxm= 24 conv=n   W-FALSE
+F4 5x5 grid                n= 25 k= 14 R=  9 N= 5 s=  2 maxm= 48 conv=n   W-FALSE
+F4 6x6 grid                n= 36 k= 19 R= 12 N= 7 s=  1 maxm= 80 conv=n   W-FALSE
+F4 7x7 grid                n= 49 k= 26 R= 15 N=11 s=  2 maxm=120 conv=n   W-FALSE
+F4 8x8 grid                n= 64 k= 33 R= 20 N=13 s=  1 maxm=168 conv=n   W-FALSE
+F4 9x9 grid                n= 81 k= 41 R= 23 N=18 s=  1 maxm=224 conv=n   W-FALSE
+F4 10x10 grid              n=100 k= 50 R= 29 N=21 s=  0 maxm=288 conv=n   W-FALSE
+F4 11x11 grid              n=121 k= 60 R= 34 N=26 s=  0 maxm=360 conv=n   W-FALSE
+F4 12x12 grid              n=144 k= 70 R= 42 N=28 s= -2 maxm=456 conv=n   W-FALSE
+F5 triangular caps (convex)
+F5 cap r2=2401             n= 11 k= 15 R= 14 N= 1 s= 10 maxm= 15 conv=y   W
+F5 cap r2=117649           n= 15 k= 23 R= 22 N= 1 s= 16 maxm= 21 conv=y   W
+F5 cap r2=5764801          n= 19 k= 30 R= 29 N= 1 s= 21 maxm= 27 conv=y   W
+F5 cap r2=405769           n= 31 k= 81 R= 80 N= 1 s= 66 maxm= 45 conv=y   W
+F5 cap r2=3286969          n= 31 k= 77 R= 76 N= 1 s= 62 maxm= 45 conv=y   W
+isosceles counts (proved convex bound: I <= n(n-1))
+    cap r2=2401: n=11  I=  63  n(n-1)= 110  I/n^2=0.521
+    cap r2=117649: n=15  I= 123  n(n-1)= 210  I/n^2=0.547
+    cap r2=5764801: n=19  I= 203  n(n-1)= 342  I/n^2=0.562
+    cap r2=405769: n=31  I= 515  n(n-1)= 930  I/n^2=0.536
