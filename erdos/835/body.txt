@@ -1,0 +1,15 @@
+Problem #835: does there exist k > 2 such that the k-subsets of {1,...,2k} can be coloured with k+1 colours so that for every A subset of {1,...,2k} with |A| = k+1 all k+1 colours appear among the k-subsets of A? As the formal statement notes, this is exactly: is chi(J(2k,k)) = k+1 for some k > 2, where J is the Johnson graph (the k+1 faces of A are pairwise adjacent, so the condition is a proper colouring, and conversely).
+
+Result (verified partial): no such colouring exists for k = 3,4,5,6,7. k >= 8 remains open.
+
+- k=3: alpha(J(6,3)) = 4 (a 2-(6,3,1) design would need lambda_1 = 5/2), so chi >= 20/4 = 5 > 4; a DSATUR search is also UNSAT.
+- k=4: 70 = 5*14. A 5-colouring would partition the 70 4-subsets of [8] into 5 copies of S(3,4,8) = AG(3,2); 30 copies exist and an exhaustive search finds 0 partitions. Equivalently there would be a large set LS(2,3,7) of 5 disjoint Fano planes; also 0 (the equivalence is checked in both directions).
+- k=5: S(4,5,10) is impossible (lambda_2 = 28/3, lambda_3 = 7/2), so alpha <= 41 and 252 > 6*41.
+- k=6: 924 = 7*132. A 7-colouring would need 7 pairwise disjoint copies of W12 = S(5,6,12). All 5040 copies were enumerated (orbit-closed under S12, verified); among the 144 copies disjoint from a fixed one, no two are disjoint, so at most 2 pairwise disjoint copies exist. A complete exact-cover search (253 nodes) also finds no solution.
+- k=7: S(6,7,14) is impossible by divisibility (lambda_1, lambda_3, lambda_5), so alpha <= 428 and 3432 > 8*428.
+
+What is not proved: k >= 8 (for k=8 the divisibility conditions of S(7,8,16) hold and the case is not decided here); no Lean formalisation.
+
+How to check it: git clone https://github.com/TheAlex9817/erdos-mining ; cd erdos-mining/erdos/835 && bash run_all.sh (about 13 s). The packing bound for alpha(J(2k,k)) is the standard t-(2k,k,1) packing number with t = k-1; uniqueness of S(5,6,12) (Witt) is a literature input.
+
+AI disclosure: SubQ Savant 1.4 Free agents (opencode) in a Talos orchestration; the planner re-ran the certificate; the human operator directed the project and approved this submission.
