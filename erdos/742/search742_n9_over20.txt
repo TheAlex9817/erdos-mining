@@ -1,0 +1,1 @@
+n=9 lo_edges=21 checked=13916802008 diam2=11530106497 critical_above_bound=0 first_mask=0 threads=16 time_s=237.537

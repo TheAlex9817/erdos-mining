@@ -1,6 +1,6 @@
 Problem #742: let G be a graph on n vertices with diameter 2 such that deleting any edge increases the diameter of G. Is it true that G has at most n^2/4 edges?
 
-Result (exact finite verification, PARTIAL): yes for every 3 <= n <= 8. We enumerated all labelled simple graphs on n vertices and found that the maximum number of edges among diameter-2 edge-critical graphs is exactly floor(n^2/4): 2,4,6,9,12,16 for n=3,4,5,6,7,8. The extremal graphs are exactly the complete bipartite graphs K_{floor(n/2),ceil(n/2)} (counts 3,3,10,10,35,35, and 0 non-complete-bipartite extremals).
+Result (exact finite verification, PARTIAL): yes for every 3 <= n <= 9. For n=3..8 we enumerated all labelled simple graphs on n vertices and found that the maximum number of edges among diameter-2 edge-critical graphs is exactly floor(n^2/4): 2,4,6,9,12,16; the extremal graphs are exactly the complete bipartite graphs K_{floor(n/2),ceil(n/2)} (counts 3,3,10,10,35,35, and 0 non-complete-bipartite extremals).
 
 | n | all graphs | diameter 2 | critical | max edges | bound | extremal count |
 |---|---|---|---|---|---|---|
@@ -10,14 +10,19 @@ Result (exact finite verification, PARTIAL): yes for every 3 <= n <= 8. We enume
 | 6 | 32,768 | 10,923 | 571 | 9 | 9 | 10 |
 | 7 | 2,097,152 | 676,455 | 8,883 | 12 | 12 | 35 |
 | 8 | 268,435,456 | 86,415,343 | 282,367 | 16 | 16 | 35 |
+| 9 | 13,916,802,008 (all with >=21 edges) | 11,530,106,497 | 0 above 20 | 20 | 20.25 (max 20) | K_{4,5} attains 20 |
+
+For n=9, we enumerated all graphs with at least 21 edges (above floor(81/4)=20) and found none that are diameter-2 critical; K_{4,5} is a diameter-2 critical graph with 20 edges, so the maximum is exactly 20.
 
 Method: exact brute-force enumeration over all 2^{n(n-1)/2} labelled graphs. Diameter 2 is checked by requiring that every non-edge has a common neighbour and the graph is not complete. Criticality is checked literally: for each edge uv, after removing uv some pair has neither an edge nor a common neighbour (so its distance exceeds 2 or becomes infinite).
 
-What is NOT proved: the statement for n >= 9. Füredi's theorem for sufficiently large n is literature and is not used or re-proved here. Only simple labelled graphs are considered.
+What is NOT proved: the statement for n >= 10. Füredi's theorem for sufficiently large n is literature and is not used or re-proved here. Only simple labelled graphs are considered.
 
 Reproduce:
   g++ -O3 -march=native -std=c++17 -o search742 search742.cpp
   ./search742 3 8
-(about 0.15 s for all n <= 7 and about 21 s for n = 8). Recorded output: search742_n3_8.txt; details: README.md.
+  g++ -O3 -march=native -std=c++17 -fopenmp -o search742_n9 search742_n9.cpp
+  OMP_NUM_THREADS=16 ./search742_n9 9 21
+(about 0.15 s for all n <= 7, about 21 s for n = 8 on one core, and about 238 s for n = 9 on 16 cores). Recorded outputs: search742_n3_8.txt and search742_n9_over20.txt; details: README.md.
 
 AI disclosure: the code, enumeration, and report were produced by AI agents in OpenCode; the human operator directed the project and approved this submission.
