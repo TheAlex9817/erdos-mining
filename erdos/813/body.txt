@@ -1,0 +1,11 @@
+Problem #813: let h(n) be the least clique number forced in a graph on n vertices in which every set of 7 vertices contains a triangle. Estimate h(n) (the problem asks whether n^{1/3+c1} << h(n) << n^{1/2-c2}).
+
+Result (verified partial): h(18) >= 4, i.e. there is no K4-free graph on 18 vertices in which every 7-set contains a triangle; also h(n) = 3 for 7 <= n <= 12, from an explicit K4-free 12-vertex witness.
+
+Proof: (1) if G is K4-free and every 7-set has a triangle, then Δ(G) <= 6, because N(v) is triangle-free and 7 vertices inside it would be a 7-set without a triangle; (2) B6 = 9: every K4-free graph in which every 6-set contains a triangle has at most 9 vertices. This is a finite exhaustive search: n=9 has a solution and n=10 has none (2,244,284 nodes, 0 solutions), cross-checked with z3 (UNSAT at n=10) and with an independent brute-force enumerator; (3) for each v, M = V \ ({v} ∪ N(v)) inherits the 6-set property (the triangle of T ∪ {v} lies in T) and is K4-free, so |M| <= 9 by (2), but |M| = 17 - d(v) >= 11 by (1). Contradiction.
+
+Not proved: h(18) = 4 (no witness with clique number 4 was decided), the exact h(18), the K4-free cases n = 13..16, and the general asymptotics.
+
+How to check: git clone https://github.com/TheAlex9817/erdos-mining ; cd erdos-mining/erdos/813 ; sh run_all.sh (or: gcc -O2 -o search813 search813.c && ./search813 10 6 5 0, which prints DONE n=10 k=6 capd=5 sym=0 nodes=2244284 sols=0).
+
+AI disclosure: SubQ Savant 1.4 Free agents (opencode) in a Talos orchestration; a worker wrote the search and the proof, the planner re-ran the exhaustive computation, and the human operator directed the project and approved this submission.
