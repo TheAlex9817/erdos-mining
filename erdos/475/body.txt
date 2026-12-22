@@ -1,0 +1,11 @@
+Problem #475: for every prime p, every A subset of F_p* can be ordered as A = {a_1,...,a_t} so that the partial sums a_1+...+a_m (1 <= m <= t) are all distinct mod p.
+
+Result (verified partial): #475 holds for p = 17. The literature records the cases t <= 12 and p-3 <= t <= p-1 for all primes [LIT, as quoted on the problem page]; for p = 17 the only remaining case is t = 13. We checked all C(16,13) = 560 subsets A of F_17* of size 13 and for each one found an explicit ordering whose 13 partial sums are pairwise distinct mod 17. The certificate is a table with one ordering per A; an independent checker verifies that each ordering is a permutation of A, that its partial sums are distinct, and that the 560 subsets are exactly all 13-subsets (completeness checked against itertools.combinations). A deliberately corrupted table is rejected by the same checker.
+
+For p = 19, t = 13 was decided by scaling invariance (if (a_1,...,a_t) works for A, then (c a_1,...,c a_t) works for cA for every c in F_p*): 476 orbit representatives, each with a valid ordering, matched against a separate Burnside count. The cases t = 14,15 for p = 19 were not finished.
+
+What is not proved: the general statement for all primes p and all sizes t; only the specific cases above are checked. The literature range is quoted, not re-proved.
+
+How to check: git clone https://github.com/TheAlex9817/erdos-mining ; cd erdos-mining/erdos/survey ; python3 verify_order_cert.py 17 13 cert17_t13.txt (prints VERIFIED, 560 sets). The exact search code valid_order.cpp is in the same folder.
+
+AI disclosure: SubQ Savant 1.4 Free agents (opencode) in a Talos orchestration; a survey worker selected the problem and ran the exact searches; the planner re-ran the independent verifier; the human operator directed the project and approved this submission.

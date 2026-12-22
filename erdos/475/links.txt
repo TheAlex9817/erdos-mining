@@ -1,0 +1,3 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/survey
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/survey/cert17_t13.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/survey/verify_order_cert.py
