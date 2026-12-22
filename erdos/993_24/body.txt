@@ -1,0 +1,11 @@
+Problem #993: is the sequence i_k(T) = number of k-element independent vertex sets unimodal (non-strictly: i_0 <= ... <= i_m >= i_{m+1} >= ...) for every tree or forest T?
+
+Result (verified case): exhaustive verification for all trees and forests on at most 24 vertices; every one has a unimodal independence sequence. At n=24 there are 39,299,897 free trees (= A000055(24)) and 90,328,674 forests (= A005195(24)), and the whole table n=1..24 matches A000055 and the Euler transform.
+
+Method: exact integer DP for the independence polynomial from a canonical multiset decomposition by centre (single vertex centre, or a pair of halves of equal height with the merge P1*P2 - B1*B2), no hashes and no floating point. A relevance bound makes n=24 fit in memory: a branch of size s and height h in a centre of size n needs a partner of height >= h, hence h <= n-1-s <= M-1-s, which reduces the stored pool from 187,746,219 to 1,393,747 rooted trees. Peak memory 4.44 GiB, 46 s.
+
+Not proved: the general conjecture. A proof has been announced in 2026; it is not verified here. Our previous scan covers n <= 23; n=24 is the new case.
+
+How to check: git clone https://github.com/TheAlex9817/erdos-mining ; cd erdos-mining/erdos/993_24 ; g++ -O3 -march=native -o trees_scan3 trees_scan3.cpp ; ./trees_scan3 --selftest ; ./trees_scan3 --focus 24 24 (about 50 s, 4.4 GiB of RAM). The independent verify.py gives: 24 743724984 39299897 90328674.
+
+AI disclosure: SubQ Savant 1.4 Free agents (opencode) in a Talos orchestration; a worker wrote the optimized scan and the planner re-ran the certificate; the human operator directed the project and approved this submission.

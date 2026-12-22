@@ -1,0 +1,6 @@
+DONE n=10 k=6 capd=0 sym=1 nodes=6 sols=0 time=0.00s
+DONE n=10 k=6 capd=1 sym=1 nodes=11 sols=0 time=0.00s
+DONE n=10 k=6 capd=2 sym=1 nodes=48 sols=0 time=0.00s
+DONE n=10 k=6 capd=3 sym=1 nodes=914 sols=0 time=0.00s
+DONE n=10 k=6 capd=4 sym=1 nodes=8930 sols=0 time=0.02s
+DONE n=10 k=6 capd=5 sym=1 nodes=29314 sols=0 time=0.05s

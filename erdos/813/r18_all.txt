@@ -1,0 +1,31 @@
+=== Delta=0
+level 3: dfs=1 Xvalid=1
+level 4: dfs=1 Xvalid=1
+level 5: dfs=1 Xvalid=1
+level 6: dfs=1 Xvalid=0
+=== Delta=1
+level 3: dfs=1 Xvalid=2
+level 4: dfs=2 Xvalid=5
+level 5: dfs=5 Xvalid=15
+level 6: dfs=15 Xvalid=0
+=== Delta=2
+level 6: dfs=104 Xvalid=105
+level 7: dfs=105 Xvalid=59
+level 8: dfs=59 Xvalid=10
+level 9: dfs=10 Xvalid=0
+=== Delta=3
+level 6: dfs=384 Xvalid=3512
+level 7: dfs=3512 Xvalid=13521
+level 8: dfs=13521 Xvalid=7392
+level 9: dfs=7392 Xvalid=0
+=== Delta=4
+level 7: dfs=13395 Xvalid=221959
+level 8: dfs=221959 Xvalid=803634
+level 9: dfs=803634 Xvalid=7548
+level 10: dfs=7548 Xvalid=0
+=== Delta=5
+level 9: dfs=9360034 Xvalid=17651220
+level 10: dfs=17651220 Xvalid=178320
+level 11: dfs=178320 Xvalid=8640
+level 12: dfs=8640 Xvalid=0
+=== Delta=6

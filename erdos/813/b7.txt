@@ -1,0 +1,5 @@
+k7 n=12: SOL 1: 0-1 0-2 0-3 0-4 0-5 0-6 1-7 1-8 1-9 1-10 1-11 2-5 2-6 2-10 2-11 3-4 3-6 3-8 3-9 4-5 4-7 4-9 5-7 5-11 6-8 6-10 7-9 7-11 8-9 8-10 10-11
+k7 n=13: TIMEOUT nodes=4704256 sols=0 time=30.00s
+k7 n=14: TIMEOUT nodes=4716544 sols=0 time=30.01s
+k7 n=15: TIMEOUT nodes=4710400 sols=0 time=30.01s
+k7 n=16: TIMEOUT nodes=4718592 sols=0 time=30.01s

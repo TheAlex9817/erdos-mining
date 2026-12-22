@@ -1,0 +1,7 @@
+k6 n=8: SOL 1: 0-6 0-7 1-4 1-5 1-7 2-3 2-5 2-6 3-5 3-6 4-5 4-7 6-7
+k6 n=9: SOL 1: 0-5 0-6 0-7 0-8 1-3 1-4 1-7 1-8 2-3 2-4 2-5 2-6 3-6 3-8 4-5 4-7 5-6 5-7 6-8 7-8
+k6 n=10: DONE n=10 k=6 capd=5 sym=0 nodes=2244284 sols=0 time=5.11s
+k6 n=11: DONE n=11 k=6 capd=5 sym=0 nodes=2244284 sols=0 time=5.13s
+k6 n=12: DONE n=12 k=6 capd=5 sym=0 nodes=2244284 sols=0 time=5.12s
+k6 n=13: DONE n=13 k=6 capd=5 sym=0 nodes=2244284 sols=0 time=5.13s
+k6 n=14: DONE n=14 k=6 capd=5 sym=0 nodes=2244284 sols=0 time=5.13s
