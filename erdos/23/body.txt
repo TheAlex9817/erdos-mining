@@ -1,0 +1,11 @@
+Problem #23: does every triangle-free graph on 5n vertices become bipartite after deleting at most n^2 edges? Equivalently, is m(G) - MaxCut(G) <= n^2 for every triangle-free G on 5n vertices?
+
+Result (verified case): n = 2 (10 vertices) is decided exactly. All 12,172 isomorphism classes of triangle-free graphs on 10 vertices were generated canonically and their exact bipartization number m - MaxCut computed by brute force over all 512 cuts. The maximum is exactly 4 = n^2, attained only by C5[2], the blow-up of C5 with all parts of size 2 (20 edges, MaxCut 16). Certificate for the extremal graph: every cut has at most 16 edges, none of the 1351 subsets of at most 3 edges is an odd-cycle transversal, and some 4-edge set is. The generator counts for n <= 7 (1,2,3,7,14,38,107) agree with brute force, and up to 11 vertices (105071) with A006785. Positive control: C5 (n=1) needs exactly 1 edge.
+
+For n = 3 (15 vertices) the full enumeration is out of reach (about 10^9-10^10 classes); among the 3876 complete blow-ups of C5 the maximum is 9 = n^2, attained only by C5[3].
+
+What is not proved: the general conjecture; n >= 3 remains open.
+
+How to check: git clone https://github.com/TheAlex9817/erdos-mining ; cd erdos-mining/erdos/23 ; gcc -O2 -o tfg tfg.c && ./tfg 10 > n10_table.txt ; gcc -O2 -o verify verify.c && ./verify n10_table.txt (exit 0).
+
+AI disclosure: SubQ Savant 1.4 Free agents (opencode) in a Talos orchestration; a worker generated the graphs and computed the exact bipartization numbers, the planner re-ran the independent verifier, and the human operator directed the project and approved this submission.

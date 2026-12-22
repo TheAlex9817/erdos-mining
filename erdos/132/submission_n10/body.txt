@@ -1,0 +1,9 @@
+Problem #132: for n points in the plane, must there be at least two distances that occur between 1 and n times? (A distance is rare if 1 <= m(d) <= n; the diameter is always rare by Hopf-Pannwitz.)
+
+Result (verified case): n = 10 is decided. If 10 points had exactly one rare class, then with k distance classes: k <= 5 (from 1+(k-1)*11 <= 45) and k != 4 (a planar 4-distance set has at most g(4) = 9 points [LIT]), so k = 5; then the profile is forced: m_diameter = 1 and every other class has exactly 11 pairs (1 + 4*11 = 45). Anchor the unique diameter pair at (0,0),(1,0): the other 8 points lie in the lens, each labelled by its pair of distances to the endpoints, with at most 2 points per label. There are 111,949 gauge orbits; each is decided by exact branch-and-bound over rational intervals (fixed denominator 2^64, outward rounding) using necessary conditions only (class matching, triangle inequality, K4 and common-neighbour rigidity) plus a new two-class clique prune. Full sweep: 0 survivors, 0 capped, 287,173,045 nodes. The new prune uses the exact lemma that 6 distinct planar points determine at least 3 distances (all 32768 colourings of K6 checked exactly; regular pentagon as positive control); it closes the last 128 cases that were previously undecided. With Hopf-Pannwitz and g(4)=9 this settles n = 10.
+
+What is not proved: the general case; (11,5), (12,6), (13,6) remain open.
+
+How to check: git clone https://github.com/TheAlex9817/erdos-mining ; cd erdos-mining/erdos/132/window_close ; sh run_certificate.sh (about 10 minutes on 16 cores; the final full sweep has 0 survivors and 0 capped, EXIT=0).
+
+AI disclosure: SubQ Savant 1.4 Free agents (opencode) in a Talos orchestration; workers built the exact lens search and the new prune, the planner re-ran the full certificate, and the human operator directed the project and approved this submission.
