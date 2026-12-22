@@ -1,0 +1,7 @@
+brute n 1 count 1
+brute n 2 count 2
+brute n 3 count 3
+brute n 4 count 7
+brute n 5 count 14
+brute n 6 count 38
+brute n 7 count 107

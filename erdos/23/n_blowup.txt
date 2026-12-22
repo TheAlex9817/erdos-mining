@@ -1,0 +1,3 @@
+blowup N 5 maxbip 1 attained by 1 composition(s), e.g. (1,1,1,1,1)
+blowup N 10 maxbip 4 attained by 1 composition(s), e.g. (2,2,2,2,2)
+blowup N 15 maxbip 9 attained by 1 composition(s), e.g. (3,3,3,3,3)

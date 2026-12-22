@@ -1,0 +1,4 @@
+EXTREMAL idx 12170 m 20 maxcut 16 bip 4: no <=3-edge deletion is bipartite, some 4-edge deletion is
+CONTROL C5: maxcut 4, bipartization 1 (exact)
+CONTROL C5x2: maxcut 16, bipartization 4 (exact), isomorphic to extremal graph: yes
+VERIFIED: 12172 graphs, all triangle-free, all maxcuts recomputed over all 2^10 subsets, max bipartization 4, keys distinct
