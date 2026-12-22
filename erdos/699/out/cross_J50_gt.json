@@ -1,0 +1,41 @@
+{
+  "J": 50,
+  "checked": 7617,
+  "counterexample_count": 4,
+  "counterexamples": [
+    {
+      "g": "12",
+      "i": 3,
+      "j": 5,
+      "n": 10
+    },
+    {
+      "g": "8",
+      "i": 2,
+      "j": 6,
+      "n": 16
+    },
+    {
+      "g": "36",
+      "i": 3,
+      "j": 14,
+      "n": 28
+    },
+    {
+      "g": "1080",
+      "i": 5,
+      "j": 14,
+      "n": 28
+    }
+  ],
+  "elapsed_s": 0.015,
+  "filters": true,
+  "mult": 1,
+  "n_max": 2500,
+  "pruned_I": 13616,
+  "pruned_P": 391302,
+  "pruned_S": 1047665,
+  "rows_digest_sha256": "7e441c9d73f3eb2248f5ba63652352c65bf0339e8ee951a8aaa1881c076fc9e1",
+  "triples_total": 1460200,
+  "variant": "gt"
+}

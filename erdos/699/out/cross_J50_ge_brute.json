@@ -1,0 +1,16 @@
+{
+  "J": 50,
+  "checked": 1238836,
+  "counterexample_count": 0,
+  "counterexamples": [],
+  "elapsed_s": 2.315,
+  "filters": false,
+  "mult": 1,
+  "n_max": 2500,
+  "pruned_I": 0,
+  "pruned_P": 221364,
+  "pruned_S": 0,
+  "rows_digest_sha256": "27ad3ed55bb9f59a73788f3330bba369e2841671ed6b4676aca2aa444718a49d",
+  "triples_total": 1460200,
+  "variant": "ge"
+}

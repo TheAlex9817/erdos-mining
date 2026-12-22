@@ -1,0 +1,2 @@
+OK: C(j^2+1,i) > C(j,i)^2 for all j <= 1000 and 1 <= i <= j
+OK: identity C(n,i)C(n-i,j-i) = C(n,j)C(j,i) on 200 random triples

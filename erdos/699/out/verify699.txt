@@ -1,0 +1,18 @@
+V1 decide vs full factorization: 300 random triples x 2 variants, 0 mismatches
+V2 ge : filtered 0 vs brute force 0 counterexamples
+V2 gt : filtered 4 vs brute force 4 counterexamples
+V3 p>i control (28,5,14): found True g = 1080 (page: 2^3*3^3*5 = 1080)
+V3 literal domain i<j<=n: smallest counterexample (4, 1, 4) | (10,6,7): g = 30 = 2*3*5, largest prime 5 < i = 6
+V4 explicit witness primes for random non-counterexamples: 50 found in 50 attempts
+V5 certificate gt (10, 3, 5) g = 12 = 2^2 * 3^1 max prime 3 OK
+V5 certificate gt (16, 2, 6) g = 8 = 2^3 max prime 2 OK
+V5 certificate gt (28, 3, 14) g = 36 = 2^2 * 3^2 max prime 3 OK
+V5 certificate gt (28, 5, 14) g = 1080 = 2^3 * 3^3 * 5^1 max prime 5 OK
+V6 exhaustive full-factorization audit, j <= 16 : 14400 triples, every gcd factored, no counterexample
+
+V1 PASS
+V2 PASS
+V3 PASS
+V4 PASS
+V5 PASS
+V6 PASS

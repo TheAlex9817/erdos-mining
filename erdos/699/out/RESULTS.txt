@@ -1,0 +1,25 @@
+Erdos #699 exact sweeps (ge variant: prime p >= i)
+domain: 2 <= i < j <= n/2, j <= J, n <= mult*j^2   [i = 1: Lemma Z]
+
+run                       J  mult         triples     checked      pruned_P       pruned_S    pruned_I  cex  time_s
+main ge J=100              100     1         24174150       65272        5938024        18026504      144350    0     0.13
+    rows_digest_sha256 = da416a11a2bc6089e3060aa88754fd2a55b37ed02fc398047f554cdd1aa7ad00
+main ge J=200              200     1        393363300      520287       89733645       301570024     1539344    0     1.19
+    rows_digest_sha256 = 174bd3f4757a026c5783d9882640aa6f337120b71a01532ee4ed21f19ac4829f
+main ge J=500              500     1      15521020750     7894226     3234375006     12247574790    31176728    0    35.04
+    rows_digest_sha256 = 1e1c752ff3b02385d47151953dd6257051c4eb7b108e25ae83f17e825ad6f02e
+main ge J=1000            1000     1     249167416500    61313735    48893687761    199915269225   297145779    0   507.74
+    rows_digest_sha256 = 1e872acba070579fb1185b3dbca217543c383e8d7d26d08972a0e078e33939f3
+robust ge J=100 n<=2j^2    100     2         48999951       80517        9566208        39140806      212420    0     0.22
+    rows_digest_sha256 = 547d568beeb7a4f2ac5cc7e4f1727e3e8a0f613b040f65e6dc71bc24cc580ed2
+robust ge J=100 n<=3j^2    100     3         73825752       90066       12727586        60746962      261138    0     0.29
+    rows_digest_sha256 = 028a616e5926bed79e12dac60065de8a47c2bf834301be2997e22f4a120c49f9
+
+cross-checks: filtered sweep vs brute force (no S/I filters;
+only n prime is skipped, where p = n trivially divides both)
+  J= 50 ge: filtered= 0 brute= 0 equal=True  cex=[]
+  J= 50 gt: filtered= 4 brute= 4 equal=True  cex=[(10, 3, 5), (16, 2, 6), (28, 3, 14), (28, 5, 14)]
+      gcds: [(10, 3, 5, '12'), (16, 2, 6, '8'), (28, 3, 14, '36'), (28, 5, 14, '1080')]
+  J=100 ge: filtered= 0 brute= 0 equal=True  cex=[]
+  J=100 gt: filtered= 4 brute= 4 equal=True  cex=[(10, 3, 5), (16, 2, 6), (28, 3, 14), (28, 5, 14)]
+      gcds: [(10, 3, 5, '12'), (16, 2, 6, '8'), (28, 3, 14, '36'), (28, 5, 14, '1080')]
