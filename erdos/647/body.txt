@@ -1,0 +1,17 @@
+Problem #647 (Erdős–Selfridge): let tau(n) be the number of divisors of n. Is there any n > 24 such that
+  max_{m < n} (m + tau(m)) <= n + 2?
+
+Result (exact finite verification, PARTIAL): there is no such n in the interval [25, 10^9]. The value n = 24 is indeed a witness (M(23) = 26 = 24 + 2), which validates the implementation. The general question remains open.
+
+Method: a segmented sieve computes tau(m) over consecutive blocks, maintaining M(m) = max_{m' <= m} (m' + tau(m')) incrementally. A candidate n is reported when n > 24 and M(n - 1) <= n + 2. The computation is exact integer arithmetic, using only 64-bit and uint16_t values in the relevant range. The full run over [25, 10^9] took 75 seconds and reports no candidate; the final running maximum is M = 1000000416.
+
+What is NOT proved: existence or non-existence of later witnesses; the search stops at 10^9. An extension to 10^10 was started separately but did not finish, and no claim is made there. The result only excludes a finite range.
+
+How to check:
+  g++ -O2 -march=native -o search647 search647.cpp
+  ./search647 1000000000
+Expected output: "none in [25,1000000000]; running M=1000000416".
+
+The code is erdos/survey/search647.cpp and the recorded output is erdos/survey/search647_1e9.txt. The surrounding survey report is erdos/survey/INFORME.md.
+
+AI disclosure: the code, computation, and report were produced by AI agents in OpenCode; the human operator directed the project and approved this submission.

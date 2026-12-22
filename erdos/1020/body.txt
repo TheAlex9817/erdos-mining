@@ -1,0 +1,25 @@
+Problem #1020 (Erdős Matching Conjecture): for an r-uniform hypergraph on n vertices with matching number at most k-1 (no k pairwise disjoint edges), is the maximum number of edges
+  ex(n, M_{r,k}) = max( C(rk-1, r), C(n,r) - C(n-k+1, r) )
+for r >= 3 (and in the standard range n >= rk - 1)?
+
+Result (verified partial results, small cases and conditional bounds): exact exhaustive computations agree with the formula in the following cases:
+- (r,k) = (2,2): n = 4,5,6 -> 3,4,5; (2,3): n = 6 -> 10 (total brute force over all families for the tiny cases).
+- (3,2): n = 6,7,8 -> 10,15,21; (3,3): n = 9,10,11,12 -> 56,64,81,100; (4,2): n = 8,9,10 -> 35,56,84. These are exhaustive searches over shifted families using emc_exact.cpp, exact integer arithmetic, no heuristic pruning.
+- For (r,k) = (4,3), explicit extremal families of sizes 385, 506, 650 are independently verified for n = 13,14,15 (matching number 2). The matching upper bounds ex <= 385,506,650 are conditional on Z3 UNSAT certificates over the full shifted-family integer program; no standalone DRAT proof was extracted.
+
+Also checked: the shifting implementation preserves size and does not increase matching number for all families with C(n,r) <= 15; total brute force over all families for tiny cases (including the domain caveat that the formula fails outside n >= rk - 1); and the formulas in formula_table.py.
+
+What is NOT proved: the general conjecture; (4,4), (5,3), (5,4), etc.; the upper bounds for (4,3) at n=13,14,15 are conditional on Z3's UNSAT result. Cases already covered by Erdős-Gallai, Erdős-Ko-Rado, Kleitman, and Łuczak-Mieczkowska are literature inputs and are not re-proved here.
+
+How to check:
+  cd erdos/1020
+  g++ -O2 -o emc_exact emc_exact.cpp
+  ./emc_exact 9 3 3
+  python3 emc_bruteforce.py 20
+  python3 check_shifting.py 15
+  python3 verify_family.py z3_family_15_4_3.txt
+  python3 formula_table.py
+
+Full write-up and certificates: erdos/1020/MINI-INFORME.md, results_exact.txt, results_bruteforce.txt, z3_family_13_4_3.txt, z3_family_14_4_3.txt, z3_family_15_4_3.txt.
+
+AI disclosure: the code, computations, and report were produced by AI agents in OpenCode, with independent brute-force and verifier controls; the human operator directed the project and approved this submission.

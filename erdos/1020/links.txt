@@ -1,0 +1,7 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1020
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1020/MINI-INFORME.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1020/emc_exact.cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1020/emc_bruteforce.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1020/check_shifting.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1020/verify_family.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1020/z3_family_15_4_3.txt

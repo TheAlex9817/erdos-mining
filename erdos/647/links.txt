@@ -1,0 +1,4 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/survey
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/survey/INFORME.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/survey/search647.cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/survey/search647_1e9.txt
