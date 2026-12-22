@@ -1,0 +1,6 @@
+n=3 graphs=8 diam2=3 critical=3 max_edges=2 bound=2 extremal_count=3 extremal_non_Kab_at_bound=0 time_s=0.000
+n=4 graphs=64 diam2=25 critical=7 max_edges=4 bound=4 extremal_count=3 extremal_non_Kab_at_bound=0 time_s=0.000
+n=5 graphs=1024 diam2=367 critical=27 max_edges=6 bound=6 extremal_count=10 extremal_non_Kab_at_bound=0 time_s=0.000
+n=6 graphs=32768 diam2=10923 critical=571 max_edges=9 bound=9 extremal_count=10 extremal_non_Kab_at_bound=0 time_s=0.005
+n=7 graphs=2097152 diam2=676455 critical=8883 max_edges=12 bound=12 extremal_count=35 extremal_non_Kab_at_bound=0 time_s=0.153
+n=8 graphs=268435456 diam2=86415343 critical=282367 max_edges=16 bound=16 extremal_count=35 extremal_non_Kab_at_bound=0 time_s=21.478

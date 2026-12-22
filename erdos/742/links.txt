@@ -1,0 +1,4 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/742
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/742/README.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/742/search742.cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/742/search742_n3_8.txt
