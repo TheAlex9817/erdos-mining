@@ -1,0 +1,2 @@
+SURVIVOR case=0 survivors=142 nodes=82495
+SUMMARY cases=1 nodes=82495 capped=0 survivor_cases=1 threads=1 cap=2000000 eps_bits=52 elapsed=0.9s
