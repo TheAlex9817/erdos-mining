@@ -1,0 +1,23 @@
+Erdős #1155, Part 1 (E[f(n)] ≍ n^{3/2}) -- verified partial result: exact values for n <= 8.
+
+Statement worked on: start from K_n; while the graph has a triangle, pick one triangle uniformly at random among all triangles of the current graph and delete its three edges. The terminal graph is triangle-free, and f(n) is its number of edges. Part 1 of #1155 asks whether E[f(n)] ≍ n^{3/2}. Exact values computed here:
+
+  E[f(4)] = 3
+  E[f(5)] = 4
+  E[f(6)] = 18/5
+  E[f(7)] = 8637/2002
+  E[f(8)] = 20624749/3203200
+
+Exact terminal distributions: f(6) is 3 with probability 9/10 and 9 with 1/10; f(7) is 0 with probability 1125/4004 and 6 with 2879/4004.
+
+Method: exact dynamic programming over the state graph of the process (a state is the current graph, an edge subset of K_n). Three independent implementations in erdos/1155/erdos1155.py: (A) backward recursion with exact Fractions over reachable labeled states; (B) forward probability propagation with exact integer arithmetic and a common denominator per level; (C) the same recursion quotiented by graph isomorphism with exact canonical labeling. A and B agree exactly for n = 4..8; A and C agree exactly for n = 4..6; the exact terminal distributions of A and B agree for n = 4..7; n = 4 and n = 5 are also proved by hand; Monte Carlo (20,000 trials) agrees within 5 sigma for n = 6,7,8.
+
+How to check:
+  cd erdos/1155
+  python3 erdos1155.py --selftest
+  python3 erdos1155.py
+Code, README and run logs: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1155
+
+What this is NOT: exact finite-n values only. They do not prove or disprove the asymptotic statement E[f(n)] ≍ n^{3/2} and give no bound for large n. No literature result is used or claimed.
+
+AI disclosure: computed by SubQ Savant 1.4 (an AI model) in OpenCode, directed and checked by the human operator; the exact cross-checks are in the code and can be re-run.

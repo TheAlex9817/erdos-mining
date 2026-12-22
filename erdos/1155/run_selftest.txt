@@ -1,0 +1,18 @@
+analytic  n=4: E[f(n)] = 3 (expected 3) ok
+analytic  n=5: E[f(n)] = 4 (expected 4) ok
+cross     n=4: backward 3 (5 states) vs forward 3 (5 states) ok
+cross     n=5: backward 4 (26 states) vs forward 4 (26 states) ok
+cross     n=6: backward 18/5 (256 states) vs forward 18/5 (256 states) ok
+cross     n=7: backward 8637/2002 (4972 states) vs forward 8637/2002 (4972 states) ok
+cross     n=8: backward 20624749/3203200 (196870 states) vs forward 20624749/3203200 (196870 states) ok
+orbit     n=4: labeled 3 vs orbit 3 (11 classes) ok
+orbit     n=5: labeled 4 vs orbit 4 (34 classes) ok
+orbit     n=6: labeled 18/5 vs orbit 18/5 (156 classes) ok
+dist      n=4: backward vs forward terminal distribution ok
+dist      n=5: backward vs forward terminal distribution ok
+dist      n=6: backward vs forward terminal distribution ok
+dist      n=7: backward vs forward terminal distribution ok
+monte     n=6: exact 18/5 = 3.6000, simulation 3.6012 +- 0.0127 (20000 trials) ok
+monte     n=7: exact 8637/2002 = 4.3142, simulation 4.3350 +- 0.0190 (20000 trials) ok
+monte     n=8: exact 20624749/3203200 = 6.4388, simulation 6.4357 +- 0.0083 (20000 trials) ok
+SELFTEST PASSED

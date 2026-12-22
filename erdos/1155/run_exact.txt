@@ -1,0 +1,8 @@
+Erdos #1155 Part 1 -- exact E[f(n)], uniform triangle removal on K_n
+n  E[f(n)] (exact)         decimal     states  terminal distribution
+4  3                      3.000000       5  P[f=3] = 1
+5  4                      4.000000      26  P[f=4] = 1
+6  18/5                   3.600000     256  P[f=3] = 9/10, P[f=9] = 1/10
+7  8637/2002              4.314186    4972  P[f=0] = 1125/4004, P[f=6] = 2879/4004
+8  20624749/3203200       6.438795  196870  n/a (path enumeration too large)
+total time 5.8s

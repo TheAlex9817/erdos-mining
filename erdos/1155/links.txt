@@ -1,0 +1,5 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1155
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1155/README.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1155/erdos1155.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1155/run_exact.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1155/run_selftest.txt
