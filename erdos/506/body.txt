@@ -13,3 +13,12 @@ determine exactly one circle; collinear triples determine none.
 Known: for n > 393, f(n) = C(n-1,2) + 1 - floor((n-1)/2) (Elliott 1967, corrected by Purdy-Smith,
 also reported by Balint-Balintova 1994). Open for small n. Segre: the uncorrected C(n-1,2)
 lower bound fails at n=8 (projection of a cube).
+
+What this run establishes (PARTIAL, bounded): exact C++ and independent Python implementations
+of the circle count agree; exhaustive grid-family searches (restricted family, so upper bounds
+only) give f(7) <= 13 on 6x6 and f(8) <= 18 on 5x5 and 6x6 (all 30,260,340 subsets), with an
+explicit 18-circle 8-point witness re-verified from definitions. No lower bound is claimed;
+the known 12 <= f(8) is prior work. Limits and commands are in the README.
+
+Check: code, logs, certificates, hashes and README with exact commands are at
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/506

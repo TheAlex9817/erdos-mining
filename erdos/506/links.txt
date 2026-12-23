@@ -1,4 +1,5 @@
 https://www.erdosproblems.com/506
 https://erdosproblemaday.com/problem/506
 https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/506.lean
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/506
 (formal statement also mirrored locally at ../../survey/fc/FormalConjectures/ErdosProblems/506.lean)
