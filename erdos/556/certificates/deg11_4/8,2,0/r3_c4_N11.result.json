@@ -1,0 +1,18 @@
+{
+ "N": 11,
+ "cmd": "/home/alexis/Documentos/git/General/erdos/tools/bin/cadical --binary=false -q logs/deg/11_4/8,2,0/r3_c4_N11.cnf logs/deg/11_4/8,2,0/r3_c4_N11.drat",
+ "cnf": "r3_c4_N11.cnf",
+ "cnf_clauses": 3035,
+ "cnf_sha256": "aadee79308f7791502916a75853b0b0e0831a8bdd3e4dbeb676807e1915432ce",
+ "cnf_vars": 165,
+ "drat_bytes": 5384222,
+ "drat_sha256": "02a4c9fd022aaacd9720b49662fb8501dfbc321c1bf90680d7b8a7d74f8d51c1",
+ "drat_trim_rc": 0,
+ "drat_trim_verified": true,
+ "extra_clauses": 10,
+ "n": 4,
+ "seconds": 4.0,
+ "solver": "cadical 3.1.1",
+ "status": "unsat",
+ "symmetry": "fixed:8,2,0"
+}

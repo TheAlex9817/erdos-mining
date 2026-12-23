@@ -1,0 +1,3 @@
+# Compiled artifacts and Python caches are not part of the evidence record.
+bin/
+__pycache__/

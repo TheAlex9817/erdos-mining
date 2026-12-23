@@ -1,0 +1,18 @@
+{
+ "N": 17,
+ "cmd": "/home/alexis/Documentos/git/General/erdos/tools/bin/cadical --binary=false -q logs/small/r3_c3_N17.cnf logs/small/r3_c3_N17.drat",
+ "cnf": "r3_c3_N17.cnf",
+ "cnf_clauses": 2537,
+ "cnf_sha256": "2d1cdb47298c6d6963a8a2ff07072a0a1be9463b1cb5e6df41ce2544b160d20c",
+ "cnf_vars": 408,
+ "drat_bytes": 194190,
+ "drat_sha256": "b40a407d72d14379f1ebe70172cc37b91f9819c11b440f289d4a2e15cd0acd45",
+ "drat_trim_rc": 0,
+ "drat_trim_verified": true,
+ "extra_clauses": 361,
+ "n": 3,
+ "seconds": 0.1,
+ "solver": "cadical 3.1.1",
+ "status": "unsat",
+ "symmetry": "sort"
+}

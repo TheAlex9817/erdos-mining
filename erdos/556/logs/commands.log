@@ -1,0 +1,33 @@
+# Exact commands behind the evidence (all run from erdos/556)
+
+# SAT witnesses and UNSAT proofs for the exact small values
+python3 code/solve.py 16 3 logs/small                       # R_3(C_3) > 16
+python3 code/solve.py 17 3 logs/small --sym sort            # R_3(C_3) <= 17
+python3 code/solve.py 17 3 logs/nosym --sym none --timeout 120   # not finished
+python3 code/solve.py 10 4 logs/small                       # R_3(C_4) > 10
+bash code/run_degree_split.sh 11 4 300                      # R_3(C_4) <= 11
+python3 code/solve.py 11 6 logs/small                       # R_3(C_6) > 11
+bash code/run_degree_split.sh 12 6 180                      # timed out (16 cases)
+bash code/run_degree_split.sh 17 5 240                      # timed out (30 cases)
+
+# second independent witness verifier (C DFS)
+python3 - <<'EOF'  # converts a witness json to the plain format
+import json; rec=json.load(open('certificates/c4_N10.witness.json'))
+lines=[str(rec["N"])]
+for cls in rec["classes"]:
+    lines.append(str(len(cls)))
+    lines += ["%d %d"%(i,j) for (i,j) in cls]
+open('/tmp/opencode/col.txt','w').write("\n".join(lines)+"\n")
+EOF
+bin/cyclecheck /tmp/opencode/col.txt 4
+
+# Toeplitz exhaustive scans
+bash code/run_toeplitz.sh
+python3 code/verify_toeplitz.py
+
+# general constructions
+python3 code/constructions.py
+
+# extremal-number attempt (timed out) and its counter self test
+python3 code/extremal.py 11 4 19 logs/extremal --timeout 900
+# counter encoding self test: see logs/extremal/counter_selftest.log

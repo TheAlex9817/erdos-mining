@@ -1,0 +1,40 @@
+Erdos problem 556: R_3(C_n) <= 4n-3 for n >= 4 (Bondy-Erdos).
+
+R_3(G) is the least m such that every 3-colouring of E(K_m) has a
+monochromatic G.  This is a PARTIAL computational verification of finite
+cases, not a proof of the conjecture.
+
+Exact values re-derived with certificates (each: explicit verified witness
+at N-1, and UNSAT at N from a DRAT proof checked by drat-trim):
+
+  value        certificate
+  R_3(C_3)=17  witness on K_16; UNSAT K_17 (CaDiCaL, sound symmetry break)
+  R_3(C_4)=11  witness on K_10; UNSAT K_11 by a complete degree case split
+               (14 cases, all DRAT-checked)
+
+Toeplitz (translation-invariant) colourings, exhaustive:
+  for odd n = 5,7,9 the extremal value 4n-4 is attained by a Toeplitz
+  colouring and no Toeplitz colouring of K_{4n-3} avoids C_n; in particular
+  for n=9 (first open case) all 43,046,721 Toeplitz colourings of K_33
+  were checked and none avoids a monochromatic C_9, while K_32 has 6.
+  For even n no Toeplitz colouring avoids C_n at any N in the scanned
+  range up to about 2n.
+
+Constructions verified: R_3(C_n) >= 4n-3 for every odd n in 5..101
+(each colour class is a union of cliques of size n-1 or bipartite), and
+R_3(C_n) >= 2n for n = 6,8,10,12 (Dzido-Nowik-Szuca construction, checked
+by exact longest-path DP).
+
+Methods: own CNF encoder in Python; CaDiCaL 3.1.1 with ASCII DRAT proofs
+checked by drat-trim; independent Python verifier for every SAT witness
+(brute force over vertex sets and cyclic orders); Toeplitz conclusions
+re-derived independently in Python; exact longest-path DP in C.
+
+Not decided: R_3(C_5) at 17 (30 degree cases, 240 s each), R_3(C_6) at 12
+(16 cases, 180 s each), ex(11,C_4) <= 18 by SAT (900 s).
+
+Code, certificates, hashes and exact command lines:
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/556
+
+Limits: finite cases only; restricted Toeplitz family is not R_3; no Lean
+formalisation.

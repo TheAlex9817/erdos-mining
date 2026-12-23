@@ -1,0 +1,6 @@
+at_most_seq m=4 k=2: 16 assignments, 0 mismatches
+at_most_seq m=5 k=2: 32 assignments, 0 mismatches
+at_most_seq m=6 k=3: 64 assignments, 0 mismatches
+at_most_seq m=8 k=4: 256 assignments, 0 mismatches
+at_most_seq m=8 k=7: 256 assignments, 0 mismatches
+SELFTEST PASS

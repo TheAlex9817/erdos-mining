@@ -1,0 +1,4 @@
+$ bin/cyclecheck /tmp/opencode/col.txt 3
+colour 0: no C_3
+colour 1: no C_3
+colour 2: no C_3

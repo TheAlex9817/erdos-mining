@@ -1,0 +1,11 @@
+{
+ "N": 11,
+ "cnf": "ex_N11_c4_k19.cnf",
+ "cnf_clauses": 3673,
+ "cnf_sha256": "d9fff05f9cf985565d0f01824ba1fbb16588bd3a60b27947cff31e7fb77ba8db",
+ "cnf_vars": 1405,
+ "k": 19,
+ "n": 4,
+ "seconds": 900.1,
+ "status": "timeout"
+}

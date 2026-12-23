@@ -1,0 +1,6 @@
+N= 3 n= 3 brute=SAT   cnf=SAT   OK
+N= 4 n= 3 brute=SAT   cnf=SAT   OK
+N= 4 n= 4 brute=SAT   cnf=SAT   OK
+N= 5 n= 3 brute=SAT   cnf=SAT   OK
+N= 5 n= 4 brute=SAT   cnf=SAT   OK
+N= 5 n= 5 brute=SAT   cnf=SAT   OK

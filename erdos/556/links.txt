@@ -1,0 +1,44 @@
+Problem
+  https://www.erdosproblems.com/556
+  https://erdosproblemaday.com/problem/556
+  https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/ThreeColorRCn.html
+  Formal statement:
+    https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/556.lean
+
+Statement
+  R_3(G) = least m such that every 3-colouring of the edges of K_m has a
+  monochromatic copy of G.  Conjecture (Bondy-Erdos): R_3(C_n) <= 4n-3
+  for all n >= 4.  Best possible for odd n.
+
+Prior work
+  Bondy, J. A. and Erdos, P., Ramsey numbers for cycles in graphs.
+    J. Combin. Theory Ser. B 14 (1973) 46-54.
+  Luczak, T., R(C_n,C_n,C_n) <= (4+o(1))n.
+    J. Combin. Theory Ser. B 75 (1999) 174-187.
+  Kohayakawa, Y., Simonovits, M. and Skokan, J.,
+    The 3-colored Ramsey number of odd cycles.
+    J. Combin. Theory Ser. B 102 (2012) 397-464 (also
+    https://www.renyi.hu/~miki/KohaSimSkokGraco.pdf).
+  Benevides, F. and Skokan, J., The 3-colored Ramsey number of even cycles.
+    J. Combin. Theory Ser. B 99 (2009) 690-708.
+  Dzido, T., Nowik, A. and Szuca, P., New lower bound for multicolor
+    Ramsey numbers for even cycles.
+    Electron. J. Combin. 12 (2005) #N13,
+    https://www.combinatorics.org/ojs/index.php/eljc/article/view/v12i1n13
+  Radziszowski, S. P., Small Ramsey Numbers.
+    Electron. J. Combin. Dynamic Survey DS1,
+    https://www.combinatorics.org/files/Surveys/ds1/ds1v15-2017.pdf
+  Yang, Y. S. and Rowlinson, P., On the third Ramsey number R(C_6,C_6,C_6),
+    and R(C_5,C_5,C_5) = 17 (1992-93).
+  Faudree, R. J., Schelten, A. and Schiermeyer, I., The Ramsey number
+    R(C_7,C_7,C_7), European J. Combin. (2003).
+  Sun, Y., The value of the Ramsey number R(C_8,C_8,C_8), 2006.
+
+Tools used
+  CaDiCaL 3.1.1 (vendor/cadical-rel-3.1.1)
+  drat-trim 05.22.2023 (vendor/drat-trim-05.22.2023)
+  nauty 2.9301 geng (system)
+  gcc 16.2.1, Python 3.15
+
+This work
+  https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/556

@@ -1,0 +1,16 @@
+{
+ "N": 11,
+ "cmd": "/home/alexis/Documentos/git/General/erdos/tools/bin/cadical --binary=false -q logs/small/r3_c6_N11.cnf logs/small/r3_c6_N11.drat",
+ "cnf": "r3_c6_N11.cnf",
+ "cnf_clauses": 83215,
+ "cnf_sha256": "441d38ae11e54455518fe4427aff8a95cd5fcadf0b1c4fe87f7593ad3d5f3677",
+ "cnf_vars": 165,
+ "extra_clauses": 0,
+ "n": 6,
+ "seconds": 0.3,
+ "solver": "cadical 3.1.1",
+ "status": "sat",
+ "symmetry": "none",
+ "witness": "r3_c6_N11.witness.json",
+ "witness_sha256": "f609d99f5bdb1c39a5f4e6c4fced470ab93abff8d1b2f05ed0c5a915fa708932"
+}

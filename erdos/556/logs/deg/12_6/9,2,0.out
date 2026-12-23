@@ -1,0 +1,15 @@
+CNF logs/deg/12_6/9,2,0/r3_c6_N12.cnf: 198 vars, 166397 clauses (5.3s)
+{
+ "N": 12,
+ "cmd": "/home/alexis/Documentos/git/General/erdos/tools/bin/cadical --binary=false -q logs/deg/12_6/9,2,0/r3_c6_N12.cnf logs/deg/12_6/9,2,0/r3_c6_N12.drat",
+ "cnf": "r3_c6_N12.cnf",
+ "cnf_clauses": 166397,
+ "cnf_sha256": "383558203ef392b510b0575387453a5cc18c8ee7686e7a92ace7f6c0231fa232",
+ "cnf_vars": 198,
+ "extra_clauses": 11,
+ "n": 6,
+ "seconds": 180.2,
+ "solver": "cadical 3.1.1",
+ "status": "timeout",
+ "symmetry": "fixed:9,2,0"
+}

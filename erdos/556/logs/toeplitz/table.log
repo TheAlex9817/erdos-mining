@@ -1,0 +1,256 @@
+n=3 N=3 N=3 n=3 differences=1 colourings=3 good=0 undecided-colourings=0
+difference sets: free=1 has-C_n=1 undecided=0
+n=3 N=4 N=4 n=3 differences=2 colourings=9 good=6 undecided-colourings=0
+difference sets: free=3 has-C_n=1 undecided=0
+n=3 N=5 N=5 n=3 differences=2 colourings=9 good=6 undecided-colourings=0
+difference sets: free=3 has-C_n=1 undecided=0
+n=3 N=6 N=6 n=3 differences=3 colourings=27 good=0 undecided-colourings=0
+difference sets: free=4 has-C_n=4 undecided=0
+n=3 N=7 N=7 n=3 differences=3 colourings=27 good=6 undecided-colourings=0
+difference sets: free=4 has-C_n=4 undecided=0
+n=3 N=8 N=8 n=3 differences=4 colourings=81 good=18 undecided-colourings=0
+difference sets: free=8 has-C_n=8 undecided=0
+n=3 N=9 N=9 n=3 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=4 has-C_n=12 undecided=0
+n=3 N=10 N=10 n=3 differences=5 colourings=243 good=48 undecided-colourings=0
+difference sets: free=14 has-C_n=18 undecided=0
+n=3 N=11 N=11 n=3 differences=5 colourings=243 good=30 undecided-colourings=0
+difference sets: free=11 has-C_n=21 undecided=0
+n=3 N=12 N=12 n=3 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=14 has-C_n=50 undecided=0
+n=3 N=13 N=13 n=3 differences=6 colourings=729 good=24 undecided-colourings=0
+difference sets: free=16 has-C_n=48 undecided=0
+n=3 N=14 N=14 n=3 differences=7 colourings=2187 good=18 undecided-colourings=0
+difference sets: free=31 has-C_n=97 undecided=0
+n=3 N=15 N=15 n=3 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=19 has-C_n=109 undecided=0
+n=3 N=16 N=16 n=3 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=45 has-C_n=211 undecided=0
+n=3 N=17 N=17 n=3 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=37 has-C_n=219 undecided=0
+n=3 N=18 N=18 n=3 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=56 has-C_n=456 undecided=0
+T(3) >= 14 (largest good N in [3,18]; scanned exhaustively)
+n=4 N=4 N=4 n=4 differences=2 colourings=9 good=0 undecided-colourings=0
+difference sets: free=2 has-C_n=2 undecided=0
+n=4 N=5 N=5 n=4 differences=2 colourings=9 good=6 undecided-colourings=0
+difference sets: free=3 has-C_n=1 undecided=0
+n=4 N=6 N=6 n=4 differences=3 colourings=27 good=6 undecided-colourings=0
+difference sets: free=4 has-C_n=4 undecided=0
+n=4 N=7 N=7 n=4 differences=3 colourings=27 good=6 undecided-colourings=0
+difference sets: free=4 has-C_n=4 undecided=0
+n=4 N=8 N=8 n=4 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=4 has-C_n=12 undecided=0
+n=4 N=9 N=9 n=4 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=5 has-C_n=11 undecided=0
+n=4 N=10 N=10 n=4 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=4 N=11 N=11 n=4 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=4 N=12 N=12 n=4 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=58 undecided=0
+n=4 N=13 N=13 n=4 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+T(4) >= 7 (largest good N in [4,13]; scanned exhaustively)
+n=5 N=5 N=5 n=5 differences=2 colourings=9 good=0 undecided-colourings=0
+difference sets: free=1 has-C_n=3 undecided=0
+n=5 N=6 N=6 n=5 differences=3 colourings=27 good=12 undecided-colourings=0
+difference sets: free=5 has-C_n=3 undecided=0
+n=5 N=7 N=7 n=5 differences=3 colourings=27 good=6 undecided-colourings=0
+difference sets: free=4 has-C_n=4 undecided=0
+n=5 N=8 N=8 n=5 differences=4 colourings=81 good=18 undecided-colourings=0
+difference sets: free=7 has-C_n=9 undecided=0
+n=5 N=9 N=9 n=5 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=5 has-C_n=11 undecided=0
+n=5 N=10 N=10 n=5 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=8 has-C_n=24 undecided=0
+n=5 N=11 N=11 n=5 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=5 N=12 N=12 n=5 differences=6 colourings=729 good=6 undecided-colourings=0
+difference sets: free=15 has-C_n=49 undecided=0
+n=5 N=13 N=13 n=5 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=5 N=14 N=14 n=5 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=25 has-C_n=103 undecided=0
+n=5 N=15 N=15 n=5 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=122 undecided=0
+n=5 N=16 N=16 n=5 differences=8 colourings=6561 good=6 undecided-colourings=0
+difference sets: free=26 has-C_n=230 undecided=0
+n=5 N=17 N=17 n=5 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=17 has-C_n=239 undecided=0
+n=5 N=18 N=18 n=5 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=42 has-C_n=470 undecided=0
+n=5 N=19 N=19 n=5 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=19 has-C_n=493 undecided=0
+T(5) >= 16 (largest good N in [5,19]; scanned exhaustively)
+n=6 N=6 N=6 n=6 differences=3 colourings=27 good=0 undecided-colourings=0
+difference sets: free=3 has-C_n=5 undecided=0
+n=6 N=7 N=7 n=6 differences=3 colourings=27 good=6 undecided-colourings=0
+difference sets: free=4 has-C_n=4 undecided=0
+n=6 N=8 N=8 n=6 differences=4 colourings=81 good=6 undecided-colourings=0
+difference sets: free=6 has-C_n=10 undecided=0
+n=6 N=9 N=9 n=6 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=5 has-C_n=11 undecided=0
+n=6 N=10 N=10 n=6 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=25 undecided=0
+n=6 N=11 N=11 n=6 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=6 N=12 N=12 n=6 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=6 N=13 N=13 n=6 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=6 N=14 N=14 n=6 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=8 has-C_n=120 undecided=0
+n=6 N=15 N=15 n=6 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=119 undecided=0
+T(6) >= 8 (largest good N in [6,15]; scanned exhaustively)
+n=7 N=7 N=7 n=7 differences=3 colourings=27 good=0 undecided-colourings=0
+difference sets: free=1 has-C_n=7 undecided=0
+n=7 N=8 N=8 n=7 differences=4 colourings=81 good=18 undecided-colourings=0
+difference sets: free=7 has-C_n=9 undecided=0
+n=7 N=9 N=9 n=7 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=5 has-C_n=11 undecided=0
+n=7 N=10 N=10 n=7 differences=5 colourings=243 good=30 undecided-colourings=0
+difference sets: free=11 has-C_n=21 undecided=0
+n=7 N=11 N=11 n=7 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=7 N=12 N=12 n=7 differences=6 colourings=729 good=48 undecided-colourings=0
+difference sets: free=16 has-C_n=48 undecided=0
+n=7 N=13 N=13 n=7 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=7 N=14 N=14 n=7 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=16 has-C_n=112 undecided=0
+n=7 N=15 N=15 n=7 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=119 undecided=0
+n=7 N=16 N=16 n=7 differences=8 colourings=6561 good=6 undecided-colourings=0
+difference sets: free=26 has-C_n=230 undecided=0
+n=7 N=17 N=17 n=7 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=247 undecided=0
+n=7 N=18 N=18 n=7 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=45 has-C_n=467 undecided=0
+n=7 N=19 N=19 n=7 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=10 has-C_n=502 undecided=0
+n=7 N=20 N=20 n=7 differences=10 colourings=59049 good=6 undecided-colourings=0
+difference sets: free=47 has-C_n=977 undecided=0
+n=7 N=21 N=21 n=7 differences=10 colourings=59049 good=0 undecided-colourings=0
+difference sets: free=8 has-C_n=1016 undecided=0
+n=7 N=22 N=22 n=7 differences=11 colourings=177147 good=0 undecided-colourings=0
+difference sets: free=79 has-C_n=1969 undecided=0
+n=7 N=23 N=23 n=7 differences=11 colourings=177147 good=0 undecided-colourings=0
+difference sets: free=23 has-C_n=2025 undecided=0
+n=7 N=24 N=24 n=7 differences=12 colourings=531441 good=6 undecided-colourings=0
+difference sets: free=83 has-C_n=4013 undecided=0
+n=7 N=25 N=25 n=7 differences=12 colourings=531441 good=0 undecided-colourings=0
+difference sets: free=24 has-C_n=4072 undecided=0
+n=7 N=26 N=26 n=7 differences=13 colourings=1594323 good=0 undecided-colourings=0
+difference sets: free=146 has-C_n=8046 undecided=0
+n=7 N=27 N=27 n=7 differences=13 colourings=1594323 good=0 undecided-colourings=0
+difference sets: free=35 has-C_n=8157 undecided=0
+T(7) >= 24 (largest good N in [7,27]; scanned exhaustively)
+n=8 N=8 N=8 n=8 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=4 has-C_n=12 undecided=0
+n=8 N=9 N=9 n=8 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=5 has-C_n=11 undecided=0
+n=8 N=10 N=10 n=8 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=25 undecided=0
+n=8 N=11 N=11 n=8 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=8 N=12 N=12 n=8 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=12 has-C_n=52 undecided=0
+n=8 N=13 N=13 n=8 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=8 N=14 N=14 n=8 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=12 has-C_n=116 undecided=0
+n=8 N=15 N=15 n=8 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=119 undecided=0
+n=8 N=16 N=16 n=8 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=8 has-C_n=248 undecided=0
+n=8 N=17 N=17 n=8 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=247 undecided=0
+n=8 N=18 N=18 n=8 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=14 has-C_n=498 undecided=0
+T(8) >= 0 (largest good N in [8,18]; scanned exhaustively)
+n=9 N=9 N=9 n=9 differences=4 colourings=81 good=0 undecided-colourings=0
+difference sets: free=2 has-C_n=14 undecided=0
+n=9 N=10 N=10 n=9 differences=5 colourings=243 good=30 undecided-colourings=0
+difference sets: free=11 has-C_n=21 undecided=0
+n=9 N=11 N=11 n=9 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=9 N=12 N=12 n=9 differences=6 colourings=729 good=48 undecided-colourings=0
+difference sets: free=16 has-C_n=48 undecided=0
+n=9 N=13 N=13 n=9 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=9 N=14 N=14 n=9 differences=7 colourings=2187 good=66 undecided-colourings=0
+difference sets: free=23 has-C_n=105 undecided=0
+n=9 N=15 N=15 n=9 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=119 undecided=0
+n=9 N=16 N=16 n=9 differences=8 colourings=6561 good=90 undecided-colourings=0
+difference sets: free=31 has-C_n=225 undecided=0
+n=9 N=17 N=17 n=9 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=247 undecided=0
+n=9 N=18 N=18 n=9 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=36 has-C_n=476 undecided=0
+n=9 N=19 N=19 n=9 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=10 has-C_n=502 undecided=0
+n=9 N=20 N=20 n=9 differences=10 colourings=59049 good=6 undecided-colourings=0
+difference sets: free=47 has-C_n=977 undecided=0
+n=9 N=21 N=21 n=9 differences=10 colourings=59049 good=0 undecided-colourings=0
+difference sets: free=15 has-C_n=1009 undecided=0
+n=9 N=22 N=22 n=9 differences=11 colourings=177147 good=0 undecided-colourings=0
+difference sets: free=79 has-C_n=1969 undecided=0
+n=9 N=23 N=23 n=9 differences=11 colourings=177147 good=0 undecided-colourings=0
+difference sets: free=12 has-C_n=2036 undecided=0
+n=9 N=24 N=24 n=9 differences=12 colourings=531441 good=6 undecided-colourings=0
+difference sets: free=92 has-C_n=4004 undecided=0
+n=9 N=25 N=25 n=9 differences=12 colourings=531441 good=0 undecided-colourings=0
+difference sets: free=14 has-C_n=4082 undecided=0
+n=9 N=26 N=26 n=9 differences=13 colourings=1594323 good=0 undecided-colourings=0
+difference sets: free=146 has-C_n=8046 undecided=0
+n=9 N=27 N=27 n=9 differences=13 colourings=1594323 good=0 undecided-colourings=0
+difference sets: free=11 has-C_n=8181 undecided=0
+n=9 N=28 N=28 n=9 differences=14 colourings=4782969 good=6 undecided-colourings=0
+difference sets: free=157 has-C_n=16227 undecided=0
+n=9 N=29 N=29 n=9 differences=14 colourings=4782969 good=0 undecided-colourings=0
+difference sets: free=29 has-C_n=16355 undecided=0
+n=9 N=30 N=30 n=9 differences=15 colourings=14348907 good=0 undecided-colourings=0
+difference sets: free=275 has-C_n=32493 undecided=0
+n=9 N=31 N=31 n=9 differences=15 colourings=14348907 good=0 undecided-colourings=0
+difference sets: free=31 has-C_n=32737 undecided=0
+n=9 N=32 N=32 n=9 differences=16 colourings=43046721 good=6 undecided-colourings=0
+difference sets: free=294 has-C_n=65242 undecided=0
+n=9 N=33 N=33 n=9 differences=16 colourings=43046721 good=0 undecided-colourings=0
+difference sets: free=47 has-C_n=65489 undecided=0
+n=9 N=34 N=34 n=9 differences=17 colourings=129140163 good=0 undecided-colourings=0
+difference sets: free=536 has-C_n=130536 undecided=0
+n=9 N=35 N=35 n=9 differences=17 colourings=129140163 good=0 undecided-colourings=0
+difference sets: free=35 has-C_n=131037 undecided=0
+n=9 N=36 N=36 n=9 differences=18 colourings=387420489 good=0 undecided-colourings=0
+difference sets: free=557 has-C_n=261587 undecided=0
+T(9) >= 32 (largest good N in [9,36]; scanned exhaustively)
+n=10 N=10 N=10 n=10 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=5 has-C_n=27 undecided=0
+n=10 N=11 N=11 n=10 differences=5 colourings=243 good=0 undecided-colourings=0
+difference sets: free=6 has-C_n=26 undecided=0
+n=10 N=12 N=12 n=10 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=12 has-C_n=52 undecided=0
+n=10 N=13 N=13 n=10 differences=6 colourings=729 good=0 undecided-colourings=0
+difference sets: free=7 has-C_n=57 undecided=0
+n=10 N=14 N=14 n=10 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=12 has-C_n=116 undecided=0
+n=10 N=15 N=15 n=10 differences=7 colourings=2187 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=119 undecided=0
+n=10 N=16 N=16 n=10 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=20 has-C_n=236 undecided=0
+n=10 N=17 N=17 n=10 differences=8 colourings=6561 good=0 undecided-colourings=0
+difference sets: free=9 has-C_n=247 undecided=0
+n=10 N=18 N=18 n=10 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=25 has-C_n=487 undecided=0
+n=10 N=19 N=19 n=10 differences=9 colourings=19683 good=0 undecided-colourings=0
+difference sets: free=10 has-C_n=502 undecided=0
+n=10 N=20 N=20 n=10 differences=10 colourings=59049 good=0 undecided-colourings=0
+difference sets: free=11 has-C_n=1013 undecided=0
+n=10 N=21 N=21 n=10 differences=10 colourings=59049 good=0 undecided-colourings=0
+difference sets: free=15 has-C_n=1009 undecided=0
+n=10 N=22 N=22 n=10 differences=11 colourings=177147 good=0 undecided-colourings=0
+difference sets: free=12 has-C_n=2036 undecided=0
+T(10) >= 0 (largest good N in [10,22]; scanned exhaustively)

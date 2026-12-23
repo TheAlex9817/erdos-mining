@@ -1,0 +1,63 @@
+odd n construction (R_3(C_n) >= 4n-3)
+n=  5 vertices= 16 OK colours=[24, 64, 32] components_colour0=[4, 4, 4, 4]
+n=  7 vertices= 24 OK colours=[60, 144, 72] components_colour0=[6, 6, 6, 6]
+n=  9 vertices= 32 OK colours=[112, 256, 128] components_colour0=[8, 8, 8, 8]
+n= 11 vertices= 40 OK colours=[180, 400, 200] components_colour0=[10, 10, 10, 10]
+n= 13 vertices= 48 OK colours=[264, 576, 288] components_colour0=[12, 12, 12, 12]
+n= 15 vertices= 56 OK colours=[364, 784, 392] components_colour0=[14, 14, 14, 14]
+n= 17 vertices= 64 OK colours=[480, 1024, 512] components_colour0=[16, 16, 16, 16]
+n= 19 vertices= 72 OK colours=[612, 1296, 648] components_colour0=[18, 18, 18, 18]
+n= 21 vertices= 80 OK colours=[760, 1600, 800] components_colour0=[20, 20, 20, 20]
+n= 23 vertices= 88 OK colours=[924, 1936, 968] components_colour0=[22, 22, 22, 22]
+n= 25 vertices= 96 OK colours=[1104, 2304, 1152] components_colour0=[24, 24, 24, 24]
+n= 27 vertices=104 OK colours=[1300, 2704, 1352] components_colour0=[26, 26, 26, 26]
+n= 29 vertices=112 OK colours=[1512, 3136, 1568] components_colour0=[28, 28, 28, 28]
+n= 31 vertices=120 OK colours=[1740, 3600, 1800] components_colour0=[30, 30, 30, 30]
+n= 33 vertices=128 OK colours=[1984, 4096, 2048] components_colour0=[32, 32, 32, 32]
+n= 35 vertices=136 OK colours=[2244, 4624, 2312] components_colour0=[34, 34, 34, 34]
+n= 37 vertices=144 OK colours=[2520, 5184, 2592] components_colour0=[36, 36, 36, 36]
+n= 39 vertices=152 OK colours=[2812, 5776, 2888] components_colour0=[38, 38, 38, 38]
+n= 41 vertices=160 OK colours=[3120, 6400, 3200] components_colour0=[40, 40, 40, 40]
+n= 43 vertices=168 OK colours=[3444, 7056, 3528] components_colour0=[42, 42, 42, 42]
+n= 45 vertices=176 OK colours=[3784, 7744, 3872] components_colour0=[44, 44, 44, 44]
+n= 47 vertices=184 OK colours=[4140, 8464, 4232] components_colour0=[46, 46, 46, 46]
+n= 49 vertices=192 OK colours=[4512, 9216, 4608] components_colour0=[48, 48, 48, 48]
+n= 51 vertices=200 OK colours=[4900, 10000, 5000] components_colour0=[50, 50, 50, 50]
+n= 53 vertices=208 OK colours=[5304, 10816, 5408] components_colour0=[52, 52, 52, 52]
+n= 55 vertices=216 OK colours=[5724, 11664, 5832] components_colour0=[54, 54, 54, 54]
+n= 57 vertices=224 OK colours=[6160, 12544, 6272] components_colour0=[56, 56, 56, 56]
+n= 59 vertices=232 OK colours=[6612, 13456, 6728] components_colour0=[58, 58, 58, 58]
+n= 61 vertices=240 OK colours=[7080, 14400, 7200] components_colour0=[60, 60, 60, 60]
+n= 63 vertices=248 OK colours=[7564, 15376, 7688] components_colour0=[62, 62, 62, 62]
+n= 65 vertices=256 OK colours=[8064, 16384, 8192] components_colour0=[64, 64, 64, 64]
+n= 67 vertices=264 OK colours=[8580, 17424, 8712] components_colour0=[66, 66, 66, 66]
+n= 69 vertices=272 OK colours=[9112, 18496, 9248] components_colour0=[68, 68, 68, 68]
+n= 71 vertices=280 OK colours=[9660, 19600, 9800] components_colour0=[70, 70, 70, 70]
+n= 73 vertices=288 OK colours=[10224, 20736, 10368] components_colour0=[72, 72, 72, 72]
+n= 75 vertices=296 OK colours=[10804, 21904, 10952] components_colour0=[74, 74, 74, 74]
+n= 77 vertices=304 OK colours=[11400, 23104, 11552] components_colour0=[76, 76, 76, 76]
+n= 79 vertices=312 OK colours=[12012, 24336, 12168] components_colour0=[78, 78, 78, 78]
+n= 81 vertices=320 OK colours=[12640, 25600, 12800] components_colour0=[80, 80, 80, 80]
+n= 83 vertices=328 OK colours=[13284, 26896, 13448] components_colour0=[82, 82, 82, 82]
+n= 85 vertices=336 OK colours=[13944, 28224, 14112] components_colour0=[84, 84, 84, 84]
+n= 87 vertices=344 OK colours=[14620, 29584, 14792] components_colour0=[86, 86, 86, 86]
+n= 89 vertices=352 OK colours=[15312, 30976, 15488] components_colour0=[88, 88, 88, 88]
+n= 91 vertices=360 OK colours=[16020, 32400, 16200] components_colour0=[90, 90, 90, 90]
+n= 93 vertices=368 OK colours=[16744, 33856, 16928] components_colour0=[92, 92, 92, 92]
+n= 95 vertices=376 OK colours=[17484, 35344, 17672] components_colour0=[94, 94, 94, 94]
+n= 97 vertices=384 OK colours=[18240, 36864, 18432] components_colour0=[96, 96, 96, 96]
+n= 99 vertices=392 OK colours=[19012, 38416, 19208] components_colour0=[98, 98, 98, 98]
+n=101 vertices=400 OK colours=[19800, 40000, 20000] components_colour0=[100, 100, 100, 100]
+odd verified for 49 values of n (5..101)
+even n= 6 N=11 colour 0: 11 vertices, longest path 9 vertices
+colour 1: 11 vertices, longest path 9 vertices
+colour 2: 11 vertices, longest path 9 vertices
+even n= 8 N=15 colour 0: 15 vertices, longest path 13 vertices
+colour 1: 15 vertices, longest path 13 vertices
+colour 2: 15 vertices, longest path 13 vertices
+even n=10 N=19 colour 0: 19 vertices, longest path 17 vertices
+colour 1: 19 vertices, longest path 17 vertices
+colour 2: 19 vertices, longest path 17 vertices
+even n=12 N=23 colour 0: 23 vertices, longest path 21 vertices
+colour 1: 23 vertices, longest path 21 vertices
+colour 2: 23 vertices, longest path 21 vertices
