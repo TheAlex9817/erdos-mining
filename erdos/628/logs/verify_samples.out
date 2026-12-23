@@ -1,0 +1,32 @@
+cross-check n=2: 2 graphs agree (chi, omega, every witness)
+cross-check n=3: 4 graphs agree (chi, omega, every witness)
+cross-check n=4: 11 graphs agree (chi, omega, every witness)
+cross-check n=5: 34 graphs agree (chi, omega, every witness)
+cross-check n=6: 156 graphs agree (chi, omega, every witness)
+cross-check n=7: 1044 graphs agree (chi, omega, every witness)
+cross-check n=8: 12346 graphs agree (chi, omega, every witness)
+verify-cert certificates/elt_n2.cert: 0 lines, 0 invalid
+verify-cert certificates/elt_n3.cert: 0 lines, 0 invalid
+verify-cert certificates/elt_n4.cert: 0 lines, 0 invalid
+verify-cert certificates/elt_n5.cert: 1 lines, 0 invalid
+verify-cert certificates/elt_n6.cert: 4 lines, 0 invalid
+verify-cert certificates/elt_n7.cert: 39 lines, 0 invalid
+verify-cert certificates/elt_n8.cert: 568 lines, 0 invalid
+verify-cert certificates/elt_n9.cert: 18811 lines, 0 invalid
+verify-cert certificates/elt_n10_sample.cert: 1181 lines, 0 invalid
+verify-cert certificates/elt_n11_r0_sample.cert: 820 lines, 0 invalid
+verify-cert certificates/elt_n11_r10_sample.cert: 909 lines, 0 invalid
+verify-cert certificates/elt_n11_r11_sample.cert: 958 lines, 0 invalid
+verify-cert certificates/elt_n11_r12_sample.cert: 811 lines, 0 invalid
+verify-cert certificates/elt_n11_r13_sample.cert: 1020 lines, 0 invalid
+verify-cert certificates/elt_n11_r14_sample.cert: 1042 lines, 0 invalid
+verify-cert certificates/elt_n11_r15_sample.cert: 930 lines, 0 invalid
+verify-cert certificates/elt_n11_r1_sample.cert: 866 lines, 0 invalid
+verify-cert certificates/elt_n11_r2_sample.cert: 770 lines, 0 invalid
+verify-cert certificates/elt_n11_r3_sample.cert: 873 lines, 0 invalid
+verify-cert certificates/elt_n11_r4_sample.cert: 876 lines, 0 invalid
+verify-cert certificates/elt_n11_r5_sample.cert: 929 lines, 0 invalid
+verify-cert certificates/elt_n11_r6_sample.cert: 915 lines, 0 invalid
+verify-cert certificates/elt_n11_r7_sample.cert: 893 lines, 0 invalid
+verify-cert certificates/elt_n11_r8_sample.cert: 864 lines, 0 invalid
+verify-cert certificates/elt_n11_r9_sample.cert: 835 lines, 0 invalid

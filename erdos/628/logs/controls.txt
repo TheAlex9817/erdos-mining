@@ -1,0 +1,24 @@
+=== C scanner controls, --force mode (checks pairs even when chi == omega) ===
+K3, K4, K5 are complete, so the conjecture hypothesis omega<chi fails;
+they are used only to prove the scanner can detect a failed split.
+FAIL Bw a=2 b=2
+FAIL C~ a=2 b=3
+FAIL D~{ a=2 b=4
+FAIL D~{ a=3 b=3
+exit=2 (expected 2)
+
+=== C scanner positive controls: C5 (2,2), Petersen (2,2), Groetzsch (2,3) ===
+Dhc 2 2 3
+IheA@GUAo 2 2 3
+JhdLA_gc?N_ 2 3 3
+exit=0 (expected 0)
+
+=== verifier negative controls: corrupted certificate lines must be rejected ===
+original ELT line: G?`vBo 2 2 11
+corrupted (a+1):   G?`vBo 3 2 11
+invalid witness: G?`vBo 3 2 11
+verify-cert /tmp/628_bad_elt.txt: 1 lines, 1 invalid
+original DC line:  DC K~~~~~~~~~~~ 12 12 66
+corrupted (k-1):   DC K~~~~~~~~~~~ 11 12 66
+chromatic number mismatch: DC K~~~~~~~~~~~ 11 12 66
+verify-dc /tmp/628_bad_dc.txt: 1 lines, 1 invalid

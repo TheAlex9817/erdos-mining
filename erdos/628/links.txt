@@ -1,0 +1,53 @@
+Erdos problem #628 -- sources, tools and prior work
+====================================================
+
+Problem statement
+-----------------
+[1] erdosproblems.com #628 (authoritative wording, Thomas Bloom's collection)
+    https://www.erdosproblems.com/628
+[2] Erdos Problem a Day tracker #628 (status "still open", formal statement)
+    https://erdosproblemaday.com/problem/628
+[3] Formal Conjectures (Google DeepMind), Erdős #628 Lean statement and variants
+    https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/628.lean
+
+Original literature and partial results
+---------------------------------------
+[4] P. Erdos, Problem 2, Theory of Graphs (Proc. Colloq. Tihany 1966),
+    Academic Press / Akadémiai Kiadó (1968), 361.  Original question, a=b=3.
+[5] W. G. Brown, H. A. Jung, On odd circuits in chromatic graphs,
+    Acta Math. Acad. Sci. Hungar. 20 (1969), 129-134.  Proves (3,3) and (2,3).
+[6] M. Stiebitz, K5 is the only double-critical 5-chromatic graph,
+    Discrete Math. 64 (1987), 91-93.
+    https://doi.org/10.1016/0012-365x(87)90242-1
+[7] Z.-X. Song, A survey on the Erdos-Lovasz Tihany conjecture,
+    Adv. Math. (China) 51 (2022), 259-274.
+    https://sciences.ucf.edu/math/zxsong/wp-content/uploads/sites/13/2022/02/Survey_V1.pdf
+    (records the pairs (2,2),(2,3),(2,4),(3,3),(3,4),(3,5) as the solved ones,
+     and the results for line graphs, quasi-line graphs, alpha(G)=2, and
+     graphs with alpha(G)>=3 and no hole of length 4..2alpha-1)
+[8] J. Balogh, A. Kostochka, N. Prince, M. Stiebitz, The Erdos-Lovasz Tihany
+    conjecture for quasi-line graphs, Discrete Math. 309 (2009), 3985-3991.
+[9] K. Kawarabayashi, A. Pedersen, B. Toft, double-critical graph conjecture
+    paper [KPT10], as cited in [7], Section 4 (no K_{k-1}, delta >= k+1 for
+    non-complete double-critical graphs).
+[10] Clique minors in double-critical graphs (arXiv:1603.06964), a survey of
+    the double-critical graph conjecture.
+    https://arxiv.org/abs/1603.06964
+
+Prior machine-assisted work on this problem
+------------------------------------------
+[11] Erdos Problem a Day working report on #628 (2026-07-27), which reports a
+    double-critical census through 12 vertices.
+    https://erdosproblemaday.com/report/628
+[12] PARTIAL submissions to erdosproblemaday.com by D. Balsa (2026-12-21)
+    and A. Menauges (2026-11-30).  This directory does not claim novelty
+    over them; it is an independent, unpruned-through-10-vertices
+    reproduction with its own certificates and verifier.
+
+Tools
+-----
+[13] nauty / geng (B. D. McKay and A. Piperno), exhaustive generation of
+    non-isomorphic graphs.
+    https://users.cecs.anu.edu.au/~bdm/nauty/
+[14] GCC 16.2.1 (C compiler used for elt628.c)
+    https://gcc.gnu.org/

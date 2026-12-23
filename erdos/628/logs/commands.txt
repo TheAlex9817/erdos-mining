@@ -1,0 +1,58 @@
+Exact commands used (directory: erdos/628 in the repository)
+=============================================================
+
+Environment
+  gcc --version        GCC 16.2.1 20261029 (Red Hat 16.2.1-3)
+  geng (nauty)         nauty 2.9.3
+  python3 --version    Python 3.15.2
+  uname -srm           Linux 7.3.8-200.fc44.x86_64 x86_64
+  nproc                16
+
+Build
+  gcc -O2 -march=native -Wall -Wextra -o code/elt628 code/elt628.c
+
+Direct exhaustive ELT scans (all graphs on n vertices, n = 2..9)
+  geng -q N | code/elt628 --mode elt --summary logs/elt_nN.summary \
+                          > certificates/elt_nN.cert
+
+Direct exhaustive ELT scan n = 10 (20 MB stream, sampled afterwards)
+  geng -q 10 | code/elt628 --mode elt --summary logs/elt_n10.summary \
+                           > tmp/elt_n10_full.cert
+  sha256sum tmp/elt_n10_full.cert          # 4a66d614... ef5ca7c6
+  geng -q 10 | code/elt628 --mode elt --cert-mod 1000 --summary /dev/null \
+                           > certificates/elt_n10_sample.cert
+
+Direct exhaustive ELT scan n = 11 (16 residue classes, sampled)
+  code/run_elt_n11.sh
+  # equivalent to, for r = 0..15:
+  #   geng -q 11 r/16 | code/elt628 --mode elt \
+  #        --summary logs/elt_n11_r$r.summary > tmp/elt_n11_r$r.cert
+  #   sha256sum tmp/elt_n11_r$r.cert > logs/elt_n11_r$r.sha256
+  #   awk 'NR % 10000 == 0' tmp/elt_n11_r$r.cert \
+  #        > certificates/elt_n11_r${r}_sample.cert
+  python3 code/merge_summary.py logs/elt_n11_r*.summary > logs/elt_n11.summary
+
+Double-critical census
+  for n in 2 3 4 5 6 7 8 9; do
+      geng -q $n | code/elt628 --mode dc >> certificates/dc_full_n2_9.txt
+  done
+  geng -q 10      | code/elt628 --mode dc > certificates/dc_n10.txt
+  geng -q -d6 11  | code/elt628 --mode dc > certificates/dc_n11_d6.txt
+  geng -q -d7 12  | code/elt628 --mode dc > certificates/dc_n12_d7.txt
+  code/run_dc_n11_full.sh     # unpruned n = 11, 16 residue classes
+
+Independent verifier
+  python3 code/verify_elt628.py --self-test
+  for n in 2 3 4 5 6 7 8 9; do
+      python3 code/verify_elt628.py --cross-check $n
+  done
+  python3 code/verify_elt628.py --verify-cert certificates/elt_n8.cert
+  python3 code/verify_elt628.py --verify-dc certificates/dc_n12_d7.txt
+  python3 code/verify_elt628.py --verify-dc-complete 8 \
+                               --dc-file certificates/dc_n8.txt
+  python3 code/verify_elt628.py --summary-check 10 logs/elt_n10.summary \
+                               --cert-file tmp/elt_n10_full.cert
+
+Controls
+  printf 'Bw\nC~\nD~{\n' | code/elt628 --mode elt --force --summary /dev/null
+  printf 'Dhc\nIheA@GUAo\nJhdLA_gc?N_\n' | code/elt628 --mode elt --summary /dev/null

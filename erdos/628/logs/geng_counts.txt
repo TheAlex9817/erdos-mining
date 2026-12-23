@@ -1,0 +1,24 @@
+Graph counts used (nauty 2.9.3, geng), all reproduced by the scans here
+======================================================================
+
+All graphs (no restriction), as reported by geng -u and matched exactly by
+the per-run aggregate summaries of elt628:
+
+  n = 2          2
+  n = 3          4
+  n = 4          11
+  n = 5          34
+  n = 6          156
+  n = 7          1,044
+  n = 8          12,346
+  n = 9          274,668
+  n = 10         12,005,168
+  n = 11         1,018,997,864
+
+Restricted counts used for the double-critical census:
+
+  geng -d6 11    868,311        (cross-check run)
+  geng -d7 12    7,808,882      (census at 12 vertices)
+
+  geng -d7 13 was started for information only and did not finish within
+  120 s; nothing at n = 13 is claimed in this directory.

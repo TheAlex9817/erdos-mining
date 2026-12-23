@@ -1,0 +1,8 @@
+self-test chi: 208 graphs n<=6 agree (subset DP == set partitions)
+control Bw        a=2 b=2 chi=3 omega=3 split=False (expected False)
+control C~        a=2 b=3 chi=4 omega=4 split=False (expected False)
+control D~{       a=2 b=4 chi=5 omega=5 split=False (expected False)
+control D~{       a=3 b=3 chi=5 omega=5 split=False (expected False)
+control C5        a=2 b=2 chi=3 omega=2 split=True (expected True)
+control Groetzsch a=2 b=3 chi=4 omega=2 split=True (expected True)
+control Petersen  a=2 b=2 chi=3 omega=2 split=True (expected True)

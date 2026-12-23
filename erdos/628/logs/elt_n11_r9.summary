@@ -1,0 +1,8 @@
+n=11 chi= 2 graphs=      2638 nonperfect=         0 pairs=         0 witnessed=         0 failed=0
+n=11 chi= 3 graphs=   3996554 nonperfect=      7902 pairs=      7902 witnessed=      7902 failed=0
+n=11 chi= 4 graphs=  39796298 nonperfect=   2880726 pairs=   2880726 witnessed=   2880726 failed=0
+n=11 chi= 5 graphs=  16684150 nonperfect=   2684533 pairs=   5369066 witnessed=   5369066 failed=0
+n=11 chi= 6 graphs=    958002 nonperfect=     48749 pairs=     97498 witnessed=     97498 failed=0
+n=11 chi= 7 graphs=     21697 nonperfect=       265 pairs=       795 witnessed=       795 failed=0
+n=11 chi= 8 graphs=       341 nonperfect=         1 pairs=         3 witnessed=         3 failed=0
+n=11 chi= 9 graphs=        21 nonperfect=         0 pairs=         0 witnessed=         0 failed=0

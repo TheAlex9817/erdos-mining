@@ -1,0 +1,12 @@
+verify-dc certificates/dc_n10.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n11_d6.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n11_full.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n12_d7.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n2.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n3.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n4.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n5.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n6.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n7.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n8.txt: 1 lines, 0 invalid
+verify-dc certificates/dc_n9.txt: 1 lines, 0 invalid
