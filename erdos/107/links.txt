@@ -1,0 +1,13 @@
+https://www.erdosproblems.com/107
+https://erdosproblemaday.com/problem/107
+https://erdosproblemaday.com/report/107
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/107.lean
+https://en.wikipedia.org/wiki/Happy_ending_problem
+https://oeis.org/A000051
+https://arxiv.org/abs/2512.24061
+https://arxiv.org/abs/2206.04260
+https://arxiv.org/abs/1604.08657
+https://arxiv.org/abs/1710.11415
+https://doi.org/10.1017/S144618110000300X
+https://doi.org/10.1016/j.ejc.2017.06.010
+https://doi.org/10.4230/LIPIcs.SoCG.2025.13

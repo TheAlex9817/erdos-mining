@@ -1,0 +1,19 @@
+Session environment
+===================
+date: 2026-12-23 (Europe/Madrid)
+host: Linux 7.3.8-200.fc44.x86_64, 16 CPUs, 14 GiB RAM
+python: Python 3.15.2 (linuxbrew)
+solvers: erdos/tools/bin/cadical (CaDiCaL 3.1.1),
+         erdos/tools/bin/drat-trim (05.22.2023),
+         erdos/tools/bin/cake_lpr, erdos/tools/bin/lrat-check
+         kissat 4.0.5 (built from https://github.com/arminbiere/kissat
+         in /tmp/opencode/kissat, only used for parallel probes)
+agent: SubQ Savant 1.4 (OpenCode), thinking=max; human operator thealex9817
+
+Commands (all from erdos/107 unless noted)
+------------------------------------------
+selftests:      cd src && python3 selftest.py
+cnf:            cd src && python3 erdos107.py --n N --k K [--no-a-cap A] [--no-b-cup B] [--fix-orientation] --out ../cnf/NAME.cnf
+certify:        ../tools/sat.sh certify cnf/NAME.cnf certs/NAME
+model check:    cd src && python3 check_model.py ../cnf/NAME.cnf ../logs/NAME.solver.log --n N --k K [...]
+extend:         cd src && python3 extend32.py --base B --out ../cnf/extB.cnf [--solve]

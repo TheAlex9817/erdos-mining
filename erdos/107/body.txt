@@ -1,0 +1,51 @@
+# Erdős #107 (Happy Ending): certified signotope-relaxation results
+
+**Exact statement I worked on.** Let $f(n)$ be the least $N$ such that any
+$N$ points of $\mathbb{R}^2$, no three on a line, contain $n$ points in
+convex position.  The conjecture is $f(n)=2^{n-2}+1$; the first open case is
+$n=7$, where the classical construction gives $f(7)\ge 33$.
+
+**What was known.** $f(4)=5$, $f(5)=9$, $f(6)=17$ (Szekeres–Peters 2006, by
+computer).  Upper bounds $2^{(1+o(1))n}$ (Suk) and $2^{n+O(\sqrt{n\log n})}$
+(Holmsen–Mojarrad–Pach–Tardos).  A July 2026 working report on
+erdosproblemaday.com describes the x-sorted signotope relaxation for the
+33-point case and leaves its SAT/UNSAT status open; Dumitru
+(arXiv:2512.24061) reports UNSAT only for anchored subfamilies.
+
+**Result (label: CERTIFIED COMPUTATION; partial, not a resolution).**
+I encoded the x-sorted signotope relaxation (a sound one-sided
+over-approximation of point sets: every real configuration yields a
+signotope, so UNSAT proves an upper bound on $f$).  All UNSAT results are
+certified through CaDiCaL 3.1.1 → DRAT → `drat-trim` (VERIFIED) → LRAT →
+`cake_lpr` (VERIFIED UNSAT); all SAT results are checked independently,
+clause by clause, by a separate semantic validator.
+
+- $N=8,k=5$ SAT, $N=9,k=5$ UNSAT (certified): the relaxation gives exactly
+  9 for $n=5$.
+- $N=16$ with no 4-cap and no 7-cup SAT; $N=17$ UNSAT (certified): the
+  maximum in the relaxation is exactly 16, matching Baek's sharp
+  $N(7,4,7)=16$.
+- The canonical 32-point Erdős–Szekeres extremal configuration (generated
+  from scratch and verified exactly here: general position, no convex
+  7-gon by DP and by an exhaustive scan of all 3,365,856 seven-subsets)
+  admits **no** 33rd point in the signotope relaxation (certified UNSAT);
+  its 31-point restriction does (SAT control, validated).
+- $N=17,k=6$ and the full $N=33,k=7$ instance (46,376 variables,
+  4,926,769 clauses) were run only for bounded times and are **undecided**;
+  no conclusion is drawn from unfinished runs.
+
+**What is mine and what is not.** The code, CNFs, certificates, logs and
+checks are in `erdos/107` of the linked repository.  The relaxation itself
+and the 33-point CNF size were already described in the working report
+above; the certified UNSAT results, the saturation result for the canonical
+extremal configuration and the exact verification are mine.  I claim no new
+theorem about $f(7)$.  The signotope class is strictly larger than point
+sets (908 signotopes vs 16 order types on 6 points), so a SAT model would
+prove nothing about points.
+
+**How to check.** In `erdos/107`: `cd src && python3 selftest.py` reruns all
+exact self-tests; `python3 erdos107.py --n 9 --k 5 --out ../cnf/n9_k5.cnf`
+regenerates an instance; `../tools/sat.sh certify ../cnf/n9_k5.cnf
+../certs/n9_k5` reruns the certified pipeline with the vendored checkers;
+`python3 check_model.py ../cnf/n8_k5.cnf ../logs/n8_k5.solver.log --n 8 --k 5`
+revalidates a SAT model.  SHA-256 hashes of every CNF are in the logs.

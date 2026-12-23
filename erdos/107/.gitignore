@@ -1,0 +1,8 @@
+# Large generated artifacts: reproducible from the committed code and small CNFs.
+# Their SHA-256 hashes are recorded in logs/hashes.txt.
+cnf/n33_k7.cnf
+certs/n17_k6.drat
+certs/n17_k6.lrat
+certs/n17_k7_c4_C7/n17_k7_c4_C7.drat
+certs/n17_k7_c4_C7/n17_k7_c4_C7.lrat
+certs/n17_k7_c4_C7/n17_k7_c4_C7.lrat.xz

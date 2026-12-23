@@ -1,0 +1,22 @@
+signotope counts n=4,5,6: OK (8, 62, 908)
+4-set convexity criterion on 2222 real configurations: OK
+real point sets 200 are signotopes: OK
+lower construction k=4: 4 points, DP max convex subset 3: OK
+lower construction k=5: 8 points, DP max convex subset 4: OK
+lower construction k=6: 16 points, DP max convex subset 5: OK
+lower construction k=7: 32 points, DP max convex subset 6: OK
+lower construction k=8: 64 points, DP max convex subset 7: OK
+32-point witness: exhaustive C(32,7) scan finds no convex 7-gon: OK
+32-point witness signotope has no all-convex 7-subset: OK
+Traceback (most recent call last):
+  File "/home/alexis/Documentos/git/General/erdos/107/src/selftest.py", line 136, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/alexis/Documentos/git/General/erdos/107/src/selftest.py", line 129, in main
+    test_encoder_counts()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/alexis/Documentos/git/General/erdos/107/src/selftest.py", line 106, in test_encoder_counts
+    assert nv == 680 + 2380
+           ^^^^^^^^^^^^^^^^
+AssertionError
+EXIT:1
