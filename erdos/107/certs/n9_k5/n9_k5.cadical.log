@@ -35,24 +35,24 @@ c         MB    restarts   redundant    glue  trail      remaining
 c          level     rate       size/glu tier1 irredundant
 c 
 c *  0.00  5  0 0   0  0    0    0 0.0 0 0 2 6  0% 2142 210 100%
-c {  0.00  6  0 0   0  0    0    0 0.0 0 0 2 6  0% 2142 210 100%
+c {  0.00  5  0 0   0  0    0    0 0.0 0 0 2 6  0% 2142 210 100%
 c -  0.00  6 24 1  40  5  301  150 1.6 9 6 2 6 57% 2066 210 100%
 c -  0.01  6 18 2  67  3  735  367 1.8 10 5 2 6 60% 1978 210 100%
 c }  0.01  6 16 2  82  3 1003  550 1.8 10 5 2 6 58% 1940 210 100%
 c [  0.01  6  0 2  82  0 1003  550 0.0 0 0 2 6  0% 1940 210 100%
 c O  0.01  6 30 2  82 42 1004  551 5.0 10 2 2 6 48% 1940 210 100%
-c -  0.01  7 12 3  82  2 1414  707 1.9 9 5 2 6 56% 1903 210 100%
-c ]  0.02  7 10 3  82  1 1851 1013 1.9 9 5 2 6 53% 1879 210 100%
-c {  0.02  7 16 3  82  3 1851 1013 1.8 10 5 2 6 58% 1879 210 100%
-c -  0.02  7 14 4  88  2 2354 1212 1.8 9 5 2 6 56% 1856 210 100%
+c -  0.02  6 12 3  82  2 1414  707 1.9 9 5 2 6 56% 1903 210 100%
+c ]  0.02  6 10 3  82  1 1851 1013 1.9 9 5 2 6 53% 1879 210 100%
+c {  0.02  6 16 3  82  3 1851 1013 1.8 10 5 2 6 58% 1879 210 100%
+c -  0.03  7 14 4  88  2 2354 1212 1.8 9 5 2 6 56% 1856 210 100%
 c i  0.03  7 12 4  88  2 2702 1401 1.8 9 5 2 6 54% 1854 209 100%
 c F  0.03  7 12 4  92  2 3008 1617 1.8 9 5 2 6 53% 1853 209 100%
 c i  0.03  7 12 4  92  2 3028 1631 1.8 9 5 2 6 53% 1853 208 99%
-c i  0.03  7 11 4  92  2 3173 1728 1.8 9 5 2 6 52% 1853 202 96%
-c i  0.03  7 11 4  92  2 3226 1753 1.8 8 5 2 6 52% 1853 180 86%
-c i  0.03  7 11 4  92  2 3228 1754 1.8 8 5 2 6 52% 1853 179 85%
-c }  0.03  7 11 4  92  2 3230 1754 1.8 8 5 2 6 52% 1853 155 74%
-c 0  0.03  7 11 4  92  2 3230 1754 1.8 8 5 2 6 52% 1853 155 74%
+c i  0.04  7 11 4  92  2 3173 1728 1.8 9 5 2 6 52% 1853 202 96%
+c i  0.04  7 11 4  92  2 3226 1753 1.8 8 5 2 6 52% 1853 180 86%
+c i  0.04  7 11 4  92  2 3228 1754 1.8 8 5 2 6 52% 1853 179 85%
+c }  0.04  7 11 4  92  2 3230 1754 1.8 8 5 2 6 52% 1853 155 74%
+c 0  0.04  7 11 4  92  2 3230 1754 1.8 8 5 2 6 52% 1853 155 74%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
@@ -72,17 +72,17 @@ c (percentage relative to process time for solving)
 c 
 c       ticks  percent     rate         real   solve
 c 
-c     1.0e+06   96.89%  3.6e+07         0.03   95.47% search              
-c     9.9e+05   95.11%  3.6e+07         0.03   94.62% unstable            
-c     3.2e+04    3.11%  2.7e+07         0.00    4.09% simplify            
-c     0.0e+00    0.00%  0.0e+00         0.00    3.27% parse               
-c     2.7e+04    2.56%  3.8e+07         0.00    2.43% sweep               
-c     0.0e+00    0.00%  0.0e+00         0.00    1.29% congruence          
-c     1.9e+04    1.78%  9.3e+07         0.00    0.68% lucky               
-c     2.5e+03    0.24%  9.9e+07         0.00    0.09% backbone            
-c     3.2e+03    0.31%  2.2e+08         0.00    0.05% probe               
+c     1.0e+06   96.89%  3.1e+07         0.03   95.29% search              
+c     9.9e+05   95.11%  3.0e+07         0.03   94.38% unstable            
+c     3.2e+04    3.11%  2.3e+07         0.00    4.14% simplify            
+c     0.0e+00    0.00%  0.0e+00         0.00    2.99% parse               
+c     2.7e+04    2.56%  3.2e+07         0.00    2.39% sweep               
+c     0.0e+00    0.00%  0.0e+00         0.00    1.36% congruence          
+c     1.9e+04    1.78%  7.2e+07         0.00    0.74% lucky               
+c     2.5e+03    0.24%  8.2e+07         0.00    0.09% backbone            
+c     3.2e+03    0.31%  1.6e+08         0.00    0.06% probe               
 c   ====================================================================
-c     1.0e+06  100.00%  3.6e+07         0.03   95.85% solve               
+c     1.0e+06  100.00%  3.0e+07         0.03   95.19% solve               
 c 
 c last line shows process time for solving
 c (percentage relative to total process time)
@@ -92,16 +92,16 @@ c
 c backbone_phases:                     2     1615.00     interval             
 c clauses:                          4760
 c collections:                         4      807.50     interval             
-c conflicts:                        3230   110428.52 per second               
+c conflicts:                        3230    93115.71 per second               
 c congruence_rounds:                   1     3230.00     interval             
-c decisions:                        5549   189711.42 per second               
+c decisions:                        5549   159968.75 per second               
 c decompositions:                      1     3230.00     interval             
 c deduplications:                      1     3230.00     interval             
 c eager_subsumed:                    482       45.05 %   subsumed             
 c inprobingphases:                     1     3230.00     interval             
 c otfs_strengthened:                 531       16.44 %   conflicts            
 c otfs_subsumed:                     294        9.10 %   conflicts            
-c propagations:                    88016        3.01 M   per second           
+c propagations:                    88016        2.54 M   per second           
 c reduced:                           379       14.44 %   learned_clauses      
 c reductions:                          4      807.50     interval             
 c rephased:                            2     1615.00     interval             
@@ -114,7 +114,7 @@ c stable_phases_total:                 1     3230.00     interval
 c strengthened:                      531       11.16 %   clauses              
 c subsumed:                         1070       22.48 %   clauses              
 c sweepings:                           1     3230.00     interval             
-c ticks:                         1042563       35.64 M   per second           
+c ticks:                         1042563       30.06 M   per second           
 c transitive_rounds:                   1     3230.00     interval             
 c variables_original:                210      100.00 %   vars                 
 c vars:                              210
@@ -135,9 +135,9 @@ c
 c 
 c --- [ resources ] ----------------------------------------------------------
 c 
-c total process time since initialization:         0.03    seconds
-c total real time since initialization:            0.03    seconds
-c maximum resident set size of process:            6.66    MB
+c total process time since initialization:         0.04    seconds
+c total real time since initialization:            0.04    seconds
+c maximum resident set size of process:            6.54    MB
 c 
 c --- [ shutting down ] ------------------------------------------------------
 c 

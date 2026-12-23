@@ -1,0 +1,37 @@
+Erdős problem #107 — evidence index
+==================================
+
+What is here
+------------
+README.md     full report: statement, prior work, method, results, limits
+body.txt      the text intended for the erdosproblemaday.com submission
+links.txt     every external source used
+verify_all.sh regenerates the CNFs and reruns every certificate and check
+src/          encoder, independent model checker, exact geometry, self-tests
+cnf/          generated CNFs (small instances; n33 by script, hash recorded)
+certs/        DRAT/LRAT certificates and their verification logs
+logs/         solver logs, environment record, hashes, time budget and outcomes
+
+Certified facts (UNSAT = CaDiCaL proof, drat-trim VERIFIED, LRAT, cake_lpr
+VERIFIED UNSAT; SAT = clause-by-clause independent validation)
+--------------------------------------------------------------------------
+1. N=9, k=5 signotope relaxation: UNSAT.  With N=8 SAT this gives exactly
+   S(5)=9=f(5).
+2. N=17, k=7, no 4-cap, no 7-cup: UNSAT.  With N=16 SAT this gives exactly
+   16 in the relaxation, matching Baek's sharp N(7,4,7)=16.
+3. Canonical 32-point Erdős–Szekeres extremal signotope + one point to the
+   right: UNSAT.  The 31-point restriction + one point: SAT (control).
+
+Undecided after the 75-minute budget (2026-12-23, logs/final_runs.txt)
+---------------------------------------------------------------------
+- N=17, k=6 (would give S(6)<=17): CaDiCaL and the no-6-cap/no-6-cup
+  variant ran 75 and 55 minutes; incomplete DRAT proofs were discarded.
+- N=33, k=7, the full 46376-var / 4926769-clause relaxation: CaDiCaL 73 min
+  and Kissat 58 min, no result.  UNSAT would prove f(7)=33; nothing was
+  decided.
+
+What this is not
+----------------
+No resolution of #107.  The signotope relaxation is strictly weaker than
+point sets, so SAT proves nothing about the conjecture.  The extension
+result concerns one fixed 32-point signotope with the new point rightmost.

@@ -27,3 +27,7 @@ d5b998736b3213933f294d95c9ad98b2e99c905478375b4cd29316623a8c4c18  ../tools/bin/c
 
 # solver version
 3.1.1
+
+# INCOMPLETE DRAT files of the undecided n17_k6 runs (deleted, NOT certificates)
+# 1e6d740f4c587f1cc1c946b43b3650f114d38558f02d97a793347c406b07e809  certs/n17_k6.drat (2.4 GB)
+# 56fdc65932cb42e3773e1b929850386b6401f25b3f08de6156d31507e4407661  certs/n17_k6_c6C6.drat (1.6 GB)

@@ -1,0 +1,35 @@
+Final outcomes of the long runs (cut at 2026-12-23 14:40 CET)
+===============================================================
+Rule: a run with no 's SATISFIABLE/UNSATISFIABLE' line is UNDECIDED.
+Undecided runs are not evidence for either answer; their partial proofs
+are not certificates and were deleted (sizes/hashes recorded below).
+
+1) N=33, k=7, full signotope relaxation, CaDiCaL 3.1.1 (no proof logging)
+   started 13:26, killed 14:41, wall 73m38s
+   last progress line (verbatim):
+     c exit 0
+     c raising signal 15 (SIGTERM)
+   result: none
+
+2) N=33, k=7, Kissat 4.0.5 --seed=7
+   started 13:41, killed 14:41, wall 58m05s
+   last progress line (verbatim):
+     c process-time:                        51m 34s            3093.89 seconds
+     c raising signal 15 (SIGTERM)
+   result: none
+
+3) N=17, k=6, CaDiCaL 3.1.1 with DRAT logging
+   started 13:25, killed 14:41, wall 75m11s
+   last progress line (verbatim):
+     c exit 0
+     c raising signal 15 (SIGTERM)
+   result: none; incomplete DRAT 2.4 GB, sha256 1e6d740f4c587f1cc1c946b43b3650f114d38558f02d97a793347c406b07e809 (at deletion), deleted
+
+4) N=17, k=6, no 6-cap/no 6-cup (implied clauses), CaDiCaL 3.1.1 with DRAT
+   started 13:45, killed 14:41, wall 54m45s
+   last progress line (verbatim):
+     c exit 0
+     c raising signal 15 (SIGTERM)
+   result: none; incomplete DRAT 1.6 GB, sha256 56fdc65932cb42e3773e1b929850386b6401f25b3f08de6156d31507e4407661 (at deletion), deleted
+
+5) verify_all.sh: COMPLETED, exit 0 (see logs/verify_all.log)

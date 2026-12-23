@@ -17,7 +17,7 @@ Clauses
         (o(a,b,c), o(a,b,d), o(a,c,d), o(b,c,d))
     has at most one sign change (8 forbidden patterns out of 16).
   * the 8 clauses reifying q.
-  * for every k-subset: at least one of its 4-subsets is convex (forbids a
+  * for every k-subset: at least one of its 4-subsets is NON-convex (forbids a
     convex k-gon, because a point set is in convex position iff every
     4-subset is).
   * optional: no a-cap (every a-subset has a positive triple) and

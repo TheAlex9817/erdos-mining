@@ -18,7 +18,8 @@ over-approximation of point sets: every real configuration yields a
 signotope, so UNSAT proves an upper bound on $f$).  All UNSAT results are
 certified through CaDiCaL 3.1.1 → DRAT → `drat-trim` (VERIFIED) → LRAT →
 `cake_lpr` (VERIFIED UNSAT); all SAT results are checked independently,
-clause by clause, by a separate semantic validator.
+clause by clause, by a separate semantic validator.  Everything is
+reproduced end-to-end by one script in the repository.
 
 - $N=8,k=5$ SAT, $N=9,k=5$ UNSAT (certified): the relaxation gives exactly
   9 for $n=5$.
@@ -31,10 +32,11 @@ clause by clause, by a separate semantic validator.
   admits **no** 33rd point in the signotope relaxation (certified UNSAT);
   its 31-point restriction does (SAT control, validated).
 - $N=17,k=6$ and the full $N=33,k=7$ instance (46,376 variables,
-  4,926,769 clauses) were run only for bounded times and are **undecided**;
-  no conclusion is drawn from unfinished runs.
+  4,926,769 clauses) were run for a bounded time only (75 and 73 minutes of
+  CaDiCaL, plus Kissat probes) and are **undecided**.  No conclusion is
+  drawn from unfinished runs; the incomplete proofs were discarded.
 
-**What is mine and what is not.** The code, CNFs, certificates, logs and
+**What is mine and what is not.**  The code, CNFs, certificates, logs and
 checks are in `erdos/107` of the linked repository.  The relaxation itself
 and the 33-point CNF size were already described in the working report
 above; the certified UNSAT results, the saturation result for the canonical
@@ -43,9 +45,8 @@ theorem about $f(7)$.  The signotope class is strictly larger than point
 sets (908 signotopes vs 16 order types on 6 points), so a SAT model would
 prove nothing about points.
 
-**How to check.** In `erdos/107`: `cd src && python3 selftest.py` reruns all
-exact self-tests; `python3 erdos107.py --n 9 --k 5 --out ../cnf/n9_k5.cnf`
-regenerates an instance; `../tools/sat.sh certify ../cnf/n9_k5.cnf
-../certs/n9_k5` reruns the certified pipeline with the vendored checkers;
-`python3 check_model.py ../cnf/n8_k5.cnf ../logs/n8_k5.solver.log --n 8 --k 5`
-revalidates a SAT model.  SHA-256 hashes of every CNF are in the logs.
+**How to check.** In `erdos/107`, `./verify_all.sh` regenerates every CNF,
+reruns the certified UNSAT pipelines with the vendored checkers and
+revalidates every SAT model.  CNF and certificate SHA-256 hashes are in
+`logs/hashes.txt`; the run policy and outcomes are in `logs/time_budget.txt`
+and `logs/final_runs.txt`.

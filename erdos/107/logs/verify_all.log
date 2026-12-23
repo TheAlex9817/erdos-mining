@@ -1,0 +1,57 @@
+== exact self-tests
+signotope counts n=4,5,6: OK (8, 62, 908)
+4-set convexity criterion on 2222 real configurations: OK
+real point sets 200 are signotopes: OK
+lower construction k=4: 4 points, DP max convex subset 3: OK
+lower construction k=5: 8 points, DP max convex subset 4: OK
+lower construction k=6: 16 points, DP max convex subset 5: OK
+lower construction k=7: 32 points, DP max convex subset 6: OK
+lower construction k=8: 64 points, DP max convex subset 7: OK
+32-point witness: exhaustive C(32,7) scan finds no convex 7-gon: OK
+32-point witness signotope has no all-convex 7-subset: OK
+encoder variable/clause counts: OK
+brute-force signotope decisions n=4,5,6: OK
+ALL SELF-TESTS PASSED
+== regenerate every CNF (small instances only; n33 is 1 GB)
+wrote ../cnf/n8_k5.cnf: 126 vars, 1176 clauses
+wrote ../cnf/n9_k5.cnf: 210 vars, 2142 clauses
+wrote ../cnf/n16_k6.cnf: 2380 vars, 37128 clauses
+wrote ../cnf/n17_k6.cnf: 3060 vars, 50456 clauses
+wrote ../cnf/n16_k7_c4_C7.cnf: 2380 vars, 53820 clauses
+wrote ../cnf/n17_k7_c4_C7.cnf: 3060 vars, 79356 clauses
+wrote ../cnf/ext31.cnf: 4960 vars, 101562 clauses, 29642 convex 6-subsets
+wrote ../cnf/ext32.cnf: 5456 vars, 119008 clauses, 39648 convex 6-subsets
+== CNF hashes
+c92e7fa47715a1b5201088f694063c42cbd709cf11a15838800d7fed4ea437f3  cnf/ext31.cnf
+07c9fd00066a2165e226ef11802864da411afddd08a0ac417f109151fccf9fa7  cnf/ext32.cnf
+523702be91ef238c66fb7fb0745b68e3e7d73ec3557bd4d56eaaa6ab79e95408  cnf/n16_k6.cnf
+6e543bcaf7978cb24421411e14374f8a13cfb20a4171f4fdbcfc9bfce95e76d0  cnf/n16_k7_c4_C7.cnf
+e17ed4101990a83c4faac942ddfa6bba047e79618dad0e338df4969e1847d1aa  cnf/n17_k6_c6C6.cnf
+b905f37145788e68a95dc05fde6a1dd61239e46281aa551ba6d3b225a759ce09  cnf/n17_k6.cnf
+325c2ba5be92ddb1b6c673210bff45c97266e7d4db1d34cbdfa702dd9f486b41  cnf/n17_k7_c4_C7.cnf
+abe8b9657e800ae7917349fa3cfa10039feaa2866509e7ad040007ed695ea218  cnf/n33_k7.cnf
+69ae91ba56ea6ebe7ca2356ae34cf5c803b546d972fcdc602c632198a734fd92  cnf/n8_k5.cnf
+dbe98c52be468b1b9a6a57aa41e840324b940cad103b94c6a3ceee358b083aa5  cnf/n9_k5.cnf
+== certified UNSAT pipelines (CaDiCaL -> DRAT -> drat-trim -> LRAT -> cake_lpr)
+UNSAT certified: cnf/n9_k5.cnf
+  DRAT: certs/n9_k5/n9_k5.drat
+  LRAT: certs/n9_k5/n9_k5.lrat
+UNSAT certified: cnf/n17_k7_c4_C7.cnf
+  DRAT: certs/n17_k7_c4_C7/n17_k7_c4_C7.drat
+  LRAT: certs/n17_k7_c4_C7/n17_k7_c4_C7.lrat
+UNSAT certified: cnf/ext32.cnf
+  DRAT: certs/ext32/ext32.drat
+  LRAT: certs/ext32/ext32.lrat
+== SAT model revalidation (needs the committed solver logs)
+OK: 1176 clauses satisfied, valid signotope
+largest all-convex subset found by scan (k<=5): 4
+OK: 37128 clauses satisfied, valid signotope
+largest all-convex subset found by scan (k<=6): 5
+OK: 53820 clauses satisfied, valid signotope
+largest all-convex subset found by scan (k<=6): 6
+no 4-cap: OK
+no 7-cup: OK
+wrote ../cnf/ext31.cnf: 4960 vars, 101562 clauses, 29642 convex 6-subsets
+model validated: signotope on 32 elements, no all-convex 7-subset
+ALL REPRODUCED
+EXIT:0

@@ -1,0 +1,24 @@
+Time budget for the long runs (set 2026-12-23 13:48 CET)
+=======================================================
+n33_k7 CaDiCaL probe (no proof)   started 13:26  cut at 14:40 if undecided
+n33_k7 Kissat probe               started 13:41  cut at 14:40 if undecided
+n17_k6 CaDiCaL (DRAT proof)        started 13:25  cut at 14:40 if undecided
+n17_k6_c6C6 CaDiCaL (DRAT proof)   started 13:45  cut at 14:40 if undecided
+verify_all.sh (reproduction)      started 13:45  expected < 10 min
+A run that returns SAT/UNSAT is kept; an undecided run at the cut is killed
+after its log and proof sizes are recorded.  Unfinished runs are not evidence.
+
+Final outcomes at the 14:40 cut (2026-12-23)
+============================================
+n33_k7 CaDiCaL   ran 73 min   UNDECIDED, SIGTERM
+n33_k7 Kissat    ran 58 min   UNDECIDED, SIGTERM
+n17_k6 CaDiCaL   ran 75 min   UNDECIDED, SIGTERM
+n17_k6_c6C6      ran 55 min   UNDECIDED, SIGTERM
+(the exact solver statistics are in the corresponding logs/*.log files)
+verify_all.sh    COMPLETED (ALL REPRODUCED, exit 0)
+
+The n17_k6 and n17_k6_c6C6 DRAT files were incomplete (no final empty clause):
+  n17_k6.drat     2.4 GB  sha256 1e6d740f4c587f1cc1c946b43b3650f114d38558f02d97a793347c406b07e809
+  n17_k6_c6C6.drat 1.6 GB sha256 56fdc65932cb42e3773e1b929850386b6401f25b3f08de6156d31507e4407661
+They are NOT certificates (no drat-trim/cake_lpr verification was possible) and
+were deleted after hashing.  No unfinished run is used as evidence anywhere.

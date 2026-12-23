@@ -19,7 +19,7 @@ that $f(n)=2^{n-2}+1$.
 
 | Fact | Source |
 | --- | --- |
-| $f(3)=3$, $f(4)=5$ (Klein/E. Klein, 1931) | classical |
+| $f(3)=3$ (trivial), $f(4)=5$ (Esther Klein, 1931) | classical |
 | $f(5)=9$ (Turán–Makai, published 1935/1960) | classical |
 | $f(6)=17$ (Szekeres–Peters 2006, computer) | DOI 10.1017/S144618110000300X |
 | Lower bound $f(n) \ge 2^{n-2}+1$ | Erdős–Szekeres 1935/60–61 |
@@ -79,6 +79,13 @@ SAT of the CNF proves nothing about points: signotopes need not be realizable.
   types (there are 908 signotopes but only 16 order types on 6 elements).
 - UNSAT in this class is a valid geometric upper bound; SAT is not a
   counterexample and is not evidence against the conjecture.
+- The extension result fixes one specific 32-point signotope (the canonical
+  construction) and puts the new point last in the x-order.  It says nothing
+  about other 32-point configurations or other insertion positions.
+- The full `N=33` and `N=17, k=6` runs were stopped at a 75-minute budget with
+  no result; unfinished runs are not evidence for either answer.  No
+  claim about `f(7)` beyond `33 <= f(7)` is made here, and nothing here
+  resolves Erdős problem #107.
 
 ## Results
 
@@ -97,35 +104,53 @@ subset scan).
 | `N=8, k=5` | SAT | `S(5) >= 9` |
 | `N=9, k=5` | UNSAT (certified) | `S(5) <= 9`, so `S(5) = f(5) = 9` |
 | `N=16, k=6` | SAT | `S(6) >= 17` |
-| `N=17, k=6` | open in this session (bounded solver runs) | would give `S(6) <= 17` |
+| `N=17, k=6` | undecided at the 75-minute cut (CaDiCaL and Kissat, no result) | would give `S(6) <= 17` |
 | `N=16, no 4-cap, no 7-cup, k=7` | SAT | `N(7,4,7) >= 16` |
 | `N=17, no 4-cap, no 7-cup, k=7` | UNSAT (certified) | `N(7,4,7) <= 16`, matching Baek's sharp value |
 | canonical 32-point ES configuration + 1 point | UNSAT (certified) | that extremal signotope does not extend to 33 |
 | 31-point restriction + 1 point | SAT (validated) | positive control for the extension encoding |
-| `N=33, k=7` (full relaxation) | open in this session | UNSAT would prove `f(7) = 33` |
+| `N=33, k=7` (full relaxation) | undecided at the cut (73 min CaDiCaL, 58 min Kissat) | UNSAT would prove `f(7) = 33` |
 
 Lower-bound witness: the $2^{k-2}$-point integer construction is generated
 from scratch (`src/points107.py`) and checked exactly.  For `k=7` it is 32
 points, verified in general position, with largest convex subset 6 by the
 dynamic programme and by an exhaustive scan of all `C(32,7)=3 365 856`
-7-subsets.  For `k=8` (64 points) the DP gives 7.  For `k=4,5,6` the DP and
-the exhaustive scan agree.
+7-subsets.  For `k=8` (64 points) the DP gives 7.  For `k=4,5,6` an
+exhaustive scan independently confirms that no convex `k`-gon exists.
 
 Self-tests (`src/selftest.py`, all passing): signotope counts on 4,5,6
 elements are 8, 62, 908; the 4-set convexity criterion agrees with an exact
 hull test on 2 222 real quadruples; the construction is verified for
-`k=4..8`; the 32-point signotope has no all-convex 7-subset; encoder
+`k=4..8` (DP gives `k-1`, and for `k<=6` an exhaustive scan finds no convex
+`k`-gon); the 32-point signotope has no all-convex 7-subset; encoder
 variable and clause counts match the closed formulas; and the small
 signotope decisions `f(4)=5`, `f(5)>6` are reproduced by brute force.
+A side computation: on 6 elements all 908 signotopes also satisfy the
+rank-3 oriented-matroid Grassmann–Plücker axiom, so the signotope and
+oriented-matroid classes do not separate below `n=7`.
+
+End-to-end wiring check: the real 8-point and 16-point constructions were
+turned into complete variable assignments and every literal clause of
+`cnf/n8_k5.cnf` and `cnf/n16_k6.cnf` was checked against them
+(`src/eval_points.py --emit-model`, then `src/check_model.py`), so the
+encoder's variable mapping is validated on genuine point sets, not only the
+predicates.
 
 ### The 33-point probe
 
-`cnf/n33_k7.cnf` (46 376 variables, 4 926 769 clauses, SHA-256 in
-`logs/n33_k7.sha256`) was generated in 57 s.  CaDiCaL was run for a bounded
-time as a probe; the log is `logs/n33_k7.probe1.log`.  No conclusion is drawn
-from an unfinished run.  The instance is a sound one-sided relaxation: UNSAT
-would prove `f(7) <= 33`, SAT would only exhibit a possibly non-realizable
-signotope.
+`cnf/n33_k7.cnf` (46 376 variables, 4 926 769 clauses, SHA-256
+`abe8b965...695ea218` recorded in `logs/hashes.txt`) was generated in 57 s.
+CaDiCaL 3.1.1 ran on it for 73 minutes and Kissat 4.0.5 (seed 7) for 58
+minutes; both were stopped at the cut with no SAT/UNSAT answer
+(`logs/final_runs.txt`).  No conclusion is drawn from an unfinished run.
+The instance is a sound one-sided relaxation: UNSAT would prove
+`f(7) <= 33`, SAT would only exhibit a possibly non-realizable signotope.
+
+The same cut stopped two attempts on `N=17, k=6`: plain CaDiCaL (75 min,
+a 2.4 GB incomplete DRAT) and CaDiCaL with the implied no-6-cap/no-6-cup
+clauses (55 min, a 1.6 GB incomplete DRAT).  Both are undecided; the
+incomplete proofs were hashed and discarded, never treated as certificates.
+`logs/time_budget.txt` records the exact policy and outcomes.
 
 ## Reproduction
 
@@ -137,5 +162,5 @@ cd src
 python3 selftest.py
 python3 erdos107.py --n 9 --k 5 --out ../cnf/n9_k5.cnf
 cd ..
-tools/sat.sh certify cnf/n9_k5.cnf certs/n9_k5     # from erdos/: ../tools/sat.sh
+../tools/sat.sh certify cnf/n9_k5.cnf certs/n9_k5
 ```

@@ -20,7 +20,7 @@ c
 c reading DIMACS file from 'cnf/ext32.cnf'
 c opening file to read 'cnf/ext32.cnf'
 c found 'p cnf 5456 119008' header
-c parsed 119008 clauses in 0.08 seconds process time
+c parsed 119008 clauses in 0.10 seconds process time
 c 
 c --- [ options ] ------------------------------------------------------------
 c 
@@ -34,19 +34,19 @@ c  seconds  reduction conflicts       size tier2       variables
 c         MB    restarts   redundant    glue  trail         remaining
 c          level     rate       size/glu tier1  irredundant
 c 
-c *  0.08 20  0 0   0  0    0    0 0.0 0 0 2 6  0% 118776 5456 100%
-c {  0.11 28  0 0   0  0    0    0 0.0 0 0 2 6  0% 118776 5456 100%
-c i  0.12 29 59 0   0 43  139   52 1.4 5 4 2 6  9% 118757 5455 100%
-c i  0.13 29 37 0   0 27  225   56 1.5 5 3 2 6 20% 118688 5449 100%
-c i  0.13 29 37 0   0 27  227   56 1.5 5 3 2 6 19% 118688 5448 100%
-c i  0.13 29 37 0   0 26  230   56 1.5 5 3 2 6 19% 118686 5440 100%
-c i  0.13 29 36 0   0 26  231   56 1.5 5 3 2 6 19% 118686 5431 100%
-c i  0.13 29 36 0   0 26  233   56 1.5 5 3 2 6 19% 118686 5418 99%
-c i  0.14 29 34 0   0 24  248   62 1.5 5 3 2 6 19% 118680 5414 99%
-c i  0.14 29 34 0   0 24  254   64 1.5 5 3 2 6 19% 118678 5413 99%
-c i  0.14 29 34 0   0 24  255   64 1.5 5 3 2 6 19% 118678 5410 99%
-c }  0.14 29 33 0   0 23  258   65 1.5 5 3 2 6 19% 118678 5401 99%
-c 0  0.14 29 33 0   0 23  258   65 1.5 5 3 2 6 19% 118678 5401 99%
+c *  0.10 20  0 0   0  0    0    0 0.0 0 0 2 6  0% 118776 5456 100%
+c {  0.14 28  0 0   0  0    0    0 0.0 0 0 2 6  0% 118776 5456 100%
+c i  0.16 29 59 0   0 43  139   52 1.4 5 4 2 6  9% 118757 5455 100%
+c i  0.18 29 37 0   0 27  225   56 1.5 5 3 2 6 20% 118688 5449 100%
+c i  0.18 29 37 0   0 27  227   56 1.5 5 3 2 6 19% 118688 5448 100%
+c i  0.18 29 37 0   0 26  230   56 1.5 5 3 2 6 19% 118686 5440 100%
+c i  0.18 29 36 0   0 26  231   56 1.5 5 3 2 6 19% 118686 5431 100%
+c i  0.18 29 36 0   0 26  233   56 1.5 5 3 2 6 19% 118686 5418 99%
+c i  0.18 29 34 0   0 24  248   62 1.5 5 3 2 6 19% 118680 5414 99%
+c i  0.18 29 34 0   0 24  254   64 1.5 5 3 2 6 19% 118678 5413 99%
+c i  0.18 29 34 0   0 24  255   64 1.5 5 3 2 6 19% 118678 5410 99%
+c }  0.18 29 33 0   0 23  258   65 1.5 5 3 2 6 19% 118678 5401 99%
+c 0  0.18 29 33 0   0 23  258   65 1.5 5 3 2 6 19% 118678 5401 99%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
@@ -66,13 +66,13 @@ c (percentage relative to process time for solving)
 c 
 c       ticks  percent     rate         real   solve
 c 
-c     0.0e+00    0.00%  0.0e+00         0.08  145.18% parse               
-c     1.9e+06  100.00%  3.3e+07         0.06   99.12% search              
-c     8.9e+05   47.68%  3.1e+07         0.03   50.31% unstable            
-c     9.8e+05   52.32%  3.6e+07         0.03   48.81% lucky               
+c     0.0e+00    0.00%  0.0e+00         0.10  114.92% parse               
+c     1.9e+06  100.00%  2.2e+07         0.09   99.28% search              
+c     8.9e+05   47.68%  2.0e+07         0.04   51.42% unstable            
+c     9.8e+05   52.32%  2.4e+07         0.04   47.86% lucky               
 c     0.0e+00    0.00%  0.0e+00         0.00    0.00% simplify            
 c   ====================================================================
-c     1.9e+06  100.00%  3.3e+07         0.06   40.67% solve               
+c     1.9e+06  100.00%  2.2e+07         0.09   46.36% solve               
 c 
 c last line shows process time for solving
 c (percentage relative to total process time)
@@ -80,18 +80,18 @@ c
 c --- [ statistics ] ---------------------------------------------------------
 c 
 c clauses:                        118858
-c conflicts:                         258     4579.90 per second               
-c decisions:                        5219    92645.31 per second               
+c conflicts:                         258     3008.11 per second               
+c decisions:                        5219    60850.06 per second               
 c eager_subsumed:                     16        7.41 %   subsumed             
 c otfs_strengthened:                 148       57.36 %   conflicts            
 c otfs_subsumed:                     100       38.76 %   conflicts            
-c propagations:                    49994        0.89 M   per second           
+c propagations:                    49994        0.58 M   per second           
 c searches:                            1
 c shrunken:                          171       27.90 %   learned_literals     
 c shrunken_minimize:                   8        1.31 %   learned_literals     
 c strengthened:                      148        0.12 %   clauses              
 c subsumed:                          216        0.18 %   clauses              
-c ticks:                         1866662       33.14 M   per second           
+c ticks:                         1866662       21.76 M   per second           
 c variables_original:               5456      100.00 %   vars                 
 c vars:                             5456
 c 
@@ -111,9 +111,9 @@ c
 c 
 c --- [ resources ] ----------------------------------------------------------
 c 
-c total process time since initialization:         0.14    seconds
-c total real time since initialization:            0.14    seconds
-c maximum resident set size of process:           28.92    MB
+c total process time since initialization:         0.19    seconds
+c total real time since initialization:            0.19    seconds
+c maximum resident set size of process:           28.98    MB
 c 
 c --- [ shutting down ] ------------------------------------------------------
 c 

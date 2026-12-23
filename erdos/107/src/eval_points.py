@@ -33,6 +33,7 @@ def main(argv=None):
     ap.add_argument("--k", type=int, required=True)
     ap.add_argument("--no-a-cap", type=int, default=None)
     ap.add_argument("--no-b-cup", type=int, default=None)
+    ap.add_argument("--emit-model", default=None)
     args = ap.parse_args(argv)
     pts = lower_construction(args.k)
     assert len(pts) == args.n, (len(pts), args.n)
@@ -60,6 +61,17 @@ def main(argv=None):
                   no_b_cup=args.no_b_cup)
     print("all semantic predicates of the %d-var/%d-clause encoding hold"
           % (enc.nvars, enc.nclauses))
+    if args.emit_model:
+        lits = []
+        for t, v in enc.o.items():
+            lits.append(v if sign[t] == 1 else -v)
+        for t, v in enc.q.items():
+            lits.append(v if convex4(sign, t) else -v)
+        with open(args.emit_model, "w") as fh:
+            fh.write("s SATISFIABLE\n")
+            for i in range(0, len(lits), 20):
+                fh.write("v " + " ".join(map(str, lits[i:i + 20])) + " 0\n")
+        print("model written to", args.emit_model)
     return 0
 
 
