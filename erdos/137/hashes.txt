@@ -1,0 +1,10 @@
+# SHA-256 of the evidence files, 2026-12-23T15:26:34Z
+# code
+49fed483dc6eadfaf97839342e0124bb59c853f1636af84d1c178ce6566fb1fe  code/powerful_search.cpp
+08fd603c504ed7eebe08f36c292351582ba56dc516d5867e74c92d38c5369a68  code/verify_powerful.py
+# logs
+fd9c2fb1b61bdf97320a6a60282d74c9203c8e3d85dca253399e11cdd690d169  logs/crosscheck_1e5.log
+a7f877cd7f09cdb5fe934d0e750cdf6c61f84736a2fb2c85b16e9d12227780e0  logs/crosscheck_random.log
+c2772a678296fd965a3e3108f73c2451d4fc6f4f899bad49152fbd87fb483103  logs/search_1e11.log
+6cedb32bf91bc507bb326e3d140cd296c4ecc6a3193c766e774c4f954170caa2  logs/search_1e6.log
+c2ed914b458aeb0d4e3cfb6437e0e6dc950c8ddbab26e4cea4ed14ba234cdfaa  logs/search_1e9.log

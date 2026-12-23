@@ -1,0 +1,22 @@
+N=1000000 kmax=12 primes<=1001: 168 threads=8
+# nmax 1000000 kmin 2 kmax 12 threads 8
+# m in [1,1000012] with rem[m]==1 (powerful up to primes > sqrt): 2027
+HIT k=2 n=8
+HIT k=2 n=288
+HIT k=2 n=675
+HIT k=2 n=9800
+HIT k=2 n=12167
+HIT k=2 n=235224
+HIT k=2 n=332928
+HIT k=2 n=465124
+k=2 hits=8
+k=3 hits=0
+k=4 hits=0
+k=5 hits=0
+k=6 hits=0
+k=7 hits=0
+k=8 hits=0
+k=9 hits=0
+k=10 hits=0
+k=11 hits=0
+k=12 hits=0

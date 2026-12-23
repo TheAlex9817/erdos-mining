@@ -1,0 +1,6 @@
+# random n cross-check (C++ sieve vs Python full factorization)
+# n: 311812082,6057312441,4254111643,5287770839,1498987941,7820609140
+MATCH: 66 verdicts identical
+n=311812082 k=2 verdict=no	n=311812082 k=2 verdict=no
+n=311812082 k=3 verdict=no	n=311812082 k=3 verdict=no
+n=311812082 k=4 verdict=no	n=311812082 k=4 verdict=no

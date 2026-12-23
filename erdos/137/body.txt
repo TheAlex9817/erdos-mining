@@ -1,0 +1,11 @@
+Erdős #137 (powerful products of consecutive integers): PARTIAL verified computational result.
+
+Exact statement: N is powerful if p | N implies p² | N; for k ≥ 3, can the product of k consecutive positive integers ever be powerful?
+
+What was known: Erdős–Selfridge (1975): the product of k ≥ 2 consecutive integers is never a perfect power. k = 2 is exceptional: infinitely many n have n(n+1) powerful (8·9, 288·289, ...; problem #364). Erdős conjectured the answer is no for k ≥ 3. A verified community submission (A. H. Sahir, Dec 2026) proves n(n²−1) is never powerful for 1 < n ≤ 10^18 via the consecutive-powerful-numbers reduction (no three consecutive powerful numbers below 9·10^18; 802,428,838 odd powerful n ≤ 10^18 checked). A partial submission (R. R. Kawane, Dec 2026) reports k = 3, 4 verified to 10^16 and a claimed 10^24 run.
+
+What I verified: for k = 3..12 and every n ≤ 10^11, P = n(n+1)...(n+k−1) is not powerful (the log gives the exact range, per-k counts and the k = 2 control hits). Method with a proved exactness lemma: for p | P, distinct factors have gcd dividing |i−j| < k, so a prime p > k−1 divides exactly one factor and must appear squared there, while for p ≤ k−1 only Σ v_p(n+i) ≠ 1 matters. A segmented sieve computes m with all primes > k−1 squared; the scan applies the lemma exactly in uint64 arithmetic. An independent implementation (full trial factorization and exponent accumulation) agrees on all n ≤ 10^5 for k ≤ 10 and on 66 verdicts at random n up to 10^10. Controls: k = 2 finds 8, 288, 675, 9800, 12167, 235224, 332928, 465124; a deliberately broken test accepting a lone 3 reports n = 2, 48 while the correct one reports none.
+
+Limits: a search cannot disprove the existence of an example. For k = 3, 4 the verified prior record (10^16–10^18) is far above my 10^11 range, so those are consistency checks; for k ≥ 5 I found no earlier computational record, so the range statement is the result. This is not a proof of Erdős's conjecture.
+
+Tools: SubQ Savant 1.4 (opencode-go) in an OpenCode session (max thinking) wrote the C++ searcher and the Python verifier; all outputs are exact integer computations, no other tools.
