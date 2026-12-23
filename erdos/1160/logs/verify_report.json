@@ -1,0 +1,354 @@
+{
+ "per_m": [
+  {
+   "m": 0,
+   "N": 1,
+   "g(2^m)": 1,
+   "max_n<=N": 1,
+   "argmax": [
+    1
+   ],
+   "second_max": null,
+   "ratio_max_over_second": null,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 1,
+   "N": 2,
+   "g(2^m)": 1,
+   "max_n<=N": 1,
+   "argmax": [
+    1,
+    2
+   ],
+   "second_max": null,
+   "ratio_max_over_second": null,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 2,
+   "N": 4,
+   "g(2^m)": 2,
+   "max_n<=N": 2,
+   "argmax": [
+    4
+   ],
+   "second_max": 1,
+   "ratio_max_over_second": 2.0,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 3,
+   "N": 8,
+   "g(2^m)": 5,
+   "max_n<=N": 5,
+   "argmax": [
+    8
+   ],
+   "second_max": 2,
+   "ratio_max_over_second": 2.5,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 4,
+   "N": 16,
+   "g(2^m)": 14,
+   "max_n<=N": 14,
+   "argmax": [
+    16
+   ],
+   "second_max": 5,
+   "ratio_max_over_second": 2.8,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 5,
+   "N": 32,
+   "g(2^m)": 51,
+   "max_n<=N": 51,
+   "argmax": [
+    32
+   ],
+   "second_max": 15,
+   "ratio_max_over_second": 3.4,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 6,
+   "N": 64,
+   "g(2^m)": 267,
+   "max_n<=N": 267,
+   "argmax": [
+    64
+   ],
+   "second_max": 52,
+   "ratio_max_over_second": 5.134615384615385,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 7,
+   "N": 128,
+   "g(2^m)": 2328,
+   "max_n<=N": 2328,
+   "argmax": [
+    128
+   ],
+   "second_max": 267,
+   "ratio_max_over_second": 8.719101123595506,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 8,
+   "N": 256,
+   "g(2^m)": 56092,
+   "max_n<=N": 56092,
+   "argmax": [
+    256
+   ],
+   "second_max": 2328,
+   "ratio_max_over_second": 24.09450171821306,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 9,
+   "N": 512,
+   "g(2^m)": 10494213,
+   "max_n<=N": 10494213,
+   "argmax": [
+    512
+   ],
+   "second_max": 56092,
+   "ratio_max_over_second": 187.08929972188548,
+   "source_g(2^m)": "computed (GAP)"
+  },
+  {
+   "m": 10,
+   "N": 1024,
+   "g(2^m)": 49487367289,
+   "max_n<=N": 49487367289,
+   "argmax": [
+    1024
+   ],
+   "second_max": 10494213,
+   "ratio_max_over_second": 4715.6816131900505,
+   "source_g(2^m)": "cited (Burrell 2021)"
+  },
+  {
+   "m": 11,
+   "N": 2048,
+   "g(2048)_lower": 1774274116992170,
+   "max_n<=2047": 49487367289,
+   "argmax_n<=2047": [
+    1024
+   ]
+  }
+ ],
+ "sum_variant": [
+  {
+   "m": 1,
+   "sum_n<2^m": 1,
+   "g(2^m)": 1,
+   "holds": true
+  },
+  {
+   "m": 2,
+   "sum_n<2^m": 3,
+   "g(2^m)": 2,
+   "holds": false
+  },
+  {
+   "m": 3,
+   "sum_n<2^m": 9,
+   "g(2^m)": 5,
+   "holds": false
+  },
+  {
+   "m": 4,
+   "sum_n<2^m": 28,
+   "g(2^m)": 14,
+   "holds": false
+  },
+  {
+   "m": 5,
+   "sum_n<2^m": 93,
+   "g(2^m)": 51,
+   "holds": false
+  },
+  {
+   "m": 6,
+   "sum_n<2^m": 319,
+   "g(2^m)": 267,
+   "holds": false
+  },
+  {
+   "m": 7,
+   "sum_n<2^m": 1268,
+   "g(2^m)": 2328,
+   "holds": true
+  },
+  {
+   "m": 8,
+   "sum_n<2^m": 7012,
+   "g(2^m)": 56092,
+   "holds": true
+  },
+  {
+   "m": 9,
+   "sum_n<2^m": 92804,
+   "g(2^m)": 10494213,
+   "holds": true
+  },
+  {
+   "m": 10,
+   "sum_n<2^m": 11759892,
+   "g(2^m)": 49487367289,
+   "holds": true
+  },
+  {
+   "m": 11,
+   "sum_n<2048": 49910538480,
+   "g(2048)_lower": 1774274116992170,
+   "holds_given_lower": true
+  }
+ ],
+ "controls": {},
+ "checks": [
+  {
+   "name": "m=0: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=1: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=2: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=2: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=3: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=3: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=4: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=4: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=5: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=5: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=6: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=6: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=7: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=7: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=8: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=8: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=9: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=9: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=10: max_{n<=2^m} g(n) == g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=10: the maximum is attained only at n=2^m",
+   "pass": true
+  },
+  {
+   "name": "m=11: max_{n<=2047} g(n) <= cited lower bound for g(2048)",
+   "pass": true
+  },
+  {
+   "name": "m=11: the lower bound is actually needed (max_{n<=2047} g(n) > 4e10)",
+   "pass": true
+  },
+  {
+   "name": "m=7: sum_(n<2^m) g(n) <= g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=8: sum_(n<2^m) g(n) <= g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=9: sum_(n<2^m) g(n) <= g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=10: sum_(n<2^m) g(n) <= g(2^m)",
+   "pass": true
+  },
+  {
+   "name": "m=11: sum_(n<2048) g(n) <= cited lower bound for g(2048)",
+   "pass": true
+  },
+  {
+   "name": "sum variant fails for m=6 (so 'sufficiently large m' is not vacuous)",
+   "pass": true
+  },
+  {
+   "name": "classical anchors n<=16 match the hand classification",
+   "pass": true
+  },
+  {
+   "name": "negative control: naive monotonicity is false (g(24)=15 > g(16)=14)",
+   "pass": true
+  },
+  {
+   "name": "negative control: naive monotonicity is false (g(48)=52 > g(32)=51)",
+   "pass": true
+  },
+  {
+   "name": "planted failure: checker rejects g(24) > g(32) at m=5",
+   "pass": true
+  },
+  {
+   "name": "planted failure: checker rejects g(8) > g(8) at m=3",
+   "pass": true
+  },
+  {
+   "name": "planted failure: checker rejects a wrong g(1024) at m=10",
+   "pass": true
+  }
+ ],
+ "result": "PASS"
+}

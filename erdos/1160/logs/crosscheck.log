@@ -1,0 +1,7 @@
+cross-check GAP SmallGroups vs OEIS A000001 snapshot
+  orders compared with both sources : 1999
+  OEIS snapshot range               : 0..2047
+  GAP NA entries                    : [1024]
+  g(1024) (cited, not in library)    : 49487367289
+  A000679 m=0..10                   : [1, 1, 2, 5, 14, 51, 267, 2328, 56092, 10494213, 49487367289]
+RESULT: PASS (all shared values agree)

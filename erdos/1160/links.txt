@@ -1,0 +1,11 @@
+https://www.erdosproblems.com/1160
+https://erdosproblemaday.com/problem/1160
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1160.lean
+https://oeis.org/A000001
+https://oeis.org/A000679
+https://en.wikipedia.org/wiki/List_of_small_groups
+https://doi.org/10.1080/00927872.2021.2006680
+https://arxiv.org/abs/2610.11092
+https://arxiv.org/abs/2610.14509
+https://zenodo.org/records/24885397
+https://www.gap-system.org/Packages/smallgrp.html
