@@ -9,8 +9,8 @@ problem is not settled).
 
 **Result.**
 
-1. *Exhaustive exclusion.* There is no counterexample with $n \le 12$
-   vertices: every triangle-free graph on at most 12 vertices has a set of
+1. *Exhaustive exclusion.* There is no counterexample with $n \le 13$
+   vertices: every triangle-free graph on at most 13 vertices has a set of
    $\lfloor n/2\rfloor$ vertices spanning at most $n^2/50$ edges. The search
    enumerates all triangle-free graphs vertex by vertex (all independent
    neighbourhoods, no reduction) with a proven $k$-set pruning; positive and

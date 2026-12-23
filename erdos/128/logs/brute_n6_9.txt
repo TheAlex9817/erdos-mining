@@ -61,3 +61,24 @@ n=8 k=4 threshold=2 triangle_free_graphs=4682270 counterexamples=0 best_min=1
   graph: 72 112 224 33 130 14 7 20
   graph: 200 112 224 33 130 14 7 21
   graph: 72 112 224 161 130 14 7 28
+n=9 k=4 threshold=2 triangle_free_graphs=246348115 counterexamples=0 best_min=0
+  graph: 0 0 0 0 0 0 0 0 0
+  graph: 256 0 0 0 0 0 0 0 1
+  graph: 0 256 0 0 0 0 0 0 2
+  graph: 256 256 0 0 0 0 0 0 3
+  graph: 0 0 256 0 0 0 0 0 4
+  graph: 256 0 256 0 0 0 0 0 5
+  graph: 0 256 256 0 0 0 0 0 6
+  graph: 256 256 256 0 0 0 0 0 7
+  graph: 0 0 0 256 0 0 0 0 8
+  graph: 256 0 0 256 0 0 0 0 9
+  graph: 0 256 0 256 0 0 0 0 10
+  graph: 256 256 0 256 0 0 0 0 11
+  graph: 0 0 256 256 0 0 0 0 12
+  graph: 256 0 256 256 0 0 0 0 13
+  graph: 0 256 256 256 0 0 0 0 14
+  graph: 256 256 256 256 0 0 0 0 15
+  graph: 0 0 0 0 256 0 0 0 16
+  graph: 256 0 0 0 256 0 0 0 17
+  graph: 0 256 0 0 256 0 0 0 18
+  graph: 256 256 0 0 256 0 0 0 19

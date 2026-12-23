@@ -18,9 +18,9 @@ be improved.
 problem. Nothing here settles it. The verified claims are:
 
 1. **Exhaustive small-$n$ exclusion.** There is no counterexample with
-   $n \le 12$ vertices: for every triangle-free graph on at most 12 vertices
+   $n \le 13$ vertices: for every triangle-free graph on at most 13 vertices
    some set of $\lfloor n/2\rfloor$ vertices spans at most $n^2/50$ edges
-   (`tools128 exh`). For $n \le 9$ this is also confirmed by an independent
+   (`tools128 exh`; $n=13$ takes 3.8 s because its threshold is stronger). For $n \le 9$ this is also confirmed by an independent
    brute force that enumerates *every* labeled triangle-free graph
    (`brute128`).
 2. **Exact extremal values.** For $n = 10$ the maximum over triangle-free
@@ -64,7 +64,7 @@ $> n^2/50$. $\square$
 
 So only $k$-sets need to be checked; the code does exactly that.
 
-## 2. Exhaustive search for $n \le 12$
+## 2. Exhaustive search for $n \le 13$
 
 `tools128 exh n` is a vertex-by-vertex DFS. At level $v$ the neighbourhood
 of $v$ is any independent set of the graph on $[v]$ (no reduction: all are
@@ -83,7 +83,10 @@ Observed (16 threads, `logs/exh_n5_12.txt`):
 exh n=10 k=5 threshold=3 threads=16 tasks=41 nodes=24435 triangle_free_leaves=0 counterexamples=0 time=0.01s
 exh n=11 k=5 threshold=3 threads=16 tasks=41 nodes=24435 triangle_free_leaves=0 counterexamples=0 time=0.01s
 exh n=12 k=6 threshold=3 threads=16 tasks=41 nodes=181851557 triangle_free_leaves=0 counterexamples=0 time=260.27s
+exh n=13 k=6 threshold=4 threads=16 tasks=41 nodes=4037203 triangle_free_leaves=0 counterexamples=0 time=3.77s
 ```
+
+($n = 14, 15$ were started but not completed in this session: the search tree one level deeper is far larger.)
 
 Two controls. First, with the threshold lowered to the known maximum the
 search does find an extremal graph, so the zeros above are a verdict, not
@@ -175,7 +178,7 @@ p=5:   388 bases,        best ratio 1/50  exactly (C5)
 p=6:   5789 bases,       best ratio 0
 p=7:   133501 bases,     best ratio 1/98
 p=8:   4682270 bases,    best ratio 1/64
-p=9:   (running, best so far 1.5/81 = 1/54, certified)
+p=9:   not completed (246M bases); best certified ratio found so far 1.5/81 = 1/54
 ```
 
 No base with $p \le 8$ reaches $1/50$ except $C_5$, and none exceeds it.
