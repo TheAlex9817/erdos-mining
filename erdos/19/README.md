@@ -2,9 +2,10 @@
 
 **Verdict, 2026-12-23 (UTC). PARTIAL.** This is an exact, exhaustive computation
 of the census of linear spaces (the finite core of EFL), with complete
-re-verifications through 12 points, and a measured attempt at the 13-point
-case. It is **not** a solution of the uniform conjecture: EFL remains open for
-14 ≤ n < n0 with n0 ineffective from the Kang–Kelly–Kühn–Methuku–Osthus proof.
+re-verifications through 12 points and a measured, incomplete attempt at the
+13-point case. It is **not** a solution of the uniform conjecture: EFL remains
+open for 14 ≤ n < n0 with n0 ineffective from the Kang–Kelly–Kühn–Methuku–Osthus
+proof.
 
 ## The problem
 
@@ -53,10 +54,10 @@ fixed `n` this is a finite computation over all linear spaces on `n` points.
   n ≤ 12 with DRAT-producing SAT and covered m-ranges for 13 ≤ n ≤ 18;
   their Theorem 14 leaves n = 13 open exactly for m ∈ [33,54].
 * Recent claim (S. Kapre, 2026-12-15): a census of 8,764,098,353 isomorphism
-  classes of 13-point linear spaces, all 13-colourable, with a Lean
-  development; an independent audit (D. Balsa, 2026-12-22) reproduced sampled
-  shards (8 of 512) but declared the census completeness not independently
-  confirmed (PARTIAL).
+  classes of 13-point linear spaces (the OEIS A001200 value a(13)), all
+  13-colourable, with a Lean development; an independent audit (D. Balsa,
+  2026-12-22) reproduced sampled shards (8 of 512) but declared the census
+  completeness not independently confirmed (PARTIAL).
 * Kang–Kelly–Kühn–Methuku–Osthus (Annals 2023): EFL for all sufficiently
   large n, no numerical cutoff.
 
@@ -93,7 +94,7 @@ self-tests; `code/verify_z3.py` decides colourings with z3.
 
 ### Census counts (isomorphism classes of linear spaces on v points)
 
-| v | this computation (exact dedup) | published |
+| v | this computation (exact dedup) | OEIS A001200 |
 |---|---|---|
 | 6 | 10 | 10 |
 | 7 | 24 | 24 |
@@ -102,26 +103,31 @@ self-tests; `code/verify_z3.py` decides colourings with z3.
 | 10 | 5250 | 5250 |
 | 11 | 232929 | 232929 |
 | 12 | 28872973 | 28872973 |
+| 13 | not deduplicated here (see limits) | 8764098353 |
 
-All seven values match the published sequence (Betten–Betten 1999, KPS 2023,
-OEIS A001200) exactly.  The m-distributions at 11 and 12 points are recorded
-in `logs/`.
+All seven computed values match the published sequence exactly.  The
+m-distributions at 11 and 12 points are in `logs/m_dist_11.txt`,
+`logs/m_dist_12.txt`.
 
 ### Colour checks (every line gets a colour; lines meeting in a point differ)
 
 * **v ≤ 10**: every linear space is v-edge-colourable, exhaustively, 0
-  non-colourable.
+  non-colourable, 0 quarantined.
 * **v = 11**: all 232929 classes are 11-edge-colourable: 0 non-colourable;
   67 instances exceeding 200000 backtracking nodes were decided SAT by z3,
   each returned colouring re-checked.
-* **v = 12**: see `logs/sweep12.log` (all classes swept, 12 colours,
-  quarantined instances decided by z3).
-* **v = 13**: attempted and measured infeasible in this session (see Limits):
-  one 5774-parent chunk (0.02% of the 28.9M parents) produced 130383840
-  extension instances and 124 quarantined colouring instances in 459 s;
-  extrapolated ≈ 6.5e11 instances and ≈ 7 thread-days for the complete
-  census with this solver.  No non-13-colourable space was found in the
-  completed chunk.
+* **v = 12**: all 28872973 classes swept with 12 colours over 379313094
+  extension instances (32513629 accepted): 0 non-colourable; all 773
+  instances beyond the node cap were decided SAT by z3 (0 UNSAT), colourings
+  re-checked (`logs/hard12_part_*.decided`).
+* **v = 13**: attempted, not completed (see Limits).  33 of 5000 parent
+  chunks of the resumable sweep are complete (0.66% of the 28.9M parents,
+  ≈1.9e9 extension instances), 0 non-colourable in every completed chunk;
+  the 124 quarantined instances of chunk 0 were all decided SAT by z3
+  (0 UNSAT, `logs/hard13_part_*.decided`).  One 5774-parent chunk produced
+  130383840 extension instances and 3765032 accepted in 459 s, extrapolating
+  to ≈6.5e11 instances and ≈640 CPU-hours for the complete census with this
+  solver.
 
 ### Controls and cross-checks
 
@@ -131,8 +137,8 @@ in `logs/`.
 * Canonical filter completeness: its output deduplicates exactly to the full
   class set at 8, 9 and 10 points.
 * Independent implementation agrees on all 69 (v=8) and 384 (v=9) spaces;
-  z3 agrees on 60 sampled 10-point spaces and on all 64 quarantined 11-point
-  spaces.
+  z3 agrees on 60 sampled 10-point spaces and on every quarantined instance
+  (773 at 12 points, 124 at 13 points, all SAT, 0 UNSAT).
 
 ## Reproduce
 
@@ -140,8 +146,11 @@ in `logs/`.
 g++ -O2 -march=native -pthread -o efl_census efl_census.cpp
 ./efl_census --levels 11 --save-level lvl11.bin
 ./efl_census --load-level lvl11.bin --levels 12 --save-level lvl12.bin
+./efl_census --load-level lvl11.bin --start-v 11 --sweep 12 --threads 8 \
+    --node-limit 200000 --out sweep12b.txt
 ./efl_census --load-level lvl12.bin --start-v 12 --sweep 13 --threads 16 \
-    --chunks 5000 --chunk-index 0 --out test13b.txt
+    --chunks 5000 --chunk-index 0 --out sweep13_0.txt
+python3 decide_hard.py --v 12 sweep12b.txt.hard
 ./efl_census --levels 8 --dump 8 d8.txt
 python3 verify_sample.py --v 8 d8.txt
 python3 verify_sample.py --self-test
@@ -151,10 +160,11 @@ python3 verify_z3.py --v 10 d10sample.txt
 ## Limits
 
 * This decides instances of a conjecture that is open for individual `n` only
-  in the finite range 14 ≤ n < n0; it is a partial result.
+  in the finite range 14 ≤ n < n0; it is a partial result.  What is proved
+  here: EFL'(n) for n ≤ 12 (every linear space on n ≤ 12 points is
+  n-edge-colourable), independently of the SAT-based prior verification; and
+  nothing new at n = 13 beyond a partial sweep.
 * The census completeness rests on the generation rule (argued above) and on
-  matching published counts through 12 points, not on a formal proof; the
-  colour checks are exact backtracking searches, with quarantined hard
-  instances decided by z3.
-* The 13-point sweep is not completed here; the extrapolated cost with this
-  solver is about 7 thread-days, dominated by tight colouring instances.
+  matching the published counts through 12 points, not on a formal proof.
+* The 13-point census is not completed; with this solver it needs about 640
+  CPU-hours, dominated by tight colouring instances.
