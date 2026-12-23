@@ -118,3 +118,12 @@ lake env lean Controls604.lean      # negative controls (expected to fail)
   hashes of every file in this directory are in `evidence/MANIFEST.sha256`.
 - Environment: AMD Ryzen 7 4800H, 14 GiB RAM, Linux x86_64, Lean 4.34.1
   (`5045d00`), Mathlib `d13f23b7`, Lake 5.0.0.
+
+## Submission
+
+- 2026-12-23 00:17 UTC: POST to https://erdosproblemaday.com/submit
+  blocked, HTTP 400: "We're over the daily intake cap." (`response.html`,
+  `submission-attempt.txt`).
+- 2026-12-23 09:26 UTC: retried once; accepted, HTTP 200, submission id
+  **`2j4j9t`** (`response_accepted.html`). Pending moderation; page
+  `/submission/2j4j9t` was not yet live at acceptance time.
