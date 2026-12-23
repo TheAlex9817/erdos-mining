@@ -1,0 +1,15 @@
+Erdos problem #506 (statement as published on https://www.erdosproblems.com/506, fetched 2026-12-23):
+"What is the minimum number of circles determined by any n points in R^2, not all on a circle?"
+Non-degeneracy: not all points on a line and not all on a circle (site text: "assuming not all
+points are on a circle or a line"; the formal-conjectures file 506.lean states it with
+neCollinear and not Cospherical).
+
+Convention used here (matches FormalConjectures/ErdosProblems/506.lean, Erdos506.numCircles):
+f(n) = min over n-point sets P (not all collinear, not all concyclic) of
+       #{ circles s : |{p in P : p in s}| >= 3 }.
+i.e. a circle counts once no matter how many points of P it contains; 3 non-collinear points
+determine exactly one circle; collinear triples determine none.
+
+Known: for n > 393, f(n) = C(n-1,2) + 1 - floor((n-1)/2) (Elliott 1967, corrected by Purdy-Smith,
+also reported by Balint-Balintova 1994). Open for small n. Segre: the uncorrected C(n-1,2)
+lower bound fails at n=8 (projection of a cube).

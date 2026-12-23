@@ -1,0 +1,4 @@
+2026-12-23, 4 threads (OMP_NUM_THREADS=4), g++ -O2 -march=native -fopenmp.
+n=7 6x6: 12.81 s user / 3.2 s wall.
+n=8 5x5 and 6x6 run concurrently in background, both completed; 6x6 dominant.
+No floating point in any count. Python verifier: exact Fractions.
