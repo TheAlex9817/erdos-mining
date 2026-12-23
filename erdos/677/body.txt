@@ -1,0 +1,16 @@
+Erdos #677 (least common multiples of blocks of consecutive integers): PARTIAL, exact bounded non-collision certificates.
+
+Exact statement worked on: M(n,k) = lcm(n+1,...,n+k); is it true that for all m >= n+k, M(n,k) != M(m,k)? (erdosproblems.com/677).
+
+What was known (none of it claimed as new): k=2 is trivial (M(n,2)=(n+1)(n+2)); k=3 and k=4 are fully classified (k=3: the only equal pair is n,m = 2,3; k=4: only 1,2); the boundary case m = n+k is impossible for every k (Danesh-Bianchetti, IJMTT 72(9) 2026, and any counterexample to #677 has m > 5k); k=5 and k=6 are reduced to curves and remain open; k=7 and k=8 are excluded in very large ranges (later start up to 10^5,000,000 and 10^1000); for blocks of two later on, the complete cross-length lists are known (Kawane): k=3 gives (4,13) and (153,1363), k=4 gives (3,19) and (8,43), k=6 gives (1,19). Many independent submissions exist on erdosproblemaday.com.
+
+What I computed exactly (no heuristics, no randomness, no floating point):
+(1) For k = 5..16 and every 0 <= n <= 10^8, and for k = 17..40 and every 0 <= n <= 10^7: no pair m >= n+k has M(n,k) = M(m,k). Every same-k collision found is overlapping; the largest observed distance between equal values is 5, always < k.
+(2) The complete lists of overlapping collisions in those ranges; for k=5 they are (0,1),(4,5),(9,10),(14,15) and for k=6 they are (3,4),(5,6),(13,15), matching the published complete classifications at lengths five and six.
+(3) A cross-length search with k,l <= 12 and 0 <= n,m <= 10^7: 333 equal classes, 950 equal pairs, and exactly 7 disjoint solutions M(n,k)=M(m,l) with m >= n+k, all with l < k (l=2): (n,k;m,l) = (4,3;13,2), (3,4;19,2), (8,4;43,2), (153,3;1363,2), (0,7;19,2), (1,6;19,2), (2,5;19,2). No solution with l >= k was found.
+
+How it was verified: the C++ scanner uses exact smallest-prime-factor arithmetic and a 64-bit fingerprint only as a partition filter; every fingerprint group is re-factored and compared as an exact exponent vector, so no probabilistic assumption is used. An independent Python verifier (math.lcm on exact big integers, trial division, its own fingerprint implementation) reproduced: the complete hash-free census for n <= 200000 (k=5..16) and n <= 50000 (k=17..40), matching the C++ collision classes exactly; every full-range class exactly; 400 random fingerprint probes; and the complete cross census for n,m <= 3000. External controls (the known length-5 and length-6 collision lists, Kawane's l=2 lists, Erdős's examples M(4,3)=M(13,2)=210 and M(3,4)=M(19,2)=420) are all reproduced.
+
+Not claimed: this covers finite ranges only. No counterexample was found, but nothing here proves Erdos #677 for all n or all k, and no novelty is claimed. The problem remains open.
+
+Code, certificates, logs and hashes: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/677

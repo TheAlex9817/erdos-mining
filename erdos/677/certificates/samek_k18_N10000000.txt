@@ -1,0 +1,50 @@
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=254,255 vec=2^8*3^3*5*7*11*13*17*19*29*37*43*53*67*89*131*257*263*269*271
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=389,390 vec=2^4*3^4*5^2*7^2*11*13*17*19*23*29*31*37*67*79*101*131*197*199*397*401
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=23,24 vec=2^5*3^3*5^2*7*11*13*17*19*29*31*37*41
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=83,84 vec=2^5*3^2*5^2*7^2*11*13*17*19*23*29*31*43*47*89*97*101
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=29,30 vec=2^5*3^2*5*7*11*13*17*19*23*31*37*41*43*47
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=11,12 vec=2^4*3^3*5^2*7*11*13*17*19*23*29
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=839,840 vec=2^4*3^2*5^2*7*11^2*13^2*17*19*23*29^2*37*47*53*61*71*107*211*281*283*421*853*857
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=25,26 vec=2^5*3^3*5*7*11*13*17*19*29*31*37*41*43
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=47,48 vec=2^6*3^3*5^2*7^2*11*13*17*19*29*31*53*59*61
+CLASS k=18 size=2 maxdist=2 disjoint=0 ns=151,153 vec=2^5*3^4*5*7*11*13^2*17*19*23*31*41*53*79*83*157*163*167
+CLASS k=18 size=3 maxdist=2 disjoint=0 ns=32,33,34 vec=2^4*3^2*5^2*7^2*11*13*17*19*23*37*41*43*47
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=509,510 vec=2^9*3^3*5^2*7*11*13*17*19*29*31*37*43*47*73*103*131*173*257*263*521*523
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=44,45 vec=2^4*3^3*5^2*7^2*11*13*17*19*23*29*31*47*53*59*61
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=101,102 vec=2^4*3^3*5*7*11*13*17*19*23*29*37*53*59*103*107*109*113
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=71,72 vec=2^4*3^4*5^2*7*11*13*17*19*29*37*41*43*73*79*83*89
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=41,42 vec=2^4*3^3*5^2*7^2*11*13*17*19*23*29*43*47*53*59
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=5,6 vec=2^4*3^2*5*7*11*13*17*19*23
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=51,52 vec=2^6*3^3*5*7*11*13*17*19*23*29*31*53*59*61*67
+CLASS k=18 size=4 maxdist=3 disjoint=0 ns=1,2,3,4 vec=2^4*3^2*5*7*11*13*17*19
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=989,990 vec=2^5*3^3*5^3*7*11*13*17*19*31*37*53*59*67*71*83*167*199*251*331*499*503*991*997
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=219,220 vec=2^5*3^2*5^2*7*11*13*17*19*23*29*37*47*59*79*113*223*227*229*233
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=611,612 vec=2^4*3^3*5^4*7*11*13*17*19*23*31*37*41*89*103*157*307*311*313*613*617*619
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=527,528 vec=2^5*3^3*5*7^2*11*13*17*19*23^2*41*53*59*67*89*107*109*179*181*269*271*541
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=179,180 vec=2^6*3^3*5*7^2*11*13*17*19*23*31*37*47*61*97*181*191*193*197
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=125,126 vec=2^7*3^3*5*7*11*13*17*19*23*43*47*67*71*127*131*137*139
+CLASS k=18 size=2 maxdist=2 disjoint=0 ns=37,39 vec=2^4*3^3*5^2*7^2*11*13*17*19*23*41*43*47*53
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=59,60 vec=2^6*3^2*5^2*7*11*13*17*19*23*31*37*61*67*71*73
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=7,8 vec=2^4*3^2*5^2*7*11*13*17*19*23
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=111,112 vec=2^7*3^2*5^3*7*11^2*13*17*19*23*29*31*41*43*59*61*113*127
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=69,70 vec=2^4*3^4*5^2*7*11*13*17*19*29*37*41*43*71*73*79*83
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=65,66 vec=2^4*3^4*5^2*7*11*13*17*19*23*37*41*67*71*73*79*83
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=9,10 vec=2^4*3^3*5^2*7*11*13*17*19*23
+CLASS k=18 size=3 maxdist=2 disjoint=0 ns=20,21,22 vec=2^5*3^3*5^2*7*11*13*17*19*23*29*31*37
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=135,136 vec=2^4*3^2*5^2*7^2*11*13*17*19*23*29*37*47*71*73*137*139*149*151
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=233,234 vec=2^4*3^5*5^3*7^2*11^2*13*17*19*31*41*47*59*61*79*83*239*241*251
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=98,99 vec=2^4*3^3*5^2*7*11*13*17*19*23*29*37*53*101*103*107*109*113
+CLASS k=18 size=5 maxdist=4 disjoint=0 ns=14,15,16,17,18 vec=2^5*3^3*5^2*7*11*13*17*19*23*29*31
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=3959,3960 vec=2^7*3^4*5^2*7^2*11*13*17*19^2*29*31*41*53*61*71*97*137*233*283*331*397*661*991*1321*1987*3967
+CLASS k=18 size=2 maxdist=1 disjoint=0 ns=311,312 vec=2^6*3^4*5^2*7*11*13*17*19*23*29*41*47*53*79*107*109*157*163*313*317
+SUMMARY mode=samek k=18 N=10000000 threads=16 chunk_bits=20 hash=splitmix64-xor-sum-v1 entries=10000001 hash_groups_multi=39 group_entries=85 equal_classes=39 equal_pairs=57 min_distance=1 max_distance=4 disjoint_pairs=0
+CHUNK id=0 n0=0 n1=1048575 sha256=15ea2c232111acff267093f19910aed9f678ea218b927688f96acda39e4cbeb3
+CHUNK id=1 n0=1048576 n1=2097151 sha256=3879b2253429373e0da7ae21c3fbbd167a8cc704f6415714f3ecae357f2f0f3c
+CHUNK id=2 n0=2097152 n1=3145727 sha256=583893812bdbdefe1175c108f206945d4bb8b1eb433c749c257805ceedcf771a
+CHUNK id=3 n0=3145728 n1=4194303 sha256=2f509ffc7794fc0d1414aeb507cc2f216f459d2fd3344d9e5b5da3dc4702111c
+CHUNK id=4 n0=4194304 n1=5242879 sha256=eb796e63e8f7114dbd47780fb7ec50df298463057d437a6d2580acea8b92a727
+CHUNK id=5 n0=5242880 n1=6291455 sha256=8c0146115c1954f3138f472dd0b8ff0cdfa38f71fc410717d7e8b7ed9a1c140f
+CHUNK id=6 n0=6291456 n1=7340031 sha256=ddccc560d296e42354a9c58af6128a3936b96288ab9ffec1f520d0d4fbf1c988
+CHUNK id=7 n0=7340032 n1=8388607 sha256=6a5011dab0ac90d539ce8f376b2ef3873f38c838f7ad9d688ac8b549cdcb6473
+CHUNK id=8 n0=8388608 n1=9437183 sha256=c31d36961ee341ed6695a859642302ac012265c6f9acf9b55e99745a33bab6bf
+CHUNK id=9 n0=9437184 n1=10000000 sha256=addda46e7b7bc87ab9c85a34fc8ec4c856f020ed55d5e26187a440b207d91936

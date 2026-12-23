@@ -1,0 +1,12 @@
+k=5 N=100000000 classes=4 pairs=4 maxdist=1 disjoint=0 secs=43.71 -> certificates/samek_k05_N100000000.txt
+k=6 N=100000000 classes=3 pairs=3 maxdist=2 disjoint=0 secs=55.68 -> certificates/samek_k06_N100000000.txt
+k=7 N=100000000 classes=7 pairs=7 maxdist=1 disjoint=0 secs=56.57 -> certificates/samek_k07_N100000000.txt
+k=8 N=100000000 classes=5 pairs=7 maxdist=2 disjoint=0 secs=56.45 -> certificates/samek_k08_N100000000.txt
+k=9 N=100000000 classes=9 pairs=11 maxdist=2 disjoint=0 secs=54.88 -> certificates/samek_k09_N100000000.txt
+k=10 N=100000000 classes=10 pairs=14 maxdist=3 disjoint=0 secs=52.07 -> certificates/samek_k10_N100000000.txt
+k=11 N=100000000 classes=16 pairs=25 maxdist=3 disjoint=0 secs=54.41 -> certificates/samek_k11_N100000000.txt
+k=12 N=100000000 classes=18 pairs=25 maxdist=3 disjoint=0 secs=72.12 -> certificates/samek_k12_N100000000.txt
+k=13 N=100000000 classes=25 pairs=34 maxdist=3 disjoint=0 secs=70.95 -> certificates/samek_k13_N100000000.txt
+k=14 N=100000000 classes=24 pairs=33 maxdist=3 disjoint=0 secs=69.22 -> certificates/samek_k14_N100000000.txt
+k=15 N=100000000 classes=24 pairs=31 maxdist=3 disjoint=0 secs=66.03 -> certificates/samek_k15_N100000000.txt
+k=16 N=100000000 classes=23 pairs=30 maxdist=3 disjoint=0 secs=69.33 -> certificates/samek_k16_N100000000.txt

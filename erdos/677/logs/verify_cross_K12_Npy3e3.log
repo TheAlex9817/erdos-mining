@@ -1,0 +1,2 @@
+cross N=10000000 K=12 classes=333 disjoint=7 subrange[0,3000] OK
+cross: PASS

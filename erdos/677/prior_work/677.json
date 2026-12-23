@@ -1,0 +1,365 @@
+{
+ "tool": "prior_work",
+ "format": 3,
+ "query": {
+  "catalogue": "erdos",
+  "problem": 677,
+  "title": "lcm of consecutive integers",
+  "oeis": [
+   "A399050"
+  ]
+ },
+ "checked_at": "2026-12-23T19:22Z",
+ "sources": {
+  "teorth database": "ok",
+  "erdosproblemaday.com": "ok",
+  "problem page": "ok",
+  "formal-conjectures file": "ok",
+  "formal-conjectures PRs": "error",
+  "GitHub code": "error",
+  "formal-conjectures AI-review PRs": "error",
+  "arxiv": "ok",
+  "Palomar registry": "ok",
+  "web search": "not checked",
+  "GitHub repos": "error",
+  "zenodo": "ok",
+  "OEIS": "ok"
+ },
+ "source_checked_at": {
+  "teorth database": "2026-12-23T19:20Z",
+  "erdosproblemaday.com": "2026-12-23T19:20Z",
+  "problem page": "2026-12-23T19:20Z",
+  "formal-conjectures file": "2026-12-23T19:20Z",
+  "formal-conjectures PRs": "2026-12-23T19:22Z",
+  "GitHub code": "2026-12-23T19:22Z",
+  "formal-conjectures AI-review PRs": "2026-12-23T19:22Z",
+  "arxiv": "2026-12-23T19:22Z",
+  "Palomar registry": "2026-12-23T19:22Z",
+  "web search": "2026-12-23T19:22Z",
+  "GitHub repos": "2026-12-23T19:22Z",
+  "zenodo": "2026-12-23T19:22Z",
+  "OEIS": "2026-12-23T19:22Z"
+ },
+ "reused": {},
+ "replay": false,
+ "rows": [
+  {
+   "source": "problem page",
+   "hit": "status not shown on the page (see the teorth database row) (formalised statement: Yes; comments 8, proof claims 0; tags: number theory; OEIS ids on the page: A399050 (pass them with --oeis))",
+   "date": "last edited 30 September 2025",
+   "link": "https://www.erdosproblems.com/677"
+  },
+  {
+   "source": "teorth database",
+   "hit": "state: falsifiable",
+   "date": "2026-10-26",
+   "link": "https://github.com/teorth/erdosproblems"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "full write-up (LIVE): k=2, k=3, and k=4 are fully closed, each independently verified — k=4 cross-checked against a real 1975 paper. k=6's overlapping case is now",
+   "date": "2026-07-24",
+   "link": "https://erdosproblemaday.com/day/677-lcm-bridge"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "status: FALSIFIABLE (computable)",
+   "date": "2026-10-26",
+   "link": "https://erdosproblemaday.com/problem/677"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Thomas Julsgaard",
+   "date": "2026-11-30",
+   "link": "https://erdosproblemaday.com/submission/63rdn6"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Antoine MENAUGES",
+   "date": "2026-11-30",
+   "link": "https://erdosproblemaday.com/submission/a3zty3"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Reid Ryo Kawane",
+   "date": "2026-12-04",
+   "link": "https://erdosproblemaday.com/submission/t9m455"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-09",
+   "link": "https://erdosproblemaday.com/submission/qxjdbn"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (REFUTED, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-09",
+   "link": "https://erdosproblemaday.com/submission/wdet6u"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-10",
+   "link": "https://erdosproblemaday.com/submission/nkgh4r"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (EXPOSITION, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-10",
+   "link": "https://erdosproblemaday.com/submission/c3kjge"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (UNVERIFIED, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-11",
+   "link": "https://erdosproblemaday.com/submission/a3gx8n"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (EXPOSITION, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-11",
+   "link": "https://erdosproblemaday.com/submission/xukrgr"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (UNVERIFIED, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-11",
+   "link": "https://erdosproblemaday.com/submission/q5vcjz"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-11",
+   "link": "https://erdosproblemaday.com/submission/sqe8z7"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-11",
+   "link": "https://erdosproblemaday.com/submission/z476hp"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-12",
+   "link": "https://erdosproblemaday.com/submission/4t4w3a"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-12",
+   "link": "https://erdosproblemaday.com/submission/yztm9c"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-12",
+   "link": "https://erdosproblemaday.com/submission/hsqn64"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-12",
+   "link": "https://erdosproblemaday.com/submission/xe69b7"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-12",
+   "link": "https://erdosproblemaday.com/submission/tm4ywa"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-13",
+   "link": "https://erdosproblemaday.com/submission/3d69qb"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-13",
+   "link": "https://erdosproblemaday.com/submission/gewp7y"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-13",
+   "link": "https://erdosproblemaday.com/submission/bucnny"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-14",
+   "link": "https://erdosproblemaday.com/submission/xs5b5r"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-14",
+   "link": "https://erdosproblemaday.com/submission/rganer"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-14",
+   "link": "https://erdosproblemaday.com/submission/fpeyu7"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-14",
+   "link": "https://erdosproblemaday.com/submission/p6s2tb"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-14",
+   "link": "https://erdosproblemaday.com/submission/ep5sb4"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-15",
+   "link": "https://erdosproblemaday.com/submission/q9mw3a"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-15",
+   "link": "https://erdosproblemaday.com/submission/8af42k"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-15",
+   "link": "https://erdosproblemaday.com/submission/vkp9dq"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-15",
+   "link": "https://erdosproblemaday.com/submission/u2xaxj"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-16",
+   "link": "https://erdosproblemaday.com/submission/nxtg4s"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (PARTIAL, claimed PARTIAL) by Ethan Cheung Wang",
+   "date": "2026-12-18",
+   "link": "https://erdosproblemaday.com/submission/un78h4"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Javier López Jiménez",
+   "date": "2026-12-19",
+   "link": "https://erdosproblemaday.com/submission/fn9tcd"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Javier López Jiménez",
+   "date": "2026-12-20",
+   "link": "https://erdosproblemaday.com/submission/yvqkr8"
+  },
+  {
+   "source": "erdosproblemaday.com",
+   "hit": "submission (VERIFIED, claimed PARTIAL) by Mauricio Leyva",
+   "date": "2026-12-21",
+   "link": "https://erdosproblemaday.com/submission/cdundx"
+  },
+  {
+   "source": "formal-conjectures file",
+   "hit": "categories: research open, AMS 11; test, AMS 11",
+   "date": "",
+   "link": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/677.lean"
+  },
+  {
+   "source": "formal-conjectures PRs",
+   "hit": "ERROR: timeout; retried once after 5s: timeout",
+   "date": "",
+   "link": ""
+  },
+  {
+   "source": "formal-conjectures AI-review PRs",
+   "hit": "ERROR: timeout; retried once after 5s: timeout",
+   "date": "",
+   "link": ""
+  },
+  {
+   "source": "GitHub repos",
+   "hit": "ERROR: timeout; retried once after 5s: timeout",
+   "date": "",
+   "link": ""
+  },
+  {
+   "source": "GitHub code",
+   "hit": "ERROR: timeout; retried once after 5s: timeout",
+   "date": "",
+   "link": ""
+  },
+  {
+   "source": "Palomar registry",
+   "hit": "PALOMAR-2026-11-29-000011: Partial LCM collision exclusions for Erdős #677",
+   "date": "2026-11-29",
+   "link": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-29-000011-v1.json"
+  },
+  {
+   "source": "arxiv",
+   "hit": "no arXiv papers",
+   "date": "",
+   "link": ""
+  },
+  {
+   "source": "zenodo",
+   "hit": "On Erdős Problem 677 for Length Six: Integral Points on Four Rank-Three Cubic Curves",
+   "date": "2026-12-04",
+   "link": "https://zenodo.org/records/24836249"
+  },
+  {
+   "source": "zenodo",
+   "hit": "Unconditional Elliptic Classification of Four Infinite Families of Erdős Problem 677 via Thirteen Mi",
+   "date": "2026-12-04",
+   "link": "https://zenodo.org/records/24816687"
+  },
+  {
+   "source": "zenodo",
+   "hit": "Erdős Problem #677 — Phase Plane Release v1.5: Complete Line-by-Line Zone 1 Exclusion Proof (ln k >=",
+   "date": "2026-12-15",
+   "link": "https://zenodo.org/records/25294912"
+  },
+  {
+   "source": "zenodo",
+   "hit": "Uniform Effective Finiteness for Erdős Problem #677 (v1.2): Folded Plane-Curve Reduction for All k >",
+   "date": "2026-12-15",
+   "link": "https://zenodo.org/records/25231841"
+  },
+  {
+   "source": "zenodo",
+   "hit": "Erdős Problem #677 — Partial Results Release v1.3: Theorem G Finite Exclusions (k = 5, 7) and Exact ",
+   "date": "2026-12-16",
+   "link": "https://zenodo.org/records/25283596"
+  },
+  {
+   "source": "zenodo",
+   "hit": "Lean formalizations: Erdős 677 boundary case, Erdős 216 (Horton), and six recent arXiv papers (2611.",
+   "date": "2026-12-17",
+   "link": "https://zenodo.org/records/25330194"
+  },
+  {
+   "source": "OEIS",
+   "hit": "A399050: Square array A(n,k), n >= 1, k >= 0, read by antidiagonals downwards, where A(n,k) = lcm(n",
+   "date": "2026-10-28",
+   "link": "https://oeis.org/A399050"
+  },
+  {
+   "source": "web search",
+   "hit": "not checked: no web search command configured (swarm.json prior_work.web_search_cmd)",
+   "date": "",
+   "link": ""
+  }
+ ]
+}

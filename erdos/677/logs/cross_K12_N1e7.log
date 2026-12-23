@@ -1,0 +1,1 @@
+cross K=12 N=10000000 classes=333 pairs=950 disjoint=7 cross=7 samek=0 l_ge_k=0 l_lt_k=7 secs=15.04 -> certificates/cross_K12_N10000000.txt

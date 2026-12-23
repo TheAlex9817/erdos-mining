@@ -1,0 +1,13 @@
+https://www.erdosproblems.com/677
+https://erdosproblemaday.com/problem/677
+https://erdosproblemaday.com/day/677-lcm-bridge
+https://www.erdosproblems.com/forum/discuss/677
+https://oeis.org/A399050
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/677.lean
+https://github.com/MaxwellLaw/erdos-677-research
+https://github.com/k4its1t/erdos-677-length-five
+https://doi.org/10.14445/22315373/IJMTT-V72I9P101
+https://doi.org/10.5281/zenodo.24816687
+https://doi.org/10.5281/zenodo.24714305
+https://doi.org/10.5281/zenodo.24836248
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/677

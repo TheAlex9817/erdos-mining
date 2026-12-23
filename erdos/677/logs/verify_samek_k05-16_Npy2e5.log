@@ -1,0 +1,13 @@
+samek k= 5 N=100000000 classes=4 pairs=4 maxdist=1 subrange[0,200000] OK
+samek k= 6 N=100000000 classes=3 pairs=3 maxdist=2 subrange[0,200000] OK
+samek k= 7 N=100000000 classes=7 pairs=7 maxdist=1 subrange[0,200000] OK
+samek k= 8 N=100000000 classes=5 pairs=7 maxdist=2 subrange[0,200000] OK
+samek k= 9 N=100000000 classes=9 pairs=11 maxdist=2 subrange[0,200000] OK
+samek k=10 N=100000000 classes=10 pairs=14 maxdist=3 subrange[0,200000] OK
+samek k=11 N=100000000 classes=16 pairs=25 maxdist=3 subrange[0,200000] OK
+samek k=12 N=100000000 classes=18 pairs=25 maxdist=3 subrange[0,200000] OK
+samek k=13 N=100000000 classes=25 pairs=34 maxdist=3 subrange[0,200000] OK
+samek k=14 N=100000000 classes=24 pairs=33 maxdist=3 subrange[0,200000] OK
+samek k=15 N=100000000 classes=24 pairs=31 maxdist=3 subrange[0,200000] OK
+samek k=16 N=100000000 classes=23 pairs=30 maxdist=3 subrange[0,200000] OK
+samek: PASS
