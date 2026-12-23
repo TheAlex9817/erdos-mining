@@ -5,3 +5,4 @@ OEIS A005235 (Fortunate numbers): https://oeis.org/A005235
 OEIS b-file used for cross-check: https://oeis.org/A005235/b005235.txt
 Formal Conjectures (Lean):        https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/779.lean
 Deaconescu reference (p. 120):    https://doi.org/10.2307/2975810
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/779

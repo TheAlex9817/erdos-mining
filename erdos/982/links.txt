@@ -19,3 +19,4 @@
 - Erdos and Fishburn (1994) [ErFi94], as cited at erdosproblems.com/982
 - Moser (1952) [Mo52], as cited at erdosproblems.com/982
 - Dumitrescu (2006) [Du06b], as cited at erdosproblems.com/982
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/982

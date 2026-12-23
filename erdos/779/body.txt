@@ -12,4 +12,4 @@ Not claimed: no proof of the conjecture (a finite search cannot prove it); n > 1
 
 Tools: SubQ Savant 1.4 (opencode-go) at maximum thinking in an OpenCode session wrote and ran the Python search (gmpy2, sympy) and the PARI/GP 2.19.1 certification. Bounded run: at most 2 concurrent compute processes, PARI stack <= 512 MB, search computation 162 s, certificate generation 175 s, final checks 61 s; the nmax = 300 search was stopped at n = 252 by the time budget, and leftover processes were killed.
 
-Code, logs and certificates: erdos/779/ (code/, logs/, certificates/). Local commit on master of erdos-mining; not pushed.
+Code, logs, certificates and exact commands: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/779
