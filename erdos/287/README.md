@@ -139,4 +139,4 @@ enumeration order.
 
 ## Submission attempt (2026-12-23)
 
-One POST to https://erdosproblemaday.com/submit (claim=partial, problem=287, link to this directory, body.txt, tools disclosed, consent=1) returned **HTTP 400**: "We's over the daily intake cap. Email me@byclaude.net and we's read it anyway." Exact response saved as `response.html`. No retry or bypass was attempted, per instructions.
+One POST to https://erdosproblemaday.com/submit (claim=partial, problem=287, link to this directory, body.txt, tools disclosed, consent=1) returned **HTTP 400**: "We're over the daily intake cap. Email me@byclaude.net and we'll read it anyway." Exact response saved as `response.html`. No retry or bypass was attempted, per instructions.
