@@ -37,3 +37,4 @@ Prior work (checked 2026-12-23)
 Tools used
   nauty geng (graph6 generation), g++ 16.2.1, clang++ sanitizers,
   Python 3.
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/167

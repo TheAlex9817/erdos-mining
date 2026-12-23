@@ -10,3 +10,4 @@
 - OEIS A000055 (unlabeled trees): https://oeis.org/A000055
 - OEIS A000088 (unlabeled graphs): https://oeis.org/A000088
 - nauty / geng: https://pallini.di.uniroma1.it/
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/580

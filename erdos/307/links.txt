@@ -7,3 +7,4 @@ Reference cited on the problem page:
 
 Related repository material:
 /home/alexis/Documentos/git/General/erdos/problems.yaml  (entry number "307": verifiable, unformalized status "unformalized" per repo metadata, formalized: yes per repo metadata)
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/307

@@ -44,3 +44,4 @@ Local artifacts
   code/                  all programs
   logs/                  run logs and summaries
   certificates/          extremal graphs and their optimal decompositions
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/583
