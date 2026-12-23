@@ -157,6 +157,15 @@ python3 verify_sample.py --self-test
 python3 verify_z3.py --v 10 d10sample.txt
 ```
 
+## Submission
+
+One submission attempt was made on 2026-12-23 with claim `partial`, name
+`thealex9817`, consent given, and the tools disclosed in `body.txt`.  The site
+answered **HTTP 400** with the notice "We're over the daily intake cap. Email
+me@byclaude.net and we'll read it anyway." (exact response saved as
+`response.html`).  Nothing was bypassed; no alternate address or identity was
+used.
+
 ## Limits
 
 * This decides instances of a conjecture that is open for individual `n` only
