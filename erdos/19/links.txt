@@ -1,0 +1,12 @@
+https://www.erdosproblems.com/19
+https://erdosproblemaday.com/problem/19
+https://erdosproblemaday.com/report/19
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/19.lean
+https://doi.org/10.4230/LIPIcs.SAT.2023.13
+https://doi.org/10.4007/annals.2023.198.2.2
+https://doi.org/10.4153/CJM-1981-046-9
+https://doi.org/10.1142/S1793830914500396
+https://doi.org/10.1016/0097-3165(92)90096-D
+https://oeis.org/A001200
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/19
+https://mathdiscoveries.org/results/erdos-faber-lovasz-small-n
