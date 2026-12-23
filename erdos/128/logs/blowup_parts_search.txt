@@ -1,0 +1,5 @@
+C5 n=5: best min-threshold=-1 parts=[1, 1, 1, 1, 1] counts=[1, 0, 1, 0, 0] thr=1
+C5: worst slack found = -1
+Petersen n=11: best min-threshold=-3 parts=[2, 1, 1, 1, 1, 1, 1, 1, 1, 1] counts=[2, 0, 1, 0, 0, 0, 0, 0, 1, 1] thr=3
+Petersen n=12: best min-threshold=-1 parts=[2, 2, 1, 1, 1, 1, 1, 1, 1, 1] counts=[2, 0, 1, 1, 0, 0, 1, 1, 0, 0] thr=3
+Petersen: worst slack found = -1

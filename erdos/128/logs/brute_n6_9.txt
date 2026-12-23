@@ -1,0 +1,63 @@
+n=6 k=3 threshold=1 triangle_free_graphs=5789 counterexamples=0 best_min=0
+  graph: 0 0 0 0 0 0
+  graph: 32 0 0 0 0 1
+  graph: 0 32 0 0 0 2
+  graph: 32 32 0 0 0 3
+  graph: 0 0 32 0 0 4
+  graph: 32 0 32 0 0 5
+  graph: 0 32 32 0 0 6
+  graph: 32 32 32 0 0 7
+  graph: 0 0 0 32 0 8
+  graph: 32 0 0 32 0 9
+  graph: 0 32 0 32 0 10
+  graph: 32 32 0 32 0 11
+  graph: 0 0 32 32 0 12
+  graph: 32 0 32 32 0 13
+  graph: 0 32 32 32 0 14
+  graph: 32 32 32 32 0 15
+  graph: 0 0 0 0 32 16
+  graph: 32 0 0 0 32 17
+  graph: 0 32 0 0 32 18
+  graph: 32 32 0 0 32 19
+n=7 k=3 threshold=1 triangle_free_graphs=133501 counterexamples=0 best_min=0
+  graph: 0 0 0 0 0 0 0
+  graph: 64 0 0 0 0 0 1
+  graph: 0 64 0 0 0 0 2
+  graph: 64 64 0 0 0 0 3
+  graph: 0 0 64 0 0 0 4
+  graph: 64 0 64 0 0 0 5
+  graph: 0 64 64 0 0 0 6
+  graph: 64 64 64 0 0 0 7
+  graph: 0 0 0 64 0 0 8
+  graph: 64 0 0 64 0 0 9
+  graph: 0 64 0 64 0 0 10
+  graph: 64 64 0 64 0 0 11
+  graph: 0 0 64 64 0 0 12
+  graph: 64 0 64 64 0 0 13
+  graph: 0 64 64 64 0 0 14
+  graph: 64 64 64 64 0 0 15
+  graph: 0 0 0 0 64 0 16
+  graph: 64 0 0 0 64 0 17
+  graph: 0 64 0 0 64 0 18
+  graph: 64 64 0 0 64 0 19
+n=8 k=4 threshold=2 triangle_free_graphs=4682270 counterexamples=0 best_min=1
+  graph: 40 80 224 193 130 5 14 28
+  graph: 40 144 224 193 66 5 28 14
+  graph: 72 48 224 129 194 6 21 28
+  graph: 136 48 224 65 194 6 28 21
+  graph: 168 48 224 65 130 7 12 21
+  graph: 40 112 224 65 130 7 14 20
+  graph: 168 112 224 65 130 7 14 21
+  graph: 40 112 224 193 130 7 14 28
+  graph: 40 176 224 129 66 7 20 14
+  graph: 104 48 224 129 66 7 21 12
+  graph: 104 176 224 129 66 7 21 14
+  graph: 104 48 224 129 194 7 21 28
+  graph: 40 176 224 193 66 7 28 14
+  graph: 168 48 224 65 194 7 28 21
+  graph: 200 80 224 33 130 12 7 21
+  graph: 200 144 224 33 66 12 21 7
+  graph: 72 48 224 161 130 14 5 28
+  graph: 72 112 224 33 130 14 7 20
+  graph: 200 112 224 33 130 14 7 21
+  graph: 72 112 224 161 130 14 7 28

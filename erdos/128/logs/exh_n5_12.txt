@@ -1,0 +1,8 @@
+exh n=5 k=2 threshold=1 threads=16 tasks=0 nodes=0 triangle_free_leaves=0 counterexamples=0 time=0.00s
+exh n=6 k=3 threshold=1 threads=16 tasks=18 nodes=30 triangle_free_leaves=0 counterexamples=0 time=0.00s
+exh n=7 k=3 threshold=1 threads=16 tasks=18 nodes=30 triangle_free_leaves=0 counterexamples=0 time=0.00s
+exh n=8 k=4 threshold=2 threads=16 tasks=34 nodes=531 triangle_free_leaves=0 counterexamples=0 time=0.00s
+exh n=9 k=4 threshold=2 threads=16 tasks=34 nodes=531 triangle_free_leaves=0 counterexamples=0 time=0.00s
+exh n=10 k=5 threshold=3 threads=16 tasks=41 nodes=24435 triangle_free_leaves=0 counterexamples=0 time=0.01s
+exh n=11 k=5 threshold=3 threads=16 tasks=41 nodes=24435 triangle_free_leaves=0 counterexamples=0 time=0.01s
+exh n=12 k=6 threshold=3 threads=16 tasks=41 nodes=181851557 triangle_free_leaves=0 counterexamples=0 time=260.27s

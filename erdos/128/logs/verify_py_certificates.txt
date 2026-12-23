@@ -1,0 +1,20 @@
+== Petersen (n=10) ==
+n=10 k=5 edges=15 triangles=0
+threshold: e(S) > n^2/50 = 2.000000  <=>  e(S) >= 3
+min over k-subsets: e(S)=2 at S=[0, 1, 2, 8, 9]
+triangle-free: True; condition holds: False
+COUNTEREXAMPLE (no triangle, condition holds): False
+
+== C5 blow-up, parts 2 (n=10) ==
+n=10 k=5 edges=20 triangles=0
+threshold: e(S) > n^2/50 = 2.000000  <=>  e(S) >= 3
+min over k-subsets: e(S)=2 at S=[0, 1, 2, 6, 7]
+triangle-free: True; condition holds: False
+COUNTEREXAMPLE (no triangle, condition holds): False
+
+== C5 (n=5) ==
+n=5 k=2 edges=5 triangles=0
+threshold: e(S) > n^2/50 = 0.500000  <=>  e(S) >= 1
+min over k-subsets: e(S)=0 at S=[0, 2]
+triangle-free: True; condition holds: False
+COUNTEREXAMPLE (no triangle, condition holds): False
