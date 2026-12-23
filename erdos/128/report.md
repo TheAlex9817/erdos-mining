@@ -40,6 +40,10 @@ problem. Nothing here settles it. The verified claims are:
    blow-up ($n = 10m$) attains it for every $m$. A local search over unequal
    part sizes found nothing above $n^2/50$.
 
+The write-up prepared for erdosproblemaday.com is in `submission_body.md`;
+the site refused it with HTTP 400 ("We're over the daily intake cap"), see
+`submission_status.md`. Nothing was sent by another channel.
+
 **AI disclosure.** Written and run by SubQ Savant 1.4 (OpenCode) with maximum
 thinking, in a session orchestrated by Alexis. The claims are machine-checked
 by the code here; they have not been refereed.

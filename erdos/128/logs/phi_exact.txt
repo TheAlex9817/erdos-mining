@@ -1,0 +1,6 @@
+C5: exact phi = 1/2, p^2/50 = 25/50 = 1/2, ratio = 1/50
+   y = ['1/2', '1', '0', '1', '0']  sum = 5/2
+   check sum y_u y_v = 1/2
+Petersen: exact phi = 2, p^2/50 = 100/50 = 2, ratio = 1/50
+   y = ['1', '1', '1', '1', '1', '0', '0', '0', '0', '0']  sum = 5
+   check sum y_u y_v = 2

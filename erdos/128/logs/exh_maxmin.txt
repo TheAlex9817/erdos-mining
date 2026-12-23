@@ -1,0 +1,28 @@
+# exact extremal values mu(n): a witness at threshold T proves mu(n) >= T, no witness at T+1 proves mu(n) <= T
+## ./tools128 exh 5 1 16
+exh n=5 k=2 threshold=1 threads=16 tasks=0 nodes=0 triangle_free_leaves=0 counterexamples=0 time=0.00s
+## ./tools128 exh 6 1 16
+exh n=6 k=3 threshold=1 threads=16 tasks=18 nodes=30 triangle_free_leaves=0 counterexamples=0 time=0.00s
+## ./tools128 exh 7 1 16
+exh n=7 k=3 threshold=1 threads=16 tasks=18 nodes=30 triangle_free_leaves=0 counterexamples=0 time=0.00s
+## ./tools128 exh 8 1 16
+exh n=8 k=4 threshold=1 threads=16 tasks=40 nodes=10 triangle_free_leaves=2 counterexamples=2 time=0.00s
+  solution: 56 112 224 193 131 7 14 28
+## ./tools128 exh 8 2 16
+exh n=8 k=4 threshold=2 threads=16 tasks=34 nodes=531 triangle_free_leaves=0 counterexamples=0 time=0.00s
+## ./tools128 exh 9 1 16
+exh n=9 k=4 threshold=1 threads=16 tasks=40 nodes=34656 triangle_free_leaves=0 counterexamples=0 time=0.02s
+## ./tools128 exh 10 2 16
+exh n=10 k=5 threshold=2 threads=16 tasks=41 nodes=14 triangle_free_leaves=2 counterexamples=2 time=0.00s
+  solution: 240 240 960 960 771 771 15 15 60 60
+## ./tools128 exh 10 3 16
+exh n=10 k=5 threshold=3 threads=16 tasks=41 nodes=24435 triangle_free_leaves=0 counterexamples=0 time=0.01s
+## ./tools128 exh 11 1 16
+exh n=11 k=5 threshold=1 threads=16 tasks=41 nodes=8 triangle_free_leaves=1 counterexamples=1 time=0.00s
+  solution: 240 480 960 1920 1793 1539 1031 15 30 60 120
+## ./tools128 exh 11 2 16
+exh n=11 k=5 threshold=2 threads=16 tasks=41 nodes=835272 triangle_free_leaves=0 counterexamples=0 time=0.47s
+## ./tools128 exh 12 2 16
+exh n=12 k=6 threshold=2 threads=16 tasks=41 nodes=19 triangle_free_leaves=2 counterexamples=2 time=0.00s
+  solution: 480 480 3968 3968 3584 3587 3075 15 15 60 124 124
+# n=12 threshold 3 (no witness): see logs/exh_n5_12.txt

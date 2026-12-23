@@ -1,0 +1,19 @@
+[sweep p=5] new best phi=0.000000000 ratio=0.000000000 (certified)
+[sweep p=5] new best phi=0.500000000 ratio=0.020000000 (certified)
+sweep p=5 done: 388 triangle-free bases, best phi=0.500000000 ratio=0.020000000 (1/50=0.020000000), uncertified=0 time=0.0s
+best base: 16 8 24 6 5
+best y: 0.0000 0.5000 0.0000 1.0000 1.0000
+[sweep p=6] new best phi=0.000000000 ratio=0.000000000 (certified)
+sweep p=6 done: 5789 triangle-free bases, best phi=0.000000000 ratio=0.000000000 (1/50=0.020000000), uncertified=0 time=0.0s
+best base: 0 0 0 0 0 0
+best y: 0.5000 0.5000 0.5000 0.5000 0.5000 0.5000
+[sweep p=7] new best phi=0.000000000 ratio=0.000000000 (certified)
+[sweep p=7] new best phi=0.500000000 ratio=0.010204082 (certified)
+sweep p=7 done: 133501 triangle-free bases, best phi=0.500000000 ratio=0.010204082 (1/50=0.020000000), uncertified=0 time=1.7s
+best base: 32 96 0 64 96 19 26
+best y: 0.0000 0.0000 1.0000 0.5000 0.0000 1.0000 1.0000
+[sweep p=8] new best phi=0.000000000 ratio=0.000000000 (certified)
+[sweep p=8] new best phi=1.000000000 ratio=0.015625000 (certified)
+sweep p=8 done: 4682270 triangle-free bases, best phi=1.000000000 ratio=0.015625000 (1/50=0.020000000), uncertified=0 time=56.5s
+best base: 32 128 64 192 192 1 28 26
+best y: 0.0000 0.0000 1.0000 0.0000 0.0000 1.0000 1.0000 1.0000

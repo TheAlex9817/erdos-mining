@@ -1,0 +1,3 @@
+[sweep p=9] new best phi=0.000000000 ratio=0.000000000 (certified)
+[sweep p=9] new best phi=0.500000000 ratio=0.006172840 (certified)
+[sweep p=9] new best phi=1.500000000 ratio=0.018518519 (certified)
