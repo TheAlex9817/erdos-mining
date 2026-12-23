@@ -1,0 +1,26 @@
+Problem #364: are there any triples of consecutive positive integers all of which are powerful (m is powerful iff p | m implies p^2 | m for every prime p)? Erdos conjectured that there are none; the conjecture was also made by Mollin and Walsh (1986). ABC would imply that only finitely many triples exist.
+
+Result (finite exact verification, PARTIAL): there is no triple n, n+1, n+2 of powerful numbers with n+2 <= 10^15. Every powerful m <= 10^15 was generated exactly, in increasing order, and the whole stream was scanned for runs of consecutive values; the longest runs have length 2. The complete lists below 10^15 are 25 pairs (n, n+1) and 7 pairs (n, n+2); they match OEIS A060355 and A076445 exactly, and no (n, n+2) pair has a powerful middle. The total is 68,575,557 powerful numbers, final stream SHA-256 c74a316441a502dac530c4a0a04a997d7f679ce932214fd0e16563154221d55d.
+
+Method and controls: exact enumeration of powerful numbers through the unique representation m = a^2 b^3 with b squarefree (a streaming k-way heap merge over the squarefree kernels, exact unsigned 64-bit arithmetic, invariant checks that the stream is strictly increasing and that the number of emitted values equals the sum of the list lengths, 60,794 kernels). A second, independently written implementation applies the definition directly with a segmented factor-removal sieve (for every prime p <= sqrt(R) it removes p from each multiple while counting the exponent, and rejects exponent 1; leftovers > 1 are primes > sqrt(R) and are rejected too) and agrees with the merge on the complete SHA-256 digest of the canonical little-endian uint64 stream up to 10^10 (214,122 powerful numbers), on all pairs, and on the run list. A third implementation (Python, smallest-prime-factor sieve, definition-level) agrees up to 10^7. The SHA-256 oracle was checked against sha256sum on a dumped 10^15 stream (same digest), and the C run scanner against a reference Python scanner over the full 10^12 stream. Every reported pair member is re-factored with deterministic Miller-Rabin and Pollard-Brent and certified to have all exponents >= 2; every (n, n+2) pair has a witness prime p with v_p(n+1) = 1.
+
+What is NOT proved: the general conjecture. The exhaustive search stops at 10^15; nothing is claimed above that bound. This is a bounded partial computation, not a proof of the Erdos-Mollin-Walsh conjecture. An OpenAI preprint of 2026-12-14 claims a proof of the conjecture (and a separate claimed proof of ABC would make finiteness unconditional); this run does not verify either claim. The erdosproblems.com page cites OEIS A076445 for a much larger figure (7.38 x 10^28); that is not a reproducible certificate and is not used here.
+
+How to check: clone the repository and run
+
+  cd erdos/364
+  sh run_all.sh
+
+or by hand:
+
+  gcc -O2 -std=c11 -o search search.c -lm
+  gcc -O2 -std=c11 -fopenmp -o verify_sieve verify_sieve.c -lm
+  ./search 10000000 --stream 2>/dev/null | python3 hashstream.py | tail -2
+  python3 verify_small.py 10000000
+  ./verify_sieve 10000000000 --stream 2>/dev/null | python3 hashstream.py | tail -2
+  ./search 1000000000000000 --stream --pairs pairs_1e15 2> search_1e15.log | python3 hashstream.py > hashes_1e15.txt
+  python3 certify.py pairs_1e15 1000000000000000
+
+Expected main result: "RESULT: no run of 3 consecutive powerful numbers <= LIMIT", final stream sha256 c74a316441a502dac530c4a0a04a997d7f679ce932214fd0e16563154221d55d, and "triples: 0" from the certificate checker.
+
+AI disclosure: the implementations, searches and report were produced by an AI agent (SubQ Savant 1.4 Free in OpenCode); the human operator directed the project and approved this submission.

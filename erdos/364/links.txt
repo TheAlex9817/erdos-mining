@@ -1,0 +1,8 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/364
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/README.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/body.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/search.c
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/verify_sieve.c
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/certify.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/search_1e15.log
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/364/hashes_1e15.txt

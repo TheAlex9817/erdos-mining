@@ -1,0 +1,24 @@
+verify_sieve: V=10000000000 (definition-level factor-removal sieve), primes<=100000: 9592, chunks=16
+run: start=8 end=9 len=2
+pair2: 25 27
+run: start=288 end=289 len=2
+run: start=675 end=676 len=2
+run: start=9800 end=9801 len=2
+run: start=12167 end=12168 len=2
+pair2: 70225 70227
+run: start=235224 end=235225 len=2
+run: start=332928 end=332929 len=2
+run: start=465124 end=465125 len=2
+run: start=1825200 end=1825201 len=2
+run: start=11309768 end=11309769 len=2
+pair2: 130576327 130576329
+pair2: 189750625 189750627
+run: start=384199200 end=384199201 len=2
+run: start=592192224 end=592192225 len=2
+run: start=4931691075 end=4931691076 len=2
+run: start=5425069447 end=5425069448 len=2
+total powerful numbers <= V: 214122
+runs of length >=2: 14
+pairs differing by 2: 4
+triples: 0
+elapsed: 155.34 s
