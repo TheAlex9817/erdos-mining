@@ -1,0 +1,47 @@
+Problem #138 (https://www.erdosproblems.com/138, $500 prize): improve the bounds for
+the van der Waerden number W(k), in particular prove W(k)^(1/k) -> infinity. The
+community database still lists the problem as open (Lean) as of 2026-10-16.
+
+What I did: I independently replayed the formal proof - not the mathematics - and
+connected it to the exact Formal Conjectures statement. From openai/math at the cited
+commit (adc7f124, byte-identical ProgressionColoring tree at the release commit
+1581d4c) I compiled all 115 modules (14,837 lines) from source in Lean 4.34.1 against
+Mathlib d13f23b7. The tree contains no sorry, axiom, native_decide, unsafe, extern or
+implemented_by, and imports only Mathlib, core's omega and its own modules.
+
+The kernel-checked theorem OAI.QuantitativeVanDerWaerden.uniform_lower_bound states:
+there is K such that for k >= K and every r >= 2,
+  (k : R) ^ ((1/100000) * k * Nat.log 2 r) < (W r k : R),
+and kthRoot_tendsto derives (W r k)^(1/k) -> infinity for each fixed r >= 2; at r = 2
+this is the $500 question as the problem page states it. #print axioms reports exactly
+propext, Classical.choice and Quot.sound for uniform_lower_bound, kthRoot_tendsto,
+exists_cyclic_coloring and the other main declarations. The fully elaborated pp.all
+statement of uniform_lower_bound and of the four definitions it rests on (MonoAP,
+HasMonoAP, IsRamsey, W) is byte-identical between the solution and the official
+comparator (ComparatorChallenges/QuantitativeVanDerWaerden.lean). An independent
+leanchecker --fresh replay of the whole import closure (Mathlib included) exited 0
+with an empty log.
+
+I then wrote an adapter proving the exact Formal Conjectures proposition erdos_138
+(atTop.Tendsto (fun k => (W k : R)^(1/(k : R))) atTop, with the Formal Conjectures
+definitions copied verbatim): the Formal Conjectures guarantee set is shown to be
+contained in OpenAI's Ramsey set; with the non-emptiness supplied by uniform_lower_bound
+this gives that the Formal Conjectures van der Waerden number is at least OpenAI's for
+the relevant k, and the limit transfers. The adapter uses only the standard axioms, and
+the kernel checks by definitional equality (rfl) that its type is the upstream Formal
+Conjectures statement. Negative controls: a planted sorry reports sorryAx; the wrong
+coefficient (1 instead of 1/100000) and the wrong limit shape are rejected by the type
+checker.
+
+Honest scope: the theorem and the Lean proof are OpenAI's; the replay, the axiom
+audit, the statement match and the adapter are mine. The proof is a limit statement
+with a huge unspecified threshold - it does not improve any concrete W(k). I did not
+read the 25-page prose proof line by line; the erdosproblemaday.com refereed write-up
+reports seven hostile referee seats finding no gap in Theorem 1.1, and I cite that
+audit rather than repeat it. The paper's sharper intermediate estimates are not
+formalized (OpenAI's own scope note, lean/docs/160.md). Nothing here is a claim on
+the prize.
+
+Check: evidence, adapter sources, logs and a sha256 manifest are at
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/138 (README.md has
+the exact commands).

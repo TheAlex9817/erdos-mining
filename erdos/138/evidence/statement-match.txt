@@ -1,0 +1,10 @@
+pp.all statement comparison, solution vs comparator
+solution log: 164 normalised nonempty lines
+comparator log: 54 normalised nonempty lines
+The comparator log is an exact prefix of the solution log: every declaration
+the comparator contains (MonoAP, HasMonoAP, IsRamsey, W, uniform_lower_bound)
+is byte-identical after whitespace collapse. The solution log additionally
+contains kthRoot_tendsto, which the comparator does not declare.
+Comparison script: compare_probes.py (line by line after collapsing runs of
+whitespace, the same normalisation as the #604 verification).
+RESULT: MATCH

@@ -1,0 +1,164 @@
+OAI.QuantitativeVanDerWaerden.uniform_lower_bound : @Exists.{1} Nat fun (K : Nat) =>
+  ∀ (k : Nat),
+    @GE.ge.{0} Nat instLENat k K →
+      ∀ (r : Nat),
+        @GE.ge.{0} Nat instLENat r (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+          @LT.lt.{0} Real Real.instLT
+            (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+              (@Nat.cast.{0} Real Real.instNatCast k)
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                    (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat
+                          (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+                          (@Nat.instNeZeroSucc
+                            (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998))))))))
+                  (@Nat.cast.{0} Real Real.instNatCast k))
+                (@Nat.cast.{0} Real Real.instNatCast
+                  (Nat.log (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r))))
+            (@Nat.cast.{0} Real Real.instNatCast (OAI.QuantitativeVanDerWaerden.W r k))
+def OAI.QuantitativeVanDerWaerden.MonoAP.{u} : {α : Type u} → (c : Nat → α) → (k a d : Nat) → Prop :=
+fun {α : Type u} (c : Nat → α) (k a d : Nat) =>
+  ∀ (j : Nat),
+    @LT.lt.{0} Nat instLTNat j k →
+      @Eq.{u + 1} α
+        (c
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) a
+            (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) j d)))
+        (c a)
+def OAI.QuantitativeVanDerWaerden.HasMonoAP.{u} : {α : Type u} → (c : Nat → α) → (k N : Nat) → Prop :=
+fun {α : Type u} (c : Nat → α) (k N : Nat) =>
+  @Exists.{1} Nat fun (a : Nat) =>
+    @Exists.{1} Nat fun (d : Nat) =>
+      And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) d)
+        (And
+          (@LT.lt.{0} Nat instLTNat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) a
+              (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+                (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) k
+                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                d))
+            N)
+          (@OAI.QuantitativeVanDerWaerden.MonoAP.{u} α c k a d))
+def OAI.QuantitativeVanDerWaerden.IsRamsey.{u} : (α : Type u) → (k N : Nat) → Prop :=
+fun (α : Type u) (k N : Nat) => ∀ (c : Nat → α), @OAI.QuantitativeVanDerWaerden.HasMonoAP.{u} α c k N
+def OAI.QuantitativeVanDerWaerden.W : (r k : Nat) → Nat :=
+fun (r k : Nat) =>
+  @InfSet.sInf.{0} Nat Nat.instInfSet
+    (@Set.ofPred.{0} Nat fun (N : Nat) =>
+      And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) N)
+        (OAI.QuantitativeVanDerWaerden.IsRamsey.{0} (Fin r) k N))
+theorem OAI.QuantitativeVanDerWaerden.kthRoot_tendsto : ∀ {r : Nat}
+  (hr : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r),
+  @Filter.Tendsto.{0, 0} Nat Real
+    (fun (k : Nat) =>
+      @HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+        (@Nat.cast.{0} Real Real.instNatCast (OAI.QuantitativeVanDerWaerden.W r k))
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@Nat.cast.{0} Real Real.instNatCast k)))
+    (@Filter.atTop.{0} Nat Nat.instPreorder) (@Filter.atTop.{0} Real Real.instPreorder) :=
+fun {r : Nat} (hr : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r) =>
+  @OAI.QuantitativeVanDerWaerden.kthRoot_tendsto_of_cyclicLowerBound
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 100000)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998))))))))
+    (@Mathlib.Meta.NormNum.isNNRat_lt_true.{0} Real
+      (@DivisionSemiring.toSemiring.{0} Real
+        (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField)))
+      Real.linearOrder Real.instIsStrictOrderedRing
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 100000)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998))))))))
+      (nat_lit 0) (nat_lit 1) (nat_lit 1) (nat_lit 100000)
+      (@Mathlib.Meta.NormNum.IsNat.to_isNNRat.{0} Real
+        (@DivisionSemiring.toSemiring.{0} Real
+          (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (nat_lit 0)
+        (@Mathlib.Meta.NormNum.isNat_ofNat.{0} Real
+          (@AddGroupWithOne.toAddMonoidWithOne.{0} Real (@Ring.toAddGroupWithOne.{0} Real Real.instRing))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (nat_lit 0)
+          (@Nat.cast_zero.{0} Real
+            (@AddGroupWithOne.toAddMonoidWithOne.{0} Real (@Ring.toAddGroupWithOne.{0} Real Real.instRing)))))
+      (@Mathlib.Meta.NormNum.isNNRat_div.{0} Real
+        (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 100000)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998)))))))
+        (nat_lit 1) (nat_lit 100000)
+        (@Mathlib.Meta.NormNum.isNNRat_mul.{0} Real
+          (@DivisionSemiring.toSemiring.{0} Real
+            (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField)))
+          (@HMul.hMul.{0, 0, 0} Real Real Real
+            (@instHMul.{0} Real (@Distrib.toMul.{0} Real (@instDistribOfSemiring.{0} Real Real.semiring))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@Inv.inv.{0} Real
+            (@InvOneClass.toInv.{0} Real
+              (@DivInvOneMonoid.toInvOneClass.{0} Real
+                (@DivisionMonoid.toDivInvOneMonoid.{0} Real
+                  (@GroupWithZero.toDivisionMonoid.{0} Real
+                    (@DivisionSemiring.toGroupWithZero.{0} Real
+                      (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField)))))))
+            (@OfNat.ofNat.{0} Real (nat_lit 100000)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998))))))))
+          (nat_lit 1) (nat_lit 1) (nat_lit 1) (nat_lit 1) (nat_lit 100000) (nat_lit 100000) (nat_lit 1)
+          (@Eq.refl.{1} ((a a : Real) → Real)
+            (@HMul.hMul.{0, 0, 0} Real Real Real
+              (@instHMul.{0} Real (@Distrib.toMul.{0} Real (@instDistribOfSemiring.{0} Real Real.semiring)))))
+          (@Mathlib.Meta.NormNum.IsNat.to_isNNRat.{0} Real
+            (@DivisionSemiring.toSemiring.{0} Real
+              (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField)))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (nat_lit 1)
+            (@Mathlib.Meta.NormNum.isNat_ofNat.{0} Real
+              (@AddGroupWithOne.toAddMonoidWithOne.{0} Real (@Ring.toAddGroupWithOne.{0} Real Real.instRing))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (nat_lit 1)
+              (@Nat.cast_one.{0} Real
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} Real (@Ring.toAddGroupWithOne.{0} Real Real.instRing)))))
+          (@Mathlib.Meta.NormNum.isNNRat_inv_pos.{0} Real
+            (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField))
+            (@FloorSemiring.instCharZero.{0} Real Real.semiring Real.partialOrder
+              (@FloorRing.toFloorSemiring.{0} Real Real.instRing Real.linearOrder Real.instFloorRing))
+            (@OfNat.ofNat.{0} Real (nat_lit 100000)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998)))))))
+            (nat_lit 99999) (nat_lit 1)
+            (@Mathlib.Meta.NormNum.IsNat.to_isNNRat.{0} Real
+              (@DivisionSemiring.toSemiring.{0} Real
+                (@Semifield.toDivisionSemiring.{0} Real (@Field.toSemifield.{0} Real Real.instField)))
+              (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998)))))))
+              (nat_lit 100000)
+              (@Mathlib.Meta.NormNum.isNat_ofNat.{0} Real
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} Real (@Ring.toAddGroupWithOne.{0} Real Real.instRing))
+                (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99999) (instOfNatNat (nat_lit 99999)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 99998) (instOfNatNat (nat_lit 99998)))))))
+                (nat_lit 100000)
+                (@Eq.refl.{1} Real
+                  (@OfNat.ofNat.{0} Real (nat_lit 100000)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 100000)
+                      (@AddMonoidWithOne.toNatCast.{0} Real
+                        (@AddGroupWithOne.toAddMonoidWithOne.{0} Real (@Ring.toAddGroupWithOne.{0} Real Real.instRing)))
+                      (Mathlib.Meta.NormNum.instAtLeastTwo (nat_lit 99998))))))))
+          (@Eq.refl.{1} Nat (Nat.mul (nat_lit 1) (nat_lit 1))) (@Eq.refl.{1} Nat (nat_lit 100000))))
+      (@Eq.refl.{1} Bool Bool.true))
+    OAI.QuantitativeVanDerWaerden.exists_cyclic_coloring r hr

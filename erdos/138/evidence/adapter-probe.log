@@ -1,0 +1,9 @@
+Erdos138Target.erdos_138 : @Filter.Tendsto.{0, 0} Nat Real
+  (fun (k : Nat) =>
+    @HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+      (@Nat.cast.{0} Real Real.instNatCast (Erdos138.W k))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@Nat.cast.{0} Real Real.instNatCast k)))
+  (@Filter.atTop.{0} Nat Nat.instPreorder) (@Filter.atTop.{0} Real Real.instPreorder)
+'Erdos138Target.erdos_138' depends on axioms: [propext, Classical.choice, Quot.sound]

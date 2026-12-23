@@ -1,0 +1,14 @@
+Controls138.lean:6:8: warning: declaration uses `sorry`
+'planted_sorry' depends on axioms: [sorryAx]
+Controls138.lean:13:2: error: Type mismatch
+  uniform_lower_bound
+has type
+  ∃ K, ∀ k ≥ K, ∀ r ≥ 2, ↑k ^ (1 / 100000 * ↑k * ↑(Nat.log 2 r)) < ↑(W r k)
+but is expected to have type
+  ∃ K, ∀ k ≥ K, ∀ r ≥ 2, ↑k ^ (1 * ↑k * ↑(Nat.log 2 r)) < ↑(W r k)
+Controls138.lean:19:2: error: Type mismatch
+  Erdos138Target.erdos_138
+has type
+  Tendsto (fun k => ↑(Erdos138.W k) ^ (1 / ↑k)) atTop atTop
+but is expected to have type
+  Tendsto (fun k => ↑(Erdos138.W k)) atTop atTop

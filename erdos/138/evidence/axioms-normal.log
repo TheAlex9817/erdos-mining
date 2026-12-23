@@ -1,0 +1,7 @@
+'OAI.QuantitativeVanDerWaerden.uniform_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.QuantitativeVanDerWaerden.uniform_lower_bound_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.QuantitativeVanDerWaerden.exists_uniform_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.QuantitativeVanDerWaerden.kthRoot_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.QuantitativeVanDerWaerden.length_rate_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.QuantitativeVanDerWaerden.exists_cyclic_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos138Target.erdos_138' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+https://www.erdosproblems.com/138
+https://erdosproblemaday.com/problem/138
+https://erdosproblemaday.com/day/138-openai-superexponential-van-der-waerden-refereed
+https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/ProgressionColoring
+https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/ComparatorChallenges/QuantitativeVanDerWaerden.lean
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/138.lean
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/138
