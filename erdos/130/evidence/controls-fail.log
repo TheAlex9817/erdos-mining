@@ -1,0 +1,8 @@
+Adapter/ControlsFail.lean:14:2: error: Type mismatch
+  erdos_130
+has type
+  ∃ A, A.Infinite ∧ InGeneralPosition A ∧ (IntegerDistancePlaneGraph A).chromaticNumber = ⊤
+but is expected to have type
+  ∃ A, A.Infinite ∧ InGeneralPosition A ∧ (IntegerDistancePlaneGraph A).chromaticNumber ≠ ⊤
+rc=1
+rc=1

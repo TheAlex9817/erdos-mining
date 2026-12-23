@@ -1,0 +1,9 @@
+Adapter/FC130.lean:166:13: warning: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵]̵ ̵at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Adapter/FC130.lean:325:14: error(lean.unknownIdentifier): Unknown constant `erdos_130`
+rc=1

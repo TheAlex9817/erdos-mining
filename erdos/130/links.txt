@@ -1,0 +1,6 @@
+https://www.erdosproblems.com/130
+https://erdosproblemaday.com/problem/130
+https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-130/Research/Basic.lean
+https://github.com/williamjblair/lean-proofs/tree/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-130
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/130.lean
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/130

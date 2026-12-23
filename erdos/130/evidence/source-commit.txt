@@ -1,0 +1,10 @@
+repo: williamjblair/lean-proofs
+repo root: /home/alexis/starfleet-verify/src (checkout of the proof repo)
+commit: 4f915a323443bfb1709a6805a013812016dca88a
+commit date: 2026-07-30 16:41:32 -0400
+project: starfleet/erdos-130
+tracked modifications in project: 0
+
+escape-hatch scan (comments included):
+  grep -rEn '(sorry|admit|axiom|unsafe|native_decide|implemented_by|opaque|extern)' erdos-130/Research erdos-130/Research.lean erdos-130/Audit.lean --include=*.lean
+  hits: 0
