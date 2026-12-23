@@ -1,0 +1,23 @@
+# Exact values for the official polynomial z^n - 1 (closed form)
+# L(z^n-1) = 2^(1/n) sqrt(pi) Gamma(1/(2n)) / Gamma((n+1)/(2n))
+# Derivation: z^n = 1+e^{i theta}, |dz/dtheta| = (1/n)|1+e^{i theta}|^{1/n-1},
+# all n branches share the modulus, integrate theta over (-pi,pi).
+# n=1: 2*pi. n=2: sqrt(2*pi) Gamma(1/4)/Gamma(3/4).
+n  L(z^n-1)
+1  6.283185307179586
+2  7.416298709205487
+3  9.179724222343157
+4  11.070020517256610
+5  13.006811381918689
+6  14.965732189658629
+
+# Cross-check of the closed form with mpmath.quad at 30 digits.
+# Columns: n, mp.quad value, closed form, difference.
+# The mp quadrature itself converges slowly near the endpoint singularity
+# (difference grows with n: 8.5e-16 at n=2, 1.8e-10 at n=3, 9.5e-8 at n=4,
+# 4.4e-6 at n=5, 5.9e-5 at n=6); the closed form is the exact one.
+2  7.41629870920548682   7.41629870920548767   -8.49e-16
+3  9.17972422216088096   9.1797242223431568    -1.82e-10
+4  11.0700204219089214   11.070020517256611    -9.53e-8
+5  13.0068070076603119   13.0068113819186887   -4.37e-6
+6  14.9656736054638215   14.9657321896586309   -5.86e-5

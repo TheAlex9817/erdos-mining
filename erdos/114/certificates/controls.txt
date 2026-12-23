@@ -1,0 +1,22 @@
+# Corrected control output (run after fixing the circle coefficient
+# construction and the singularity substitution in code/lemniscate.py).
+# Command:
+#   OMP_NUM_THREADS=4 nice -n 15 /usr/bin/python3 -c "...lemniscate.length..."
+# Exact case: (z-a)^n, a = 0.3+0.4i, lemniscate is the circle |z-a| = 1.
+circle n=1 L=6.283185307179584  diff from 2pi = -2.66e-15
+circle n=2 L=6.283185307179584  diff from 2pi = -2.66e-15
+circle n=3 L=6.283185307179582  diff from 2pi = -4.44e-15
+circle n=4 L=6.283185307179585  diff from 2pi = -8.88e-16
+
+# Root-lift quadrature (400 nodes per 2pi) at z^n-1 vs the exact closed form.
+# The gap is the documented collision limitation of this quadrature for n>=3.
+zn-1 n=1 num=6.283185307179584 exact=6.283185307179586 diff=-2.66e-15
+zn-1 n=2 num=7.416298845780862 exact=7.416298709205488 diff=+1.37e-07
+zn-1 n=3 num=9.179695336228827 exact=9.179724222343156 diff=-2.89e-05
+zn-1 n=4 num=11.069488686383499 exact=11.070020517256610 diff=-5.32e-04
+zn-1 n=5 num=13.002150045430287 exact=13.006811381918686 diff=-4.66e-03
+zn-1 n=6 num=14.944602262792531 exact=14.965732189658631 diff=-2.11e-02
+
+# Translation/rotation invariance (random cubic), from logs/check.log:
+# base 4.991423555096  translated 4.991423555096  rotated 4.991423555096
+# |translated-base| = 3.55e-15   |rotated-base| = 6.22e-15

@@ -1,0 +1,27 @@
+== environment ==
+python 3.14.10 numpy 2.5.3 mpmath 1.3.0
+
+== exact/known controls: circle lemniscates must give 2*pi ==
+  (z-((0.3+0.4j)))^1: L = 12.566370614359498   2pi = 6.283185307179586   diff = 6.28e+00
+  (z-((0.3+0.4j)))^2: L = 13.070311965070163   2pi = 6.283185307179586   diff = 6.79e+00
+  (z-((0.3+0.4j)))^3: L = 14.475970040994984   2pi = 6.283185307179586   diff = 8.19e+00
+  (z-((0.3+0.4j)))^4: L = 15.610444681774439   2pi = 6.283185307179586   diff = 9.33e+00
+
+== z^n - 1: numerical vs closed form ==
+  n=1: numeric 6.283185307179749  exact 6.283185307179586  diff 1.63e-13
+  n=2: numeric 7.416298709211856  exact 7.416298709205488  diff 6.37e-12
+  n=3: numeric 9.177015818223982  exact 9.179724222343157  diff -2.71e-03
+  n=4: numeric 11.041036617550404  exact 11.070020517256610  diff -2.90e-02
+  n=5: numeric 12.889017961062770  exact 13.006811381918689  diff -1.18e-01
+  n=6: numeric 14.661561686201413  exact 14.965732189658629  diff -3.04e-01
+
+== invariance controls (random cubic) ==
+  base 4.991423555096  translated 4.991423555096  rotated 4.991423555096
+  |translated-base| = 3.55e-15   |rotated-base| = 6.22e-15
+
+== family z^n - a, a >= 0 (rotation reduces complex a to |a|) ==
+  n=2: best a=1.000 L=7.416298709208   at a=1 L=7.416298709212
+  n=3: best a=1.000 L=9.172922070763   at a=1 L=9.177015818224
+  n=4: best a=1.000 L=11.012196839902   at a=1 L=11.041036617550
+  n=5: best a=1.000 L=12.802129306617   at a=1 L=12.889017961063
+/usr/bin/python3 code/lemniscate.py check  149,52s user 0,32s system 1182% cpu 12,675 total

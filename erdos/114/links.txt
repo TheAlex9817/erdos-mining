@@ -1,0 +1,5 @@
+https://www.erdosproblems.com/114
+https://erdosproblemaday.com/problem/114
+https://arxiv.org/abs/2611.12830
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/114.lean
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/114

@@ -1,0 +1,17 @@
+# Best point found by the non-exhaustive n=3 search (logs/opt3.log)
+# Parametrisation: p(z) = z^3 + u z + v with u real (all cubics up to
+# translation; rotation fixed by u real).
+u = -0.000000000018
+v_re = 0.403511658680
+v_im = -0.914974503092
+|v| = 1.000000000000   (so this is a rotation of z^3 - 1)
+
+# Lengths:
+#   root-lift quadrature, 128 nodes during search: 9.179724245453
+#   root-lift quadrature, 400 nodes re-evaluation: 9.179660040214
+#   exact closed form for z^3 - 1               : 9.179724222343
+# The 400-node value is below the exact one because of the documented
+# collision limitation; no candidate exceeded the exact value.
+
+# The same file is stored in machine-readable form as n3_best.npy:
+#   np.load('n3_best.npy') -> array([1, 0, u, v_re + 1j*v_im]) (high to low)

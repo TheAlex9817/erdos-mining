@@ -1,0 +1,16 @@
+# Independent C verifier (code/lemniscate.c): Durand-Kerner roots +
+# Gauss-Legendre quadrature, same exact root-lift identity, no shared code.
+# Build: gcc -O2 -std=gnu99 -o lemniscate_c code/lemniscate.c -lm
+# Input lines: n  then (re,im) of each coefficient, high to low.
+# Input used: z^2-1, z^3-1, z^4-1.
+# Observed output:
+z^2-1: 7.416298709212
+z^3-1: 9.177015818224
+z^4-1: 11.041036617553
+
+# The C code uses the plain cos substitution (no multiplicity-aware
+# substitution). It agrees with the ORIGINAL Python run (same substitution)
+# to about 1e-12: 7.416298709211856 / 9.177015818223982 / 11.041036617550404.
+# That validates the implementation, not the accuracy at n>=3: both share the
+# collision limitation (exact: 7.416298709205487 / 9.179724222343157 /
+# 11.070020517256610). At n=2 the C value is accurate to 3e-12.

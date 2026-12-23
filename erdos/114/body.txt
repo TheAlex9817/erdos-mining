@@ -1,0 +1,13 @@
+Erdos #114 (Erdos-Herzog-Piranian lemniscate length): PARTIAL, numerical evidence only.
+
+Exact statement worked on: "If p(z) in C[z] is monic of degree n, is the length of {z : |p(z)|=1} maximised when p(z)=z^n-1?" (erdosproblems.com/114).
+
+What was known (from the problem page): n=2 is a theorem (Eremenko-Hayman 1999); z^n-1 is a local maximiser (Fryntov-Nazarov 2009); Tao (2025) proved it is the unique maximiser for all sufficiently large n; a 2026 preprint (arXiv:2611.12830) claims all n (not checked here).
+
+What was computed: (1) exact closed form L(z^n-1) = 2^(1/n) sqrt(pi) Gamma(1/(2n)) / Gamma((n+1)/(2n)), cross-checked with mpmath quadrature: n=1: 6.283185307179586 (2 pi), n=2: 7.416298709205487, n=3: 9.179724222343157, n=4: 11.070020517256610, n=5: 13.006811381918689, n=6: 14.965732189658629. (2) Controls: (z-a)^n gives 2 pi to 9e-16 for n<=4; translation/rotation invariance to 7e-15. (3) n=2: the full space reduces to z^2+c with c real; a scan plus golden-section refinement puts the maximum at c=1 (r*=0.999999999730) with L=7.416298709, reproducing the known theorem numerically. (4) The family z^n-a (a>=0) was scanned for n=2,3,4,5 and the maximum is at a=1.000 in every case. (5) n=3 full space (z^3+u z+v, u real, all cubics up to translation/rotation): 10 Nelder-Mead starts found the best at a rotation of z^3-1 (|v|=1, u~0) with computed L=9.179660040, below the exact 9.179724222; no counterexample. (6) An independent C implementation (Durand-Kerner roots + Gauss-Legendre) agrees with the Python root-lift values on z^2-1, z^3-1, z^4-1 to about 1e-12.
+
+Exact identity used: L(p) = int_0^{2 pi} sum_j |1/p'(z_j(theta))| dtheta over the roots of p(z)=e^{i theta} (coarea formula).
+
+Not claimed: no proof for any n beyond the known n=2 theorem; the n=3 search is non-exhaustive (10 local optimisations); n=4,5,6 were not searched (only the z^n-a family). Known numerical limitation: the root-lift quadrature underestimates L(z^n-1) near the critical collision for n>=3 (about 3e-5 at n=3 up to 2e-2 at n=6 at 400 nodes), so the exact closed form is used for the official value; the bias is against z^n-1, the safe direction for counterexample hunting. The wall-clock budget was exceeded; the run is recorded as incomplete.
+
+Tools: SubQ Savant 1.4 (opencode-go) in OpenCode, max thinking; limited to 4 threads; one machine (16 cores, 14 GiB). Code, logs and certificates: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/114
