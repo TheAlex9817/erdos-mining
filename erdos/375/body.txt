@@ -1,0 +1,40 @@
+# Erdős #375 (Grimm's conjecture): independently reproduced fixed-length bound k ≤ 59
+
+**Exact statement.** For any n,k ≥ 1, if n+1,…,n+k are all composite, then there
+are distinct primes p_i with p_i | n+i. Open (Grimm 1969; Erdős problem 375).
+
+**What was known.** k ≪ log n/log log n (Grimm), k ≤ (1+o(1)) log n
+(Erdős–Selfridge), k ≪ (log n/log log n)^3 (RST 1975); all k for
+n ≤ p_{850000000} = 19,236,701,629 (Laishram–Shorey 2006). A July 2026
+working report on erdosproblemaday.com states k ≤ 59 uniformly (modulo
+Laishram–Shorey); R. R. Kawane's submissions claim k ≤ 121 (verdict PARTIAL,
+computation not replayed).
+
+**Result (label: verified finite computation; PARTIAL, not a resolution).**
+I independently implemented the exact reduction (a deficient window must
+contain a divisor of L_K = lcm(1,…,K−1)) and audited ALL 884,736 divisors of
+L_59, i.e. 51,619,881 candidate starts, with exact 128-bit integer trial
+division and exact Hall/matching tests. 3,202 starts fail the matching test
+and all have n ≤ 6874; a direct exact check for n ≤ 6874 finds no
+all-composite 59-window (longest composite run 33) and no counterexample for
+any k ≤ 59. Hence Grimm holds for every block length k ≤ 59. The audit is
+deterministic (same failure count and rolling hash on rerun). This bound is
+NOT new; the independent implementation and the self-contained argument
+without the Laishram–Shorey range theorem are what this adds.
+
+**Controls.** At K=8, n ≤ 200,000 a separate Python reference agrees with
+the C audit (0 mismatches on ≥2-smooth windows), finds 0 all-composite
+failures, and confirms that every failing window contains a divisor of L_8.
+
+**What is mine and what is not.** Code, logs and checks are in erdos/375 of
+the linked repository. The reduction is from the cited working report
+(also in Zhang 2011 / Hands 2022); the independent implementation, the
+K=59 rerun and the direct closing check are mine. No new record is claimed:
+Kawane's unverified k ≤ 121 is a stronger claim, not replayed here.
+
+**How to check.** In erdos/375/src:
+  gcc -O2 -march=native -pthread -o /tmp/grimm_audit grimm_audit.c
+  /tmp/grimm_audit 59 0 16 > ../logs/k59_all.txt 2> ../logs/k59_all.err
+  python3 direct_check.py 59 6874
+  python3 brute_check.py 8 200000 ../logs/k8_smooth_windows.txt
+Hashes of the logs are in erdos/375/logs/hashes.txt.

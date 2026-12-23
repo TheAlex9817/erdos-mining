@@ -1,0 +1,6 @@
+K=8 N=200000 L=420
+failing starts (no matching): 20
+COUNTEREXAMPLES (all composite, no matching): 0 []
+failing starts containing no divisor of L: 0 []
+windows with >=2 K-smooth members: 299
+dumped vs brute >=2-smooth mismatches: 0 missing from dump: 224
