@@ -1,0 +1,12 @@
+# SHA-256 of evidence files, 2026-12-23
+f53cf170a5b4cfd002d1fe510b89f797034b1450f4e32a34bcad326118be4e7e  ./body.txt
+f28b5b35f3f6629ad56b0ca314b7252626939be9cb55a5a238ba281bd5c4c5f7  ./certificates/extremal_witnesses.txt
+b4f4d1ab2de779d4625d587fd968752ddaef3f77df30cf5a4b5e5858321f9e70  ./code/aggregate.py
+ed9d5dfd184558407340f96c21bc9a898a68d42b8d845589526ea5cef34865ad  ./code/ref_bruteforce.py
+cbcd61f961a92b6b29bf9226341b4abae31f7797e64f00a9f83b75c73710058b  ./code/run_census.sh
+a0b67ca94aa893df9caa5a4efca3aa785cd5b0cc80e1490962847ad1fa32d026  ./code/sqcensus.c
+5d2a1a6bb8a035c417ce4b7ad55af0c5bf4fb985d612c0d62f8f51bfac695d07  ./code/witness.py
+416bdbd64845294e84d26cd492f1f848e13b07ac3e36154328faeee1a47e59c2  ./links.txt
+279fa462da99597b3f6ec359488e1934b8d39f1b698de81be02f88fcf45e030b  ./logs/crosschecks.txt
+afb952fcffb12558ac98905b968028fc780ef527d05b9cbac9668ae0570c1b87  ./logs/summaries.txt
+e40a320c5ff3f97eb395c3aad04e13ff9eca52040d9f94ca16a63e101cd5b163  ./README.md

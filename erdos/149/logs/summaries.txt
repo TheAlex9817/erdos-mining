@@ -1,0 +1,23 @@
+# Exact census, all connected graphs with Delta <= 4, n <= 11 (nauty geng -c -D4 11 res/16 | sqcensus --exact --method dsatur)
+parts=16 graphs=739335 exact_calls=55740
+greedy_ub histogram: 3:1 4:72 5:1325 6:8713 7:43750 8:138800 9:248453 10:182390 11:78360 12:30039 13:5599 14:1486 15:298 16:31 17:18
+omega histogram: 3:2 4:92 5:1562 6:9828 7:48652 8:151652 9:253503 10:166553 11:71390 12:28797 13:5473 14:1486 15:296 16:32 17:17
+exact chi histogram: 3:1 4:80 5:1387 6:9237 7:45316 8:142654 9:252056 10:177904 11:74047 12:29330 13:5492 14:1485 15:297 16:31 17:18
+max exact chi: 17
+max omega: 17
+
+# 4-regular census on 14 vertices, threshold 20 (geng -c -d4 -D4 14 res/16 | sqcensus --census 20; 0 exact calls means every greedy bound was <= 18 < 20)
+parts=16 graphs=88168 exact_calls=0
+greedy_ub histogram: 9:8 10:3828 11:20666 12:33316 13:20914 14:7389 15:1735 16:274 17:37 18:1
+omega histogram: 8:2 9:12225 10:34821 11:24499 12:14237 13:1898 14:416 15:61 16:6 17:3
+exact chi histogram: 
+max exact chi: None
+max omega: 17
+
+# Incomplete at deadline: 4-regular n=15, threshold 20 (NOT a completed range, no claim)
+parts=16 graphs=368486 exact_calls=0
+greedy_ub histogram: 9:8 10:4728 11:88332 12:159070 13:84205 14:25358 15:5615 16:964 17:182 18:21 19:3
+omega histogram: 8:2 9:62775 10:148236 11:103275 12:47356 13:5600 14:1076 15:146 16:13 17:7
+exact chi histogram: 
+max exact chi: None
+max omega: 17

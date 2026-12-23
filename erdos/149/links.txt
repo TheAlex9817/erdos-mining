@@ -1,0 +1,7 @@
+https://www.erdosproblems.com/149
+https://erdosproblemaday.com/problem/149
+https://erdosproblemaday.com/day/149-degree4-strong-clique-20
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/149.lean
+https://arxiv.org/abs/2607.02698
+https://arxiv.org/abs/1708.02264
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/149

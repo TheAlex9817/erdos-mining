@@ -1,0 +1,21 @@
+# Cross-check 1: DSATUR engine vs maximal-independent-set engine, ALL connected Delta<=4 graphs n<=10 (103,990 graphs). Command:
+#   for n in 5 6 7 8 9 10; do geng -q -c -D4 $n; done > small.g6
+#   ./sqcensus --exact --method dsatur < small.g6 > small.ds.txt 2> small.ds.err
+#   ./sqcensus --exact --method mis    < small.g6 > small.mis.txt 2> small.mis.err
+#   diff small.ds.txt small.mis.txt
+diff exit status: 0 (identical output; no differences)
+omega histogram: 3:11 4:105 5:819 6:3137 7:10220 8:21553 9:30251 10:21404 11:10029 12:4740 13:1177 14:410 15:103 16:16 17:13 18:1 20:1
+exact chi histogram: 3:8 4:100 5:776 6:3047 7:9983 8:21340 9:30578 10:21594 11:10063 12:4778 13:1179 14:410 15:103 16:16 17:13 18:1 20:1
+
+# Cross-check 2: Python reference vs C DSATUR, ALL connected Delta<=4 graphs 4<=n<=7 (458 graphs): identical chi and omega on every graph.
+
+# Known-value calibration (sqcensus --exact, both engines agree):
+Cl chi=4 omega=4 n=4 m=4
+Dhc chi=5 omega=5 n=5 m=5
+EhEG chi=3 omega=3 n=6 m=6
+FhCKG chi=4 omega=3 n=7 m=7
+D~{ chi=10 omega=10 n=5 m=10
+EFz_ chi=9 omega=9 n=6 m=9
+Gr`HOk chi=6 omega=6 n=8 m=12
+IheA@GUAo chi=5 omega=5 n=10 m=15
+I]KoWZBoo chi=20 omega=20 n=10 m=20

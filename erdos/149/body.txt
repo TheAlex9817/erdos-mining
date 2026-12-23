@@ -1,0 +1,15 @@
+Erdos #149 (Erdos-Nesetril strong edge colouring): PARTIAL, exact small-order computations.
+
+Exact statement worked on: "Is sq(G) <= (5/4) Delta^2 for every graph G with maximum degree Delta?", where sq(G) = chi(L(G)^2) is the strong chromatic index (erdosproblems.com/149; Formal Conjectures Erdos149.erdos_149). Equivalently: is the chromatic number of the square of the line graph at most (5/4) Delta^2?
+
+What was known: the bound is sharp for the t-blowup of C5 (Delta = 2t, sq = 5t^2). Delta <= 2: sq <= 5 (attained by C5). Delta <= 3: sq <= 10 (Andersen 1992; Horak-He-Trotter 1993), attained by C8 plus its four main diagonals. Delta = 4: sq <= 21 (Huang-Santana-Yu 2018), while omega(L(G)^2) = 20 is attained by C5[K2] (Kumar-Mohar-Pragada 2026 give omega <= (2607/1987) Delta^2). So at Delta = 4 only 20 <= X4 <= 21 is known. General case: sq <= 1.772 Delta^2 (Hurley-de Joannis de Verclos-Kang 2022).
+
+What I computed exactly (exhaustive, no heuristics): (1) for ALL connected graphs with Delta <= 4 and n <= 11 vertices (739,335 graphs), the exact strong chromatic index; the maximum is 17, so sq <= 20 holds throughout this finite range. (2) For ALL 88,168 connected 4-regular graphs on 14 vertices: sq <= 18 (a strong colouring with at most 18 colours was certified for each; the threshold check at 20 needed no exact search because nothing reached it). (3) The sharp examples re-verified: C5 has sq = 5, the Wagner graph M8 = C8 + 4 main diagonals has sq = 10, and C5[K2] has sq = 20 because L(C5[K2])^2 = K20 (all 190 edge pairs are at distance <= 2).
+
+How it was verified: exact chromatic number of L(G)^2 by two independent exhaustive engines (DSATUR branch-and-bound; maximal-independent-set colour classes via Bron-Kerbosch on the complement), both with exact clique lower bounds, plus a third independent Python brute force. The two C engines agree on all 103,990 connected graphs with Delta <= 4 and n <= 10; the Python reference agrees on all 458 such graphs with n <= 7. Known values C5=5, M8=10, C5[K2]=20, K5=10, Petersen=5, cube=6, C7=4 (chi > omega) all reproduce. n <= 32 and m <= 64 edges per graph; everything runs on one machine (16 cores, 14 GiB).
+
+Not claimed: no counterexample, no proof of the Delta = 4 case (20 vs 21 remains open), no statement for Delta >= 5, and the finite ranges above do not extend to all n. The general Erdős-Nešetřil conjecture remains open.
+
+Tools: SubQ Savant 1.4 (opencode-go) at maximum thinking in an OpenCode session wrote the C solvers, the Python reference, the census harness and the cross-checks; the computations were run on 16 cores with nauty geng as the graph generator.
+
+Code, logs, certificates and exact commands: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/149
