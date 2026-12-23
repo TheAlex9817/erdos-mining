@@ -1,0 +1,7 @@
+n2_mod1: AGREE on 2 graphs (b7cd2a004ade86133158ffa94292f1d79a1fa154874706bf33b9e841cd3fa4cb stream)
+n3_mod1: AGREE on 4 graphs (aefbaa12a956ed1f415fa897c455185134275a89a57ce1ef7d38f771c0d9129e stream)
+n4_mod1: AGREE on 11 graphs (b809c405cd3b8fb3cc836a9e7471658a8cf02cbc258029bddbecc9f2caf2ea32 stream)
+n5_mod1: AGREE on 34 graphs (db56d888b80afedd817dc7ee048204866e01a1044bb6090156a0285ef4ffa67e stream)
+n6_mod1: AGREE on 156 graphs (5ee3aab11e44b22b9f71922c7e51b5fe050a0de8ee525e08754233464c1a4172 stream)
+n7_mod1: AGREE on 1044 graphs (3c9d236c155206869769a6fdec67a879f31a8e1b5b772d765d384449fa6b5882 stream)
+n8_mod1: AGREE on 12346 graphs (6b740e1c1ec4f6c7d5539e2e236da0f1ad6aa3120d534590b0ea1f09ddc0b345 stream)

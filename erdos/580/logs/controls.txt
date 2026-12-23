@@ -1,0 +1,45 @@
+=== control 1: planted failure detection, n=4, trees up to 4 vertices
+cmd: geng -q 4 | check580 --n 4 --tree-max 4
+FAIL580 CF t=4
+FAIL580 CU t=4
+FAIL580 C] t=4
+total=11 sat580=6 miss580=3 satKS=10 missKS=0 ks_exact_mismatch=0
+
+=== control 2: weakened hypothesis (degree threshold 1), n=8, trees up to 8 vertices
+cmd: geng -q 8 | check580 --n 8 --deg-threshold 1 --tree-max 8
+total=12346 sat580=12343 miss580=10854 satKS=12343 missKS=0 ks_exact_mismatch=0
+FAIL580 lines: 10854
+
+=== control 3: strongest-k reduction for Komlos-Sos (check every k <= k0)
+cmd: geng -q N | check580 --n N --mode ks --ks-exact   (expect ks_exact_mismatch=0)
+total=12346 sat580=0 miss580=0 satKS=12343 missKS=0 ks_exact_mismatch=0
+total=274668 sat580=0 miss580=0 satKS=274660 missKS=0 ks_exact_mismatch=0
+
+=== control 4: tree counts match OEIS A000055
+cmd: check580 --n 11 --dump-trees | counts per t
+t=1: 1
+t=2: 1
+t=3: 1
+t=4: 2
+t=5: 3
+t=6: 6
+t=7: 11
+t=8: 23
+t=9: 47
+t=10: 106
+A000055 (trees on t vertices, t=1..): 1 1 1 2 3 6 11 23 47 106 235
+
+=== control 5: geng graph totals match OEIS A000088
+cmd: geng -q N | wc -l
+n=1: 1
+n=2: 2
+n=3: 4
+n=4: 11
+n=5: 34
+n=6: 156
+n=7: 1044
+n=8: 12346
+n=9: 274668
+n=10: 12005168
+n=11: 1018997864 (sum of the 16 sharded runs; see logs/n11/aggregate.txt)
+A000088(1..11): 1 2 4 11 34 156 1044 12346 274668 12005168 1018997864

@@ -1,0 +1,12 @@
+# Sources for erdos/580
+
+- Problem page (authoritative wording): https://www.erdosproblems.com/580
+- Problem tracker / prior finite ranges: https://erdosproblemaday.com/problem/580
+- Formal statements: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/580.lean
+- Erdős, Füredi, Loebl, Sós, "Discrepancy of trees", Studia Sci. Math. Hungar. 30 (1995) 47-57.
+- Ajtai, Komlós, Szemerédi, "On a conjecture of Loebl", Graph Theory, Combinatorics, and Algorithms (1995) 1135-1146.
+- Zhao, Yi, "Proof of the (n/2-n/2-n/2) conjecture for large n", Electron. J. Combin. 18 (2011), Paper 27.
+- Hladký, Piguet, et al., "An approximate version of the Loebl–Komlós–Sós conjecture", J. Combin. Theory Ser. B, https://doi.org/10.1016/j.jctb.2011.05.002
+- OEIS A000055 (unlabeled trees): https://oeis.org/A000055
+- OEIS A000088 (unlabeled graphs): https://oeis.org/A000088
+- nauty / geng: https://pallini.di.uniroma1.it/

@@ -1,0 +1,33 @@
+Exhaustive verification of Erdos #580 (original) and of the
+Komlos-Sos generalisation, all graphs up to isomorphism.
+
+condition (original): at least ceil(n/2) vertices of degree >= ceil(n/2)
+condition (KS):         at least ceil(n/2) vertices of degree >= k;
+                        checked at k = k0, the ceil(n/2)-th largest degree
+                        (equivalent to every k <= k0; see logs/controls.txt)
+
+n         graphs       sat580        satKS  miss580   missKS
+1              1            0            0        0        0
+2              2            1            1        0        0
+3              4            1            3        0        0
+4             11            6           10        0        0
+5             34            8           32        0        0
+6            156           83          154        0        0
+7           1044          343         1041        0        0
+8          12346         7479        12343        0        0
+9         274668        85135       274660        0        0
+10      12005168      7812247     12005161        0        0
+11    1018997864    302462500   1018997841        0        0
+
+graphs = number of graphs on n vertices up to isomorphism (A000088),
+         matched exactly for every n.
+sat580 = graphs satisfying the degree hypothesis of the original.
+satKS  = graphs satisfying the degree hypothesis for some k >= 1.
+miss580/missKS = graphs satisfying the hypothesis but missing a
+         required tree (a counterexample). Zero for every n <= 11.
+
+Tree counts used match A000055: 1 1 1 2 3 6 11 23 47 106 235
+
+Byproduct, not the conjecture: with trees up to floor(n/2)+1 vertices
+(one more than asked), the n=9 and n=10 runs also report miss580=0;
+see logs/byproduct_n9_t5.txt and logs/byproduct_n10_t6.txt.

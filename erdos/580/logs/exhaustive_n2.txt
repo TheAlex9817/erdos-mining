@@ -1,0 +1,6 @@
+cmd: geng -q 2 | check580 --n 2 --mode both
+date: 2026-12-23T19:30:44Z
+n=2 m=1 d=1 tmax=1 mode=both
+total=2 sat580=1 miss580=0 satKS=1 missKS=0 ks_exact_mismatch=0
+k0hist: 0:1 1:1
+trees: 1:1
