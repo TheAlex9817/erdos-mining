@@ -308,6 +308,7 @@ dbdfb713887bdade969116450be173e7e40153e0f0163d996d5cc400479649ae  ./logs/small/r
 441d38ae11e54455518fe4427aff8a95cd5fcadf0b1c4fe87f7593ad3d5f3677  ./logs/small/r3_c6_N11.cnf
 510dd1701023638c08b902827ec791c6c5ae646574995716cd2ffd7b7d22e5f7  ./logs/small/r3_c6_N11.result.json
 f609d99f5bdb1c39a5f4e6c4fced470ab93abff8d1b2f05ed0c5a915fa708932  ./logs/small/r3_c6_N11.witness.json
+8f5d15473a08a4b13d45cfe7bcaeeb8d38f2d8432b5b5b706904c246eae955be  ./logs/toeplitz/bruteforce_crosscheck.log
 38b71d7fe8b0a2c371de68d4d8e653c577ef88c1c4a8d2a61faee4fce9c7193e  ./logs/toeplitz/free_N33_n9.txt
 a8d3bbb24168a2aaaf47cd51b917bf7c66e652e1e968808d30a6c64cc8363aa1  ./logs/toeplitz/table.log
 7c2f6deeb9bdb831d52e542edfd3e8f0f161ab52fd5e51ba6f8f178bb2bdb6f7  ./logs/toeplitz/witness_N32_n9.txt

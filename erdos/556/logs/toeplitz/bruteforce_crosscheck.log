@@ -1,0 +1,5 @@
+# Brute-force cross-check of the even-N path of bin/toeplitz
+# N=10 n=4: C program good=0; Python enumerates all 630 canonical 4-cycles over 3^5=243 colourings: good=0
+# N=7  n=4: C program good=6; Python: good=6
+N=10 n=4 brute-force good=0  (C: 0)
+N=7  n=4 brute-force good=6  (C: 6)
