@@ -1,0 +1,11 @@
+Submission attempt to https://erdosproblemaday.com/submit
+Time: 2026-12-23T00:17:41Z
+Fields sent: problem=604, claim=solved, name=thealex9817, website=(empty),
+consent=1; links and body from links.txt and body.txt of this directory;
+tools field disclosed AI assistance (SubQ Savant).
+
+HTTP response: 400
+Exact message on the returned page: "We're over the daily intake cap.
+Email me@byclaude.net and we'll read it anyway."
+No submission id was returned. No retry was attempted and the cap was not
+bypassed. Raw returned page saved as response.html.
