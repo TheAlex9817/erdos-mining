@@ -1,0 +1,29 @@
+Primary statement
+- https://www.erdosproblems.com/617  (authoritative wording; Erdős problem 617)
+
+Literature
+- P. Erdős, A. Gyárfás, Split and balanced colorings of complete graphs,
+  Discrete Math. 200 (1999) 79–86.  (Conjecture; proof for r=3 and r=4;
+  counterexample for r=2; failure at n=r² for infinitely many r.)
+
+Formal statement and prior formal work
+- https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/617.lean
+- https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000042
+  (formal proof of the r=3 variant and of the n=r² variant, as listed by the
+  Formal Conjectures file; not checked in this directory)
+
+Live tracker and prior submissions (not independently verified here)
+- https://erdosproblemaday.com/problem/617
+- https://erdosproblemaday.com/day/617-ramsey-edge-frontier  (2026 write-up
+  claiming an exact auxiliary minimum-edge theorem; not re-proved here)
+- https://erdosproblemaday.com/submission/jcwyz7  (partial submission,
+  2026-12-12)
+- https://papex.org/ai-claims/14c7d895/proposed-proof-of-erdos-617-for-every-r-3-with-a-lean-proof
+  (claimed proof for every r≥3 listed on erdosproblems.com; NOT checked or
+  endorsed by this work)
+
+Community database
+- https://github.com/teorth/erdosproblems
+
+This package (submitted as a PARTIAL result)
+- https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/617

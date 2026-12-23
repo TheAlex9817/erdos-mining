@@ -1,0 +1,16 @@
+PARTIAL results for Erdős problem #617 (no proof of the conjecture).
+
+Problem: for r >= 3, every r-colouring of K_{r^2+1} has r+1 vertices on which some colour is missing; equivalently, there is no balanced r-colouring in which every (r+1)-subset spans all r colours.
+
+Method: exact SAT solving (CaDiCaL) with DRAT certificates checked by drat-trim, explicit extremal constructions, and a symmetry-restricted search for the open case r=5. All code, certificates, logs and hashes: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/617
+
+Verified results:
+1. r=2: K_5 has a balanced 2-colouring (a red C_5, blue complement C_5); K_6 has none (UNSAT, DRAT verified). Hence n=5 is the maximum for r=2.
+2. r=3: K_9 has a balanced 3-colouring (affine plane AG(2,3)); K_10 has none. CaDiCaL returned UNSAT and drat-trim VERIFIED the 19 MB DRAT proof in 52.6 s (146,406 of 196,434 lemmas in the core, 3,856,823 resolution steps). This is an independent machine-checked reproduction of the Erdős–Gyárfás r=3 case.
+3. r=4: K_16 has a balanced 4-colouring (AG(2,4) over GF(4)). The K_17 instance was time-capped at 900 s and is inconclusive (no verdict).
+4. Sharpness at n=r^2: for every prime power q, colouring each edge of K_{q^2} by the direction of its line in AG(2,q) (with q of the q+1 directions mapped onto the q colours) is balanced, because q+1 points always contain a pair in every direction. Verified computationally for q=2,3,4,5.
+5. r=5 (the open case): K_25 has a balanced 5-colouring (AG(2,5), verified); no balanced 5-colouring of K_26 is invariant under the cyclic group Z_26 (circulant CNF, UNSAT, DRAT verified). Counting: in any hypothetical balanced 5-colouring of K_26 each colour class has independence and clique number <= 5; Turán plus the equality case gives at least 56 edges per colour class, i.e. 280 of the 325 edges are forced, with 45 slack. A 2026 write-up at erdosproblemaday.com claims the exact minimum is 59 per class; that stronger bound is not independently verified here.
+
+Limits: the conjecture remains open for r >= 5. The Z_26-invariant statement is a strict sub-family and does not rule out general balanced colourings of K_26. The r=4 K_17 instance is not settled. No Lean formalisation is included; the certificates are DIMACS CNF, DRAT proofs, colouring files and drat-trim/CaDiCaL logs.
+
+Tools: SubQ Savant 1.4 (OpenCode, max thinking) as the agent; CaDiCaL commit 601d873c, drat-trim commit 2e3b2dc0, Python 3.15.2.
