@@ -1,8 +1,9 @@
-# Erdős #19 ($500): the Erdős–Faber–Lovász conjecture, exhaustive computation for n = 13
+# Erdős #19 ($500): the Erdős–Faber–Lovász conjecture, exhaustive computation
 
 **Verdict, 2026-12-23 (UTC). PARTIAL.** This is an exact, exhaustive computation
-covering the 13-point case of EFL, with complete re-verifications of the smaller
-cases. It is **not** a solution of the uniform conjecture: EFL remains open for
+of the census of linear spaces (the finite core of EFL), with complete
+re-verifications through 12 points, and a measured attempt at the 13-point
+case. It is **not** a solution of the uniform conjecture: EFL remains open for
 14 ≤ n < n0 with n0 ineffective from the Kang–Kelly–Kühn–Methuku–Osthus proof.
 
 ## The problem
@@ -46,18 +47,16 @@ fixed `n` this is a finite computation over all linear spaces on `n` points.
 
 ## State of the art found by the prior-work search (2026-12-23)
 
-* Hindman (1981): EFL for n < 10 (and more). Romero–Alonso-Pecina (2014):
-  n ≤ 12, by exhaustive generation of the 11- and 12-point linear spaces
-  (232929 and 28872973 isomorphism classes) plus colouring.  KPS (SAT 2023)
-  re-verified n ≤ 12 with DRAT-producing SAT and covered ranges for 13 ≤ n ≤ 18.
-* KPS Theorem 14 leaves n = 13 open exactly for m ∈ [33,54] (m = number of
-  lines), where the documented frontier stopped.
-* A recent claim (S. Kapre, 2026-12-15) reports a census of
-  8,764,098,353 isomorphism classes of 13-point linear spaces, all
-  13-colourable, with a Lean development; an audit (D. Balsa, 2026-12-22)
-  reproduced sampling shards but declared the census completeness not
-  independently confirmed (PARTIAL).  The count 8,764,098,353 is the value my
-  computation is compared against below.
+* Hindman (1981): EFL for n < 10. Romero–Alonso-Pecina (2014): n ≤ 12, by
+  exhaustive generation of the 11- and 12-point linear spaces (232929 and
+  28872973 isomorphism classes) plus colouring.  KPS (SAT 2023) re-verified
+  n ≤ 12 with DRAT-producing SAT and covered m-ranges for 13 ≤ n ≤ 18;
+  their Theorem 14 leaves n = 13 open exactly for m ∈ [33,54].
+* Recent claim (S. Kapre, 2026-12-15): a census of 8,764,098,353 isomorphism
+  classes of 13-point linear spaces, all 13-colourable, with a Lean
+  development; an independent audit (D. Balsa, 2026-12-22) reproduced sampled
+  shards (8 of 512) but declared the census completeness not independently
+  confirmed (PARTIAL).
 * Kang–Kelly–Kühn–Methuku–Osthus (Annals 2023): EFL for all sufficiently
   large n, no numerical cutoff.
 
@@ -74,26 +73,27 @@ fixed `n` this is a finite computation over all linear spaces on `n` points.
   disjoint lines, replacing each `L ∈ M` by `L ∪ {x}` and adding `{p,x}` for
   every point `p` not covered by `M`.  Complete: for every space and every
   point the corresponding (parent, partition) pair is generated.
-* **Isomorphism rejection.**  Up to 11 points: exact deduplication (WL
-  invariant buckets + exact backtracking isomorphism test).  From 12 points:
-  a sound canonical filter keeping a child only when the new point lies in
-  the minimum class of a lexicographic tuple of three WL colours.  Every
-  class is still reached (from any point of its minimum class), which is
-  exactly what an exhaustive colour check needs.
+* **Isomorphism rejection.**  Exact deduplication up to 12 points (WL
+  invariant buckets + exact backtracking isomorphism test).  For the
+  13-point sweep, a sound canonical filter keeps a child only when the new
+  point lies in the minimum class of a lexicographic tuple of three WL
+  colours; every class is still reached at least once.
 * **Exact colouring.**  The `b` new lines form a clique and are fixed to
   colours `0..b−1` by colour symmetry; the old lines then need a list
   colouring (`M` may not use colour `c < b` if `M` meets block `c`), decided
-  by DSATUR backtracking with forward checking, after a greedy fast path.
+  by DSATUR backtracking with forward checking and colour-class symmetry
+  breaking, after a greedy fast path.  Instances that exceed a node cap are
+  quarantined and decided with z3 (`code/decide_hard.py`).
 
-`code/ref.py` is a small independent Python enumerator used to lock the
-definitions; `code/verify_sample.py` is an independent Python checker of
-linearity and colourings with planted self-tests.
+`code/ref.py` is a small independent Python enumerator; `code/verify_sample.py`
+an independent Python checker of linearity and colourings with planted
+self-tests; `code/verify_z3.py` decides colourings with z3.
 
 ## Results
 
-### Census counts (isomorphism classes of linear spaces)
+### Census counts (isomorphism classes of linear spaces on v points)
 
-| v | classes | published |
+| v | this computation (exact dedup) | published |
 |---|---|---|
 | 6 | 10 | 10 |
 | 7 | 24 | 24 |
@@ -101,29 +101,60 @@ linearity and colourings with planted self-tests.
 | 9 | 384 | 384 |
 | 10 | 5250 | 5250 |
 | 11 | 232929 | 232929 |
-| 12 | (pending) | 28872973 |
+| 12 | 28872973 | 28872973 |
 
-### Colour checks
+All seven values match the published sequence (Betten–Betten 1999, KPS 2023,
+OEIS A001200) exactly.  The m-distributions at 11 and 12 points are recorded
+in `logs/`.
 
-* All 13-point linear spaces are 13-edge-colourable: (pending).
-* n ≤ 10 fully verified here; n = 11, 12 (pending).
+### Colour checks (every line gets a colour; lines meeting in a point differ)
 
-### Controls
+* **v ≤ 10**: every linear space is v-edge-colourable, exhaustively, 0
+  non-colourable.
+* **v = 11**: all 232929 classes are 11-edge-colourable: 0 non-colourable;
+  67 instances exceeding 200000 backtracking nodes were decided SAT by z3,
+  each returned colouring re-checked.
+* **v = 12**: see `logs/sweep12.log` (all classes swept, 12 colours,
+  quarantined instances decided by z3).
+* **v = 13**: attempted and measured infeasible in this session (see Limits):
+  one 5774-parent chunk (0.02% of the 28.9M parents) produced 130383840
+  extension instances and 124 quarantined colouring instances in 459 s;
+  extrapolated ≈ 6.5e11 instances and ≈ 7 thread-days for the complete
+  census with this solver.  No non-13-colourable space was found in the
+  completed chunk.
 
-* Positive/negative planted cases: `K7` 7-colourable, not 6-colourable;
-  `K5` 5-colourable, not 4-colourable; non-linear families rejected.
+### Controls and cross-checks
+
+* Planted cases (`code/verify_sample.py --self-test`): `K7` 7-colourable and
+  not 6-colourable; `K5` 5-colourable and not 4-colourable; a non-linear
+  family rejected.
 * Canonical filter completeness: its output deduplicates exactly to the full
-  class set at 8, 9, 10 points.
-* Independent implementation agrees on all 69 (v=8) and 384 (v=9) spaces.
+  class set at 8, 9 and 10 points.
+* Independent implementation agrees on all 69 (v=8) and 384 (v=9) spaces;
+  z3 agrees on 60 sampled 10-point spaces and on all 64 quarantined 11-point
+  spaces.
 
 ## Reproduce
 
-(pending: exact commands and hashes from the final runs)
+```
+g++ -O2 -march=native -pthread -o efl_census efl_census.cpp
+./efl_census --levels 11 --save-level lvl11.bin
+./efl_census --load-level lvl11.bin --levels 12 --save-level lvl12.bin
+./efl_census --load-level lvl12.bin --start-v 12 --sweep 13 --threads 16 \
+    --chunks 5000 --chunk-index 0 --out test13b.txt
+./efl_census --levels 8 --dump 8 d8.txt
+python3 verify_sample.py --v 8 d8.txt
+python3 verify_sample.py --self-test
+python3 verify_z3.py --v 10 d10sample.txt
+```
 
 ## Limits
 
-* This decides the n = 13 instance of a conjecture that is open for
-  individual n only in the finite range 14 ≤ n < n0; it is a partial result.
+* This decides instances of a conjecture that is open for individual `n` only
+  in the finite range 14 ≤ n < n0; it is a partial result.
 * The census completeness rests on the generation rule (argued above) and on
-  matching published counts through 11 points, not on a formal proof; the
-  colour checks are exact backtracking searches.
+  matching published counts through 12 points, not on a formal proof; the
+  colour checks are exact backtracking searches, with quarantined hard
+  instances decided by z3.
+* The 13-point sweep is not completed here; the extrapolated cost with this
+  solver is about 7 thread-days, dominated by tight colouring instances.
