@@ -1,0 +1,11 @@
+# run_job.sh run_id=20261223T190146Z_runB_1e8_1024_2594200
+# started=2026-12-23T19:01:46Z host=fedora user=alexis
+# cwd=/home/alexis/Documentos/git/General/erdos
+# git=ab2eca7
+# command: /tmp/opencode/erdos672/search672 box 100000000 1024 2 100 672/certificates/runB
+
+wall=32.891s threads=16
+box N=100000000 D=1024 k=2..100 maxT=100101376 primitive_pairs=62274612274
+k=2 hits=1325
+k=3 hits=15
+hits_total=1340

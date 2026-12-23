@@ -1,0 +1,8 @@
+frontier N=100000000 D=1024 k=35 bound=13357343: primitive=62274612274 at_or_above_bound=53967223970 below_bound=8307388304
+VERIFY PASS
+frontier N=100000000 D=1024 k=36 bound=13750206: primitive=62274612274 at_or_above_bound=53722888859 below_bound=8551723415
+VERIFY PASS
+frontier N=100000000 D=1024 k=37 bound=47045881: primitive=62274612274 at_or_above_bound=32988455575 below_bound=29286156699
+VERIFY PASS
+frontier N=100000000 D=1024 k=38 bound=47045881: primitive=62274612274 at_or_above_bound=32988774539 below_bound=29285837735
+VERIFY PASS

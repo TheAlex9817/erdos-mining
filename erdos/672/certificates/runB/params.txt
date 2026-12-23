@@ -1,0 +1,9 @@
+# Erdos 672 exhaustive box
+N=100000000
+D=1024
+KMIN=2
+KMAX=100
+maxT=100101376
+candidate_first_terms=1027661
+primitive_pairs=62274612274
+hits_total=1340

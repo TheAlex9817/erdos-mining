@@ -1,0 +1,13 @@
+# Independent re-run of run C with decision dump, and big-integer verification of every decision.
+# Re-run command: search672 box 10000000 16384 2 200 /tmp/opencode/erdos672/runC_recheck /tmp/opencode/erdos672/runC_dump_raw.txt
+# Re-run outputs compared byte-for-byte with certificates/runC/:
+#   IDENTICAL params.txt
+#   IDENTICAL summary_k.txt
+#   IDENTICAL hits.txt
+#   IDENTICAL counts_d.txt
+# Dump lines (all exactly decided APs, k=2..200): 64503
+# Dump lines with k>=4: 495
+# Full sorted dump sha256: 57300742236e3bc574b5e6d99aeac9e05debd83b8935a800c2123f5d2ab07e11
+# Verification command: VERIFY_QUIET=1 python3 code/verify672.py hits <sorted dump>
+hits file /tmp/opencode/erdos672/runC_dump.txt: 64503 entries verified
+VERIFY PASS

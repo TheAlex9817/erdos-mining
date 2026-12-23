@@ -1,0 +1,20 @@
+{
+  "run_id": "20261223T190435Z_runC_1e7_16384_k200_2595525",
+  "argv": ["/tmp/opencode/erdos672/search672", "box", "10000000", "16384", "2", "200", "672/certificates/runC"],
+  "command": "/tmp/opencode/erdos672/search672 box 10000000 16384 2 200 672/certificates/runC",
+  "cwd": "/home/alexis/Documentos/git/General/erdos",
+  "start_utc": "2026-12-23T19:04:35Z",
+  "end_utc": "2026-12-23T19:08:57Z",
+  "duration_ms": 262211,
+  "duration_human": "4m22s",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": "3600",
+  "host": {"hostname": "fedora", "user": "alexis", "nproc": "16", "numa_nodes": "1"},
+  "threads": {"OMP_NUM_THREADS": null},
+  "git": {"root": "/home/alexis/Documentos/git/General", "sha": "ab2eca7321af428f68545ba6fe6b0f569466eff2", "short": "ab2eca7", "dirty": true},
+  "log_file": "672/logs/20261223T190435Z_runC_1e7_16384_k200_2595525.log",
+  "stats_file": "672/logs/20261223T190435Z_runC_1e7_16384_k200_2595525.time.txt",
+  "peak_rss_kb": 109152,
+  "peak_rss_human": "106.6 MB"
+}

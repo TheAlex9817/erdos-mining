@@ -1,0 +1,6 @@
+sample N=10000000 D=16384 k=2..100 seed=672: 200 primitive APs, 0 perfect powers
+VERIFY PASS
+sample N=100000000 D=1024 k=2..100 seed=673: 200 primitive APs, 0 perfect powers
+VERIFY PASS
+sample N=10000000 D=16384 k=2..200 seed=674: 200 primitive APs, 0 perfect powers
+VERIFY PASS

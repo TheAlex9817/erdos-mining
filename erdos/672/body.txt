@@ -1,0 +1,15 @@
+Erdos #672 (can the product of k >= 4 terms of a primitive arithmetic progression be a perfect power?): PARTIAL, exact bounded search.
+
+Exact statement worked on: "Can the product of an arithmetic progression of positive integers n, n+d, ..., n+(k-1)d of length k >= 4 (with (n,d)=1) be a perfect power?" (erdosproblems.com/672; Formal Conjectures Erdos672.erdos_672: for all k >= 4 and l > 1 the product is never q^l).
+
+What was known: Erdos and Selfridge proved the consecutive-integer case (d=1). Gyory, Hajdu and Pinter (Compositio Math. 145 (2009)) proved the full conjecture for 4 <= k <= 34; squares are excluded for 5 <= k <= 109, cubes for 2 < k < 39, fifth powers for 3 <= k <= 54; Bennett and Siksek (Annals 191 (2020)) proved bounds for large k. A July 2026 working report at erdosproblemaday.com/report/672 certifies, modulo those exponent theorems, that a counterexample at k=35..38 must have largest term at least 13,357,343; 13,750,206; 47,045,881; 47,045,881.
+
+What I computed exactly (no heuristics, no randomness): three exhaustive boxes, all n,d with gcd(n,d)=1: (A) n <= 10^7, d <= 16384, 2 <= k <= 100; (B) n <= 10^8, d <= 1024, 2 <= k <= 100; (C) n <= 10^7, d <= 16384, 2 <= k <= 200. Per length k that is 99,605,675,562 (A,C) and 62,274,612,274 (B) primitive progressions, 25,370,197,377,027 distinct progressions in the three boxes together. Method: factor every term exactly and decide "perfect power" by the gcd of all prime exponents (P = b^m iff gcd >= 2); an elementary proved lemma (if gcd(n,d)=1, any prime p > k-1 divides at most one term) prunes progressions without ever affecting a verdict.
+
+Results: no perfect power for any k >= 4 in any box. The only hits are k=2 and k=3 controls (1*4=2^2, 1*25*49=35^2, 1*841*1681=1189^2, 49*169*289=1547^2, ...). For k=35..38, run B alone decides 53,967,223,970 / 53,722,888,859 / 32,988,455,575 / 32,988,774,539 primitive progressions at or above the certified height, i.e. the region that report leaves open modulo the square/cube/fifth-power theorems. For k >= 39 no height bound is known; the boxes decide 62.27e9 (B) and 99.61e9 (C) primitive progressions per k.
+
+How it was verified: a primary C searcher; an unpruned Python reference (trial division) reproduces every hit on small boxes; an independent big-integer criterion (Newton integer roots over prime exponents, no exponent-gcd criterion) reproduces every hit, agrees exhaustively on small boxes, verifies all recorded hits and all 64,503 exactly decided progressions of run C, and 600 random progressions. Aggregate counts are re-derived by literal period enumeration.
+
+Not claimed: nothing outside the boxes; no counterexample was found but the conjecture is not proved; k <= 34 is already a theorem, so nothing new there; the cited height bounds are prior work, not reproved here. This is not a solution of Erdos #672.
+
+Code, certificates, logs and hashes: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/672

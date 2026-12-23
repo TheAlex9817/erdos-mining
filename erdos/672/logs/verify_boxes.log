@@ -1,0 +1,8 @@
+box N=400 D=48 k=2..10 hits=42
+  C == unpruned Python reference
+  C == big-integer criterion
+box N=150 D=12 k=2..40 hits=8
+  C == unpruned Python reference
+  C == big-integer criterion
+box N=2000 D=128 k=2..20 hits=118
+  C == unpruned Python reference
