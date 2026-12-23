@@ -1,0 +1,9 @@
+https://www.erdosproblems.com/701
+https://erdosproblemaday.com/problem/701
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/701.lean
+https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004
+https://arxiv.org/abs/2609.19123
+https://arxiv.org/abs/2609.28404
+https://oeis.org/A000372
+https://oeis.org/A003182
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/701

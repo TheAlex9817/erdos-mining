@@ -1,0 +1,6 @@
+n=7: 3000 random maximal intersecting families, worst |F'|-star = 0; local search best = 0 (family size 64)
+n=8: 3000 random maximal intersecting families, worst |F'|-star = 0; local search best = 0 (family size 128)
+n=9: 3000 random maximal intersecting families, worst |F'|-star = 0; local search best = 0 (family size 256)
+n=10: 3000 random maximal intersecting families, worst |F'|-star = 0; local search best = 0 (family size 512)
+n=11: 3000 random maximal intersecting families, worst |F'|-star = 0; local search best = 0 (family size 1024)
+n=12: not completed within the time budget (run stopped)

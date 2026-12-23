@@ -1,0 +1,17 @@
+Erdős #701 (Chvátal's conjecture): PARTIAL verified computational result.
+
+Exact statement worked on (erdosproblems.com/701, matching FormalConjectures/ErdosProblems/701.lean): for every finite ground set X and every family F of subsets of X closed under taking subsets, some x ∈ X satisfies |F'| ≤ |{A ∈ F : x ∈ A}| for every intersecting subfamily F' of F. Equivalently (Chvátal 1974): some star is a maximum intersecting subfamily of F.
+
+What was verified: for every down-set F on a ground set of at most 6 elements, max intersecting subfamily size m(F) equals max_x |{A ∈ F : x ∈ A}| exactly. This covers all 16,353 isomorphism classes, i.e. all 7,828,354 labelled down-sets (Dedekind number), enumerated exhaustively (standard Dedekind recursion) and solved exactly (maximum clique by branch and bound).
+
+Certificates: each class in certs/certs_n<N>.txt carries an intersecting witness of size m and, for 16352 of 16353 classes, a partition of F minus the empty set into m groups of pairwise disjoint members, which pins m exactly. The one exception (mask 7135715371fff, m = 11) has intersection-graph chromatic number 12 > 11; its upper bound is proved independently by z3 (no intersecting subfamily of size 12: unsat).
+
+Independent verification: a from-scratch Python verifier re-checks every certificate (down-set property, witness, partition, star sizes, m ≤ max star), reproduces the class lists for n ≤ 5 by full independent enumeration, checks that orbit counts sum to the Dedekind numbers, and canonicalises 300 random labelled n = 6 down-sets into the certified list. z3 5.4.1 agrees on all n ≤ 4 values (against brute force), on 40 random classes each at n = 5 and n = 6, and on the exceptional class. Controls: negative (without down-closure the statement is false: the triangle has m = 3 > 2; the four pairwise-intersecting triples 123,145,246,356 have m = 4 > 2), positive (full power set on 5 points: m = 16 = max star), and planted-violation self-tests.
+
+Also included: a proof of the 2-dimensional case (all members of size ≤ 2), and the structural reduction that it suffices to test F = down(F') for intersecting F'. Random and local-search testing on 7 to 12 elements found no violation (a falsification attempt, not a proof).
+
+Not claimed: no proof for general n. The n = 7 case (490,013,148 isomorphism classes) was not exhausted. The 2026 claimed proofs (arXiv:2609.19123, arXiv:2609.28404) and the Palomar Lean entry are neither used nor verified here.
+
+Tools: SubQ Savant 1.4 (opencode-go) in an OpenCode session with max thinking wrote the C++ enumerator/solver, the Python verifier and the z3 cross-checks. I checked the class counts against OEIS A003182, the labelled counts against the Dedekind numbers A000372, and the exact values against independent implementations.
+
+Repository: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/701

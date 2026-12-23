@@ -1,0 +1,9 @@
+n=1: brute force agrees with all 3 certified m values
+n=2: brute force agrees with all 5 certified m values
+n=3: brute force agrees with all 10 certified m values
+n=4: brute force agrees with all 30 certified m values
+n=5: z3 agrees on 40/40 random classes
+n=6: z3 agrees on 40/40 random classes
+special class 7135715371fff: z3 max = 11, z3 no-intersecting-family-of-12 = unsat
+negative controls: triangle m=3>star=2; four triples m=4>star=2
+positive control: full power set on 5 points has m = 16 = max star
