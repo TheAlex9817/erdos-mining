@@ -22,3 +22,4 @@ Response: HTTP/2 400
 Outcome: NOT accepted. No submission slug was assigned.
 The full response body is saved as ../response.html.
 No retry, no bypass: per instructions a single attempt was made.
+2026-12-23 16:25:49 UTC retry accepted: HTTP 200, slug bah6hm (queue)
