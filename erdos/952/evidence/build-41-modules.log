@@ -1,0 +1,127 @@
+start: 2026-12-23T20:07:44Z
+✔ [8924/8924] Built OAI.NumberTheory.GaussianMoat.Model (21s)
+Build completed successfully (8924 jobs).
+[35s rc=0] OAI.NumberTheory.GaussianMoat.Model
+✔ [8925/8925] Built OAI.NumberTheory.GaussianMoat.LatticeComponents (12s)
+Build completed successfully (8925 jobs).
+[23s rc=0] OAI.NumberTheory.GaussianMoat.LatticeComponents
+✔ [8926/8926] Built OAI.NumberTheory.GaussianMoat.SignedArithmetic (9.5s)
+Build completed successfully (8926 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.SignedArithmetic
+✔ [8927/8927] Built OAI.NumberTheory.GaussianMoat.SignConcentration (8.5s)
+Build completed successfully (8927 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.SignConcentration
+✔ [8928/8928] Built OAI.NumberTheory.GaussianMoat.BooleanCube (20s)
+Build completed successfully (8928 jobs).
+[33s rc=0] OAI.NumberTheory.GaussianMoat.BooleanCube
+✔ [8929/8929] Built OAI.NumberTheory.GaussianMoat.SignedGeometry (38s)
+Build completed successfully (8929 jobs).
+[49s rc=0] OAI.NumberTheory.GaussianMoat.SignedGeometry
+✔ [8930/8930] Built OAI.NumberTheory.GaussianMoat.FiniteLaw (42s)
+Build completed successfully (8930 jobs).
+[59s rc=0] OAI.NumberTheory.GaussianMoat.FiniteLaw
+✔ [8931/8931] Built OAI.NumberTheory.GaussianMoat.WalkGeometry (18s)
+Build completed successfully (8931 jobs).
+[30s rc=0] OAI.NumberTheory.GaussianMoat.WalkGeometry
+✔ [8932/8932] Built OAI.NumberTheory.GaussianMoat.DifferenceSampling (23s)
+Build completed successfully (8932 jobs).
+[34s rc=0] OAI.NumberTheory.GaussianMoat.DifferenceSampling
+✔ [8933/8933] Built OAI.NumberTheory.GaussianMoat.FiniteEntropy (10s)
+Build completed successfully (8933 jobs).
+[21s rc=0] OAI.NumberTheory.GaussianMoat.FiniteEntropy
+✔ [8934/8934] Built OAI.NumberTheory.GaussianMoat.ResidueQuotient (9.5s)
+Build completed successfully (8934 jobs).
+[21s rc=0] OAI.NumberTheory.GaussianMoat.ResidueQuotient
+✔ [8935/8935] Built OAI.NumberTheory.GaussianMoat.PrimeMass (23s)
+Build completed successfully (8935 jobs).
+[35s rc=0] OAI.NumberTheory.GaussianMoat.PrimeMass
+✔ [8936/8936] Built OAI.NumberTheory.GaussianMoat.ConditionalSampling (17s)
+Build completed successfully (8936 jobs).
+[27s rc=0] OAI.NumberTheory.GaussianMoat.ConditionalSampling
+✔ [8937/8937] Built OAI.NumberTheory.GaussianMoat.DenseBins (13s)
+Build completed successfully (8937 jobs).
+[25s rc=0] OAI.NumberTheory.GaussianMoat.DenseBins
+✔ [8938/8938] Built OAI.NumberTheory.GaussianMoat.FreshEntropy (16s)
+Build completed successfully (8938 jobs).
+[28s rc=0] OAI.NumberTheory.GaussianMoat.FreshEntropy
+✔ [8939/8939] Built OAI.NumberTheory.GaussianMoat.PointEnrichment (27s)
+Build completed successfully (8939 jobs).
+[37s rc=0] OAI.NumberTheory.GaussianMoat.PointEnrichment
+✔ [8940/8940] Built OAI.NumberTheory.GaussianMoat.TimeLaw (13s)
+Build completed successfully (8940 jobs).
+[23s rc=0] OAI.NumberTheory.GaussianMoat.TimeLaw
+✔ [8941/8941] Built OAI.NumberTheory.GaussianMoat.Information (11s)
+Build completed successfully (8941 jobs).
+[21s rc=0] OAI.NumberTheory.GaussianMoat.Information
+✔ [8942/8942] Built OAI.NumberTheory.GaussianMoat.MultiscaleSchedule (13s)
+Build completed successfully (8942 jobs).
+[34s rc=0] OAI.NumberTheory.GaussianMoat.MultiscaleSchedule
+✔ [8943/8943] Built OAI.NumberTheory.GaussianMoat.KernelComposition (9.2s)
+Build completed successfully (8943 jobs).
+[20s rc=0] OAI.NumberTheory.GaussianMoat.KernelComposition
+✔ [8944/8944] Built OAI.NumberTheory.GaussianMoat.GroupCoverage (10s)
+Build completed successfully (8944 jobs).
+[20s rc=0] OAI.NumberTheory.GaussianMoat.GroupCoverage
+✔ [8945/8945] Built OAI.NumberTheory.GaussianMoat.BackwardCoverage (11s)
+Build completed successfully (8945 jobs).
+[21s rc=0] OAI.NumberTheory.GaussianMoat.BackwardCoverage
+✔ [8946/8946] Built OAI.NumberTheory.GaussianMoat.PosteriorSampling (9.6s)
+Build completed successfully (8946 jobs).
+[19s rc=0] OAI.NumberTheory.GaussianMoat.PosteriorSampling
+✔ [8947/8947] Built OAI.NumberTheory.GaussianMoat.WalkWords (7.8s)
+Build completed successfully (8947 jobs).
+[18s rc=0] OAI.NumberTheory.GaussianMoat.WalkWords
+✔ [8948/8948] Built OAI.NumberTheory.GaussianMoat.SignedResidues (7.6s)
+Build completed successfully (8948 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.SignedResidues
+✔ [8949/8949] Built OAI.NumberTheory.GaussianMoat.EntropyBand (9.1s)
+Build completed successfully (8949 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.EntropyBand
+✔ [8950/8950] Built OAI.NumberTheory.GaussianMoat.PassingInformation (8.3s)
+Build completed successfully (8950 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.PassingInformation
+✔ [8951/8951] Built OAI.NumberTheory.GaussianMoat.WalkPackage (9.6s)
+Build completed successfully (8951 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.WalkPackage
+✔ [8952/8952] Built OAI.NumberTheory.GaussianMoat.InformationTelescope (9.4s)
+Build completed successfully (8952 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.InformationTelescope
+✔ [8953/8953] Built OAI.NumberTheory.GaussianMoat.DyadicSieve (7.0s)
+Build completed successfully (8953 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.DyadicSieve
+✔ [8954/8954] Built OAI.NumberTheory.GaussianMoat.BatchCertificate (7.7s)
+Build completed successfully (8954 jobs).
+[15s rc=0] OAI.NumberTheory.GaussianMoat.BatchCertificate
+✔ [8955/8955] Built OAI.NumberTheory.GaussianMoat.SieveCertificate (8.1s)
+Build completed successfully (8955 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.SieveCertificate
+✔ [8956/8956] Built OAI.NumberTheory.GaussianMoat.AccurateScales (8.1s)
+Build completed successfully (8956 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.AccurateScales
+✔ [8957/8957] Built OAI.NumberTheory.GaussianMoat.WindowParameters (8.1s)
+Build completed successfully (8957 jobs).
+[15s rc=0] OAI.NumberTheory.GaussianMoat.WindowParameters
+✔ [8958/8958] Built OAI.NumberTheory.GaussianMoat.BatchParameters (9.8s)
+Build completed successfully (8958 jobs).
+[18s rc=0] OAI.NumberTheory.GaussianMoat.BatchParameters
+✔ [8959/8959] Built OAI.NumberTheory.GaussianMoat.Smoothing (8.5s)
+Build completed successfully (8959 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.Smoothing
+✔ [8960/8960] Built OAI.NumberTheory.GaussianMoat.CommonBlocks (8.3s)
+Build completed successfully (8960 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.CommonBlocks
+✔ [8961/8961] Built OAI.NumberTheory.GaussianMoat.WindowBatch (8.0s)
+Build completed successfully (8961 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.WindowBatch
+✔ [8962/8962] Built OAI.NumberTheory.GaussianMoat.SeparatedParameters (7.6s)
+Build completed successfully (8962 jobs).
+[18s rc=0] OAI.NumberTheory.GaussianMoat.SeparatedParameters
+✔ [8963/8963] Built OAI.NumberTheory.GaussianMoat.SieveSmoothing (6.9s)
+Build completed successfully (8963 jobs).
+[17s rc=0] OAI.NumberTheory.GaussianMoat.SieveSmoothing
+✔ [8964/8964] Built OAI.NumberTheory.GaussianMoat.Main (6.5s)
+Build completed successfully (8964 jobs).
+[16s rc=0] OAI.NumberTheory.GaussianMoat.Main
+exit: 0
+end: 2026-12-23T20:23:31Z
+summed module seconds: 947

@@ -1,0 +1,4 @@
+WrongShape952.lean:17:30: error: mod_cast has type
+  C ≤ Zsqrtd.norm (x (n + 1) - x n)
+but is expected to have type
+  Zsqrtd.norm (x (n + 1) - x n) ≤ C

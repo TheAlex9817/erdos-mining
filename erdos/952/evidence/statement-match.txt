@@ -1,0 +1,24 @@
+pp.all statement comparison
+===========================
+
+1. Solution vs official comparator
+   Solution module:  OAI.NumberTheory.GaussianMoat.Main  (openai/math @ adc7f124)
+   Comparator module: ComparatorChallenges.GaussianMoat  (openai/math @ adc7f124)
+   `#check`/`#print` under `set_option pp.all true` for MainEndpoint, UniformEndpoint,
+   PrimeVertex, primeGraph, component and the type of fullMain: the two 170-line logs are
+   byte-identical (empty diff; statement-solution-pp.all.log vs statement-comparator-pp.all.log).
+
+2. Adapter vs Formal Conjectures
+   Adapter:    Erdos952.erdos_952      (Target952.lean, proved from OAI.GaussianMoat.fullMain)
+   FC reference: Erdos952Ref.erdos_952 (FcRef952.lean, the FC theorem copied verbatim, proof sorry)
+   pp.all types are byte-identical (statement-compare.log).
+   The theorem statement text in Target952.lean is byte-identical to the theorem block of
+   FormalConjectures/ErdosProblems/952.lean (diff empty). The local snapshot of that file
+   (sha256 f65dedc76ad53fbe4a7afa507726e41eab27236584ef34f3edfc7120d75f7423) matches the
+   upstream main branch as fetched on 2026-12-23 (same theorem block).
+
+3. Placeholder detection
+   The comparator's own fullMain reports axioms [propext, sorryAx, Classical.choice, Quot.sound]
+   (axioms-comparator-sorry.log), so the instrument distinguishes a sorry placeholder from a
+   proof. The solution's fullMain reports [propext, Classical.choice, Quot.sound]
+   (axioms-openai.log).

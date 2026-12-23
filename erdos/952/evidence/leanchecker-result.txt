@@ -1,0 +1,7 @@
+command: taskset -c 0 nice -n 19 lake env leanchecker --fresh OAI.NumberTheory.GaussianMoat.Main
+start_utc: 2026-12-23T20:25:46Z
+end_utc:   2026-12-23T20:58:11Z
+duration:  32m 25s
+exit_code: 143 (SIGTERM: stopped by an explicit resource decision on the shared machine)
+status:    NOT COMPLETED - no independent kernel pass is claimed
+log_size_bytes: 0 (the checker prints only on failure; no failure output had appeared)

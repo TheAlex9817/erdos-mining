@@ -1,0 +1,3 @@
+'OAI.GaussianMoat.fullMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.GaussianMoat.finiteSieveEndpoint_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.GaussianMoat.endpoints_of_finiteSieve' depends on axioms: [propext, Classical.choice, Quot.sound]

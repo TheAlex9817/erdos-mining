@@ -1,0 +1,57 @@
+Erdos952.erdos_952 :
+  Not
+    (@Exists.{1} (Nat → GaussianInt) fun (x : Nat → GaussianInt) =>
+      @Exists.{1} Int fun (C : Int) =>
+        And (@Function.Injective.{1, 1} Nat GaussianInt x)
+          (∀ (n : Nat),
+            And
+              (@Prime.{0} GaussianInt
+                (@CommSemiring.toCommMonoidWithZero.{0} GaussianInt
+                  (@Zsqrtd.instCommSemiring
+                    (@Neg.neg.{0} Int Int.instNegInt (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1))))))
+                (x n))
+              (@LT.lt.{0} Int Int.instLTInt
+                (@Zsqrtd.norm
+                  (@Neg.neg.{0} Int Int.instNegInt (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1))))
+                  (@HSub.hSub.{0, 0, 0} GaussianInt GaussianInt GaussianInt
+                    (@instHSub.{0} GaussianInt
+                      (@SubNegMonoid.toSub.{0} GaussianInt
+                        (@AddGroup.toSubNegMonoid.{0} GaussianInt
+                          (@AddGroupWithOne.toAddGroup.{0} GaussianInt
+                            (@Zsqrtd.addGroupWithOne
+                              (@Neg.neg.{0} Int Int.instNegInt
+                                (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1)))))))))
+                    (x
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (x n)))
+                C)))
+Erdos952Ref.erdos_952 :
+  Not
+    (@Exists.{1} (Nat → GaussianInt) fun (x : Nat → GaussianInt) =>
+      @Exists.{1} Int fun (C : Int) =>
+        And (@Function.Injective.{1, 1} Nat GaussianInt x)
+          (∀ (n : Nat),
+            And
+              (@Prime.{0} GaussianInt
+                (@CommSemiring.toCommMonoidWithZero.{0} GaussianInt
+                  (@Zsqrtd.instCommSemiring
+                    (@Neg.neg.{0} Int Int.instNegInt (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1))))))
+                (x n))
+              (@LT.lt.{0} Int Int.instLTInt
+                (@Zsqrtd.norm
+                  (@Neg.neg.{0} Int Int.instNegInt (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1))))
+                  (@HSub.hSub.{0, 0, 0} GaussianInt GaussianInt GaussianInt
+                    (@instHSub.{0} GaussianInt
+                      (@SubNegMonoid.toSub.{0} GaussianInt
+                        (@AddGroup.toSubNegMonoid.{0} GaussianInt
+                          (@AddGroupWithOne.toAddGroup.{0} GaussianInt
+                            (@Zsqrtd.addGroupWithOne
+                              (@Neg.neg.{0} Int Int.instNegInt
+                                (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1)))))))))
+                    (x
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (x n)))
+                C)))
+'Erdos952.erdos_952' depends on axioms: [propext, Classical.choice, Quot.sound]

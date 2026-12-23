@@ -1,0 +1,10 @@
+date_utc: 2026-12-23T20:26:00Z
+host: Linux 7.3.8-200.fc44.x86_64 x86_64
+cpu:  AMD Ryzen 7 4800H with Radeon Graphics (16 threads)
+ram:  14 GiB + 12 GiB zram swap (shared machine)
+lean: Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+lake: Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+mathlib_rev: d13f23b723b8a846827a245b89c10fc7d3f11612 (prebuilt oleans, official cache)
+openai_release_commit: adc7f1241b42e322a6451854ab7e4b4c146bf78a (2026-10-06, "Initial commit")
+openai_checked_out_head: 25d68c071b4859f800ddbe07a3d51f37830104d2
+workspace: /home/alexis/erdos952-verify/replay (outside the git repo)

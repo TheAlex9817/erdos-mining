@@ -1,0 +1,2 @@
+Controls952.lean:4:8: warning: declaration uses `sorry`
+'planted_sorry' depends on axioms: [sorryAx]
