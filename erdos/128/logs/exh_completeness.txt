@@ -1,0 +1,4 @@
+# completeness check: with no pruning (threshold 0) the search counts exactly the
+# labeled triangle-free graphs, matching brute128 independent counts
+exh n=8 k=4 threshold=0 threads=16 tasks=41 nodes=4821989 triangle_free_leaves=4682270 counterexamples=4682270 time=0.08s
+exh n=9 k=4 threshold=0 threads=16 tasks=41 nodes=251170104 triangle_free_leaves=246348115 counterexamples=246348115 time=3.44s

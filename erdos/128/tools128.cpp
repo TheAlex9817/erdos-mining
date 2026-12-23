@@ -415,6 +415,7 @@ struct Exh {
   i64 nodes = 0, leaves = 0, found = 0;
   vector<vector<u64>> solutions;
   bool stop = false;
+  bool count_all = false;
   i64 time_limit_s;
   chrono::steady_clock::time_point t0;
   bool timeout = false;
@@ -433,7 +434,7 @@ struct Exh {
       leaves++;
       found++;
       if (solutions.size() < 50) solutions.push_back(adj);
-      return true;
+      return !count_all;
     }
     vector<pair<u64, int>> deficient;
     if (v + 1 >= K) {
@@ -502,6 +503,8 @@ static void cmd_exh(int N, i64 time_limit_s = -1, i64 thr_override = -1, int nth
   i64 THR = thr_override >= 0 ? thr_override : (i64)N * N / 50 + 1;
   auto t0 = chrono::steady_clock::now();
   Exh main_e(N, THR, -1, t0);
+  bool count_all = getenv("COUNT_ALL") != nullptr;
+  main_e.count_all = count_all;
   int split = max(1, min(N - 1, 4));
   vector<vector<u64>> tasks;
   function<void(int)> walk = [&](int v) {
@@ -564,6 +567,7 @@ static void cmd_exh(int N, i64 time_limit_s = -1, i64 thr_override = -1, int nth
   walk(0);
   vector<Exh> ws;
   for (int i = 0; i < nthreads; i++) ws.emplace_back(N, THR, time_limit_s, t0);
+  for (int i = 0; i < nthreads; i++) ws[i].count_all = count_all;
   vector<thread> th;
   atomic<size_t> next(0);
   atomic<bool> gstop(false);
@@ -578,7 +582,7 @@ static void cmd_exh(int N, i64 time_limit_s = -1, i64 thr_override = -1, int nth
         if (idx >= tasks.size()) break;
         e.adj = tasks[idx];
         e.dfs(split);
-        if (e.found) gstop = true;
+        if (e.found && !e.count_all) gstop = true;
         if (e.stop) break;
       }
       fnodes[i] = e.nodes;

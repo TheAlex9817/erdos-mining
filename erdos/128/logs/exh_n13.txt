@@ -1,0 +1,1 @@
+exh n=13 k=6 threshold=4 threads=16 tasks=41 nodes=4037203 triangle_free_leaves=0 counterexamples=0 time=3.77s

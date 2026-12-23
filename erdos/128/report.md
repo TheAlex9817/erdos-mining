@@ -85,13 +85,23 @@ exh n=11 k=5 threshold=3 threads=16 tasks=41 nodes=24435 triangle_free_leaves=0 
 exh n=12 k=6 threshold=3 threads=16 tasks=41 nodes=181851557 triangle_free_leaves=0 counterexamples=0 time=260.27s
 ```
 
-Controls (`tools128 exh 8 1` with the threshold lowered to the known
-maximum): the search does find the extremal graph when one exists, so the
-zero above is a verdict, not blindness:
+Two controls. First, with the threshold lowered to the known maximum the
+search does find an extremal graph, so the zeros above are a verdict, not
+blindness (`logs/exh_maxmin.txt`):
 
 ```
-exh n=8 k=4 threshold=1 threads=1 tasks=40 nodes=5 triangle_free_leaves=1 counterexamples=1
+exh n=8 k=4 threshold=1 threads=16 tasks=40 nodes=10 triangle_free_leaves=2 counterexamples=2
   solution: 56 112 224 193 131 7 14 28
+```
+
+Second, with no pruning at all (threshold 0, `COUNT_ALL=1`) the search
+enumerates exactly the labeled triangle-free graphs and reproduces the
+brute-force counts of the independent program, so no graph is missed
+(`logs/exh_completeness.txt`):
+
+```
+exh n=8 k=4 threshold=0 threads=16 tasks=41 nodes=4821989 triangle_free_leaves=4682270 counterexamples=4682270
+exh n=9 k=4 threshold=0 threads=16 tasks=41 nodes=251170104 triangle_free_leaves=246348115 counterexamples=246348115
 ```
 
 `brute128 n` is an independent, deliberately simple program that enumerates
@@ -163,7 +173,7 @@ $50\sum_{uv}y_uy_v \le p^2$ after scaling). Observed:
 ```
 p=5:   388 bases,        best ratio 1/50  exactly (C5)
 p=6:   5789 bases,       best ratio 0
-p=7:   133501 bases,     best ratio 1/102
+p=7:   133501 bases,     best ratio 1/98
 p=8:   4682270 bases,    best ratio 1/64
 p=9:   (running, best so far 1.5/81 = 1/54, certified)
 ```
