@@ -1,0 +1,13 @@
+ControlsFail184.lean:21:62: error: Type mismatch
+  hk.right
+has type
+  ↑k ≤ C * ↑n
+but is expected to have type
+  ↑k ≤ C
+ControlsFail184.lean:17:8: error: (kernel) declaration has metavariables 'Erdos184Controls.wrong_constant_bound'
+ControlsFail184.lean:33:17: error: Type mismatch
+  fun V x x_1 G => ?m.53
+has type
+  (V : SimpleGraph V✝) → (x : ?m.54 V) → (x_1 : ?m.55 V x) → (G : ?m.56 V x x_1) → ?m.57 V x x_1 G
+but is expected to have type
+  ∀ (G : SimpleGraph V✝), ∃ D, (∀ H ∈ D, IsCycleOrEdge H.coe) ∧ G.IsDecomposition D ∧ ↑D.card ≤ f 0

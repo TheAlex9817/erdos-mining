@@ -1,0 +1,2 @@
+'Erdos184.erdos_184' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos184.erdos_184_of_main' depends on axioms: [propext, Classical.choice, Quot.sound]

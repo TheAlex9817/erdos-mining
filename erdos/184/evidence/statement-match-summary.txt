@@ -1,0 +1,11 @@
+# pp.all statement match: solution vs ComparatorChallenges/CycleDecomposition.lean
+
+diff: empty (42/42 lines identical)
+
+sha256 of the 42-line pp.all block:
+ab29f22a8cc1fbf8ec2868f4b0bcca8ee60e82e981d2b15582615595ccfe4a18  /tmp/sol42.txt
+
+solution axioms line:
+'OAI.ErdosGallai.erdos_gallai' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+comparator axioms line:
+'OAI.ErdosGallai.erdos_gallai' depends on axioms: [propext, sorryAx.{u}, Classical.choice.{u}, Quot.sound.{u}]

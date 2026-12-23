@@ -1,0 +1,11 @@
+# pp.all statement comparison: adapter (Erdos184.erdos_184) vs vendored FC copy (Upstream.erdos_184)
+# namespace Erdos184. renamed to Upstream. before comparison; the proof term (after ':=') is excluded
+
+TYPE: byte-identical, 28 lines
+
+proof terms (expected to differ):
+Erdos184.erdos_184_of_main.{u_1} OAI.ErdosGallai.erdos_gallai
+sorryAx.{0}
+
+6b46921febdd3225adbaa45ec453128bf8ae659805ac92f17f2879ac75dbccf4  /tmp/pp_a.txt
+6b46921febdd3225adbaa45ec453128bf8ae659805ac92f17f2879ac75dbccf4  /tmp/pp_u.txt

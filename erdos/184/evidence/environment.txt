@@ -1,0 +1,24 @@
+Environment of this verification
+================================
+Date of run: 2026-12-23 (UTC), host alexis (16 cores, shared machine).
+Lean: Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lean toolchain path: /home/alexis/.elan/toolchains/leanprover--lean4---v4.34.1
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (prebuilt oleans at
+  /home/alexis/erdos604-verify/replay/.lake/packages/mathlib, symlinked into
+  /home/alexis/erdos184-verify/replay/.lake/packages)
+openai/math: adc7f1241b42e322a6451854ab7e4b4c146bf78a (2026-10-06 14:58:50 -0700,
+  "Initial commit"), exported with git archive from
+  /home/alexis/erdos604-verify/openai-math.
+  The 34 CycleDecomposition modules and ComparatorChallenges/CycleDecomposition.lean
+  are byte-identical at this commit and at the release commit 1581d4c
+  (git diff --stat 1581d4c adc7f124 -- lean/OAI/Combinatorics/CycleDecomposition
+  lean/ComparatorChallenges/CycleDecomposition.lean is empty).
+Formal Conjectures: /home/alexis/erdos138-verify/fc-repo at eb3ec81
+  (FormalConjectures/ErdosProblems/184.lean and
+  FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Decomposition.lean).
+  FC's own module cannot be elaborated in this environment: it needs Lean 4.36.0
+  and a different Mathlib pin, so its statement is matched by verbatim copy
+  (see fc-copy-diff.log) and by the kernel-checked definitional equality with a
+  vendored copy (StatementEquality184.lean).
+Build method: per-module serial replay, one module at a time in import order,
+nice -n 19, waiting for >= 4 GB MemAvailable before each module (build184.sh).

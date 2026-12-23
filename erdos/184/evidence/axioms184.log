@@ -1,0 +1,3 @@
+'OAI.ErdosGallai.erdos_gallai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.ErdosGallai.main_cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.ErdosGallai.decompositionCost_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
