@@ -1,0 +1,13 @@
+# Erdős #3 - links
+
+- Problem (authoritative wording): https://www.erdosproblems.com/3
+- Tracker page: https://erdosproblemaday.com/problem/3
+- Tracker write-up (cited prose, not reproduced here): https://erdosproblemaday.com/day/3-openai-reciprocal-sum-conjecture-refereed
+- OpenAI math release: https://github.com/openai/math
+- Cited commit: https://github.com/openai/math/commit/adc7f1241b42e322a6451854ab7e4b4c146bf78a
+- Challenge statement: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/ComparatorChallenges/ErdosReciprocal.lean
+- Final theorem: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean
+- Definitions: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Model.lean
+- Formal Conjectures statement: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/3.lean
+- Paper: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf
+- Evidence in this repository: https://github.com/TheAlex9817/erdos-mining/tree/master/3

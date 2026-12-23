@@ -1,0 +1,28 @@
+def OAI.Erdos3.HasAP : (A : Set.{0} Nat) → (k : Nat) → Prop :=
+fun (A : Set.{0} Nat) (k : Nat) =>
+  @Exists.{1} Nat fun (a : Nat) =>
+    @Exists.{1} Nat fun (d : Nat) =>
+      And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) d)
+        (∀ (i : Nat),
+          @LT.lt.{0} Nat instLTNat i k →
+            @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) a
+                (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) i d)))
+def OAI.Erdos3.reciprocalTerm : (A : Set.{0} Nat) → (n : Nat) → Real :=
+fun (A : Set.{0} Nat) (n : Nat) =>
+  @ite.{1} Real (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A n)
+    (Classical.propDecidable (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A n))
+    (@Inv.inv.{0} Real Real.instInv (@Nat.cast.{0} Real Real.instNatCast n))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def OAI.Erdos3.ReciprocalProgressionTheorem : Prop :=
+∀ (A : Set.{0} Nat),
+  Not
+      (@Summable.{0, 0} Real Nat Real.instAddCommMonoid
+        (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+        (OAI.Erdos3.reciprocalTerm A) (SummationFilter.unconditional.{0} Nat)) →
+    ∀ (k : Nat), OAI.Erdos3.HasAP A k
+def OAI.Erdos3.QuantitativeDensityTheorem : Prop :=
+∀ (k : Nat),
+  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) k →
+    OAI.Erdos3.QuantitativeDensityBound k
+'OAI.Erdos3.ReciprocalProgressionTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]

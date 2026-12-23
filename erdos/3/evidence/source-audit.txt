@@ -1,0 +1,36 @@
+# Source audit of openai/math at the cited commit
+# commit: adc7f1241b42e322a6451854ab7e4b4c146bf78a (2026-10-06 14:58:50 -0700)
+# path: lean/OAI/Combinatorics/Progressions
+## Size
+files: 4774
+lines: 1122983
+## Imports (prefix histogram)
+   7976 OAI.Combinatorics
+    258 Mathlib.Algebra
+    208 Mathlib.Analysis
+    164 Mathlib.Data
+    162 Mathlib.LinearAlgebra
+    156 Mathlib.Tactic
+    142 Mathlib.MeasureTheory
+     89 Mathlib.Topology
+     64 Mathlib.
+     38 Mathlib.RingTheory
+     24 Mathlib.GroupTheory
+     23 Mathlib.Probability
+     23 Mathlib.Basic
+     16 Mathlib.Logic
+     10 Mathlib.Geometry
+      8 Mathlib.Order
+      7 Mathlib.Combinatorics
+      3 Mathlib.NumberTheory
+      1 Mathlib.AlgebraicTopology
+## Imports outside Mathlib and the tree:
+(end)
+## Forbidden constructs: sorry|admit|native_decide|implemented_by|extern|unsafe|opaque|maxHeartbeats|maxRecDepth
+matches: 0
+## set_option commands
+set_option count: 0
+## axiom commands
+axiom count: 0
+## partial def
+partial count: 0

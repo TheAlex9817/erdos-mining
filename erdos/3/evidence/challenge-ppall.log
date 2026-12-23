@@ -1,0 +1,56 @@
+def OAI.Erdos3.HasAP : (A : Set.{0} Nat) → (k : Nat) → Prop :=
+fun (A : Set.{0} Nat) (k : Nat) =>
+  @Exists.{1} Nat fun (a : Nat) =>
+    @Exists.{1} Nat fun (d : Nat) =>
+      And (@LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) d)
+        (∀ (i : Nat),
+          @LT.lt.{0} Nat instLTNat i k →
+            @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) a
+                (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) i d)))
+def OAI.Erdos3.reciprocalTerm : (A : Set.{0} Nat) → (n : Nat) → Real :=
+fun (A : Set.{0} Nat) (n : Nat) =>
+  @ite.{1} Real (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A n)
+    (Classical.propDecidable (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A n))
+    (@Inv.inv.{0} Real Real.instInv (@Nat.cast.{0} Real Real.instNatCast n))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def OAI.Erdos3.ReciprocalProgressionTheorem : Prop :=
+∀ (A : Set.{0} Nat),
+  Not
+      (@Summable.{0, 0} Real Nat Real.instAddCommMonoid
+        (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+        (OAI.Erdos3.reciprocalTerm A) (SummationFilter.unconditional.{0} Nat)) →
+    ∀ (k : Nat), OAI.Erdos3.HasAP A k
+theorem OAI.Erdos3.manuscriptReciprocalProgressionTheorem : OAI.Erdos3.ReciprocalProgressionTheorem :=
+sorryAx.{0} (∀ (tag : Lean.Name), OAI.Erdos3.ReciprocalProgressionTheorem) Bool.false
+  (Lean.Name.num
+    (Lean.Name.str
+      (Lean.Name.str
+        (Lean.Name.num
+          (Lean.Name.str
+            (Lean.Name.str
+              (Lean.Name.str
+                (Lean.Name.str
+                  (Lean.Name.num
+                    (Lean.Name.num
+                      (Lean.Name.num
+                        (Lean.Name.num
+                          (Lean.Name.num
+                            (Lean.Name.num
+                              (Lean.Name.str (Lean.Name.str Lean.Name.anonymous "ComparatorChallenges")
+                                "ErdosReciprocal")
+                              (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32))))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                          (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7))))
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7))))
+                  "_sorry")
+                "_@")
+              "ComparatorChallenges")
+            "ErdosReciprocal")
+          (@OfNat.ofNat.{0} Nat (nat_lit 3021817246) (instOfNatNat (nat_lit 3021817246))))
+        "_hygCtx")
+      "_hyg")
+    (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9))))
+'OAI.Erdos3.manuscriptReciprocalProgressionTheorem' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+# Partial kernel replay of OAI.Combinatorics.Progressions.Main (Lean 4.34.1, Mathlib d13f23b7)
+# Command: nice -n 19 taskset -c 0,1,2 lake build OAI.Combinatorics.Progressions.Main
+# Machine: 16 cores, 14 GiB RAM, 11 GiB swap (already ~6.5 GiB used before start)
+# Result: interrupted by the operator after ~28 minutes; NOT a completed build.
+# Modules built before interruption: 65 of 4774
+# Last job index seen: [8987/9084]
+# Sum of reported per-module build times: 4026s
+# Extrapolation: at the observed throughput (3 effective jobs under memory pressure,
+# ~40-500 s per module) the remaining ~4700 modules need dozens of CPU-hours;
+# the published 14.3 h replay by erdosproblemaday.com is cited prose, not reproduced here.
+
+# log tail:
+✔ [8984/9073] Built OAI.Combinatorics.Progressions.Sampling.PivotGridErrorTransfer (313s)
+✔ [8985/9079] Built OAI.Combinatorics.Progressions.Lattices.NormalizedIntegerDual (314s)
+✔ [8986/9079] Built OAI.Combinatorics.Progressions.Estimates.CyclicShortShiftSet (514s)
+✔ [8987/9084] Built OAI.Combinatorics.Progressions.Lattices.IntegralAffineModeRemoval (513s)

@@ -1,0 +1,51 @@
+Erdős #3 ($5000) - independent verification, PARTIAL (not submitted)
+
+Claim: partial. I did not prove or disprove the problem and I do not claim it.
+This is an independent replay of OpenAI's Lean proof of Erdős's reciprocal-sum
+conjecture [OAI26], and it is INCOMPLETE: the full kernel replay of the proof
+cone could not be finished on this machine in one session.
+
+What I verified myself:
+- Exact cited commit adc7f1241b42e322a6451854ab7e4b4c146bf78a of openai/math
+  ("Initial commit", 2026-10-06), tree integrity recorded.
+- 4,774 Lean files, 1,122,983 lines in OAI/Combinatorics/Progressions.
+- Source hygiene over all 4,774 files: zero sorry, admit, axiom, native_decide,
+  implemented_by, extern, unsafe, opaque, partial def, maxHeartbeats,
+  maxRecDepth or set_option commands.
+- Import cone: only Mathlib and sibling modules of the same tree (7,976
+  intra-tree imports), no other OpenAI area and no third-party package.
+- Statement fidelity: under pp.all, the challenge module's HasAP,
+  reciprocalTerm and ReciprocalProgressionTheorem print byte-identically to the
+  solution's Model.lean definitions.
+- Formal Conjectures adapter: I wrote and compiled an adapter proving the exact
+  erdos_3 proposition (frequently-many lengths, ∃ S ⊆ A, S.IsAPOfLength k) from
+  the challenge statement. It depends only on propext, Classical.choice and
+  Quot.sound. Set.IsAPOfLength is not present in the Mathlib snapshots
+  available to me, so it is ported with its evident meaning (exact k-term AP,
+  positive step) and the equivalence with HasAP is proved in both directions
+  for k ≥ 1 - a documented caveat.
+- Kernel-checked reduction chain: Results/Statements builds successfully
+  (Model, Basic, Reciprocal, Statements) and #print axioms gives exactly
+  [propext, Classical.choice, Quot.sound] for dyadic_sum_le,
+  reciprocal_sum_le_dyadic_tsum, summable_reciprocal_of_APFree and
+  hasAP_of_not_summable_reciprocal.
+- Negative controls: #print axioms on the challenge's sorry'd theorem reports
+  sorryAx (the instrument can see a bad proof); the empty set has no 1-term AP;
+  the hypothesis is satisfiable (harmonic series over univ diverges).
+
+What I could NOT verify:
+- The full kernel replay of the 4,136-module proof cone of
+  OAI.Combinatorics.Progressions.Conclusions (build interrupted after 65/4,774
+  modules; this box has 14 GiB RAM with swap already full and the job needs
+  dozens of CPU-hours). Hence no axiom audit of the final theorem in the
+  solution, and no submission as solved. The erdosproblemaday.com write-up
+  reports a complete replay (14.3 h, leanchecker --fresh exit 0); that is cited
+  prose, not reproduced by me.
+
+Evidence: https://github.com/TheAlex9817/erdos-mining/tree/master/3
+
+References:
+- Problem: https://www.erdosproblems.com/3
+- Tracker: https://erdosproblemaday.com/problem/3
+- Write-up: https://erdosproblemaday.com/day/3-openai-reciprocal-sum-conjecture-refereed
+- Proof: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean

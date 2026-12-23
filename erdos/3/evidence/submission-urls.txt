@@ -1,0 +1,13 @@
+# Pending submission URL checks (2026-12-23T09:10Z)
+# Format validated: /submission/2zjdeg -> 200 (published), /submissions/2zjdeg -> 404
+/submission/hn6d8d 404
+/submission/hykpfw 404
+/submission/t2vmv5 404
+/submission/wertyv 404
+/submission/h2548z 404
+/submission/d2q668 404
+/submission/vk5s6t 404
+/submission/pvkba6 404
+/submission/mnsxz7 404
+/submission/t2nvat 404
+/submission/rmnywy 404

@@ -1,0 +1,10 @@
+# pp.all comparison: ComparatorChallenges.ErdosReciprocal.lean vs OAI/Combinatorics/Progressions/Model.lean
+# First 12 lines of each probe log = #print of HasAP, reciprocalTerm, ReciprocalProgressionTheorem (challenge) / + QuantitativeDensityTheorem (model).
+# diff of the three shared definitions:
+IDENTICAL (diff empty)
+
+# Axioms of the Model-side definitions (definitions only, no proof):
+'OAI.Erdos3.ReciprocalProgressionTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Axiom instrument on the challenge theorem (expected sorryAx negative control):
+'OAI.Erdos3.manuscriptReciprocalProgressionTheorem' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'OAI.Erdos3.dyadic_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Erdos3.reciprocal_sum_le_dyadic_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Erdos3.summable_reciprocal_of_APFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Erdos3.hasAP_of_not_summable_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]

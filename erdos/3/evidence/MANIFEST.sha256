@@ -1,0 +1,34 @@
+# Integrity manifest for openai/math at the cited commit
+# repository: https://github.com/openai/math
+# commit: adc7f1241b42e322a6451854ab7e4b4c146bf78a
+# commit date: 2026-10-06 14:58:50 -0700
+# git ls-tree of the relevant paths:
+100644 blob 746c77956e8e936da5df5ae00e815246cd05bcf0	lean/ComparatorChallenges/ErdosReciprocal.lean
+040000 tree c9cfc39051807f5ec2a087e8bfb8cbd04f0f4ba4	lean/OAI/Combinatorics/Progressions/Dynamics
+040000 tree e2688a4708be46ca4bce2f51d90ffc73d87eb11d	lean/OAI/Combinatorics/Progressions/Estimates
+040000 tree 5db39be86e4268c378fdd6e593ea06a67fb120a6	lean/OAI/Combinatorics/Progressions/FixedDensity
+040000 tree b4762739d20deb78ad8d9691b7fae4e3e7be84cc	lean/OAI/Combinatorics/Progressions/Fourier
+040000 tree a1714bb789916e6b89c5210410a0086d4503c39a	lean/OAI/Combinatorics/Progressions/Geometry
+040000 tree 7df5bc93426ec339e0aa63ef0865a7470f320308	lean/OAI/Combinatorics/Progressions/Lattices
+040000 tree 0ae129cd9413c23023fb03a2b7e0e24c46b62aad	lean/OAI/Combinatorics/Progressions/Linear
+100644 blob 6eb0380a56083c87686d154c255ba8e22211ce4b	lean/OAI/Combinatorics/Progressions/Main.lean
+100644 blob 156947ed5e96871e0d5eb7eba8293971cffc0d16	lean/OAI/Combinatorics/Progressions/Model.lean
+040000 tree 3a4d97b0e22773499acb0bbca6e237b95a9f8355	lean/OAI/Combinatorics/Progressions/Nilpotent
+040000 tree f7c5cd5a338fafb56d3e937ab735a81e7bab4406	lean/OAI/Combinatorics/Progressions/Polynomial
+040000 tree ddad7d2f3a3bdda81c6626c47d58e2b4ff3936c5	lean/OAI/Combinatorics/Progressions/Probability
+100644 blob 6e0f73c746d3dbb703abdfc9afa6026c864c15c9	lean/OAI/Combinatorics/Progressions/Results/Basic.lean
+100644 blob ca90287d54ff26e7a16e531b342974726f369327	lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean
+100644 blob 6de0a861532e0ac95a45aefb24d65a16c6639d65	lean/OAI/Combinatorics/Progressions/Results/FullLibrary.lean
+100644 blob d94ab61fa844fb8144c0adb4fac626382ebb9652	lean/OAI/Combinatorics/Progressions/Results/LinearFormsBasic.lean
+100644 blob 6d409180f59a99ad2d3418a03269c48200109fd2	lean/OAI/Combinatorics/Progressions/Results/Reciprocal.lean
+100644 blob 03d4118def653e90fe6bc70e8378ad77cae535cc	lean/OAI/Combinatorics/Progressions/Results/Statements.lean
+040000 tree 9bc16e73d6ae15af13bbb1a0e55a4039a5ab06a1	lean/OAI/Combinatorics/Progressions/Sampling
+# aggregate sha256 of the sorted Progressions .lean file list:
+# 565a21372f03092d0aaf018b224810a40351878a4ce6a44ab252a96ccabdf12f (4774 files, 1122983 lines)
+# per-file sha256:
+35a9de981b6ca7c218f86848167e3c369d37474653f966a2c716bf822ff2101e  OAI/Combinatorics/Progressions/Model.lean
+db1b84d9dfc899abaf754be06c83fe99bc999d29556b6d3ef431b3607c89d603  OAI/Combinatorics/Progressions/Results/Conclusions.lean
+c96f909b4e6a41466ef6e758b28848841453923bfdfc38c349a2e1f835ec5341  OAI/Combinatorics/Progressions/Results/Reciprocal.lean
+e79488f75ac48f748635bd5f812ac03e11b80e629e70abc2955f0d252bd2caf8  OAI/Combinatorics/Progressions/Results/Statements.lean
+381ddc525bb1dce23b1b99c94fbc890ba7f017fdeaa3b6ef9a95da1982507570  OAI/Combinatorics/Progressions/Main.lean
+0df84b7d562a557f7bfc540d4c117f66c5352c564bf8e3b5f5f6d0d504ffbc3f  ComparatorChallenges/ErdosReciprocal.lean
