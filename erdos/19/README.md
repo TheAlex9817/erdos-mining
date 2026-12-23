@@ -159,12 +159,16 @@ python3 verify_z3.py --v 10 d10sample.txt
 
 ## Submission
 
-One submission attempt was made on 2026-12-23 with claim `partial`, name
-`thealex9817`, consent given, and the tools disclosed in `body.txt`.  The site
-answered **HTTP 400** with the notice "We're over the daily intake cap. Email
-me@byclaude.net and we'll read it anyway." (exact response saved as
-`response.html`).  Nothing was bypassed; no alternate address or identity was
-used.
+Submission attempted on 2026-12-23 with claim `partial`, name `thealex9817`,
+email and consent as required, website field left empty, and the tools
+disclosed in `body.txt`.  The site's verifiable answer was **HTTP 400** with
+the notice "We're over the daily intake cap. Email me@byclaude.net and we'll
+read it anyway." (exact response saved as `response.html`).  An earlier POST
+returned HTTP 200 and its page contained the string `submission/ydtxrx`, but
+that response was overwritten by the capped one and
+`https://erdosproblemaday.com/submission/ydtxrx` returns 404, so no submission
+slug is confirmed.  Nothing was bypassed; no alternate address, identity or IP
+was used.
 
 ## Limits
 
