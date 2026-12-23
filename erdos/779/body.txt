@@ -1,0 +1,15 @@
+Erdos #779 (Deaconescu): PARTIAL, least witnesses for n <= 252, primality proved for n <= 142.
+
+Exact statement worked on: "Let n > 1 and p_1 < ... < p_n denote the first n primes. Let P = prod p_i. Does there always exist some prime p with p_n < p < P such that P + p is prime?" (erdosproblems.com/779; a problem of Deaconescu, Amer. Math. Monthly 1999 p. 120; least p is OEIS A005235, the Fortunate numbers).
+
+What was known: open; Erdos expected the least p <= n^{O(1)}; Deaconescu verified n <= 1000 (per the problem page); OEIS A005235 b-file has hits to n = 5300 (base-2 PRP + BPSW, hits not proved); the erdosproblemaday working report (Jul 2026) APRCL-reverified witnesses for 2 <= n <= 100 and BPSW-checked n = 3001.
+
+What I computed exactly: for every n = 2..252, the least prime p with p_n < p < P and P + p prime, by walking consecutive primes from p_{n+1}; every one of the 13,220 skipped candidates is proved composite by an explicit strong Miller-Rabin witness, which makes the witnesses rigorously least. Max N = P + p is 2248 bits (n = 252); largest least witness p = 5689 (n = 249); p <= 1.25 n^2 throughout. All 251 values match OEIS A005235 terms 2..252, 0 mismatches.
+
+How it was verified: primality of P + p is proved deterministically for n <= 142 - 12-base deterministic Miller-Rabin for n <= 18 (valid below 3.32e24), 127 Pratt certificates from PARI/GP primecert for n = 16..142, each re-checked with primecertisvalid in a fresh process (n = 16, 100, 142 also re-verified by hand), and APRCL (PARI isprime(N,1), deterministic) as a second proof for 49 values with n <= 55 (n = 47, 50, 52, 53, 54 exceeded a 5 s per-value timeout). For n = 143..252 primality is only probabilistically checked (gmpy2 BPSW + 25 MR rounds, sympy cross-check) and is labelled not proved. Controls: classifier sanity on known primes/composites including Carmichael numbers; P + p_n divisible by p_n for every n; leastness re-proved on 60 sampled n in an independent code path (1690 candidates); negative APRCL control on P + p_n and P + p + 1 returns isprime = 0.
+
+Not claimed: no proof of the conjecture (a finite search cannot prove it); n > 142 not proved prime here; n > 252 not searched; this re-verifies a smaller range than Deaconescu's n <= 1000 and the OEIS b-file at a stronger proof standard.
+
+Tools: SubQ Savant 1.4 (opencode-go) at maximum thinking in an OpenCode session wrote and ran the Python search (gmpy2, sympy) and the PARI/GP 2.19.1 certification. Bounded run: at most 2 concurrent compute processes, PARI stack <= 512 MB, search computation 162 s, certificate generation 175 s, final checks 61 s; the nmax = 300 search was stopped at n = 252 by the time budget, and leftover processes were killed.
+
+Code, logs and certificates: erdos/779/ (code/, logs/, certificates/). Local commit on master of erdos-mining; not pushed.

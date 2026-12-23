@@ -1,0 +1,7 @@
+Problem statement (authoritative): https://www.erdosproblems.com/779
+Mirror with status/attempts:      https://erdosproblemaday.com/problem/779
+Site working report on #779:     https://erdosproblemaday.com/report/779
+OEIS A005235 (Fortunate numbers): https://oeis.org/A005235
+OEIS b-file used for cross-check: https://oeis.org/A005235/b005235.txt
+Formal Conjectures (Lean):        https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/779.lean
+Deaconescu reference (p. 120):    https://doi.org/10.2307/2975810

@@ -1,0 +1,7 @@
+structural checks: OK for n=2..252 (p prime by exact trial division, p_n<p<P, N=P+p)
+leastness re-proof (independent code): 60 n values, 1690 skipped candidates re-proved composite
+deterministic 12-base Miller-Rabin: n=2..18 (17 values), all prime
+APRCL (PARI isprime(N,1)): n=2..55 (49 values), all proven prime; timed out at n=[47, 50, 52, 53, 54]
+negative APRCL control: 6 skipped composites all return isprime=0
+OEIS A005235 cross-check: 251 terms compared, mismatches=[]
+Pratt certificates on disk: 127 (n=0016..0142), each stored with primecertisvalid=1 and re-verified in fresh GP processes

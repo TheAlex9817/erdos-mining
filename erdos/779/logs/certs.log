@@ -1,0 +1,143 @@
+n=2 primecert failed (FAIL) 0.03s
+n=3 primecert failed (FAIL) 0.03s
+n=4 primecert failed (FAIL) 0.02s
+n=5 primecert failed (FAIL) 0.04s
+n=6 primecert failed (FAIL) 0.02s
+n=7 primecert failed (FAIL) 0.04s
+n=8 primecert failed (FAIL) 0.02s
+n=9 primecert failed (FAIL) 0.02s
+n=10 primecert failed (FAIL) 0.02s
+n=11 primecert failed (FAIL) 0.02s
+n=12 primecert failed (FAIL) 0.02s
+n=13 primecert failed (FAIL) 0.02s
+n=14 primecert failed (FAIL) 0.02s
+n=15 primecert failed (FAIL) 0.02s
+n=16 bits=65 cert_chars=115 verify=1 gen=0.10s total=0.12s
+n=17 bits=71 cert_chars=103 verify=1 gen=0.10s total=0.13s
+n=18 bits=77 cert_chars=111 verify=1 gen=0.10s total=0.13s
+n=19 bits=83 cert_chars=138 verify=1 gen=0.09s total=0.12s
+n=20 bits=89 cert_chars=127 verify=1 gen=0.09s total=0.12s
+n=21 bits=96 cert_chars=130 verify=1 gen=0.10s total=0.12s
+n=22 bits=102 cert_chars=243 verify=1 gen=0.10s total=0.13s
+n=23 bits=108 cert_chars=552 verify=1 gen=0.21s total=0.23s
+n=24 bits=115 cert_chars=469 verify=1 gen=0.11s total=0.14s
+n=25 bits=121 cert_chars=287 verify=1 gen=0.12s total=0.15s
+n=26 bits=128 cert_chars=612 verify=1 gen=0.27s total=0.30s
+n=27 bits=135 cert_chars=579 verify=1 gen=0.12s total=0.15s
+n=28 bits=141 cert_chars=446 verify=1 gen=0.12s total=0.14s
+n=29 bits=148 cert_chars=418 verify=1 gen=0.11s total=0.14s
+n=30 bits=155 cert_chars=552 verify=1 gen=0.11s total=0.14s
+n=31 bits=162 cert_chars=725 verify=1 gen=0.12s total=0.15s
+n=32 bits=169 cert_chars=627 verify=1 gen=0.12s total=0.15s
+n=33 bits=176 cert_chars=795 verify=1 gen=0.13s total=0.16s
+n=34 bits=183 cert_chars=732 verify=1 gen=0.15s total=0.17s
+n=35 bits=190 cert_chars=910 verify=1 gen=0.26s total=0.29s
+n=36 bits=198 cert_chars=1217 verify=1 gen=0.14s total=0.17s
+n=37 bits=205 cert_chars=1067 verify=1 gen=0.15s total=0.18s
+n=38 bits=212 cert_chars=1394 verify=1 gen=0.16s total=0.19s
+n=39 bits=220 cert_chars=997 verify=1 gen=0.15s total=0.17s
+n=40 bits=227 cert_chars=1735 verify=1 gen=0.36s total=0.39s
+n=41 bits=235 cert_chars=1527 verify=1 gen=0.17s total=0.20s
+n=42 bits=242 cert_chars=1669 verify=1 gen=0.29s total=0.32s
+n=43 bits=250 cert_chars=1506 verify=1 gen=0.47s total=0.51s
+n=44 bits=257 cert_chars=1550 verify=1 gen=0.44s total=0.47s
+n=45 bits=265 cert_chars=1503 verify=1 gen=0.26s total=0.29s
+n=46 bits=273 cert_chars=2111 verify=1 gen=0.37s total=0.40s
+n=47 bits=280 cert_chars=1846 verify=1 gen=0.17s total=0.19s
+n=48 bits=288 cert_chars=2217 verify=1 gen=0.34s total=0.37s
+n=49 bits=296 cert_chars=2277 verify=1 gen=0.18s total=0.21s
+n=50 bits=304 cert_chars=2918 verify=1 gen=0.49s total=0.52s
+n=51 bits=312 cert_chars=2396 verify=1 gen=0.17s total=0.20s
+n=52 bits=319 cert_chars=2819 verify=1 gen=0.19s total=0.23s
+n=53 bits=327 cert_chars=3256 verify=1 gen=0.20s total=0.23s
+n=54 bits=335 cert_chars=3271 verify=1 gen=0.30s total=0.34s
+n=55 bits=343 cert_chars=2511 verify=1 gen=0.34s total=0.36s
+n=56 bits=351 cert_chars=2800 verify=1 gen=0.44s total=0.47s
+n=57 bits=359 cert_chars=3644 verify=1 gen=0.61s total=0.65s
+n=58 bits=368 cert_chars=5593 verify=1 gen=0.35s total=0.38s
+n=59 bits=376 cert_chars=4637 verify=1 gen=0.47s total=0.50s
+n=60 bits=384 cert_chars=4073 verify=1 gen=0.35s total=0.38s
+n=61 bits=392 cert_chars=5382 verify=1 gen=0.54s total=0.57s
+n=62 bits=400 cert_chars=4741 verify=1 gen=0.45s total=0.48s
+n=63 bits=408 cert_chars=6213 verify=1 gen=0.52s total=0.56s
+n=64 bits=417 cert_chars=5526 verify=1 gen=0.55s total=0.59s
+n=65 bits=425 cert_chars=5603 verify=1 gen=0.95s total=0.99s
+n=66 bits=433 cert_chars=4281 verify=1 gen=0.44s total=0.48s
+n=67 bits=442 cert_chars=6012 verify=1 gen=0.80s total=0.85s
+n=68 bits=450 cert_chars=6442 verify=1 gen=0.80s total=0.84s
+n=69 bits=459 cert_chars=6140 verify=1 gen=0.50s total=0.54s
+n=70 bits=467 cert_chars=5078 verify=1 gen=0.74s total=0.78s
+n=71 bits=475 cert_chars=7661 verify=1 gen=0.62s total=0.66s
+n=72 bits=484 cert_chars=6659 verify=1 gen=0.78s total=0.81s
+n=73 bits=492 cert_chars=9331 verify=1 gen=0.78s total=0.82s
+n=74 bits=501 cert_chars=5136 verify=1 gen=0.52s total=0.57s
+n=75 bits=510 cert_chars=7142 verify=1 gen=0.67s total=0.71s
+n=76 bits=518 cert_chars=9043 verify=1 gen=1.04s total=1.08s
+n=77 bits=527 cert_chars=8472 verify=1 gen=0.82s total=0.86s
+n=78 bits=535 cert_chars=8082 verify=1 gen=0.71s total=0.75s
+n=79 bits=544 cert_chars=10088 verify=1 gen=0.87s total=0.91s
+n=80 bits=553 cert_chars=7550 verify=1 gen=0.84s total=0.88s
+n=81 bits=561 cert_chars=9409 verify=1 gen=0.94s total=0.98s
+n=82 bits=570 cert_chars=11315 verify=1 gen=1.09s total=1.14s
+n=83 bits=579 cert_chars=12006 verify=1 gen=0.91s total=0.95s
+n=84 bits=588 cert_chars=10282 verify=1 gen=1.28s total=1.32s
+n=85 bits=596 cert_chars=9595 verify=1 gen=1.15s total=1.19s
+n=86 bits=605 cert_chars=10301 verify=1 gen=0.89s total=0.93s
+n=87 bits=614 cert_chars=8594 verify=1 gen=0.80s total=0.84s
+n=88 bits=623 cert_chars=9888 verify=1 gen=1.03s total=1.07s
+n=89 bits=632 cert_chars=13204 verify=1 gen=1.29s total=1.33s
+n=90 bits=641 cert_chars=13130 verify=1 gen=1.46s total=1.50s
+n=91 bits=649 cert_chars=11821 verify=1 gen=0.90s total=0.96s
+n=92 bits=658 cert_chars=12035 verify=1 gen=1.02s total=1.07s
+n=93 bits=667 cert_chars=13791 verify=1 gen=1.43s total=1.48s
+n=94 bits=676 cert_chars=18609 verify=1 gen=1.66s total=1.71s
+n=95 bits=685 cert_chars=11749 verify=1 gen=1.02s total=1.06s
+n=96 bits=694 cert_chars=13332 verify=1 gen=0.86s total=0.90s
+n=97 bits=703 cert_chars=14807 verify=1 gen=1.37s total=1.41s
+n=98 bits=712 cert_chars=13150 verify=1 gen=0.73s total=0.77s
+n=99 bits=721 cert_chars=18664 verify=1 gen=1.60s total=1.64s
+n=100 bits=730 cert_chars=17610 verify=1 gen=1.58s total=1.63s
+n=101 bits=739 cert_chars=19027 verify=1 gen=2.17s total=2.23s
+n=102 bits=748 cert_chars=15833 verify=1 gen=0.96s total=1.02s
+n=103 bits=758 cert_chars=16773 verify=1 gen=1.84s total=1.89s
+n=104 bits=767 cert_chars=19415 verify=1 gen=1.26s total=1.31s
+n=105 bits=776 cert_chars=21014 verify=1 gen=1.85s total=1.90s
+n=106 bits=785 cert_chars=17913 verify=1 gen=1.16s total=1.22s
+n=107 bits=794 cert_chars=18228 verify=1 gen=1.22s total=1.27s
+n=108 bits=803 cert_chars=19560 verify=1 gen=1.68s total=1.73s
+n=109 bits=813 cert_chars=17991 verify=1 gen=1.79s total=1.85s
+n=110 bits=822 cert_chars=17533 verify=1 gen=1.49s total=1.54s
+n=111 bits=831 cert_chars=24844 verify=1 gen=1.86s total=1.91s
+n=112 bits=840 cert_chars=19257 verify=1 gen=1.86s total=1.92s
+n=113 bits=850 cert_chars=26961 verify=1 gen=2.32s total=2.38s
+n=114 bits=859 cert_chars=22913 verify=1 gen=1.77s total=1.84s
+n=115 bits=868 cert_chars=22789 verify=1 gen=2.12s total=2.17s
+n=116 bits=878 cert_chars=26975 verify=1 gen=2.35s total=2.40s
+n=117 bits=887 cert_chars=23098 verify=1 gen=2.09s total=2.14s
+n=118 bits=896 cert_chars=21565 verify=1 gen=2.31s total=2.37s
+n=119 bits=906 cert_chars=23006 verify=1 gen=1.66s total=1.71s
+n=120 bits=915 cert_chars=24582 verify=1 gen=2.13s total=2.19s
+n=121 bits=924 cert_chars=27609 verify=1 gen=2.46s total=2.53s
+n=122 bits=934 cert_chars=21406 verify=1 gen=2.21s total=2.27s
+n=123 bits=943 cert_chars=26252 verify=1 gen=2.95s total=3.00s
+n=124 bits=953 cert_chars=29680 verify=1 gen=2.48s total=2.54s
+n=125 bits=962 cert_chars=27533 verify=1 gen=3.25s total=3.32s
+n=126 bits=971 cert_chars=29452 verify=1 gen=2.56s total=2.62s
+n=127 bits=981 cert_chars=30845 verify=1 gen=2.18s total=2.26s
+n=128 bits=990 cert_chars=35422 verify=1 gen=2.99s total=3.06s
+n=129 bits=1000 cert_chars=26398 verify=1 gen=3.97s total=4.07s
+n=130 bits=1009 cert_chars=29951 verify=1 gen=3.48s total=3.56s
+n=131 bits=1019 cert_chars=36970 verify=1 gen=3.08s total=3.14s
+n=132 bits=1029 cert_chars=34084 verify=1 gen=2.45s total=2.51s
+n=133 bits=1038 cert_chars=34546 verify=1 gen=3.14s total=3.20s
+n=134 bits=1048 cert_chars=34599 verify=1 gen=3.12s total=3.19s
+n=135 bits=1057 cert_chars=34739 verify=1 gen=3.23s total=3.30s
+n=136 bits=1067 cert_chars=33089 verify=1 gen=3.73s total=3.83s
+n=137 bits=1076 cert_chars=42460 verify=1 gen=5.56s total=5.63s
+n=138 bits=1086 cert_chars=32583 verify=1 gen=2.36s total=2.42s
+n=139 bits=1096 cert_chars=34624 verify=1 gen=3.89s total=3.97s
+n=140 bits=1105 cert_chars=37429 verify=1 gen=3.17s total=3.31s
+n=141 bits=1115 cert_chars=34942 verify=1 gen=10.11s total=10.30s
+n=142 bits=1125 cert_chars=45048 verify=1 gen=13.30s total=13.53s
+BUDGET STOP after 127 certs
+DONE certs=127 skipped_existing=0 failed=14 elapsed=175.0s
