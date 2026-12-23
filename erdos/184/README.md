@@ -61,7 +61,7 @@ Commands run in `/home/alexis/erdos184-verify` (a Lake project pinned to
 | 9 | Target adapter | `Target184.erdos_184` proves the exact Formal Conjectures proposition (see below); `#print axioms` gives exactly the standard axioms | `adapter/Target184.lean`, `target-axioms.log` |
 | 10 | Statement fidelity | `IsCycleOrEdge`, `IsDecomposition` and the `erdos_184` proposition are text-identical to the upstream Formal Conjectures sources after whitespace normalisation; the kernel accepts `Erdos184.erdos_184 = Upstream.erdos_184` by `rfl` against a vendored copy; and the fully elaborated (`pp.all`) type of the adapter theorem is byte-identical to the vendored copy after the namespace rename (28 lines, same sha256), while the proof terms differ (`erdos_184_of_main …` vs `sorryAx`) | `fc-copy-diff.log`, `statement-equality.log`, `target-statement-match.txt`, `adapter/Erdos184.lean` |
 | 11 | Negative controls | planted `sorry` in the target statement reports `[propext, sorryAx, Classical.choice, Quot.sound]`; a constant-bound variant (`k ≤ C` instead of `k ≤ C·n`) is rejected with a type mismatch (`↑k ≤ C * ↑n` vs `↑k ≤ C`); a variant bounding by `f 0` instead of `f (Fintype.card V)` is rejected | `controls.log`, `controls-fail.log` |
-| 12 | Independent kernel re-check | `leanchecker --fresh OAI.Combinatorics.CycleDecomposition.Main` over the whole import closure, Mathlib included: **still running when this package was committed** (pid 2973112, started 2026-12-23 21:29:07 local, log empty so far - no failure output). Its exit code is recorded when it ends and a rc=0 update is committed then | `leanchecker-main-status.txt`, `leanchecker-main.log` |
+| 12 | Independent kernel re-check | `leanchecker --fresh OAI.Combinatorics.CycleDecomposition.Main` over the whole import closure, Mathlib included: **not completed - stopped for resources**. Two attempts were terminated by the machine's external resource guard (attempt 1: `rc=143` SIGTERM at 2026-12-23T20:58:11Z; attempt 2 also stopped), always with an empty log: Lean never printed an error. Inconclusive, not a pass | `leanchecker-main-status.txt`, `leanchecker-main-result-attempt1.txt`, `leanchecker-main.log` |
 
 ## The adapter
 
@@ -91,16 +91,18 @@ vertex has a two-element neighbour set); a single edge becomes
 injective `Sym2.map`, and the part bound is `D.card ≤ k ≤ C·|V|` with
 `f n = C·n`.
 
-## Independent olean re-check: still running at commit time
+## Independent olean re-check: not completed (stopped for resources)
 
 `leanchecker --fresh OAI.Combinatorics.CycleDecomposition.Main` (Lean's
 reference kernel checker, re-verifying the olean files of the whole import
-closure from scratch, Mathlib included) was started at 2026-12-23 21:29:07
-local time (pid 2973112, workdir `/home/alexis/erdos184-verify/replay`) and was
-still running when this package was committed, with an empty log: leanchecker
-prints only on failure, so no failure output has appeared, but that is **not
-yet a success**. The exit code will be recorded in the evidence and a rc=0
-result appended in a follow-up commit.
+closure from scratch, Mathlib included) was attempted twice on this shared
+14 GB machine and both runs were terminated by its external resource guard
+(SIGTERM; attempt 1 ran 2026-12-23T20:29:07Z to 20:58:11Z with `rc=143`).
+The log was empty on both attempts: Lean itself never printed an error.
+The re-check is therefore **inconclusive - not a pass and not a failure**;
+per the coordinator it was not restarted, to leave CPU and RAM to other
+verifications. The kernel acceptance of these oleans by the build, and every
+other check above, do not depend on it.
 
 ## What I did not verify (limits)
 

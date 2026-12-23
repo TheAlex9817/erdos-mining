@@ -1,12 +1,14 @@
-Independent kernel re-check: STILL RUNNING at commit time
-=========================================================
+Independent kernel re-check: NOT COMPLETED (stopped for resources)
+==================================================================
 command:  lake env leanchecker --fresh OAI.Combinatorics.CycleDecomposition.Main
 workdir:  /home/alexis/erdos184-verify/replay
-pid:      2973112 (started mié dic 23 21:29:07 2026 local time)
-start:    mié dic 23 21:29:07 2026
-status:   running at 2026-12-23T20:53:16Z
-log:      /home/alexis/erdos184-verify/leanchecker-main.log (0 bytes so far)
-note:     leanchecker prints only on failure, so an empty log means no error
-          output has appeared; it does NOT yet mean success. The exit code is
-          recorded by run-leanchecker.sh in leanchecker-main-result.txt when the
-          process ends, and a rc=0 update will be committed then.
+attempt 1: start=2026-12-23T20:29:07Z end=2026-12-23T20:58:11Z rc=143 (SIGTERM
+           from the machine's external resource guard), log empty.
+attempt 2: relaunched after a memory wait; also stopped by the resource guard
+           (wrapper exit 143), no result file written, log stayed empty.
+restart:  none - the coordinator instructed not to relaunch; the machine is
+          needed for other verifications.
+meaning:  inconclusive, not a pass and not a failure. Lean itself never printed
+          an error; the independent replay simply did not complete on this
+          shared 14 GB machine. The compile, axiom audit, statement match and
+          adapter checks do not depend on it.
