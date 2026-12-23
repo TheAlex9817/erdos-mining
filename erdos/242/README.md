@@ -177,6 +177,17 @@ x found by increasing x".
   verifier is by different language and different code, not by a different
   author.
 
+## Submission attempt (single attempt, 2026-12-23)
+
+One POST to https://erdosproblemaday.com/submit (problem 242, claim
+`partial`, link to this directory, body.txt, tools disclosure, name
+thealex9817, consent) returned **HTTP 400** with the message
+
+    That's five in an hour from one place — give it a rest and try again later.
+
+No slug was issued and no retry was made (one attempt only). The exact
+response is saved as response.html with response_headers.txt.
+
 ## Prior work (details in prior_work/242.md and links.txt)
 
 - Erdős/Straus/Obláth (1948–1950), Mordell (1969): p ≡ {1,121,169,289,361,529} mod 840 are the hard classes; Terzi (1971) 198 classes mod 120120; Vaughan (1970) count bound; Elsholtz–Tao (2013); Elsholtz–Planitzer (2020); Bright–Loughran (2020); Pomerance–Weingartner (2025).
