@@ -102,8 +102,15 @@ histograms.)
 
 - n = 12 for all Δ ≤ 4 graphs: the exact run was started and stopped at the
   deadline (no partial claim recorded).
-- 4-regular graphs on 15 vertices: 32,097 of 805,491 processed before the
-  deadline, all with greedy bound ≤ 18, **incomplete, no claim**.
+- 4-regular graphs on 15 vertices: 368,486 of 805,491 processed before the
+  deadline (max greedy bound in that part: 19), **incomplete, no claim**.
+- Cubic control at n = 16 and 18: launched, not completed before the
+  reporting deadline; **no claim**.
+
+Submission note: the attempt was sent once to erdosproblemaday.com/submit on
+2026-12-23 and answered **HTTP 400** with the notice "We're over the daily
+intake cap. Email me@byclaude.net and we'll read it anyway." The response is
+saved verbatim as `response.html`; no retry was made.
 - No counterexample was found in any completed range, and none is claimed
   impossible.
 - The computations are exact but rest on the shared trusted base: `geng`
@@ -121,6 +128,7 @@ histograms.)
 - `code/witness.py` — self-certifying witness checker for $\mathrm{sq} = \omega = m$.
 - `logs/` — aggregated per-run summaries and the cross-check transcripts.
 - `certificates/extremal_witnesses.txt` — witnesses for the sharp examples.
+- `response.html` — the recorded HTTP 400 intake-cap response (2026-12-23).
 - `hashes.txt` — SHA-256 of the evidence files.
 
 ## Sources
