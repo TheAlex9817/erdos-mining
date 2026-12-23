@@ -1,0 +1,5 @@
+1. reduction precondition holds for every 2 < n <= 10000000
+2. CRT classes n≡1 (mod 24), n mod 5 ∉ {0,2,3}, n mod 7 ∉ {0,3,5,6}: [1, 121, 169, 289, 361, 529]
+   equals Mordell's published set {1,121,169,289,361,529} mod 840 (filters cited, CRT checked here)
+3. negative control: n=1 -> 0 solutions, n=2 -> 0 solutions, n=3 -> 1 (first (1, 4, 12))
+4. primes p≡1 (mod 24) <= 10000000: 20513 in the six Mordell classes, 62374 in the other 29

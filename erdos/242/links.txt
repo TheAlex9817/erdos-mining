@@ -1,0 +1,35 @@
+# Links for Erdős problem #242 (Erdős–Straus conjecture)
+
+## This work
+
+- https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/242
+
+## Problem statement and database
+
+- https://www.erdosproblems.com/242
+- https://erdosproblemaday.com/problem/242
+- https://github.com/teorth/erdosproblems
+- https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/242.lean
+
+## Literature cited
+
+- L. J. Mordell, Diophantine Equations, Academic Press (1969), p. 288.
+- S. E. Salez, The Erdős–Straus conjecture: New modular equations and checking up to N = 10^17, arXiv:1406.6307 (2014).
+- S. Mihnea, B. C. Dumitru, Further verification and empirical evidence for the Erdős–Straus conjecture, arXiv:2509.00128 (2025).
+- C. Elsholtz, T. Tao, Counting the number of solutions to the Erdős–Straus equation on unit fractions, J. Austral. Math. Soc. (2013).
+- C. Elsholtz, D. Planitzer, Sums of four and more unit fractions, Acta Arith. (2020).
+- M. Bright, D. Loughran, Brauer–Manin obstruction for Erdős–Straus surfaces, arXiv:2001.02486 (2020).
+- C. Pomerance, A. Weingartner, On the Erdős–Straus conjecture (2025).
+
+## OEIS reference data
+
+- https://oeis.org/A073101
+- https://oeis.org/A075245
+- https://oeis.org/A075246
+- https://oeis.org/A075247
+- https://oeis.org/A075248
+- https://oeis.org/A287116
+
+## Same-day tracker submission (independent, stronger bound)
+
+- https://erdosproblemaday.com/submission/hdv564

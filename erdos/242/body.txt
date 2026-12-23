@@ -1,0 +1,21 @@
+Erdős #242 (Erdős–Straus): a certified check for all n ≤ 10^8, with exact solution counts
+
+STATUS: PARTIAL. This does not prove the conjecture and does not improve the known bound. The current bound is 10^17 (Salez 2014, arXiv:1406.6307) and 10^18 reported (Mihnea–Dumitru 2025, arXiv:2509.00128). Nothing here is claimed as new beyond an independent, reproducible certificate at a much smaller scale.
+
+WHAT IS VERIFIED
+
+For every integer n with 2 < n ≤ 10^8 there exist distinct positive integers x < y < z with 4/n = 1/x + 1/y + 1/z.
+
+METHOD
+
+- Reduction (proved in README and checked by the verifier): solutions scale (4/(km) from 4/m); three identities cover n ≡ 2 (mod 3), n ≡ 3 (mod 4) and n ≡ 5 (mod 8); n ≡ 0 (mod 4) has the explicit solution (n/2, 3n/4, 3n/2). Hence it suffices to check primes p ≡ 1 (mod 24).
+- For each such prime p ≤ 10^8 (719,781 primes) the smallest x is found with the divisor identity (a·y − b)(a·z − b) = b^2, where a = 4x − p and b = p·x, enumerating d = e·p^j with e | x^2.
+- Certificate: 7.2 MB, one 10-byte record (x − floor(p/4) − 1, y) per prime; z is not stored, the verifier recomputes it.
+
+INDEPENDENT VERIFICATION
+
+- A Python verifier (different language and code) regenerates the primes with its own sieve plus deterministic Miller–Rabin, checks all 719,781 witnesses exactly (4xyz = p(xy+yz+zx), x < y < z), checks the reduction identities and scaling, and reconstructs and checks a witness for every n ≤ 10^6.
+- Exact solution counts f(n) = #{(x,y,z): x<y<z, 4/n = 1/x+1/y+1/z} for n ≤ 2000; all 1000 published OEIS A073101 terms match exactly, and an independent brute-force algorithm matches counts and lexicographically first solutions for n ≤ 300.
+- Controls: planted corruptions of a valid witness are rejected; n = 1 and n = 2 (outside n > 2) correctly have no distinct solution; a rerun gives a byte-identical certificate.
+
+Code, certificate, logs and SHA-256 hashes: [link]

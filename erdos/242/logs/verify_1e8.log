@@ -1,0 +1,7 @@
+certificate: N=100000000 records=719781
+completeness: 719781 primes p≡1 (mod 24) ≤ 100000000, one record each, in order
+witnesses: all 719781 exact (max z = 416653641819352079499679231510)
+identities: 599999 exact parametric instances for n ≡ 2 (mod 3), 3 (mod 4), 5 (mod 8)
+scaling: 7007 exact scaled witnesses k·p ≤ 500000
+direct: every n in [3, 1000000] has a reconstructed exact witness
+VERIFIED
