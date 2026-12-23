@@ -1,0 +1,6 @@
+https://www.erdosproblems.com/287
+https://erdosproblemaday.com/problem/287
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/287
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/287.lean
+https://github.com/mmayasaurus/erdos-287-lean
+https://github.com/Ecam70/erdos-287-notes

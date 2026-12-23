@@ -1,0 +1,11 @@
+[all] N=40 lcm bits=53 limbs=8
+[all] nodes=67108864 solutions=837 last=37
+[all] nodes=134217728 solutions=934 last=37
+[all] nodes=201326592 solutions=965 last=36
+[all] nodes=268435456 solutions=1187 last=31
+[all] nodes=335544320 solutions=1338 last=33
+[all] nodes=402653184 solutions=1370 last=36
+[all] nodes=469762048 solutions=1407 last=37
+[all] nodes=536870912 solutions=1421 last=35
+Command terminated by signal 15
+TIME=415.72s

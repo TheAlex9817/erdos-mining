@@ -1,0 +1,6 @@
+[all] N=50 lcm bits=72 limbs=9
+[all] nodes=67108864 solutions=543 last=48
+[all] nodes=134217728 solutions=756 last=38
+[all] nodes=201326592 solutions=758 last=48
+[all] nodes=268435456 solutions=948 last=45
+exit=143
