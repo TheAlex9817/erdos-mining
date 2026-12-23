@@ -1,1 +1,0 @@
-K=59 X=6874: length-K all-composite windows in range: 0, counterexamples: 0, longest composite run: 33
