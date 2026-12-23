@@ -1,0 +1,20 @@
+Submission to https://erdosproblemaday.com/submit
+=================================================
+date: 2026-12-23 14:42 CET
+claim: partial (verified partial result)
+problem: 107
+name: thealex9817
+email: alexis6mayo@gmail.com
+website: (empty)
+consent: 1
+links submitted:
+  https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/107
+  https://www.erdosproblems.com/107
+tools: SubQ Savant 1.4 (OpenCode agent, thinking=max) wrote the encoders, ran
+  the SAT campaigns and the exact geometry checks; UNSAT certificates were
+  checked with CaDiCaL 3.1.1, drat-trim and cake_lpr.
+HTTP response code: 200
+Response page: "Received - wcyme7 ... Your submission on Erdos #107 is in the
+  queue. ... If it publishes, it will live at /submission/wcyme7."
+Saved verbatim as erdos/107/response.html (HTTP code not part of the body).
+No intake-cap block occurred.

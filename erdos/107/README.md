@@ -152,6 +152,12 @@ clauses (55 min, a 1.6 GB incomplete DRAT).  Both are undecided; the
 incomplete proofs were hashed and discarded, never treated as certificates.
 `logs/time_budget.txt` records the exact policy and outcomes.
 
+## Submission
+
+Submitted to erdosproblemaday.com on 2026-12-23 (claim: partial), slug
+`wcyme7`; the verbatim response is `response.html` and the record is
+`logs/submission.txt`.
+
 ## Reproduction
 
 All commands are run from `erdos/107`.  Solver/checker binaries are the

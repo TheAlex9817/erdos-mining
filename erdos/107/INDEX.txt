@@ -35,3 +35,9 @@ What this is not
 No resolution of #107.  The signotope relaxation is strictly weaker than
 point sets, so SAT proves nothing about the conjecture.  The extension
 result concerns one fixed 32-point signotope with the new point rightmost.
+
+Submission
+----------
+https://erdosproblemaday.com/submit, claim "partial", 2026-12-23, HTTP 200,
+slug wcyme7, queued for a verdict.  Verbatim response in response.html;
+record in logs/submission.txt.  No intake-cap block occurred.
