@@ -115,3 +115,10 @@ Scripts: `src/harness64.py` (pieces, bases, exact sumsets, counts),
 - The conjecture is untouched: no counterexample and no proof was found.
 - Liu–Montgomery proved the conjecture for minimum degree above an absolute
   constant, so any counterexample must be sparse; this family lives there.
+
+## Submission
+
+A PARTIAL submission (the exact exclusions and the {4,8} exact value) was
+prepared for erdosproblemaday.com/submit with consent. It was **not
+accepted**: the POST returned HTTP 400 with the site's daily intake cap
+notice. Not bypassed. Payload and response: `64/submission/`.

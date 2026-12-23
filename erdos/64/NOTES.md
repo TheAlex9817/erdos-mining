@@ -52,3 +52,8 @@ vertices; see results above.
 - All-powers: no design over any of the 112 bases; also none for {4,...,32}
   and {4,...,64} at cap 108 (the family maximum is 96).
 - No counterexample to the conjecture was found; the conjecture is untouched.
+
+## Submission
+
+HTTP 400 on POST /submit: daily intake cap ("We're over the daily intake
+cap."). Not bypassed. Payload kept in 64/submission/.
