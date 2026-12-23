@@ -18,3 +18,10 @@ Response page: "Received - wcyme7 ... Your submission on Erdos #107 is in the
   queue. ... If it publishes, it will live at /submission/wcyme7."
 Saved verbatim as erdos/107/response.html (HTTP code not part of the body).
 No intake-cap block occurred.
+
+--- Reviewer verdict received (published 2026-12-23, checked 16:06 UTC) ---
+Verdict: PARTIAL (ruby). Reviewer confirmed our small cases and 16/17 relaxation
+results. Noted the 32-point non-extension generator only checked the new point
+at the far right; reviewer checked all 33 x-positions and found all UNSAT.
+Requested: generate/certify the other 32 instances in the repo. Saved as
+erdos/107/review.html.
