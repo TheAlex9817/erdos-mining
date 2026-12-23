@@ -1,0 +1,1 @@
+pp.all statement comparison: IDENTICAL (main type + distanceFiber + k + richPairs + pairFraction + F)

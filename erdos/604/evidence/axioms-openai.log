@@ -1,0 +1,5 @@
+'OAI.WeakPinned.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.WeakPinned.mainStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.WeakPinned.pins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.WeakPinned.pinsStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.WeakPinned.exists_pin_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos604Target.distances_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos604Target.erdos_604' depends on axioms: [propext, Classical.choice, Quot.sound]

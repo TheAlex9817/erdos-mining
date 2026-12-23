@@ -1,0 +1,8 @@
+Controls604.lean:4:8: warning: declaration uses `sorry`
+'planted_sorry' depends on axioms: [sorryAx]
+Controls604.lean:10:2: error: Type mismatch: After simplification, term
+  Erdos604Target.erdos_604 ε hε
+ has type
+  ∀ᶠ (n : ℕ) in Filter.atTop, ↑n ^ (1 - ε) ≤ ↑(Erdos604Target.pinnedDistinctDistances n)
+but is expected to have type
+  ∀ᶠ (n : ℕ) in atTop, ↑n ^ (1 + ε) ≤ ↑(Erdos604Target.pinnedDistinctDistances n)
