@@ -1,0 +1,2 @@
+n=6 triangle_free_graphs=38 min_alpha=3 graphs_at_min=15 witness=ECO_
+H(6)=3 table=3 MATCH

@@ -1,0 +1,59 @@
+inv_n7: checked 1044 graphs, 0 mismatches
+inv_n8: checked 12346 graphs, 0 mismatches
+inv_n9_sample: checked 300 graphs, 0 mismatches
+inv_n10_sample: checked 300 graphs, 0 mismatches
+deep H=4 7 m=: >E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] 
+              [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use geng -help to see more detailed instructions.
+Traceback (most recent call last):
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 175, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 106, in main
+    H = int(sys.argv[2])
+ValueError: invalid literal for int() with base 10: '4 7'
+deep H=4 8 m=: >E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] 
+              [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use geng -help to see more detailed instructions.
+Traceback (most recent call last):
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 175, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 106, in main
+    H = int(sys.argv[2])
+ValueError: invalid literal for int() with base 10: '4 8'
+deep H=5 7 m=: >E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] 
+              [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use geng -help to see more detailed instructions.
+Traceback (most recent call last):
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 175, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 106, in main
+    H = int(sys.argv[2])
+ValueError: invalid literal for int() with base 10: '5 7'
+deep H=5 8 m=: >E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] 
+              [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use geng -help to see more detailed instructions.
+Traceback (most recent call last):
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 175, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/alexis/Documentos/git/General/erdos/151/code/ref_tau.py", line 106, in main
+    H = int(sys.argv[2])
+ValueError: invalid literal for int() with base 10: '5 8'
+certificates/extremal_n10.g6: certificates: 418 graphs, 313 triangle-free, 0 mismatches
+certificates/extremal_n1.g6: certificates: 1 graphs, 1 triangle-free, 0 mismatches
+certificates/extremal_n2.g6: certificates: 1 graphs, 1 triangle-free, 0 mismatches
+certificates/extremal_n3.g6: certificates: 3 graphs, 2 triangle-free, 0 mismatches
+certificates/extremal_n4.g6: certificates: 3 graphs, 3 triangle-free, 0 mismatches
+certificates/extremal_n5.g6: certificates: 1 graphs, 1 triangle-free, 0 mismatches
+certificates/extremal_n6.g6: certificates: 21 graphs, 15 triangle-free, 0 mismatches
+certificates/extremal_n7.g6: certificates: 10 graphs, 9 triangle-free, 0 mismatches
+certificates/extremal_n8.g6: certificates: 3 graphs, 3 triangle-free, 0 mismatches
+certificates/extremal_n9.g6: certificates: 611 graphs, 290 triangle-free, 0 mismatches
+h_witnesses: witnesses: 12 graphs, 0 mismatches
+deep H=4 m=7: H=4 total=1044 survivors=10
+deep H=4 m=8: H=4 total=12346 survivors=3
+deep H=5 m=7: H=5 total=1044 survivors=269
+deep H=5 m=8: H=5 total=12346 survivors=539

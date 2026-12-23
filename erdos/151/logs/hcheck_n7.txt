@@ -1,0 +1,2 @@
+n=7 triangle_free_graphs=107 min_alpha=3 graphs_at_min=9 witness=FCQ`_
+H(7)=3 table=9 MISMATCH

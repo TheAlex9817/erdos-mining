@@ -1,0 +1,2 @@
+n=5 triangle_free_graphs=14 min_alpha=2 graphs_at_min=1 witness=DUW
+H(5)=2 table=9 MISMATCH

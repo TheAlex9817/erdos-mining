@@ -1,0 +1,2 @@
+n=9 triangle_free_graphs=1897 min_alpha=4 graphs_at_min=290 witness=H?`@C_W
+H(9)=4 table=4 MATCH

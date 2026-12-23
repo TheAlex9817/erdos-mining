@@ -1,0 +1,3 @@
+n=1 H(n)=1 n-H=0
+graphs=1 max_tau=0 extremal=1 extremal_with_triangle=0 violations=0
+tau=0 count=1

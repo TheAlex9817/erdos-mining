@@ -1,0 +1,2 @@
+n=8 triangle_free_graphs=410 min_alpha=3 graphs_at_min=3 witness=GCQb`o
+H(8)=3 table=3 MATCH

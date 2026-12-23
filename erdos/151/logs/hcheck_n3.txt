@@ -1,0 +1,2 @@
+n=3 triangle_free_graphs=3 min_alpha=2 graphs_at_min=2 witness=BO
+H(3)=2 table=2 MATCH

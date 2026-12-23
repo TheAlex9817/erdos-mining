@@ -1,0 +1,9 @@
+n=10 H(n)=4 n-H=6
+graphs=12005168 max_tau=6 extremal=418 extremal_with_triangle=105 violations=0
+tau=0 count=1
+tau=1 count=288266
+tau=2 count=2963563
+tau=3 count=6335872
+tau=4 count=2299566
+tau=5 count=117482
+tau=6 count=418

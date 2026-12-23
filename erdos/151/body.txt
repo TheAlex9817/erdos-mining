@@ -1,0 +1,18 @@
+Erdos #151 (clique transversal number vs triangle-free independence number): PARTIAL.
+
+Exact statement worked on: "For a graph G let tau(G) be the minimal number of vertices meeting every maximal clique of G on at least two vertices. Let H(n) be maximal such that every triangle-free graph on n vertices contains an independent set on H(n) vertices. Is tau(G) <= n - H(n) for every graph G on n vertices?" (Erdos 1988 p.82; Problem 1 of Erdos-Gallai-Tuza 1992; erdosproblems.com/151; Formal Conjectures Erdos151.erdos_151). Equivalently, since H(n) = max{k : R(3,k) <= n} = least independence number of a triangle-free n-vertex graph, the question is whether h(n) := max over n-vertex G of tau(G) equals n - H(n).
+
+What was known: tau(G) <= n - sqrt(n) is easy; the best explicit bound for every n is tau(G) <= n - sqrt(2n) + sqrt(2) (EGT92, Theorem 3), and tau(G) <= n - c sqrt(n log n) follows asymptotically from Joret-Micek-Reed-Smid 2021. For triangle-free G, tau(G) = n - alpha(G) (EGT92 Lemma 1(b)), so equality holds for triangle-free graphs with alpha = H(n); no graph with tau(G) > n - H(n) is known. Tuza 1990 proves tau(G) <= n/2 for chordal G. Prior computation (veljjanoski/erdos151, 2026): SAT verification for n <= 22 (with an unreviewed proof claim for n <= 39).
+
+What I computed here, exactly and exhaustively (no heuristics, no time limits):
+(1) ALL graphs of order n <= 10 (12,005,168 at n = 10): tau(G) <= n - H(n) holds for every one, with max tau = n - H(n) attained at every n (extremal graphs in certificates/). This is a complete enumeration, not a search.
+(2) A hereditary branch-and-bound search proves the inequality for ALL graphs on n <= 17 vertices: a counterexample on n vertices would force every m-vertex induced subgraph to satisfy tau >= m - H(n) + 1, and that family dies out at m = 9 for H = 4 (n <= 13), m = 14 for H = 5 (n <= 17).
+(3) H(n) recomputed from scratch for n <= 13 by enumerating ALL triangle-free graphs (20,797,002 at n = 13): H = 2,2,2,3,3,3,4,4,4,4,4 for n = 3..13, matching R(3,k) = 3,6,9,14 for k = 2..5. H(n) for 14 <= n <= 17 uses R(3,6) = 18 (classical, cited).
+
+How it was verified: tau, alpha and omega in C (Bron-Kerbosch maximal cliques; branch-and-bound minimum hitting set) are re-derived by a completely independent brute-force Python reference on all 13,390 graphs with n <= 8 plus 300-graph random samples at n = 9 and n = 10 (0 mismatches); the hereditary search's per-level counts are reproduced by the Python reference at levels <= 8 for H = 4 and H = 5; the search's level-n census equals nauty geng's complete census at n = 8 (H = 4), n = 10 (H = 5, 6, 7) and n = 9 (H = 4, zero survivors). Control graphs (complete graphs tau = 1, empty graphs tau = 0, odd cycles, Petersen tau = 6, Wagner graph tau = 5) reproduce their known values; tau = n - alpha on triangle-free controls.
+
+Not claimed: no counterexample, no proof for n >= 18, no improvement on the published n <= 22 SAT range or on the asymptotic bounds. The H = 6 search for 18 <= n <= 22 was not completed (its exact extent is logged); H(n) for n >= 40 is not known exactly (R(3,10) in {40,41,42}), so the exact form of the question beyond 39 is not even finitely specified today. The general conjecture remains open.
+
+Tools: SubQ Savant 1.4 (opencode-go) at maximum thinking in an OpenCode session wrote the C engine, the hereditary search, the Python reference and the cross-checks; computations ran on 16 cores with nauty 2.9.3 (geng) as the graph generator.
+
+Code, logs, certificates and exact commands: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/151

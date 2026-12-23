@@ -1,0 +1,4 @@
+n=2 H(n)=1 n-H=1
+graphs=2 max_tau=1 extremal=1 extremal_with_triangle=0 violations=0
+tau=0 count=1
+tau=1 count=1

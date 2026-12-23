@@ -1,0 +1,2 @@
+n=13 triangle_free_graphs=20797002 min_alpha=4 graphs_at_min=1 witness=L?`DE`gl@YJODg
+H(13)=4 table=4 MATCH

@@ -1,0 +1,2 @@
+n=12 triangle_free_graphs=1262180 min_alpha=4 graphs_at_min=12 witness=K?`DA`gd?{Dg
+H(12)=4 table=4 MATCH

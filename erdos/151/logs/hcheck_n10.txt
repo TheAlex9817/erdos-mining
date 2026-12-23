@@ -1,0 +1,2 @@
+n=10 triangle_free_graphs=12172 min_alpha=4 graphs_at_min=313 witness=I?`@C`WF?
+H(10)=4 table=9 MISMATCH

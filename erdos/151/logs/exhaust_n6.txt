@@ -1,0 +1,6 @@
+n=6 H(n)=3 n-H=3
+graphs=156 max_tau=3 extremal=21 extremal_with_triangle=6 violations=0
+tau=0 count=1
+tau=1 count=52
+tau=2 count=82
+tau=3 count=21

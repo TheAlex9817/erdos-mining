@@ -1,0 +1,11 @@
+https://www.erdosproblems.com/151
+https://erdosproblemaday.com/problem/151
+https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0151
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/151.lean
+https://github.com/veljjanoski/erdos151
+https://doi.org/10.1016/0012-365X(92)90681-5
+https://doi.org/10.1016/0012-365X(90)90354-K
+https://doi.org/10.37236/9659
+https://doi.org/10.1016/0097-3165(80)90030-8
+https://doi.org/10.1002/rsa.3240070207
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/151
