@@ -8,7 +8,7 @@ Certificates: each class in certs/certs_n<N>.txt carries an intersecting witness
 
 Independent verification: a from-scratch Python verifier re-checks every certificate (down-set property, witness, partition, star sizes, m ≤ max star), reproduces the class lists for n ≤ 5 by full independent enumeration, checks that orbit counts sum to the Dedekind numbers, and canonicalises 300 random labelled n = 6 down-sets into the certified list. z3 5.4.1 agrees on all n ≤ 4 values (against brute force), on 40 random classes each at n = 5 and n = 6, and on the exceptional class. Controls: negative (without down-closure the statement is false: the triangle has m = 3 > 2; the four pairwise-intersecting triples 123,145,246,356 have m = 4 > 2), positive (full power set on 5 points: m = 16 = max star), and planted-violation self-tests.
 
-Also included: a proof of the 2-dimensional case (all members of size ≤ 2), and the structural reduction that it suffices to test F = down(F') for intersecting F'. Random and local-search testing on 7 to 12 elements found no violation (a falsification attempt, not a proof).
+Also included: a proof of the 2-dimensional case (all members of size ≤ 2), and the structural reduction that it suffices to test F = down(F') for intersecting F'. Random and local-search testing on 7 to 11 elements found no violation (a falsification attempt, not a proof).
 
 Not claimed: no proof for general n. The n = 7 case (490,013,148 isomorphism classes) was not exhausted. The 2026 claimed proofs (arXiv:2609.19123, arXiv:2609.28404) and the Palomar Lean entry are neither used nor verified here.
 
