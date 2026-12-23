@@ -1,0 +1,26 @@
+regex: \b(sorry|admit|axiom|unsafe|opaque|partial|extern|native_decide|implemented_by|maxHeartbeats|run_cmd|elab|macro|initialize|addDecl)\b|@\[extern
+files scanned: 24, lines: 9315
+  sorry: 0
+  admit: 0
+  axiom: 1
+  unsafe: 0
+  opaque: 0
+  partial: 3
+  extern: 0
+  native_decide: 0
+  implemented_by: 0
+  maxHeartbeats: 0
+  run_cmd: 0
+  elab: 0
+  macro: 0
+  initialize: 0
+  addDecl: 0
+  @[extern: 0
+TOTAL HITS: 4
+--- every hit with file:line ---
+/home/alexis/erdos1150-verify/replay/OAI/Analysis/Littlewood/Averages.lean:157:only enlarges the deleted set, so no conditional-probability axiom is used. -/
+/home/alexis/erdos1150-verify/replay/OAI/Analysis/Littlewood/Nibble.lean:700:/-- The bookkeeping invariant of a partial matching and its active graph. -/
+/home/alexis/erdos1150-verify/replay/OAI/Analysis/Littlewood/Rounding.lean:505:/-- A zero-start partial coloring fixes a fixed positive fraction of all coordinates. -/
+/home/alexis/erdos1150-verify/replay/OAI/Analysis/Littlewood/Rounding.lean:630:/-- Iterating the zero-start partial coloring proves the square-root logarithmic matrix bound. -/
+--- positive control (planted escapes in a scratch file) ---
+control hits (expect > 0): 9

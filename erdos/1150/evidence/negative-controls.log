@@ -1,0 +1,22 @@
+Controls1150.lean:6:8: warning: declaration uses `sorry`
+'planted_sorry' depends on axioms: [sorryAx]
+Controls1150.lean:14:2: error: Type mismatch
+  main
+has type
+  MainStatement
+but is expected to have type
+  ∀ (η : ℝ),
+    0 < η →
+      ∃ N₀,
+        1 ≤ N₀ ∧ ∀ (N : ℕ), N₀ ≤ N → ∃ ε, IsRealSigning ε ∧ ∀ (z : ℂ), ‖z‖ = 1 → ‖littlewoodValue ε z‖ ≤ (1 + η) * ↑N
+Controls1150.lean:21:2: error: Type mismatch
+  main
+has type
+  MainStatement
+but is expected to have type
+  ∀ (η : ℝ),
+    0 < η →
+      ∃ N₀,
+        1 ≤ N₀ ∧
+          ∀ (N : ℕ),
+            N₀ ≤ N → ∃ ε, (∀ (k : Fin N), |ε k| = 1) ∧ ∀ (z : ℂ), ‖z‖ = 1 → ‖littlewoodValue ε z‖ ≤ (1 + η) * √↑N

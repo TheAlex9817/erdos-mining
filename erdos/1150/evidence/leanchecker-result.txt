@@ -1,0 +1,7 @@
+command: nice -n 19 lake env leanchecker --fresh OAI.Analysis.Littlewood.Main
+cwd: /home/alexis/erdos1150-verify/replay
+start_utc: 2026-12-23T21:03:27Z
+end_utc:   not recorded (stopped by SIGTERM under the coordinating agent's resource decision)
+exit_code: 143 (SIGTERM)
+log_size_bytes: 0 (the checker prints only on failure; empty = no failure output before it was stopped)
+outcome:   NOT COMPLETED -- neither a pass nor a failure of the closure.

@@ -1,0 +1,1 @@
+'Upstream.erdos_1150' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

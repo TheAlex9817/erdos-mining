@@ -1,0 +1,34 @@
+Environment record for the Erdős #1150 verification
+====================================================
+host: fedora
+recorded_utc: 2026-12-23T20:27:32Z
+workspace: /home/alexis/erdos1150-verify (outside any git repository)
+hardware: 16 cores, 14 GB RAM (shared with other Lean jobs on this machine)
+
+Toolchain
+---------
+lean: Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+lean-toolchain file: leanprover/lean4:v4.34.1
+
+Pinned sources
+--------------
+openai/math: adc7f1241b42e322a6451854ab7e4b4c146bf78a
+  local clone: /home/alexis/erdos604-verify/openai-math (read-only use; exported with git archive)
+mathlib4: d13f23b723b8a846827a245b89c10fc7d3f11612
+  prebuilt oleans reused from /home/alexis/erdos604-verify/replay/.lake/packages/mathlib
+formal-conjectures: 064100a8918e62900d24066f9c66a6976d8366bb
+  clone: /home/alexis/erdos1150-verify/formal-conjectures
+
+Commands used to pin
+--------------------
+git -C /home/alexis/erdos604-verify/openai-math cat-file -t adc7f1241b42e322a6451854ab7e4b4c146bf78a   # commit
+git -C /home/alexis/erdos1150-verify/formal-conjectures log -1 --format='%H %ci'
+sha256sum formal-conjectures/FormalConjectures/ErdosProblems/1150.lean
+  -> e76f8056eb01fe25e1cf79975650e6bb50438d1e1f533a9614212b9f93410e2b
+
+Source provenance
+-----------------
+openai/math remote: https://github.com/openai/math
+commit adc7f124: 2026-10-06 14:58:50 -0700 Initial commit
+tree sha1 lean/OAI/Analysis/Littlewood at adc7f124: 8ef356450c035ff2e56b5e01b889552667705f72
+blob sha1 ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean: 7323fc6a4121e0c3686e312bb6e5c7720490c56d

@@ -1,0 +1,5 @@
+pp.all statement comparison, solution vs comparator
+solution log: logs/solprobe.log
+comparator log: logs/cmpprobe.log
+lines: 36 vs 36
+IDENTICAL after whitespace collapse

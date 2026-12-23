@@ -1,0 +1,8 @@
+https://www.erdosproblems.com/1150
+https://erdosproblemaday.com/problem/1150
+https://erdosproblemaday.com/day/1150-openai-ultraflat-littlewood-refereed
+https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/Littlewood/Main.lean#L187
+https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean
+https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/Littlewood
+https://github.com/google-deepmind/formal-conjectures/blob/064100a8918e62900d24066f9c66a6976d8366bb/FormalConjectures/ErdosProblems/1150.lean
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1150

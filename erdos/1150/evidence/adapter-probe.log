@@ -1,0 +1,75 @@
+Erdos1150Target.erdos_1150 : Not
+  (@Exists.{1} Real fun (c : Real) =>
+    And (@GT.gt.{0} Real Real.instLT c (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Filter.Eventually.{0} Nat
+        (fun (n : Nat) =>
+          ∀ (P : @Polynomial.{0} Complex Complex.instSemiring),
+            (∀ (i : Nat),
+                @LE.le.{0} Nat instLENat i (@Polynomial.natDegree.{0} Complex Complex.instSemiring P) →
+                  Or
+                    (@Eq.{1} Complex
+                      (@DFunLike.coe.{1, 1, 1}
+                        (@Finsupp.{0, 0} Nat Complex
+                          (@MulZeroClass.toZero.{0} Complex
+                            (@instMulZeroClassOfSemiring.{0} Complex Complex.instSemiring)))
+                        Nat (fun (x : Nat) => Complex)
+                        (@Finsupp.instFunLike.{0, 0} Nat Complex
+                          (@MulZeroClass.toZero.{0} Complex
+                            (@instMulZeroClassOfSemiring.{0} Complex Complex.instSemiring)))
+                        (@Polynomial.coeff.{0} Complex Complex.instSemiring P) i)
+                      (@Neg.neg.{0} Complex Complex.instNeg
+                        (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne))))
+                    (@Eq.{1} Complex
+                      (@DFunLike.coe.{1, 1, 1}
+                        (@Finsupp.{0, 0} Nat Complex
+                          (@MulZeroClass.toZero.{0} Complex
+                            (@instMulZeroClassOfSemiring.{0} Complex Complex.instSemiring)))
+                        Nat (fun (x : Nat) => Complex)
+                        (@Finsupp.instFunLike.{0, 0} Nat Complex
+                          (@MulZeroClass.toZero.{0} Complex
+                            (@instMulZeroClassOfSemiring.{0} Complex Complex.instSemiring)))
+                        (@Polynomial.coeff.{0} Complex Complex.instSemiring P) i)
+                      (@OfNat.ofNat.{0} Complex (nat_lit 1) (@One.toOfNat1.{0} Complex Complex.instOne)))) →
+              @Eq.{1} Nat (@Polynomial.natDegree.{0} Complex Complex.instSemiring P) n →
+                @GT.gt.{0} Real Real.instLT
+                  (@iSup.{0, 1} Real
+                    (@Set.Elem.{0} Complex
+                      (@Metric.sphere.{0} Complex
+                        (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+                          (@SeminormedCommRing.toSeminormedRing.{0} Complex
+                            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))
+                        (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero))
+                        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+                    Real.instSupSet
+                    fun
+                      (z :
+                        @Set.Elem.{0} Complex
+                          (@Metric.sphere.{0} Complex
+                            (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+                              (@SeminormedCommRing.toSeminormedRing.{0} Complex
+                                (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                                  (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))
+                            (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero))
+                            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))) =>
+                    @Norm.norm.{0} Complex Complex.instNorm
+                      (@Polynomial.eval.{0} Complex Complex.instSemiring
+                        (@Subtype.val.{1} Complex
+                          (fun (x : Complex) =>
+                            @Membership.mem.{0, 0} Complex (Set.{0} Complex) (@Set.instMembership.{0} Complex)
+                              (@Metric.sphere.{0} Complex
+                                (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+                                  (@SeminormedCommRing.toSeminormedRing.{0} Complex
+                                    (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                                      (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))
+                                (@OfNat.ofNat.{0} Complex (nat_lit 0) (@Zero.toOfNat0.{0} Complex Complex.instZero))
+                                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+                              x)
+                          z)
+                        P))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) c)
+                    (Real.sqrt (@Nat.cast.{0} Real Real.instNatCast n))))
+        (@Filter.atTop.{0} Nat Nat.instPreorder)))
+'Erdos1150Target.erdos_1150' depends on axioms: [propext, Classical.choice, Quot.sound]

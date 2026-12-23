@@ -1,0 +1,52 @@
+Problem #1150 (https://www.erdosproblems.com/1150): is there a constant c > 0 such
+that for all large n, every degree-n polynomial with coefficients +-1 has maximum
+modulus on the unit circle > (1+c) sqrt(n)? The answer is NO. The community
+database still lists the problem as open (Lean) as of 2026-12-23: a Lean solution
+exists, no human signoff.
+
+What I did: I independently replayed the formal proof - not the mathematics - and
+connected it to the exact Formal Conjectures statement. From openai/math at the
+cited commit adc7f124 (2026-10-06) I exported with git archive exactly the
+Littlewood directory and the comparator, and compiled the full import cone of
+OAI.Analysis.Littlewood.Main: 24 modules, 9,315 lines, from source in Lean 4.34.1
+against Mathlib d13f23b7 (prebuilt Mathlib oleans, serial builds, lowest
+priority, memory-gated). The cone imports nothing but Mathlib, and contains no
+sorry, axiom, unsafe, opaque, partial, extern, native_decide or implemented_by
+(the only regex hits are prose in comments).
+
+The kernel-checked theorem OAI.AsymptoticallyMinimalLittlewood.main states:
+for every eta > 0 there is N0 >= 1 such that for every N >= N0 there is a real
+signing eps : Fin N -> R with, for all z on the unit circle,
+  ||sum_k eps_k z^k|| <= (1 + eta) * sqrt N.
+That is Theorem 1.1 of OpenAI's paper (the least normalized maximum tends to 1),
+and it implies the negation of #1150: with eta = c/2 and N = n+1, a degree-n
+polynomial has max <= (1+c/2) sqrt(n+1) <= (1+c) sqrt(n) for large n.
+#print axioms reports exactly propext, Classical.choice and Quot.sound for main
+and the three main auxiliary lemmas. The fully elaborated pp.all statement of
+MainStatement, littlewoodValue and IsRealSigning is byte-identical between the
+solution and the official comparator
+(ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean), and the comparator,
+which is sorry-proved, reports sorryAx as a control.
+
+I then wrote an adapter proving the exact Formal Conjectures proposition
+erdos_1150 (¬ ∃ c > 0, ∀ᶠ n, ∀ P : C[X], coefficients +-1 -> natDegree = n ->
+sup over the unit sphere > (1+c) sqrt n), with the statement copied verbatim
+from FormalConjectures/ErdosProblems/1150.lean at formal-conjectures commit
+064100a8. The adapter uses only the standard axioms, and the kernel checks by
+definitional equality (rfl) that its type is the upstream Formal Conjectures
+statement. Negative controls: a planted sorry reports sorryAx; the wrong bound
+shape and a weaker sign condition are rejected by the type checker.
+
+Honest scope: the theorem and the Lean proof are OpenAI's; the replay, the axiom
+audit, the statement match and the adapter are mine. No human expert has signed
+off, and the community database still says open (Lean). The proof is a limit
+statement with an unspecified threshold; it improves no concrete bound. I did not
+re-read the prose paper; the erdosproblemaday.com write-up reports seven hostile
+referee seats finding no gap, and I cite that audit rather than repeat it. In
+Lean 4.34 --trust=0 does not re-check imported modules; a separate
+leanchecker --fresh pass over the whole closure was started but stopped for
+machine resources, and is recorded as not completed in the evidence.
+
+Check: evidence, adapter sources, logs and a sha256 manifest are at
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1150 (README.md has
+the exact commands).

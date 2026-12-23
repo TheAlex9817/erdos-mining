@@ -1,0 +1,17 @@
+Target1150.lean:40:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+Target1150.lean:49:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Target1150.lean:54:12: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+Target1150.lean:58:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Target1150.lean:62:20: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+Target1150.lean:64:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+Target1150.lean:78:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+Target1150.lean:117:23: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Target1150.lean:114:63: warning: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

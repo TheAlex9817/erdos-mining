@@ -1,0 +1,4 @@
+'OAI.AsymptoticallyMinimalLittlewood.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.AsymptoticallyMinimalLittlewood.almost_sign_sampler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.AsymptoticallyMinimalLittlewood.round_sample_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.AsymptoticallyMinimalLittlewood.small_delta_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
