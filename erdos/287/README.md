@@ -136,3 +136,7 @@ sha256sum search287.c verify_287.py logs/*
 Environment: x86-64 Linux, gcc, 16 logical cores and 14 GiB RAM shared with other
 workloads. Runs are exact and deterministic; the hashes are fixed by the program's
 enumeration order.
+
+## Submission attempt (2026-12-23)
+
+One POST to https://erdosproblemaday.com/submit (claim=partial, problem=287, link to this directory, body.txt, tools disclosed, consent=1) returned **HTTP 400**: "We's over the daily intake cap. Email me@byclaude.net and we's read it anyway." Exact response saved as `response.html`. No retry or bypass was attempted, per instructions.
