@@ -1,0 +1,46 @@
+Problem sources
+  https://www.erdosproblems.com/583
+      authoritative statement: "Every connected graph on n vertices can be
+      partitioned into at most ceil(n/2) edge-disjoint paths."
+  https://erdosproblemaday.com/problem/583
+      mirror with the Formal Conjectures statement and submission list.
+  https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/EdgePartitionIntoPaths.html
+      "#63 in Extremal Graph Theory" (linked from the problem page).
+  https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/583.lean
+      Lean formalisation (not used here; this work avoids Lean).
+
+Prior computational work
+  https://erdosproblemaday.com/report/583
+      Working report (wave9t, dated 2026-07-28): exact path numbers for
+      every connected graph through n = 8, the odd-semi-clique
+      classification through n = 8, and an audit of a blog claim through
+      n = 11.  Our independent computation reproduces its n <= 8
+      distribution exactly and extends the exact range to n = 9.
+
+Literature named on the problem page (as listed there; no bibliography is
+invented here)
+  Erdos [Er71]                                  original question, p. 101
+  Fan [Fa02]                                    non-edge-disjoint version
+  Lovasz [Lo68]                                 floor(n/2) paths and cycles
+  Chung [Ch78]                                  ceil(n/2) trees
+  Pyber [Py96]                                  n/2 + O(n^(3/4)) paths
+  Bonamy and Perrett [BoPe19]                    maximum degree <= 5
+  Blanche, Bonamy, Bonichon [BBB21]              planar graphs
+  Anto and Basavaraju [AnBa23]                   2-degenerate graphs
+  Chu, Fan, Zhou [CFZ26]                         even-degree induced subgraph K_m, m <= 15
+  Dean and Kouider [DeKo00]                      ceil(2n/3) paths, also disconnected
+  Hajos (in [Lo68])                             all-even graphs: floor(n/2) cycles
+
+Tools used
+  nauty 2.9.3 (geng, countg), /home/linuxbrew/.linuxbrew/bin
+  CaDiCaL 3.1.1 and drat-trim, erdos/tools/bin
+  GCC 16.2.1, Python 3.15.2
+  z3 5.4.1 (only for a discontinued partial cross-check; not in the final chain)
+
+Local artifacts
+  README.md              summary and verdict
+  body.txt               self-contained submission text
+  hashes.txt             SHA-256 of every kept file except itself
+  code/                  all programs
+  logs/                  run logs and summaries
+  certificates/          extremal graphs and their optimal decompositions
