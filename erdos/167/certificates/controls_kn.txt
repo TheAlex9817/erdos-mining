@@ -1,0 +1,9 @@
+K3: hist n=3 nu=1 tau=1 count=1
+K4: hist n=4 nu=1 tau=2 count=1
+K5: hist n=5 nu=2 tau=4 count=1
+K6: hist n=6 nu=4 tau=6 count=1
+K7: hist n=7 nu=7 tau=9 count=1
+K8: hist n=8 nu=8 tau=12 count=1
+K9: hist n=9 nu=12 tau=16 count=1
+K10: hist n=10 nu=13 tau=20 count=1
+K11: hist n=11 nu=17 tau=25 count=1

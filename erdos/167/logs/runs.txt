@@ -1,0 +1,60 @@
+# Recorded runs (2026-12-23, 16-core Linux x86-64)
+
+All commands are run from erdos/167 after
+  g++ -O3 -march=native -std=c++17 -pthread -o tuza_sweep code/tuza_sweep.cpp
+
+## 1. Certificate sweep, every graph with n <= 11
+
+  geng -q 11 | code/tuza_sweep sweep --max-n 11 --threads 15 \
+      --cert-every 1000000 --cert-file certificates/certs_n1_11.txt
+
+  started  2026-12-23T17:09:52Z
+  finished 2026-12-23T17:31:03Z   (21 min 11 s wall, 15 threads, other jobs
+                                  running concurrently)
+  binary   sha256 3739cb79f3a9805e89391430ba99a4d14db6d13268e5f1f4204d702b016f9a0a
+
+  n = 11 result:
+    graphs 1,018,997,864 (= A000088(11), all graphs)
+    triangle-free 105,071
+    certified 1,018,997,864
+    graphs with |C| = 2|P| 66,292
+    exact fallbacks 1   (greedy certificate failed; exact B&B certified the
+                         graph, no counterexample)
+    counterexamples 0
+    max(2|P| - |C|) 14
+    FNV-1a-64 of the graph6 stream 0x3507c81b5c2dd19f
+
+  n = 1..10 results: certificates/census_sweep_n1_11.txt (first 10 lines),
+  same command with geng -q n.
+
+## 2. Exact census, n <= 10
+
+  (for n in 1..10; do geng -q n; done) | code/tuza_sweep exact --max-n 10 \
+      --threads 4 --extremal-out certificates/extremal_n1_10.txt
+
+  output certificates/census_exact_n1_10.txt
+  max(tau - 2 nu) = 0 over all graphs (i.e. tau <= 2 nu everywhere, with
+  equality attained); 6708 graphs with tau = 2 nu and nu > 0.
+
+## 3. Exact treatment of the n = 11 equality candidates
+
+  python3 code/select_candidates.py certificates/certs_n1_11.txt \
+      > certificates/candidates11.g6          # 66,292 graphs
+  code/tuza_sweep exact --max-n 11 --threads 12 \
+      --extremal-out certificates/extremal_n11.txt \
+      < certificates/candidates11.g6
+
+  output certificates/census_exact_n11_candidates.txt
+  58,901 graphs with tau = 2 nu among the 66,292 candidates; 0 with
+  tau > 2 nu.
+
+## 4. Independent Python audit
+
+  (for n in 1..9; do geng -q n; done) | python3 code/verify_167.py exact --max-n 9
+      -> certificates/audit_n1_9.txt, identical to the C++ exact census
+         (all 274,668 graphs at n = 9 and all smaller orders; ~8 min)
+
+## Hardware
+
+  16 logical cores, Linux x86-64; nauty 2.9.3 (geng, showg), g++ 16.2.1,
+  clang 23.1.6, Python 3.15.2.

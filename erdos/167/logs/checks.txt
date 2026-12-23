@@ -1,0 +1,67 @@
+# Cross-checks and controls (all recorded 2026-12-23)
+
+gcc/g++ 16.2.1, clang 23.1.6, Python 3.15.2, nauty 2.9.3.
+
+## Two independent implementations
+
+tuza_sweep.cpp (C++17) and verify_167.py (Python) share no code.  The Python
+side parses graph6 through bit strings, enumerates triangles by vertex
+triples, and computes nu/tau by memoized definition-level recursions.
+
+  * All graphs with n <= 9: exact (nu, tau) identical in both programs,
+    including the full histogram and the FNV-1a-64 stream fingerprint.
+    (274,668 graphs at n = 9 alone.)
+  * Uniform sample at n = 10 (every 10,000th graph, 1,200 graphs): identical.
+  * Uniform sample at n = 11 (the every-1,000,000th graphs of the sweep
+    stream that are not equality candidates, 1,018 graphs): identical.
+
+## Certificates
+
+  * Every certificate emitted by the n <= 11 sweep (67,310 records: all
+    graphs with |C| = 2|P| plus every 1,000,000th graph) is re-checked from
+    the graph definition by verify_167.py: P is a set of edge-disjoint
+    triangles, C is a set of distinct edges meeting every triangle, and
+    |C| <= 2|P|.  Result: 67,310 verified, 0 failures.
+
+## Extremal list
+
+  * All 65,609 graphs listed with tau = 2 nu are re-solved exactly by
+    verify_167.py and confirmed to have tau = 2 nu.
+
+## Controls
+
+  * Brute force over all subsets of triangles and of edges agrees with the
+    memoized exact solver on every graph with n <= 5 (52 graphs).
+  * K4 and K5 reproduce tau = 2 nu (1 and 2).
+  * Mantel control: tau(K_n) = C(n,2) - floor(n^2/4) for n = 3..9 (Python) and
+    n = 3..11 (C++, certificates/controls_kn.txt).
+  * graph6 parser against nauty's showg decoder: identical edge sets for all
+    156 graphs of order 6 and all 1,044 graphs of order 7.
+  * Corrupted certificates (missing cover edge, overlapping packing,
+    repeated cover edge, non-triangle in P, |C| > 2|P|) are all rejected by
+    the Python checker; a valid control certificate is accepted.
+
+## Sanitizers
+
+  * clang++ -fsanitize=address,undefined: exact census n <= 8 and sweep n <= 9
+    complete with zero findings and output identical to the normal build.
+    (The GCC sanitizer runtimes are not installed in this environment; the
+    Homebrew clang runtimes are used.)
+
+## Commands for the sample cross-checks
+
+  # n = 10 uniform sample
+  geng -q 10 | awk 'NR%10000==0' > sample10.g6      # 1,200 graphs
+  code/tuza_sweep exact --max-n 10 < sample10.g6
+  python3 code/verify_167.py exact --max-n 10 < sample10.g6
+
+  # n = 11 uniform sample: the every-10^6-th graphs of the sweep stream
+  # (all certificate lines of order 11 with |C| != 2|P|)
+  code/tuza_sweep exact --max-n 11 < sample11.g6    # 1,018 graphs
+  python3 code/verify_167.py exact --max-n 11 < sample11.g6
+
+  # extremal list re-check
+  python3 code/verify_167.py exact-list --file certificates/extremal_n1_11.txt
+
+  # certificate re-check
+  python3 code/verify_167.py certs --file certificates/certs_n1_11.txt

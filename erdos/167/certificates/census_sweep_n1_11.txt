@@ -1,0 +1,11 @@
+{"mode":"sweep","n":1,"graphs":1,"triangle_free":1,"certified":1,"boundary_2P_eq_C":0,"fallbacks":0,"counterexamples":0,"max_slack":0,"fnv64":"0x44bd6bd473cd6459","certs_emitted":0}
+{"mode":"sweep","n":2,"graphs":2,"triangle_free":2,"certified":2,"boundary_2P_eq_C":0,"fallbacks":0,"counterexamples":0,"max_slack":0,"fnv64":"0x1e8cbaad7d586ea3","certs_emitted":0}
+{"mode":"sweep","n":3,"graphs":4,"triangle_free":3,"certified":4,"boundary_2P_eq_C":0,"fallbacks":0,"counterexamples":0,"max_slack":1,"fnv64":"0xc6aeccca5fbcc31b","certs_emitted":0}
+{"mode":"sweep","n":4,"graphs":11,"triangle_free":7,"certified":11,"boundary_2P_eq_C":1,"fallbacks":0,"counterexamples":0,"max_slack":1,"fnv64":"0xf1480b079f401634","certs_emitted":0}
+{"mode":"sweep","n":5,"graphs":34,"triangle_free":14,"certified":34,"boundary_2P_eq_C":3,"fallbacks":0,"counterexamples":0,"max_slack":2,"fnv64":"0x83859af2a8813ab9","certs_emitted":0}
+{"mode":"sweep","n":6,"graphs":156,"triangle_free":38,"certified":156,"boundary_2P_eq_C":9,"fallbacks":0,"counterexamples":0,"max_slack":4,"fnv64":"0x90e8e4fdf5114a26","certs_emitted":0}
+{"mode":"sweep","n":7,"graphs":1044,"triangle_free":107,"certified":1044,"boundary_2P_eq_C":31,"fallbacks":0,"counterexamples":0,"max_slack":6,"fnv64":"0x4fe8fc483619ab13","certs_emitted":0}
+{"mode":"sweep","n":8,"graphs":12346,"triangle_free":410,"certified":12346,"boundary_2P_eq_C":143,"fallbacks":0,"counterexamples":0,"max_slack":8,"fnv64":"0xc94e461f7401ab68","certs_emitted":0}
+{"mode":"sweep","n":9,"graphs":274668,"triangle_free":1897,"certified":274668,"boundary_2P_eq_C":792,"fallbacks":0,"counterexamples":0,"max_slack":9,"fnv64":"0xc8510da89a8e49ef","certs_emitted":0}
+{"mode":"sweep","n":10,"graphs":12005168,"triangle_free":12172,"certified":12005168,"boundary_2P_eq_C":6175,"fallbacks":0,"counterexamples":0,"max_slack":12,"fnv64":"0x0bfe3c8d4d3351cf","certs_emitted":0}
+{"mode":"sweep","n":11,"graphs":1018997864,"triangle_free":105071,"certified":1018997864,"boundary_2P_eq_C":66292,"fallbacks":1,"counterexamples":0,"max_slack":14,"fnv64":"0x3507c81b5c2dd19f","certs_emitted":0}

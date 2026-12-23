@@ -1,0 +1,39 @@
+Problem
+  https://www.erdosproblems.com/167
+  https://erdosproblemaday.com/problem/167
+  Formal statement (Formal Conjectures, Lean 4):
+    https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/167.lean
+  Community database: https://github.com/teorth/erdosproblems
+
+Statement
+  For every finite simple graph G,  tau(G) <= 2 nu(G),  where
+    nu(G) = maximum number of pairwise edge-disjoint triangles,
+    tau(G) = minimum number of edges meeting every triangle.
+  Equivalently: if G has at most k edge-disjoint triangles, at most 2k
+  edges can be removed to make G triangle-free.  Conjectured by Tuza.
+
+Prior work (checked 2026-12-23)
+  Tuza 1984/1990: the conjecture; proof for planar graphs (Discrete Math. 86).
+  Haxell 1999: tau <= (3 - 3/23) nu, i.e. 66/23 nu (Discrete Math. 205).
+  Krivelevich 1997: graphs without a K_{3,3} subdivision (Discrete Math.
+    142, "On a conjecture of Tuza about packing and covering of triangles").
+  Haxell-Kohayakawa 1998: tripartite graphs (Graphs Combin. 14).
+  Aparna Lakshmanan-Bujtas-Tuza 2012: triangle-3-colourable and 4-colourable
+    graphs (Graphs Combin. 28).
+  Puleo 2015: graphs of maximum average degree < 7.
+  Kahn-Park 2022: Tuza's conjecture for random graphs (Random Struct. Alg.).
+  Wang 2026: tau <= 165/59 nu.
+  Vuong 2026: tau <= 8/3 nu, arXiv:2612.12882.
+  Gupta 2026: maximum degree at most 7, arXiv:2608.06538.
+  Cui-Haxell-Ma 2009: extremal planar graphs with tau = 2 nu are exactly
+    the planar graphs whose blocks are K4 or K2 (Graphs Combin. 25).
+  Haxell-Kostochka-Thomasse 2012: tau <= 3/2 nu for K4-free planar graphs
+    and K4-free flat graphs (European J. Combin. 33).
+  Haxell-Narins-Szabo 2014: graphs with tau = 2 nu, arXiv:1401.0169,
+    1401.0171.
+  erdosproblemaday.com working report 167 (2026-08-12): complete census
+    through ten vertices, https://erdosproblemaday.com/report/167
+
+Tools used
+  nauty geng (graph6 generation), g++ 16.2.1, clang++ sanitizers,
+  Python 3.

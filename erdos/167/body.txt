@@ -1,0 +1,49 @@
+Erdos problem 167: Tuza's conjecture tau(G) <= 2 nu(G).  PARTIAL result.
+
+Statement.  For a finite simple graph G let nu(G) be the maximum number of
+pairwise edge-disjoint triangles of G and tau(G) the minimum number of edges
+meeting every triangle.  Tuza conjectured tau(G) <= 2 nu(G) for every G
+(erdosproblems.com/167).  Equivalently, if G has at most k edge-disjoint
+triangles, removing at most 2k edges makes G triangle-free.
+
+Result (finite, exhaustive, certificate-carrying).
+
+  (1) Every simple graph on at most 11 vertices satisfies tau(G) <= 2 nu(G).
+      For each graph the checker constructs a triangle packing P and an edge
+      set C meeting every triangle with |C| <= 2|P|, which proves the
+      inequality from the definitions alone: tau <= |C| <= 2|P| <= 2 nu.
+      All 1,018,997,864 graphs on 11 vertices were processed; the 67,310
+      recorded certificates (all tight graphs plus samples) were re-checked
+      independently.
+  (2) The exact values (nu, tau) are computed for all graphs on at most 10
+      vertices.  Over all of them max(tau - 2 nu) = 0, so equality is
+      attained but never exceeded.
+  (3) The complete list of graphs with tau = 2 nu (nu > 0) is computed for
+      all graphs on at most 11 vertices: 1, 3, 9, 31, 142, 766, 5756, 58901
+      graphs for n = 4, ..., 11 (65,609 in total; 57,717 connected).  All of
+      them are edge-disjoint unions of K4/K5 blocks plus edges in no
+      triangle, and none is K4-free (observed on the finite list).
+      Completeness only uses p = |P| <= nu and tau <= c = |C|: tau = 2 nu
+      implies c >= 2p, while the sweep proves c <= 2p, so only graphs with
+      |C| = 2|P| need exact treatment (66,292 at n = 11).
+  (4) Controls and cross-checks: tau(K_n) = C(n,2) - floor(n^2/4) for
+      n = 3..11; K4 and K5 reproduce tau = 2 nu; the graph6 parser agrees
+      with nauty's showg on every graph of order 6 and 7; a second,
+      independent implementation (different parser, triangle enumeration and
+      memoized definition-level recursions) reproduces the exact census for
+      every graph with at most 9 vertices (274,668 at n = 9 alone) and
+      exact values on uniform samples at n = 10 and 11; brute force over all
+      subsets agrees for every graph with at most 5 vertices; clang
+      ASan/UBSan runs are clean.
+
+Methods.  nauty geng enumerates one graph6 representative per isomorphism
+class; a C++17 program processes every graph with 64-bit edge masks; exact
+values come from branch-and-bound, cross-checked against independent Python
+recursions.  Everything is deterministic and reproduced by code/run_all.sh;
+FNV-1a-64 fingerprints pin the exact graph6 stream.
+
+Limits.  A finite verification up to 11 vertices (exact census up to 10),
+not a proof of Tuza's conjecture; it does not decide the Erdos problem.  It
+is not a counterexample search beyond 11 vertices and uses no SAT solver.
+The general upper bounds (Haxell 66/23, Wang 165/59, Vuong 8/3) are
+unaffected.
