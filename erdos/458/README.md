@@ -114,9 +114,9 @@ Log: `logs/check458_full_2pow64.log` (exact run output).
 * $N = 18446744073709551557 = 2^{64}-59$, $\pi(\sqrt N) = 203280221$
   (matches the tabulated $\pi(2^{32})$).
 * 203 481 219 prime powers, 203 481 023 consecutive pairs checked; the
-  farthest search for a prime after a prime power was 738 (the maximal
-  prime gap below $2^{64}$ is larger, but such gaps are searched from both
-  ends, so this is only a work statistic).
+  farthest search for a prime after a prime power was 738; this is only a
+  work statistic, not a bound on prime gaps (a long gap is crossed from both
+  ends).
 * Exactly **five** gaps contain two prime powers (none contains three):
 
 | gap $(p_k,p_{k+1})$ | prime powers | product $R_k$ | ratio $R_k/p_k$ |
