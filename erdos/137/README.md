@@ -89,6 +89,14 @@ python3 verify_powerful.py 100000 10
 python3 verify_powerful.py --ns 311812082,6057312441,4254111643,5287770839,1498987941,7820609140 12
 ```
 
+## Submission
+
+One submission attempt on 2026-12-23 to erdosproblemaday.com/submit with claim
+`partial`, name `thealex9817`, website field empty, consent given, tools
+disclosed.  The site answered **HTTP 400**: "We're over the daily intake cap.
+Email me@byclaude.net and we'll read it anyway."  Exact response saved as
+`response.html`.  Nothing was bypassed.
+
 ## Limits
 
 * A finite search cannot disprove the existence of an example; it only
