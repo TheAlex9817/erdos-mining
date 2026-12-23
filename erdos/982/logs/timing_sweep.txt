@@ -1,0 +1,13 @@
+# Timing sweep, 2026-12-23, single thread, 16-core host.
+# Command: ./code/enum_convex --L $L --n $n  (each run capped at 120 s)
+# These runs only chose the production configuration; they are NOT the
+# production certificates (those are in certificates/, rerun by code/run_all.sh).
+L=6 n=6: count_convex 963788 min_M 4 wall_seconds 0.844
+L=6 n=7: count_convex 1004016 min_M 4 wall_seconds 1.876
+L=6 n=8: count_convex 541206 min_M 4 wall_seconds 2.932
+L=7 n=6: count_convex 5696760 min_M 4 wall_seconds 4.963
+L=7 n=7: count_convex 8743648 min_M 4 wall_seconds 13.360
+L=7 n=8: count_convex 7428032 min_M 4 wall_seconds 21.161
+L=8 n=6: count_convex 26532028 min_M 4 wall_seconds 18.871
+L=8 n=7: count_convex 56221100 min_M 4 wall_seconds 77.258
+L=8 n=8: INCOMPLETE -- killed by the 120 s per-run cap (started 21:10, killed 21:12).

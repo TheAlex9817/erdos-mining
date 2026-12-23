@@ -1,0 +1,73 @@
+# enum_convex L=4 n=3 grid=25 points
+count_convex 2148
+min_M 2
+num_minimizers 2148
+equality_cases_M_le_floor_half 0
+hist M=2:2148
+wall_seconds 0.000
+# stored minimizers (canonical cyclic order, grid indices)
+MIN M=2 0 1 5
+MIN M=2 0 1 6
+MIN M=2 0 1 7
+MIN M=2 0 1 8
+MIN M=2 0 1 9
+MIN M=2 0 1 10
+MIN M=2 0 1 11
+MIN M=2 0 1 12
+MIN M=2 0 1 13
+MIN M=2 0 1 14
+MIN M=2 0 1 15
+MIN M=2 0 1 16
+MIN M=2 0 1 17
+MIN M=2 0 1 18
+MIN M=2 0 1 19
+MIN M=2 0 1 20
+MIN M=2 0 1 21
+MIN M=2 0 1 22
+MIN M=2 0 1 23
+MIN M=2 0 1 24
+MIN M=2 0 2 5
+MIN M=2 0 2 6
+MIN M=2 0 2 7
+MIN M=2 0 2 8
+MIN M=2 0 2 9
+MIN M=2 0 2 10
+MIN M=2 0 2 11
+MIN M=2 0 2 12
+MIN M=2 0 2 13
+MIN M=2 0 2 14
+MIN M=2 0 2 15
+MIN M=2 0 2 16
+MIN M=2 0 2 17
+MIN M=2 0 2 18
+MIN M=2 0 2 19
+MIN M=2 0 2 20
+MIN M=2 0 2 21
+MIN M=2 0 2 22
+MIN M=2 0 2 23
+MIN M=2 0 2 24
+MIN M=2 0 3 5
+MIN M=2 0 3 6
+MIN M=2 0 3 7
+MIN M=2 0 3 8
+MIN M=2 0 3 9
+MIN M=2 0 3 10
+MIN M=2 0 3 11
+MIN M=2 0 3 12
+MIN M=2 0 3 13
+MIN M=2 0 3 14
+MIN M=2 0 3 15
+MIN M=2 0 3 16
+MIN M=2 0 3 17
+MIN M=2 0 3 18
+MIN M=2 0 3 19
+MIN M=2 0 3 20
+MIN M=2 0 3 21
+MIN M=2 0 3 22
+MIN M=2 0 3 23
+MIN M=2 0 3 24
+MIN M=2 0 4 5
+MIN M=2 0 4 6
+MIN M=2 0 4 7
+MIN M=2 0 4 8
+# stored equality cases M <= floor(n/2)

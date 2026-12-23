@@ -1,0 +1,7 @@
+OK exhaustive L=3 n=5: count=848 min_M=3 hist={3: 28, 4: 820} (independent Python enumeration)
+OK exhaustive L=3 n=6: count=292 min_M=4 hist={4: 34, 5: 258} (independent Python enumeration)
+OK exhaustive L=3 n=7: count=24 min_M=6 hist={6: 24} (independent Python enumeration)
+OK exhaustive L=4 n=5: count=11628 min_M=3 hist={3: 96, 4: 11532} (independent Python enumeration)
+OK exhaustive L=4 n=6: count=8760 min_M=4 hist={4: 156, 5: 8604} (independent Python enumeration)
+OK exhaustive L=4 n=7: count=2772 min_M=5 hist={5: 60, 6: 2712} (independent Python enumeration)
+OK exhaustive L=5 n=6: count=117660 min_M=4 hist={4: 484, 5: 117176} (independent Python enumeration)

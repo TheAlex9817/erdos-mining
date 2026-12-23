@@ -1,0 +1,23 @@
+== verify982.py controls ==
+OK control square                       M=2        expected 2
+OK control rhombus 3-4-5                M=2        expected 2
+OK control rectangle 2x1                M=3        expected 3
+OK control integer hexagon              M=4        expected 4
+OK control square + centre              rejected=True
+OK control square + edge midpoint       rejected=True
+OK control three collinear              rejected=True
+OK control duplicate point              rejected=True
+OK control cyclic octagon on x^2+y^2=25 R(v)=[6, 7, 7, 4, 6, 7, 6, 7] floor(n/2)=4
+CONTROLS OK
+== determinism control ==
+OK two identical runs agree byte for byte (excluding the wall_seconds line)
+== tampered-M control (must be rejected) ==
+OK tampered M rejected:
+    FAIL: /tmp/opencode/erdos982.cQVKGp/tamperM.txt: stored M=99 but recomputed M=6
+== tampered-count control (must be rejected by exhaustive crosscheck) ==
+OK tampered count rejected:
+    FAIL: count 848 != C++ 999
+== non-convex-set control (must be rejected) ==
+OK non-convex stored polygon rejected:
+    FAIL: /tmp/opencode/erdos982.cQVKGp/nonconvex.txt: stored polygon is not convex: [0, 2, 8, 6, 4]
+CONTROLS OK

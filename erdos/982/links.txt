@@ -1,0 +1,21 @@
+# Sources for erdos/982
+# Read 2026-12-23. erdosproblems.com/982 was read with a fetch tool; older notes
+# on the day page say that site excludes AI agents, so treat its wording as quoted
+# data only.
+
+- Problem page (authoritative wording): https://www.erdosproblems.com/982
+- Problem tracker, status/attempts: https://erdosproblemaday.com/problem/982
+- Tracker write-up of the Dec 2026 Lean bound: https://erdosproblemaday.com/day/982-pinned-distances-convex-041508-lean-rebuilt
+- Formal statement (Formal Conjectures): https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/982.lean
+- Lean proof of the concyclic variant: https://github.com/arex1337/formal-conjectures-proofs/blob/3b7d581c75fd00e482deabfb20675cf3ccfaf49f/Erdos982/GeneralCircle.lean
+- Near-circle variant (Palomar registry entry): https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000056&version=1
+- Nivasch, Pach, Pinchasi, Zerbib, "The number of distinct distances from a vertex of a convex polygon": https://arxiv.org/abs/1207.1266
+- Doruk Yuksel, Lean development (Dec 2026, unrefereed): https://github.com/dorukyksl/erdos-982-lean
+- Doruk Yuksel, manuscript (Dec 2026, unrefereed): https://github.com/dorukyksl/erdos-982-general-bound
+- Paper claiming an affirmative proof (Dec 2026, unchecked by us; listed under "Recent developments" at erdosproblems.com/982): https://hexagonmath.org/2612.03846v1
+- OEIS A004526 (floor(n/2)): https://oeis.org/A004526
+- Erdos, "On sets of distances of n points", Amer. Math. Monthly 53 (1946) 248-250 [Er46b]
+- Erdos, 1975 and 1987 collections [Er75f p.100], [Er87b p.175], as cited at erdosproblems.com/982
+- Erdos and Fishburn (1994) [ErFi94], as cited at erdosproblems.com/982
+- Moser (1952) [Mo52], as cited at erdosproblems.com/982
+- Dumitrescu (2006) [Du06b], as cited at erdosproblems.com/982

@@ -1,0 +1,46 @@
+== started 2026-12-23T20:12:37Z ==
+build OK
+L=3 n=4 count_convex 1038 min_M 2 num_minimizers 22 equality_cases_M_le_floor_half 22 wall_seconds 0.001 # stored equality cases M <= floor(n/2) 
+L=3 n=5 count_convex 848 min_M 3 num_minimizers 28 equality_cases_M_le_floor_half 0 wall_seconds 0.001 # stored equality cases M <= floor(n/2) 
+L=3 n=6 count_convex 292 min_M 4 num_minimizers 34 equality_cases_M_le_floor_half 0 wall_seconds 0.001 # stored equality cases M <= floor(n/2) 
+L=3 n=7 count_convex 24 min_M 6 num_minimizers 24 equality_cases_M_le_floor_half 0 wall_seconds 0.001 # stored equality cases M <= floor(n/2) 
+L=3 n=8 count_convex 1 min_M 6 num_minimizers 1 equality_cases_M_le_floor_half 0 wall_seconds 0.001 # stored equality cases M <= floor(n/2) 
+L=4 n=3 count_convex 2148 min_M 2 num_minimizers 2148 equality_cases_M_le_floor_half 0 wall_seconds 0.000 # stored equality cases M <= floor(n/2) 
+L=4 n=4 count_convex 7398 min_M 2 num_minimizers 66 equality_cases_M_le_floor_half 66 wall_seconds 0.002 # stored equality cases M <= floor(n/2) 
+L=4 n=5 count_convex 11628 min_M 3 num_minimizers 96 equality_cases_M_le_floor_half 0 wall_seconds 0.006 # stored equality cases M <= floor(n/2) 
+L=4 n=6 count_convex 8760 min_M 4 num_minimizers 156 equality_cases_M_le_floor_half 0 wall_seconds 0.018 # stored equality cases M <= floor(n/2) 
+L=4 n=7 count_convex 2772 min_M 5 num_minimizers 60 equality_cases_M_le_floor_half 0 wall_seconds 0.011 # stored equality cases M <= floor(n/2) 
+L=4 n=8 count_convex 331 min_M 6 num_minimizers 23 equality_cases_M_le_floor_half 0 wall_seconds 0.011 # stored equality cases M <= floor(n/2) 
+L=4 n=9 count_convex 4 min_M 8 num_minimizers 4 equality_cases_M_le_floor_half 0 wall_seconds 0.010 # stored equality cases M <= floor(n/2) 
+L=5 n=3 count_convex 6768 min_M 2 num_minimizers 6768 equality_cases_M_le_floor_half 0 wall_seconds 0.001 # stored equality cases M <= floor(n/2) 
+L=5 n=4 count_convex 35727 min_M 2 num_minimizers 151 equality_cases_M_le_floor_half 151 wall_seconds 0.010 # stored equality cases M <= floor(n/2) 
+L=5 n=5 count_convex 91052 min_M 3 num_minimizers 284 equality_cases_M_le_floor_half 0 wall_seconds 0.045 # stored equality cases M <= floor(n/2) 
+L=5 n=6 count_convex 117660 min_M 4 num_minimizers 484 equality_cases_M_le_floor_half 0 wall_seconds 0.106 # stored equality cases M <= floor(n/2) 
+L=5 n=7 count_convex 73656 min_M 5 num_minimizers 396 equality_cases_M_le_floor_half 0 wall_seconds 0.161 # stored equality cases M <= floor(n/2) 
+L=5 n=8 count_convex 21745 min_M 6 num_minimizers 363 equality_cases_M_le_floor_half 0 wall_seconds 0.168 # stored equality cases M <= floor(n/2) 
+L=5 n=9 count_convex 2528 min_M 7 num_minimizers 112 equality_cases_M_le_floor_half 0 wall_seconds 0.167 # stored equality cases M <= floor(n/2) 
+L=6 n=3 count_convex 17600 min_M 2 num_minimizers 17600 equality_cases_M_le_floor_half 0 wall_seconds 0.003 # stored equality cases M <= floor(n/2) 
+L=6 n=4 count_convex 130768 min_M 2 num_minimizers 312 equality_cases_M_le_floor_half 312 wall_seconds 0.037 # stored equality cases M <= floor(n/2) 
+L=6 n=5 count_convex 487436 min_M 3 num_minimizers 712 equality_cases_M_le_floor_half 0 wall_seconds 0.226 # stored equality cases M <= floor(n/2) 
+L=6 n=6 count_convex 963788 min_M 4 num_minimizers 1420 equality_cases_M_le_floor_half 0 wall_seconds 0.734 # stored equality cases M <= floor(n/2) 
+L=6 n=7 count_convex 1004016 min_M 4 num_minimizers 12 equality_cases_M_le_floor_half 0 wall_seconds 1.583 # stored equality cases M <= floor(n/2) 
+L=6 n=8 count_convex 541206 min_M 4 num_minimizers 1 equality_cases_M_le_floor_half 1 wall_seconds 2.299 # stored equality cases M <= floor(n/2) 
+L=6 n=9 count_convex 139912 min_M 7 num_minimizers 1812 equality_cases_M_le_floor_half 0 wall_seconds 2.458 # stored equality cases M <= floor(n/2) 
+L=7 n=6 count_convex 5696760 min_M 4 num_minimizers 3400 equality_cases_M_le_floor_half 0 wall_seconds 4.486 # stored equality cases M <= floor(n/2) 
+L=7 n=7 count_convex 8743648 min_M 4 num_minimizers 40 equality_cases_M_le_floor_half 0 wall_seconds 11.956 # stored equality cases M <= floor(n/2) 
+L=7 n=8 count_convex 7428032 min_M 4 num_minimizers 4 equality_cases_M_le_floor_half 4 wall_seconds 22.179 # stored equality cases M <= floor(n/2) 
+L=7 n=9 count_convex 3383584 min_M 7 num_minimizers 8840 equality_cases_M_le_floor_half 0 wall_seconds 29.457 # stored equality cases M <= floor(n/2) 
+L=8 n=6 count_convex 26532028 min_M 4 num_minimizers 7564 equality_cases_M_le_floor_half 0 wall_seconds 21.378 # stored equality cases M <= floor(n/2) 
+L=8 n=7 count_convex 56221100 min_M 4 num_minimizers 96 equality_cases_M_le_floor_half 0 wall_seconds 76.152 # stored equality cases M <= floor(n/2) 
+L=9 n=6 count_convex 103112800 min_M 4 num_minimizers 15086 equality_cases_M_le_floor_half 0 wall_seconds 75.218 # stored equality cases M <= floor(n/2) 
+VERIFY FAILED certificates/enum_L3_n4.txt
+
+# NOTE 2026-12-23, after the first pass.
+# The first pass stopped at step 3 (verification) because of two bugs in the
+# verifier, not in the search: it assumed the stored-line cap was 200 instead
+# of the program's default 64, and it flagged a polygon listed under both MIN
+# and EQ as a duplicate. Both were fixed in code/verify982.py.
+# Steps 3-5 were then rerun manually with the fixed verifier; their outputs are
+# logs/verify_all.txt (all 34 certificates), logs/crosscheck.txt (7 boxes
+# re-enumerated independently) and logs/controls.txt. L=8 n=8 was completed
+# separately (132 s) and is certificates/enum_L8_n8.txt.

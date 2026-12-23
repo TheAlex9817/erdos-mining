@@ -1,0 +1,17 @@
+# enum_convex L=7 n=8 grid=64 points
+count_convex 7428032
+min_M 4
+num_minimizers 4
+equality_cases_M_le_floor_half 4
+hist M=4:4 M=5:28 M=6:10522 M=7:7417478
+wall_seconds 22.179
+# stored minimizers (canonical cyclic order, grid indices)
+MIN M=4 3 9 24 41 51 45 30 13
+MIN M=4 4 10 25 42 52 46 31 14
+MIN M=4 11 17 32 49 59 53 38 21
+MIN M=4 12 18 33 50 60 54 39 22
+# stored equality cases M <= floor(n/2)
+EQ M=4 3 9 24 41 51 45 30 13
+EQ M=4 4 10 25 42 52 46 31 14
+EQ M=4 11 17 32 49 59 53 38 21
+EQ M=4 12 18 33 50 60 54 39 22
