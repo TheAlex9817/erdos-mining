@@ -95,3 +95,12 @@ K_26 with 5 colours is not settled here. What is established:
 
 Exact commands, versions, hashes and logs are in `logs/`, `certs/SHA256SUMS`,
 and `code/run_all.sh`.
+
+## Submission
+
+Submitted once to erdosproblemaday.com on 2026-12-23T15:05:34Z as a PARTIAL
+result (problem 617). The server answered HTTP 400 with the notice
+"That's five in an hour from one place — give it a rest and try again later."
+(an hourly intake cap), so no slug was assigned. The response body is saved as
+`response.html`; details in `logs/submission-2026-12-23.log`.
+

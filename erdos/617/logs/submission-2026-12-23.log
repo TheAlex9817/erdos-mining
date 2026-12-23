@@ -1,0 +1,24 @@
+Submission attempt for Erdős problem #617 (erdosproblemaday.com)
+=================================================================
+Timestamp (UTC): 2026-12-23T15:05:34Z   (HTTP Date header; cf-ray a6e843e6bf8470b7-MAD)
+
+POST https://erdosproblemaday.com/submit  (application/x-www-form-urlencoded)
+  problem=617
+  claim=partial
+  links=https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/617
+  body=<contents of body.txt>
+  tools=SubQ Savant 1.4 (OpenCode, max thinking) generated the code and ran the
+        searches; UNSAT certificates were independently checked with drat-trim,
+        and the CNF generator was cross-validated by brute force.
+  name=thealex9817
+  email=alexis6mayo@gmail.com
+  website=(empty)
+  consent=1
+
+Response: HTTP/2 400
+  The /submit page was re-rendered with the notice:
+  "That's five in an hour from one place — give it a rest and try again later."
+
+Outcome: NOT accepted. No submission slug was assigned.
+The full response body is saved as ../response.html.
+No retry, no bypass: per instructions a single attempt was made.
