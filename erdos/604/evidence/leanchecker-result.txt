@@ -1,0 +1,6 @@
+command: taskset -c 0 nice -n 19 lake env leanchecker --fresh OAI.Geometry.PinnedDistances.Pins
+start_utc: 2026-12-22T23:44:26Z
+end_utc:   2026-12-23T00:50:52Z
+duration:  1h 6m 26s
+exit_code: 0
+log_size_bytes: 0 (the checker prints only on failure; empty = no errors)

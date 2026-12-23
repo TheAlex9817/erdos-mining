@@ -54,16 +54,14 @@ Source: `openai/math` at the cited release commit
 | 9 | Target adapter | `lake env lean -o .lake/build/lib/lean/Target604.olean Target604.lean` then `lake env lean TargetAxioms.lean` | `erdos_604` (the exact Formal Conjectures proposition, definitions copied verbatim) compiles; it and `distances_card_eq` depend on exactly the standard axioms | `Target604.lean`, `axioms-adapter.log`, `adapter-compile.txt` |
 | 10 | Negative controls | `lake env lean Controls604.lean` | planted `sorry` reports `[sorryAx]`; the wrong exponent shape `1+ε` is rejected with a type mismatch | `negative-controls.log` |
 
-## Independent olean re-check
+## Independent olean re-check: passed
 
 `leanchecker --fresh OAI.Geometry.PinnedDistances.Pins` (Lean's reference
 kernel checker, re-verifying the olean files of the whole import closure from
-scratch, Mathlib included) was started on the same pinned environment at
-**2026-12-22T23:44:27Z** and was still running when this report was finalized:
-at 2026-12-23T00:16:59Z it had run 32m31s at ~3.2 GiB RSS with an **empty log**
-(the checker prints only on failure). This is an additional check **in
-progress**, not a claimed pass; no result from it is used anywhere above, and
-its outcome will be appended to this directory when it terminates.
+scratch, Mathlib included) ran on the same pinned environment from
+**2026-12-22T23:44:26Z** to **2026-12-23T00:50:52Z** (1 h 6 m 26 s) and
+**exited 0 with an empty log**. Every olean the kernel accepted is also
+accepted by this independent checker.
 
 ## What I did not verify (limits)
 
