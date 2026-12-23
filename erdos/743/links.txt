@@ -1,0 +1,14 @@
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/743
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/README.md
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/body.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/code/solver.cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/code/gen_trees.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/code/check_trees.cpp
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/code/verify_cert.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/code/naive_pack.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/code/xcheck_sample.py
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/logs/verify_samples.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/logs/xcheck_n8.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/logs/controls.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/logs/stats_n10.txt
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/743/logs/hashes.txt

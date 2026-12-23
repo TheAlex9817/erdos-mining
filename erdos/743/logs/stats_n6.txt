@@ -1,0 +1,2 @@
+# block lo hi sat unsat timeout sumNodes maxNodes hardestSeq secs
+0 0 36 36 0 0 732 24 18 0.000

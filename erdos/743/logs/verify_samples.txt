@@ -1,0 +1,11 @@
+# Independent certificate verification samples (2026-12-23T19:37Z)
+n=8 seq=8316: PASS OK
+n=9 seq=71934: PASS OK
+n=10 seq=9451955: PASS OK
+n=10 seq=13241446: PASS OK
+# mutation control (must FAIL):
+mutated
+FAIL bad map for k=8
+exit=1
+PASS OK
+PASS OK

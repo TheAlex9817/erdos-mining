@@ -1,0 +1,18 @@
+# Erdős #743 (tree packing conjecture) - PARTIAL, exact computation
+
+Claim: for every n <= 10, every collection of trees T_2,...,T_n with |V(T_k)| = k
+packs edge-disjointly into K_n (equivalently, decomposes K_n).
+
+Evidence: exhaustive search over all unlabeled shape combinations for n = 5..10
+(45,813,678 instances; counts 6, 36, 396, 9,108, 428,076, 45,376,056) found an
+explicit packing in every case: 0 counterexamples, 0 timeouts.  Tree lists are
+complete (checked against all labelled trees via Prüfer codes for k <= 10);
+certificates are independently verified by a Python checker, and a second,
+independently written naive solver agrees on sampled instances.  The n = 10
+exhaustive case goes beyond the n <= 9 recorded in the erdosproblems.com
+references for this problem.
+
+Scope/limits: this is not a proof of the conjecture.  Prior work reports n <= 14
+already settled (Uyar, Lean; not checked here).  n >= 11 is not covered here.
+
+Code, logs, block digests and sample certificates: erdos/743/.

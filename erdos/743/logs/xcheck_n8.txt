@@ -1,0 +1,7 @@
+# Independent naive-solver cross-check (2026-12-23T19:37Z)
+seq 0: both=SAT (verified)
+seq 96: both=SAT (verified)
+seq 1926: both=SAT (verified)
+seq 6522: both=SAT (verified)
+seq 8316: both=SAT (verified)
+checked 5 sequences, 0 problems

@@ -1,0 +1,7 @@
+# Solver controls (2026-12-23T19:38Z)
+## UNSAT control: two K_{1,3} stars do not pack into K_4 (degree argument), must print UNSAT and exit 10
+UNSAT nodes=9 aborted=0
+exit=10
+## SAT control: P4 + P3 + K2 decompose K_4
+SAT nodes=9
+exit=0
