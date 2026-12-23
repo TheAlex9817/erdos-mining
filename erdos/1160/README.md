@@ -146,3 +146,10 @@ sh code/independent_checks.sh                         # awk second implementatio
 - `logs/` – GAP log and timing, cross-check, verifier, awk output, report
   JSON, environment record.
 - `body.txt` – submission body; `links.txt` – sources; `hashes.txt` – checksums.
+
+## Submission
+
+Submitted on 2026-12-23 to <https://erdosproblemaday.com/submit> as a
+**partial** claim for problem 1160 (one attempt, HTTP 200, queued, slug
+**z9n39f**; see `response.html`). The link given is
+<https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1160>.
