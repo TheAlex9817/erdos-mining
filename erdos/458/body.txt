@@ -1,0 +1,21 @@
+Erdős #458 (lcm inequality across prime gaps): PARTIAL exact computational result.
+
+Exact statement worked on (erdosproblems.com/458, and the Formal Conjectures Lean statement): for every k >= 1, lcm(1..p_{k+1}-1) < p_k * lcm(1..p_k), where p_k is the k-th prime.
+
+Reduction (exact, standard): lcm(1..n) = prod over primes q <= n of q^floor(log_q n). Since no prime lies between p_k and p_{k+1}, the quotient R_k = lcm(1..p_{k+1}-1)/lcm(1..p_k) equals the product of the prime bases q over all prime powers q^a (a >= 2) strictly inside the gap (p_k, p_{k+1}); the question is whether R_k < p_k. A gap with at most one prime power always satisfies it (q <= sqrt(p_{k+1}-1) < p_k), so a counterexample needs two or more prime powers in one gap.
+
+What I verified: for every prime power pp <= 2^64-59 (203,481,219 of them: all squares q^2 with q <= 2^32, plus all higher powers), the neighbouring primes were found by deterministic 64-bit Miller-Rabin (7 bases proven for n < 2^64), and the merged stream was walked in order: a prime exists strictly between consecutive prime powers except in exactly five places:
+  (7,11): 8=2^3, 9=3^2, product 6 < 7
+  (23,29): 25=5^2, 27=3^3, product 15 < 23
+  (113,127): 121=11^2, 125=5^3, product 55 < 113
+  (2179,2203): 2187=3^7, 2197=13^3, product 39 < 2179
+  (32749,32771): 32761=181^2, 32768=2^15, product 362 < 32749
+No gap contains three prime powers. Hence the inequality holds for every k with p_{k+1} < 2^64, unconditionally: no prime-gap table is assumed. The largest ratio R_k/p_k is 6/7 at k=4; for one-prime-power gaps it is at most 2/3 (attained at (3,5)), provably.
+
+Independent verification: a separate pure-Python verifier (no shared code) recomputes the whole gap structure from a full sieve to 10^8 (5,761,455 primes) and matches the C dump line by line: 1404 prime powers, bases, previous and next primes, 0 errors. The literal statement is checked from the definition of lcm via math.gcd at all 78,497 prime gaps to 10^6, and the exact quotients agree with the prime-power products. A window of eight prime powers near 2^64 is rechecked with an independent Miller-Rabin witness set. Controls: planted failures (a gap with bases 2,7,11 must fail), the Python primality test against the full sieve for every n <= 10^6, known pi(10^6)=78498 and pi(10^7)=664579, and lcm(1..n) equal to the product of prime-power bases for n <= 20000.
+
+Relation to earlier work on the tracker: A. MENAUGES (30 Nov 2026, PARTIAL) claimed the same unconditional 2^64 range but supplied no code; this is an independent recomputation with published code (C + Python, logs, exact commands in the repository). E. Villalobos Requena's Lean verification is kernel-checked through 10^14 and remains the largest formalized range; the site's 10^20 result is conditional on an unrefereed prime-gap computation, which this computation does not need.
+
+Not claimed: no proof of the conjecture for all k, no extension beyond 2^64, no formalization. This is a finite range verification, however large.
+
+Tools: SubQ Savant 1.4 (opencode-go) in an OpenCode session with max thinking wrote and ran all code (C checker, Python verifier, controls). No other model was used. Code and logs: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/458

@@ -1,0 +1,11 @@
+# control gap_pass(7, [2, 3]) = True (product 6) expected True ok
+# control gap_pass(23, [5, 3]) = True (product 15) expected True ok
+# control gap_pass(113, [11, 5]) = True (product 55) expected True ok
+# control gap_pass(97, [2, 7, 11]) = False (product 154) expected False ok
+# control gap_pass(5, [2]) = True (product 2) expected True ok
+# control gap_pass(3, [2]) = True (product 2) expected True ok
+# control MR vs sieve for n <= 1000000: 0 mismatches
+# control pi(1000000) = 78498 expected 78498 ok
+# control pi(10000000) = 664579 expected 664579 ok
+# control lcm(1..n) == prod of prime-power bases for n <= 20000: ok
+# controls overall: PASS

@@ -1,0 +1,21 @@
+# check458: Erdos #458 exact range check
+N 1000000
+sqrt_N 1000
+threads 2
+# CONTROL: pretending these primes are composite: 11 13
+pi_sqrt_N 168
+prime_powers 235
+pairs 233
+max_gap_search_distance 54
+bad_pairs 5
+group p_k 7 p_k+1 17 powers 8^?[2] 9^?[3] 16^?[2] product 6 ratio 0.857142857 FAIL
+group p_k 23 p_k+1 29 powers 25^?[5] 27^?[3] product 15 ratio 0.652173913 pass
+group p_k 2179 p_k+1 2203 powers 2187^?[3] 2197^?[13] product 39 ratio 0.017898118 pass
+group p_k 32749 p_k+1 32771 powers 32761^?[181] 32768^?[2] product 362 ratio 0.011053773 pass
+groups 4
+failures 1
+max_group_ratio 0.652173913
+# single-power-power gaps: ratio q/p_k <= sqrt(p_k+1-1)/p_k <= sqrt(2/p_k) < 2/3 for p_k >= 5;
+# the only remaining cases are p_k in {2,3}: (2,3) is empty, (3,5) holds 4=2^2 with ratio 2/3.
+wall_seconds 0.012
+VERDICT FAIL
