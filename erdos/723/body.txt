@@ -1,0 +1,16 @@
+Erdos #723 (must the order of a finite projective plane be a prime power?): PARTIAL, exact bounded computations.
+
+Exact statement worked on: "If there is a finite projective plane of order n then must n be a prime power?", where a finite projective plane of order n is a collection of subsets of {1,...,n^2+n+1} of size n+1 such that every pair of elements is contained in exactly one set (erdosproblems.com/723; Formal Conjectures Erdos723.erdos_723).
+
+What was known: planes exist for every prime power (Desarguesian PG(2,q)). Bruck and Ryser (Canad. J. Math. 1 (1949) 88-93) proved that if n = 1 or 2 (mod 4) and a plane of order n exists, then n is a sum of two squares, which excludes 6, 14, 21, 22, 30, ... Order 10 was excluded by the large computer search of Lam, Thiel and Swiercz (Canad. J. Math. 41 (1989) 1117-1123). erdosproblems.com records the conjecture as proved for n <= 11 and order 12 as open.
+
+What I computed exactly (no heuristics, no randomness):
+(1) A census for every order 2 <= n <= 10000: 1280 prime powers; 3012 non-prime-powers excluded by the Bruck-Ryser arithmetic condition; 5707 orders decided by neither exact test. The first undecided non-prime-power is 10 (excluded externally by Lam et al.), the next is 12 (open). The counts reproduce exactly the independent July 2026 working report at erdosproblemaday.com/report/723 (external control).
+(2) Explicit Desarguesian plane certificates for all 44 prime powers q <= 128: for each q, an explicit irreducible field polynomial, the full point/line incidence, and an exact check that every pair of points lies on exactly one line (which implies by double counting that every pair of lines meets in exactly one point), every line has q+1 points, every point is on q+1 lines, and a quadrangle exists.
+(3) An independent exact re-derivation of the multiplier-orbit exclusion of a CYCLIC plane of order 12 (rigorous modulo the First Multiplier Theorem, Hall 1947): orbits of x2 on Z_157 are 1+52+52+52, of x3 are 1+78+78, of <2,3> are 1+156, and no sub-multiset sums to k=13. Controls n=2..16 exclude no prime power. This is a published argument, not a new result, and it says nothing about the unrestricted order-12 case.
+
+How it was verified: two independent implementations. C++ (probe723.cpp, standard library only) uses trial division, prime factorization for the sum of two squares, base-p digit field arithmetic, brute-force irreducibility, an epoch-array partition check and FNV-1a-64 incidence hashing. Python (verify723.py, standard library only) uses a smallest-prime-factor sieve, a two-pointer for the sum of two squares, Rabin irreducibility, polynomial-list field tables, a bitset partition check and its own FNV-1a-64. Both agree on every census row and on every plane hash; Python re-checks all plane axioms from the certified polynomial for every q <= 128.
+
+Not claimed: nothing here covers all n; no non-prime-power plane is constructed; no order is excluded beyond Bruck-Ryser (order 10 is not reproved, order 12 is not settled - only a cyclic-group exclusion is re-derived); prime powers above 128 are only recorded by the classical existence theorem. This is not a solution of Erdos #723 and no novelty is claimed.
+
+Code, certificates, logs and hashes: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/723

@@ -1,0 +1,12 @@
+https://www.erdosproblems.com/723
+https://erdosproblemaday.com/problem/723
+https://erdosproblemaday.com/report/723
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/723.lean
+https://doi.org/10.4153/CJM-1949-009-2
+https://doi.org/10.1215/S0012-7094-47-01482-8
+https://doi.org/10.37236/1186
+https://arxiv.org/abs/math/0304502
+https://doi.org/10.1007/s10801-020-00992-x
+https://arxiv.org/abs/2007.07292
+https://doi.org/10.1007/BF00147334
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/723
