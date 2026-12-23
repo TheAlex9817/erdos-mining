@@ -1,0 +1,4 @@
+$ cd /home/alexis/erdos968-verify/replay && grep -rnE "\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|opaque|partial|set_option|macro|elab|syntax|initialize|run_cmd|addDecl)\b|#eval|sorryAx" --include="*.lean" OAI
+(no output above = no matches in the 56 modules)
+$ grep -c "\bdecide\b" ...
+6

@@ -1,0 +1,17 @@
+# Negative controls
+
+## 1. Planted sorry must be reported as sorryAx (from solprobe.log)
+'Erdos968.erdos_968' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verify/SolProbe.lean:31:8: warning: declaration uses `sorry`
+'planted_sorry' depends on axioms: [sorryAx]
+
+## 2. Wrong shape must be rejected by the type checker (negative-control2.log)
+[2026-12-23T22:01:55Z] compiling Verify.NegativeControl2 (MemAvailable 5724 MB)
+Verify/NegativeControl2.lean:7:68: error: Type mismatch
+  erdos_968
+has type
+  0 < {n | u n < u (n + 1)}.lowerDensity
+but is expected to have type
+  0 < {n | u n > u (n + 1)}.lowerDensity
+[2026-12-23T22:09:12Z] Verify.NegativeControl2 rc=1
+rc=1

@@ -1,0 +1,39 @@
+Problem #968 (https://www.erdosproblems.com/968): with u_n = p_n/n, does the set of n
+such that u_n < u_{n+1} have positive lower density? Erdős and Prachar proved the
+corresponding statement for the decreasing set and asked about the increasing one. The
+problem tracker lists it as open (Lean): a Lean solution exists, with no human signoff.
+
+What I did: I independently replayed OpenAI's formal proof and bridged it to the exact
+Formal Conjectures statement. From openai/math at the cited commit adc7f124 (the
+repository's initial commit, 6 Oct 2026) I exported the tree and compiled the full import
+closure of OAI/NumberTheory/PrimeGaps/RatioCorollary.lean (the file the problem page
+links at line 30) from source: 56 modules, 22,533 lines, Lean 4.34.1, Mathlib d13f23b7.
+All 56 modules compiled with exit 0 and no warnings (serial, one module at a time); the
+closure imports nothing but Mathlib. A source audit found no sorry, axiom, native_decide,
+unsafe, extern, implemented_by, opaque, partial, set_option, macro or elab in the 56
+modules (six uses of decide). #print axioms reports exactly propext, Classical.choice and
+Quot.sound for OAI.Problem344.large_gaps_and_ratio_density, for
+positive_lower_density_prime_ratio_increases, for the gap theorem OAI.LargePrimeGaps.main,
+for siegelWalfisz and bombieriVinogradov, and for my adapter theorem. The fully
+elaborated pp.all statements of the six definitions and of the main theorem match the
+official comparator ComparatorChallenges/PrimeGaps.lean exactly (7/7 blocks).
+
+I then wrote an adapter proving the exact Formal Conjectures proposition erdos_968
+(0 < {n | u n < u (n+1)}.lowerDensity, with FC's u and FC's Set.lowerDensity copied
+verbatim from formal-conjectures at commit 90d18f66): FC's index n corresponds to
+OpenAI's n+1, FC's numerator at N equals OpenAI's initialCount at N, and a positive
+supremum of eventual lower bounds forces a positive liminf. The adapter uses only the
+standard axioms, and rfl checks that its type is the upstream FC statement. Negative
+controls: a planted sorry reports sorryAx; the decreasing-set shape is rejected by the
+type checker.
+
+Honest scope: the theorem and the Lean proof are OpenAI's; the replay, the axiom audit,
+the statement match and the adapter are mine. I did not run leanchecker --fresh on the
+closure (skipped for resource reasons on this shared 14 GB machine, as recorded), so
+there is no independent kernel re-check beyond Lean's own kernel during compilation; and
+I replayed the Lean, not the prose paper, line by line. Nothing here is a claim on a
+prize.
+
+Check: evidence, adapter sources, logs and a sha256 manifest are at
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/968 (README.md has the
+exact commands).

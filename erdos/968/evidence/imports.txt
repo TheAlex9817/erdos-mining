@@ -1,0 +1,11 @@
+# External imports of the 56-module closure of OAI.NumberTheory.PrimeGaps.RatioCorollary
+# (computed by evidence/closure.py from the adc7f124 export)
+
+## Modules importing Mathlib directly:
+  OAI.NumberTheory.PrimeGaps.Indices  (OAI/NumberTheory/PrimeGaps/Indices.lean)
+  OAI.NumberTheory.PrimeGaps.Density  (OAI/NumberTheory/PrimeGaps/Density.lean)
+  OAI.NumberTheory.PrimeGaps.RatioAlgebra  (OAI/NumberTheory/PrimeGaps/RatioAlgebra.lean)
+  OAI.NumberTheory.PrimeGaps.PrimeGrowth  (OAI/NumberTheory/PrimeGaps/PrimeGrowth.lean)
+
+## Every other import line in the closure is an OAI.NumberTheory.PrimeGaps.* module
+## inside the same 56-module closure. There is no other external dependency.

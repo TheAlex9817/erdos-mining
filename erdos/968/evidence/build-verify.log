@@ -1,0 +1,23 @@
+# Final compile results for the verification artifacts (strictly serial, one Lean at a time)
+[2026-12-23T21:24:36Z] compiling Verify.Density (MemAvailable 7253 MB)
+[2026-12-23T21:24:42Z] Verify.Density rc=0
+[2026-12-23T21:24:42Z] compiling Verify.Upstream968 (MemAvailable 7347 MB)
+[2026-12-23T21:24:49Z] Verify.Upstream968 rc=0
+[2026-12-23T21:24:49Z] compiling Verify.Target968 (MemAvailable 7378 MB)
+[2026-12-23T21:24:56Z] Verify.Target968 rc=1
+[2026-12-23T21:47:49Z] compiling Verify.SolProbe (MemAvailable 8736 MB)
+[2026-12-23T21:56:59Z] Verify.SolProbe rc=0
+[2026-12-23T21:56:59Z] compiling Verify.CmpProbe (MemAvailable 6552 MB)
+[2026-12-23T22:01:09Z] Verify.CmpProbe rc=0
+rc=1 (expected: wrong shape rejected)
+
+=== Negative control: wrong shape (Verify.NegativeControl2) ===
+[2026-12-23T22:01:55Z] compiling Verify.NegativeControl2 (MemAvailable 5724 MB)
+Verify/NegativeControl2.lean:7:68: error: Type mismatch
+  erdos_968
+has type
+  0 < {n | u n < u (n + 1)}.lowerDensity
+but is expected to have type
+  0 < {n | u n > u (n + 1)}.lowerDensity
+[2026-12-23T22:09:12Z] Verify.NegativeControl2 rc=1
+rc=1

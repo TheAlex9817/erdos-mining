@@ -1,0 +1,9 @@
+# #print axioms output (Verify/SolProbe.lean), Lean 4.34.1 / Mathlib d13f23b7
+# Expected for every real declaration: [propext, Classical.choice, Quot.sound]
+'OAI.Problem344.large_gaps_and_ratio_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Problem344.positive_lower_density_prime_ratio_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.LargePrimeGaps.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.LargePrimeGaps.siegelWalfisz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.LargePrimeGaps.bombieriVinogradov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos968.erdos_968' depends on axioms: [propext, Classical.choice, Quot.sound]
+'planted_sorry' depends on axioms: [sorryAx]

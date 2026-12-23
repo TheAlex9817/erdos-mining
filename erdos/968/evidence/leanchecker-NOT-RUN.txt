@@ -1,0 +1,12 @@
+Not attempted.
+
+Reason: resource constraints on this shared 14 GB machine (several other agents'
+Lean jobs running, swap nearly full), and the coordinating agent explicitly
+instructed to skip it. The original task allowed a kernel recheck "if feasible".
+
+The kernel already checked every declaration while compiling the 56 modules from
+source (Lean's default kernel check cannot be skipped by these sources: the
+hygiene audit found no unsafe/implemented_by/extern/partial/opaque declarations,
+no set_option, and no macros or elaborators). An independent leanchecker --fresh
+replay of the closure, and the two other agents' concurrent jobs, remain outside
+this evidence.

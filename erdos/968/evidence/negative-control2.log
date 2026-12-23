@@ -1,0 +1,9 @@
+[2026-12-23T22:01:55Z] compiling Verify.NegativeControl2 (MemAvailable 5724 MB)
+Verify/NegativeControl2.lean:7:68: error: Type mismatch
+  erdos_968
+has type
+  0 < {n | u n < u (n + 1)}.lowerDensity
+but is expected to have type
+  0 < {n | u n > u (n + 1)}.lowerDensity
+[2026-12-23T22:09:12Z] Verify.NegativeControl2 rc=1
+rc=1
