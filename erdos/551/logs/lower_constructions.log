@@ -1,0 +1,20 @@
+# date: 2026-12-23T15:33:37Z
+# standard lower construction (n-1 disjoint K_{k-1}) for each verified pair
+## k=3 n=3
+{"N": 4, "k": 3, "n": 3, "ok": true, "sha256": "9c8ff3f137ef7085248556ac1ece684e98896def0d92d78dfe829f5fcdb82873"}
+## k=4 n=3
+{"N": 6, "k": 4, "n": 3, "ok": true, "sha256": "8c4d95689d2e12b6002966f754624fd52b5f31f390100c1c9b75cc81d5735c9d"}
+## k=5 n=3
+{"N": 8, "k": 5, "n": 3, "ok": true, "sha256": "78faeab3db3a7c9c59057bd8ff332056ec7ae843d6d0835731a48c7afa869958"}
+## k=6 n=3
+{"N": 10, "k": 6, "n": 3, "ok": true, "sha256": "6a63c920ea0331697b5debf37359e12b7fd982d2f0f44ab38f27c5d05e787758"}
+## k=7 n=3
+{"N": 12, "k": 7, "n": 3, "ok": true, "sha256": "3411a9aa0334ca2d79df9fe9b47b71f688e283f440d8ecca89241bf457a78a9b"}
+## k=4 n=4
+{"N": 9, "k": 4, "n": 4, "ok": true, "sha256": "2f150b3841b724eff7b9fe2b3593a517cf3312b825ee8138a6535e6811a9d711"}
+## k=5 n=4
+{"N": 12, "k": 5, "n": 4, "ok": true, "sha256": "d8209c7f0057d10a245a2c66aad3b01eebe1a293a589a8eb54d400cf65a44933"}
+## k=6 n=4
+{"N": 15, "k": 6, "n": 4, "ok": true, "sha256": "51607a6c9e0737fae4e1ed6584fd527991ba38192328bff19b72c80e4e926c05"}
+## k=5 n=5
+{"N": 16, "k": 5, "n": 5, "ok": true, "sha256": "5fdd6a50ace3ab409542f4b3f2c68203cd596376ed9700e87dd3736390a7abfe"}

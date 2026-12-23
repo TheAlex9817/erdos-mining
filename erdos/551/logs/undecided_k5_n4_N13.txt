@@ -1,0 +1,28 @@
+# Undecided: (k,n) = (5,4), N = 13 = (5-1)(4-1)+1
+
+The lower bound R(C_5,K_4) > 12 is proved by the standard construction
+(3 disjoint K_4, see certificates/lower_k5_n4.json).  The upper bound
+R(C_5,K_4) <= 13 was NOT decided within the run limits; it is recorded
+honestly as undecided, not as a bound.
+
+CNF: certificates/undecided_k5_n4/c54_13.cnf (78 variables, 16159 clauses,
+"exists graph on 13 vertices with no C5 and independence number < 4").
+
+Attempts (2026-12-23, UTC, 16-core / 14 GiB machine):
+
+1. PySAT Glucose4 with DRAT proof logging.
+   Command: solve_pysat.py c54_13.cnf --solver glucose4 --proof c54_13.drat
+   Killed after 31m47s wall (9m24s CPU), no answer, no usable proof.
+
+2. PySAT Cadical195 with DRAT proof logging, timeout 300 s.
+   Command: timeout 300 solve_pysat.py c54_13.cnf --solver cadical195 \
+            --proof c54_13_cd.drat
+   Exit 124 (timeout), no answer.
+
+3. z3 5.4.1 with the sound degree-ordering symmetry break, timeout 280 s.
+   Command: timeout 300 solve_z3.py 13 5 4 --sym-break-degrees \
+            --timeout-ms 280000
+   Exit 124 (timeout), no answer.
+
+Also not attempted for lack of time: (6,4) at N=16, (5,5) at N=17,
+(7,3) at N=13, (8,3) at N=15 and all larger pairs.

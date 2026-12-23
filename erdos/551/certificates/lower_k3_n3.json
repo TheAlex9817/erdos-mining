@@ -1,0 +1,26 @@
+{
+  "N": 4,
+  "canonical": "N=4 k=3 n=3 edges=[[0,1],[2,3]]",
+  "degrees": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "has_C3": null,
+  "has_indep_3": null,
+  "k": 3,
+  "n": 3,
+  "ok": true,
+  "sha256": "9c8ff3f137ef7085248556ac1ece684e98896def0d92d78dfe829f5fcdb82873"
+}

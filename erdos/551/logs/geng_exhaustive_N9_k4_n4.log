@@ -1,0 +1,24 @@
+# date: 2026-12-23T15:33:17Z
+# nauty: Nauty&Traces version 2.9301 (32 bits)
+# command: geng -f 9 | ./code/exhaustive_geng 9 4 4 20
+# meaning: R(C_4,K_4) > 9 iff a graph is found; expect 0 for N = (k-1)(n-1)+1
+>A geng -fd0D8 n=9 e=0-13
+>Z 1230 graphs generated in 0.00 sec
+WITNESS HCOcaOc
+edges 0-3 0-6 1-4 1-7 2-5 2-8 3-6 4-7 5-8
+WITNESS HCOcaQc
+edges 0-3 0-6 0-8 1-4 1-7 2-5 2-8 3-6 4-7 5-8
+WITNESS HCOcaRc
+edges 0-3 0-6 0-8 1-4 1-7 1-8 2-5 2-8 3-6 4-7 5-8
+WITNESS HCOcePs
+edges 0-3 0-6 0-7 1-4 1-7 1-8 2-5 2-8 3-6 3-8 4-7 5-8
+WITNESS HCOceQd
+edges 0-3 0-6 0-7 0-8 1-4 1-7 2-5 2-8 3-6 4-7 5-8 7-8
+WITNESS HCOcbQc
+edges 0-3 0-6 0-8 1-4 1-7 2-5 2-7 2-8 3-6 4-7 5-8
+WITNESS HCOedHg
+edges 0-3 0-6 0-7 1-4 1-6 1-8 2-5 2-7 2-8 3-6 4-8 5-7
+WITNESS HCQe`pc
+edges 0-3 0-5 0-6 1-4 1-6 1-8 2-5 2-7 2-8 3-6 3-7 4-7 5-8
+SUMMARY N=9 k=4 n=4 graphs_read=1230 graphs_without_C4_and_indep4=8 witnesses_printed=8
+# exit: 1

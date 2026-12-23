@@ -1,0 +1,8 @@
+# date: 2026-12-23T15:33:17Z
+# nauty: Nauty&Traces version 2.9301 (32 bits)
+# command: geng -p 9 | ./code/exhaustive_geng 9 5 3 20
+# meaning: R(C_5,K_3) > 9 iff a graph is found; expect 0 for N = (k-1)(n-1)+1
+>A geng -pd0D8 n=9 e=0-20
+>Z 3727 graphs generated in 0.01 sec
+SUMMARY N=9 k=5 n=3 graphs_read=3727 graphs_without_C5_and_indep3=0 witnesses_printed=0
+# exit: 0

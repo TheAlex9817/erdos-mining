@@ -1,0 +1,26 @@
+Problem
+  https://www.erdosproblems.com/551
+  https://erdosproblemaday.com/problem/551
+  https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/RamseyCk.html
+  Formal statement: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/551.lean
+
+Prior work
+  Bondy, J. A. and Erdos, P., Ramsey numbers for cycles in graphs.
+    J. Combin. Theory Ser. B (1973), 46-54.
+  Nikiforov, V., The cycle-complete graph Ramsey numbers.
+    Combin. Probab. Comput. (2005), 349-370.
+  Keevash, P., Long, E. and Skokan, J., Cycle-complete Ramsey numbers.
+    Int. Math. Res. Not. IMRN (2021), 277-302.
+  2026 claimed proof (not used here):
+    https://github.com/openai/math/blob/main/preprints/Cycle-clique-Ramsey-numbers-September-25-2026/Cycle-clique-Ramsey-numbers-September-25-2026.pdf
+    https://erdosproblemaday.com/day/551-openai-cycle-clique-ramsey-refereed
+
+Tools used
+  nauty 2.9301 (geng, graph6)
+  python-sat (PySAT) with Glucose4 and Cadical195
+  z3 5.4.1
+  drat-trim (https://github.com/marijnheule/drat-trim)
+  gcc, Python 3.15
+
+This work
+  https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/551

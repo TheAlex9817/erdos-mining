@@ -1,0 +1,38 @@
+Erdos problem 551: R(C_k,K_n) = (k-1)(n-1)+1 for k >= n >= 3 except (3,3).
+
+Convention: R(C_k,K_n) > N iff some graph on N vertices has no k-cycle and
+independence number < n.  N0 = (k-1)(n-1)+1 below.
+
+This is a PARTIAL computational verification of small cases, not a proof of
+the conjecture.
+
+Exact values obtained (each with an exhaustive or proof-carrying certificate):
+
+  (k,n)   N0   R(C_k,K_n)   certificate
+  (3,3)    5       6        exhaustive nauty enumeration (identity fails, known)
+  (4,3)    7       7        exhaustive nauty enumeration
+  (5,3)    9       9        exhaustive nauty enumeration
+  (4,4)   10      10        exhaustive nauty enumeration
+  (6,3)   11      11        CDCL UNSAT + DRAT proof checked by drat-trim;
+                            explicit SAT witness on 10 vertices
+
+Methods:
+  * Lower bounds: explicit graphs (the classical (n-1) disjoint copies of
+    K_{k-1}); each witness is checked by two independent programs for "no
+    C_k" and "independence number < n".
+  * Upper bounds, small N: exhaustive enumeration of all graphs (or of a
+    superset class) with nauty geng, filtered by an independent C checker.
+  * Upper bounds, larger N: CNF encoding solved with PySAT/Glucose4, with
+    DRAT proofs verified by drat-trim; z3 used as an independent encoding
+    cross-check on the smallest cases.
+  * The CNF encoding is validated against the verifier on every graph with
+    at most 6 vertices (533,768 graph/k/n combinations).
+
+Tools: SubQ Savant 1.4 (OpenCode, max thinking) wrote and ran the code;
+nauty 2.9301 geng, python-sat, z3, drat-trim, gcc.
+
+Code, witness records, CNF/proof hashes and exact command lines:
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/551
+
+Limits: finite cases only, no Lean formalisation; the largest attempted
+cases that did not finish are recorded as undecided in the logs.

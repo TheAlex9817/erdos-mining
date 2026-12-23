@@ -1,0 +1,12 @@
+# date: 2026-12-23T15:33:17Z
+# nauty: Nauty&Traces version 2.9301 (32 bits)
+# command: geng -f 6 | ./code/exhaustive_geng 6 4 3 20
+# meaning: R(C_4,K_3) > 6 iff a graph is found; expect 0 for N = (k-1)(n-1)+1
+>A geng -fd0D5 n=6 e=0-7
+>Z 44 graphs generated in 0.00 sec
+WITNESS EQhO
+edges 0-2 0-4 1-3 1-5 2-4 3-5
+WITNESS EQjO
+edges 0-2 0-4 0-5 1-3 1-5 2-4 3-5
+SUMMARY N=6 k=4 n=3 graphs_read=44 graphs_without_C4_and_indep3=2 witnesses_printed=2
+# exit: 1

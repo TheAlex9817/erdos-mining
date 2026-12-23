@@ -1,0 +1,12 @@
+{
+  "clauses": 27885,
+  "cnf": "/tmp/opencode/r551/c63_11.cnf",
+  "cnf_sha256": "4bd993b9509d047c946173a86f06c3f3564dfe1b6a9472ded8fca125d2ef6373",
+  "proof": "/tmp/opencode/r551/c63_11.drat",
+  "proof_lines": 3945,
+  "proof_sha256": "907c4c9d2f2cf2ffdd0d7fe5c6916b80a541a01b414f393d41a2bd791c87b8b8",
+  "seconds": 0.959,
+  "solver": "glucose4",
+  "status": "unsat",
+  "variables": 55
+}

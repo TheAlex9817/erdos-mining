@@ -1,0 +1,13 @@
+# date: 2026-12-23T15:33:37Z
+# command: python3 code/verify_witness.py certificates/sat_k6_n3/witness_N10_k6_n3.json
+{
+  "N": 10,
+  "k": 6,
+  "n": 3,
+  "has_C6": null,
+  "has_indep_3": null,
+  "ok": true,
+  "canonical_matches": true,
+  "sha256_matches": true
+}
+INDEPENDENT VERIFICATION OK

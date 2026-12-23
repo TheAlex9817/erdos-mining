@@ -1,0 +1,9 @@
+{
+  "N": 7,
+  "k": 4,
+  "n": 3,
+  "result": "unsat",
+  "seconds": 0.002,
+  "sym_break_degrees": false
+}
+z3 N=7 k=4 n=3 exit 0
