@@ -1,0 +1,9 @@
+Problem pages (accessed 2026-12-23):
+https://www.erdosproblems.com/307
+https://erdosproblemaday.com/problem/307
+
+Reference cited on the problem page:
+[Ba76] E. J. Barbeau, Computer challenge corner: Problem 477: A brute force program.
+
+Related repository material:
+/home/alexis/Documentos/git/General/erdos/problems.yaml  (entry number "307": verifiable, unformalized status "unformalized" per repo metadata, formalized: yes per repo metadata)

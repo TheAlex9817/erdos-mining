@@ -1,0 +1,31 @@
+Erdos Problem #307
+==================
+
+Statement (erdosproblems.com/307, accessed 2026-12-23):
+
+  Are there two finite sets of primes P,Q such that
+      1 = (sum_{p in P} 1/p) (sum_{q in Q} 1/q) ?
+
+  Asked by Barbeau [Ba76].
+
+  Can this be done if we drop the requirement that all p in P are prime and
+  just ask for them to be relatively coprime, and similarly for Q? Cambie has
+  found several examples when this weakened version is true. For example,
+      1 = (1 + 1/5)(1/2 + 1/3)
+  and
+      1 = (1 + 1/41)(1/2 + 1/3 + 1/7).
+  There are no examples known of the weakened coprime version if we insist
+  that 1 not in P union Q.
+
+  It is easy to see that, if P and Q are sets of primes, then P and Q are
+  disjoint, and sum_{p in P union Q} 1/p >= 2, whence |P union Q| >= 60.
+
+erdosproblemaday.com/problem/307 (accessed 2026-12-23):
+
+  Status: VERIFIABLE (database updated 2025-09-09).
+  "Still open - but if it is true, a finite example proves it, so a computer
+  search could in principle prove it. A search can't disprove it."
+  Attempts listed on the site: one 2026-12-23 submission by DerFredy
+  (claimed: QUESTION), and 8 submissions by David Rosa on 2026-12-21
+  (claimed PARTIAL; outcomes listed as VERIFIED / PARTIAL / UNVERIFIED).
+  A working report of 2026-07-26 was SKIPPED to avoid duplicating other work.

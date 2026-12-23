@@ -1,0 +1,6 @@
+[1] minimal k with sum of 1/p over first k primes >= 2 : k = 59
+[2] pairwise brute force: 501 prime sets, 251001 pairs, direct solutions=0, reduction solutions=0 (agree)
+[3] largest-prime lemma: 200 random P, all factors of e_n-1(P) divide den(1/A)
+[4] near miss recheck: d1=762094190 (log 762094190) E=781827333 (log 781827333) factors=[3, 7, 19, 43, 45569] squarefree=True F=431646725 (log 431646725)
+[4] OK: near-miss record recomputed exactly and matches
+VERIFY: ALL CHECKS PASSED

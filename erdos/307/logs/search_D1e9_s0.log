@@ -1,0 +1,4 @@
+# shard 0/4 D=1000000000 primes<=500000000: 26355867
+# max |P|+omega(E) over squarefree E = 14
+# nodes=147138443 checked(E>d)=2425118 squarefreeE=2303573 disjoint_fail=0 solutions=0
+# best near miss: |log(F/d)|=5.684627e-01  d=762094190 E=781827333 F=431646725  P=2,5,11,13,17,23,29,47, Q=3,7,19,43,45569,
