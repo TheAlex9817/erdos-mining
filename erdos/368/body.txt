@@ -1,0 +1,16 @@
+The claim
+Exact table of F(n)=largest prime factor of n(n+1) for 1<=n<=10^7, plus suffix-minimum (record-low) table (25 records) and threshold table (largest n with F(n)<=p for primes p). First 10,000 terms match OEIS A074399 b-file exactly.
+
+What we checked
+- Independent re-sieve: 0 mismatches over 10,000,000 entries.
+- 200 random entries verified by trial division: 0 mismatches.
+- All 25 suffix-minimum witnesses verified by trial division: 0 mismatches.
+- First 10,000 entries vs OEIS b-file: 0 mismatches.
+
+Not checked
+- Values beyond n=10^7.
+- Primes p > 99991 in threshold table.
+- Asymptotic conjectures (Erdős (log n)^2 bounds).
+
+Context
+OEIS A074399 b-file has 10,000 terms (https://oeis.org/A074399/b074399.txt). Erdős problem 368: https://www.erdosproblems.com/368. No documented exhaustive table beyond 10,000 found in OEIS comments/links. This extends exact computation 1000x.
