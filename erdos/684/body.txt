@@ -1,0 +1,7 @@
+The claim: exact values of Erdős #684 a(n) (OEIS A392019) for n=1..2,000,000.
+
+What we checked: reproduced all 73 OEIS terms exactly (n=1..73); independently verified n=1..500 and 50 random n (501..10000) with exact integer arithmetic. New data: 1,999,982 nonzero values, 18 zeros (all n<=23), max a(n)=114 at n=1,772,414, 38 record maxima, typical a(n)/ln n ~3.3, record ratio ~7.99.
+
+Not checked: no proof of asymptotic heuristic; values beyond 2,000,000; no formal verification of floating-point edge cases beyond capped exact checks.
+
+Context: OEIS A392019 has 73 terms (n<=73). Known: f(n) << (log n)^2 and infinitely many n with f(n) >= (1/2-o(1)) log n; heuristic f(n) ~ 2 log n. Our computation extends exact census far beyond published terms and provides empirical ratios/records.
