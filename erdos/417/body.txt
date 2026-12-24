@@ -1,0 +1,7 @@
+The claim: exact values V'(10^7)=1485793, V(10^7)=1634372 and V'(10^8)=13663779, V(10^8)=15037909, with checkpoints every 10^6, where V'(x)=#{phi(m):1<=m<=x} and V(x)=#{t<=x: exists m, phi(m)=t}.
+
+What we checked: C++ linear sieve for phi up to 3x; independent Python brute force for N<=100000; matches OEIS A061070/A264810 at 10000; M-stability for 10^8.
+
+Not checked: values beyond 10^8; asymptotic limit of V/V'.
+
+Context: OEIS b-files only to 10000; literature gives asymptotics (Maier-Pomerance, Ford), not exact large tabulated counts.
