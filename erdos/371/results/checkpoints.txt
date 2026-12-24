@@ -1,0 +1,11 @@
+checkpoint 10: count=7 (processed=11)
+checkpoint 100: count=53 (processed=101)
+checkpoint 1000: count=511 (processed=1001)
+checkpoint 10000: count=5009 (processed=10001)
+checkpoint 100000: count=50080 (processed=100001)
+checkpoint 1000000: count=500149 (processed=1000001)
+checkpoint 10000000: count=4999951 (processed=10000001)
+checkpoint 100000000: count=49997566 (processed=100000001)
+checkpoint 1000000000: count=499992458 (processed=1000000001)
+checkpoint 10000000000: count=4999983167 (processed=10000000001)
+X=10000000000 count_n_le_X=4999983167 processed_last=10000000001

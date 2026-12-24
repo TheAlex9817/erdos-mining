@@ -1,0 +1,7 @@
+The claim: The number of n <= 10^10 with P(n) < P(n+1) (P largest prime factor) is 4999983167, with intermediate counts 7, 53, 511, 5009, 50080, 500149, 4999951, 49997566, 499992458 at 10^1..10^9.
+
+What we checked: Segmented sieve computing largest prime factor for all n up to 10^10+1; counts match all documented OEIS A070089 values up to 10^9; reproduced all 1000 b-file terms up to 1981; 20000 random trial-division spot checks with zero mismatches.
+
+Not checked: No full list at 10^10 (too large); no independent second sieve at 10^10; no proof of density.
+
+Context: OEIS A070089 (b-file 1000 terms ending 1981) and comments document counts up to 10^9 (Greathouse 2015). Problem page (erdosproblems.com/371) cites Teräväinen logarithmic density 1/2 and Lü-Wang lower bound; no computation beyond 10^9 documented. Our 10^10 count extends the documented frontier.
