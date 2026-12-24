@@ -1,0 +1,7 @@
+The claim: We extend the greedy Stanley sequence S(0,4) (OEIS A005487, Erdős #271) from the documented 20,000-term frontier to 200,001 terms (indices 0..200,000), last term 1,333,042,839. Generator reproduces all 10,001 OEIS b-file terms exactly and matches the wave8p certificate hash for the first 20,001 terms.
+
+What we checked: definition S(0,4) greedy 3-AP-free (verified against problem page and OEIS). Generator bitset forbidden-marking O(N^2); independent verifier: sorted uniqueness, 3-freeness (first 20,000 terms), greedy completeness (first 5,000), hash. SHA256(le64 a_0..a_200000)=febfa03a883dbfced424523a5495e053c98287dcbcbef0864592598ed091d4ff.
+
+Not checked: asymptotic growth law; greedy completeness beyond 5,000 terms; 3-freeness beyond 20,000 terms (spot only for new terms).
+
+Context: OEIS b-file 10,001 terms (Chai Wah Wu); wave8p/Sothanaphan 2025 use 20,000 terms (arXiv:2512.11983). This extends exact data to 200,000 terms. Computational (d) evidence only.

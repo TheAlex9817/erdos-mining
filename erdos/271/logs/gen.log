@@ -1,0 +1,6 @@
+Command: nice -n 10 ./code/gen_stanley 200000 results/terms.txt
+Duration: ~297.2s (4m57s)
+Terms: 200001 (indices 0..200000)
+Last: 1333042839
+Peak cap_bits: 4294967296 (536870912 bytes ~512MB bitset)
+Verification: code/verify_stanley.py PASS (3-free first 20000, greedy completeness 5000, hash)
