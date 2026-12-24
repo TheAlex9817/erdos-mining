@@ -1,0 +1,13 @@
+{
+  "P": 100000,
+  "num_primes": 9591,
+  "max_L": 2171,
+  "max_L_prime": 87977,
+  "max_ratio_p0.75": 0.9470557123,
+  "max_ratio_prime": 47,
+  "all_ratio_le_1": true,
+  "worst_case_p": 47,
+  "worst_case_L": 17,
+  "worst_case_interval_start": 16,
+  "worst_case_interval_residues": "16..31"
+}
