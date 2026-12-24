@@ -1,0 +1,6 @@
+Orchestrator independent checks (2026-12-24):
+- compute 1..500 vs b390246.txt: all 500 match.
+- 40 random n in 1..10000 vs b-file: 0 mismatches.
+- compute 9998..10000 vs b-file: match.
+- n=19998 minimality: R=62499 NOTFOUND match_size=19997; R=62500 FOUND v=62500 (a=42503).
+- Appended last 3 new terms n=19998..20000 after original process stopped at 19997.

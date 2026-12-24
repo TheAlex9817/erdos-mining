@@ -1,0 +1,4 @@
+Date (UTC): 2026-12-24
+Main computation: nice -n 10 code/compute 10001 20000 results/a_10001_20000.txt (partial process killed just before end; n=19998..20000 finished separately and appended; total 10000 lines).
+Positive control: n=1..500 full, 40 random n in 1..9999, and n=9998..10000: 0 mismatches vs results/b390246.txt.
+Sample verification: code/verify on 50 n in 10001..20000; see logs/verify_samples.tsv.
