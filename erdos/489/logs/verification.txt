@@ -1,0 +1,7 @@
+Independent verification:
+- Second implementation code/verify_mu.cpp uses Möbius function (linear sieve) for squarefree indicator.
+  Compared at X=1e6: Q=607926 ngaps=607926 sumsq=2040726 maxgap=8 (match sieve).
+  Compared at X=1e7: Q=6079291 ngaps=6079291 sumsq=20407078 maxgap=10 (match sieve).
+- Trial-division Python (is_squarefree) matched sieve for X=10,100,1000.
+- Density check: Q/X -> 6/pi^2 = 0.6079271018540269; at X=1e10 density=0.6079270942 (within 7.7e-9).
+- L(X) -> OEIS A349232 limit 2.0407097765...; finite values approach it.

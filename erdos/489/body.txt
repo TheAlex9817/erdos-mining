@@ -1,0 +1,28 @@
+The claim
+We computed exact finite values L(X) = (1/X) sum_{b_i < X} (b_{i+1}-b_i)^2 for the
+squarefree numbers b_i (A005117) at X = 10^k, k=1..10, together with counts Q(X) of
+squarefree integers <= X, max gaps and gap distributions. Values are in results/summary.csv
+and results/summary.json. For example L(10^10)=2.040709903200000, within 1.27e-7 of the
+published asymptotic limit 2.0407097765... (OEIS A349232).
+
+What we checked
+- Sieve implementation (code/sieve.cpp) independently reproduced by a second implementation
+  using the Möbius function (code/verify_mu.cpp) at X=1e6 and 1e7 (exact match).
+- Trial-division Python matched at X<=1000.
+- Density Q/X matches 6/pi^2 = 0.6079271018540269 to ~7.7e-9 at X=1e10.
+- L(X) monotonically approaches OEIS A349232 limit 2.0407097765...
+
+Not checked
+- No proof of the asymptotic limit (already proved by Erdős 1951); we only compute finite-X.
+- No submission status on MathMining verified (no public listing found).
+- Values beyond X=1e10 not computed (memory/time budget).
+
+Context
+- Problem: https://www.erdosproblems.com/489 (Erdős 1951, Publ. Math. Debrecen).
+- OEIS A005117 (squarefree), A076259 (gaps), A349232 (limit, Mossinghoff et al. 2021).
+- Asymptotic mean gap = pi^2/6; second raw moment limit = 2.0407097765...
+- Convention: b_1=1 squarefree; sum over b_i < X; denominator X.
+- Novelty: published sources give the asymptotic limit, not exact finite L(10^k); these
+  finite-size values are new numerical data.
+EOF
+echo done
