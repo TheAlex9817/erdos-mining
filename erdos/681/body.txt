@@ -1,0 +1,11 @@
+The claim
+We computed an exact census for Erdős #681 for 1 <= n <= 10^8: 99,340,142 values of n have a witness k >= 1 with n+k composite and least prime factor p(n+k) > k^2; 659,858 are exceptions. Largest exception <= 10^8 is 99,999,562. Maximum minimal witness k is 99 at n = 98,823,382.
+
+What we checked
+Definition: n+k composite and p(n+k) > k^2, search bounded by k^4 < n+k. Sieve of smallest prime factors to 10^8+300, per-n scan. Independent trial-division verification of 200 exceptions and 2000 witnesses passed.
+
+Not checked
+No proof of the asymptotic conjecture; exceptions persist to 10^8. No verification beyond 10^8. Full k(n) table not stored.
+
+Context
+Erdős problem 681: https://www.erdosproblems.com/681. Related OEIS A389680 (variant with i>1; differs since k=1 works when n+1 is composite): https://oeis.org/A389680. MathMining: https://mathmining.xyz.
