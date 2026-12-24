@@ -1,0 +1,1 @@
+'Erdos588.erdos_588' depends on axioms: [propext, Classical.choice, Quot.sound]

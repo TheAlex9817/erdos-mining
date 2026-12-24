@@ -1,0 +1,23 @@
+Hygiene scan of Submission/ and Challenge.lean
+patterns: sorry, admit, axiom, native_decide, unsafe, implemented_by, @[extern], opaque, partial, set_option
+
+Raw grep results (file:line):
+Submission/E101/Additive/Certificate.lean:42: private meta partial def combine (leaves : Array Ident) : MacroM Term := do   [META MACRO; not a proof escape]
+Submission/E101/Additive/Pivot.lean:104: set_option maxRecDepth 8000                      [perf option]
+Submission/E101/Additive/PivotAxisCert.lean:10: set_option maxRecDepth 200000              [perf option]
+Submission/E101/Additive/PivotAxisCert.lean:12: set_option Elab.async false               [perf option]
+Submission/E101/Additive/PivotFactors.lean:21: set_option maxRecDepth 20000               [perf option]
+Submission/E101/Additive/PivotMinors.lean:10: set_option maxRecDepth 200000               [perf option]
+Submission/E101/Additive/PivotTile.lean:17: set_option maxRecDepth 100000                  [perf option]
+Submission/E101/Additive/PivotTile.lean:54: set_option Elab.async false                   [perf option]
+Submission/E101/Geometry/Restart.lean:22: set_option linter.checkUnivs false in            [perf option]
+Challenge.lean:89: sorry                                               [deliberate statement placeholder, documented in README]
+Other hits for sorry/admit/axiom/unsafe/implemented_by/@[extern]/opaque are only inside comments/prose
+(e.g. Stationary/Strip.lean:28 "No asymptotic axiom.", Sweep/Epoch.lean:207 "unsafe step",
+Linear/Bundle.lean:145 "admit a measurable family", Topology/Radial.lean:346 "admits").
+
+Conclusion:
+- Submission/: zero `sorry` in code; no `admit`/`axiom`/`native_decide`/`unsafe`/`implemented_by`/`@[extern]`/`opaque`.
+  Only `set_option` (recursion/async/linter tuning) and one `partial` inside a `meta` macro.
+- Challenge.lean: exactly one deliberate `sorry` at line 89, the statement placeholder documented in its README.
+  This is the challenge module, not the solution.

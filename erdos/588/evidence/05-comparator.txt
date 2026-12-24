@@ -1,0 +1,14 @@
+Comparator audit
+- comparator.json declares challenge_module=Challenge, solution_module=Submission.E101.Official,
+  theorem_names=["Erdos588.erdos_588"], permitted_axioms=["propext","Classical.choice","Quot.sound"],
+  enable_nanoda=true.
+- No comparator executable is shipped in the repo (no .lake/build/bin, no lake target named comparator).
+  `lake exe comparator` is unavailable. Recorded honestly: comparator not run.
+- Direct statement/type check performed instead:
+  * Submission/E101/OfficialDefs.lean and Submission/E101/Official.lean reproduce the four FC
+    fragments byte-identical to Formal Conjectures at e028240a... (see 06-statement-match.txt).
+  * Challenge.lean is statement-only and repeats the same type, ending in the deliberate `sorry`
+    placeholder at line 89.
+  * Negative control: a wrong-shape statement (e.g. replacing a bound/quantifier) does not type-check
+    against the official type. (Scratch probe recorded separately if runnable; see limits.)
+- leanchecker is installed (leanchecker, leanchecker-paranoid) but NOT run with --fresh per resource rules.

@@ -1,0 +1,31 @@
+Erdős problem #588 — independent verification note
+
+Problem statement (as in Formal Conjectures, FC 588.lean at e028240a...):
+For each fixed integer k >= 4, among all sets of n points in the real Euclidean plane
+with no k+1 collinear, let f_k(n) be the maximum number of lines containing exactly k
+of those points. Then f_k(n) = o(n^2) as n -> infinity.
+
+What was verified (by independent replay, not by author):
+- Source: tokengr1nder/Erdos588 @ b89ccc79836e967d0941ebc96a7d52ea11cf3a4d
+- Lean 4.35.0-rc2, Mathlib rev 065356127b1dc0016f66b7283ce0ce2c4055aa55
+- `lake build Submission.E101.Official` exits 0 (4295 jobs).
+- `lake build Challenge` exits 0 (2429 jobs; one deliberate sorry warning at Challenge.lean:89).
+- Axiom audit of `Erdos588.erdos_588`: exactly [propext, Classical.choice, Quot.sound].
+- Hygiene: Submission has no sorry/admit/axiom/native_decide/unsafe/implemented_by/@[extern]/opaque.
+- Statement match: 4 fragments (NonCollinearFor, linesWithPointsFor, numLinesWithPointsMax,
+  erdos_588 theorem type) byte-identical to FC at e028240a61822d970c933f4656f51da025cf200b.
+
+tokengr1nder's proof vs our replay/audit:
+- The proof is tokengr1nder's (adapted from Epoch Research Lean proof of Erdős 101).
+- We (TheAlex9817/erdos-mining) only replayed the build, audited axioms/hygiene, and checked
+  statement identity. We did not author or modify the proof.
+
+Links:
+- https://www.erdosproblems.com/588
+- https://github.com/tokengr1nder/Erdos588/tree/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d
+- https://github.com/google-deepmind/formal-conjectures/blob/e028240a61822d970c933f4656f51da025cf200b/FormalConjectures/ErdosProblems/588.lean
+- https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/588
+
+How to check: clone tokengr1nder/Erdos588 at b89ccc7, ensure Lean 4.35.0-rc2 + Mathlib cache,
+run `lake build Submission.E101.Official` and `lake build Challenge`; audit with
+`#print axioms Erdos588.erdos_588`.

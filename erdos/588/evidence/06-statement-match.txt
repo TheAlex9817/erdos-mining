@@ -1,0 +1,73 @@
+Statement match: Formal Conjectures (FC) vs the submission
+captured: 2026-12-23T22:33:49Z (UTC)
+
+FC revision under test: e028240a61822d970c933f4656f51da025cf200b (google-deepmind/formal-conjectures),
+as cited by the submission README and formalization.yaml.
+FC files fetched from raw.githubusercontent.com at that revision:
+  FormalConjectures/ErdosProblems/588.lean           sha256 f802ca99b1b64921e04550e8510617253b5b3c9994021ddb9f2f2e281604f1d3  (159 lines)
+  FormalConjecturesForMathlib/Geometry/2d.lean       sha256 16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677  (274 lines)
+
+Method: exact-text extraction of each relevant declaration from the FC source and from
+the submission source, then diff. The theorem statement is also checked against the
+elaborated type with #check/pp.all after the build (appended below).
+
+==================================================================
+### NonCollinearFor
+--- FC (2d.lean) ---
+def NonCollinearFor (n : ℕ) (S : Set P) : Prop :=
+  ∀ (A : Set P), A ⊆ S → A.Finite → A.ncard = n → ¬ Collinear ℝ A
+--- submission (Submission/E101/OfficialDefs.lean) ---
+def NonCollinearFor (n : ℕ) (S : Set P) : Prop :=
+  ∀ (A : Set P), A ⊆ S → A.Finite → A.ncard = n → ¬ Collinear ℝ A
+--- diff FC vs submission ---
+IDENTICAL (byte-for-byte, 131 bytes)
+
+==================================================================
+### linesWithPointsFor
+--- FC (2d.lean) ---
+noncomputable def linesWithPointsFor (k : ℕ) (S : Set ℝ²) : Set (AffineSubspace ℝ ℝ²) :=
+  let determined_lines := { affineSpan ℝ {p, q} | (p ∈ S) (q ∈ S) (_ : p ≠ q) }
+  { L ∈ determined_lines | (↑L ∩ S).ncard = k }
+--- submission (Submission/E101/OfficialDefs.lean) ---
+noncomputable def linesWithPointsFor (k : ℕ) (S : Set ℝ²) : Set (AffineSubspace ℝ ℝ²) :=
+  let determined_lines := { affineSpan ℝ {p, q} | (p ∈ S) (q ∈ S) (_ : p ≠ q) }
+  { L ∈ determined_lines | (↑L ∩ S).ncard = k }
+--- diff FC vs submission ---
+IDENTICAL (byte-for-byte, 241 bytes)
+
+==================================================================
+### numLinesWithPointsMax
+--- FC (588.lean) ---
+noncomputable def numLinesWithPointsMax (k n : ℕ) : ℕ :=
+  sSup {((linesWithPointsFor k S).ncard) | (S : Set ℝ²)
+    (_ : S.ncard = n) (_ : S.Finite) (_ : NonCollinearFor (k + 1) S)}
+--- submission (Submission/E101/OfficialDefs.lean) ---
+noncomputable def numLinesWithPointsMax (k n : ℕ) : ℕ :=
+  sSup {((linesWithPointsFor k S).ncard) | (S : Set ℝ²)
+    (_ : S.ncard = n) (_ : S.Finite) (_ : NonCollinearFor (k + 1) S)}
+--- diff FC vs submission ---
+IDENTICAL (byte-for-byte, 190 bytes)
+
+==================================================================
+### Erdos588.erdos_588 theorem statement
+--- FC (FormalConjectures/ErdosProblems/588.lean) ---
+theorem erdos_588 :
+    ∀ k : ℕ, 4 ≤ k →
+      (fun n : ℕ ↦ (numLinesWithPointsMax k n : ℝ)) =o[atTop] (fun n : ℕ ↦ (n : ℝ) ^ 2)
+
+--- submission (Submission/E101/Official.lean) ---
+theorem erdos_588 :
+    ∀ k : ℕ, 4 ≤ k →
+      (fun n : ℕ ↦ (numLinesWithPointsMax k n : ℝ)) =o[atTop] (fun n : ℕ ↦ (n : ℝ) ^ 2)
+
+--- diff FC vs submission ---
+IDENTICAL (byte-for-byte, 149 bytes)
+
+Notes:
+- The FC theorem carries the attribute [@category research open, question, AMS 52] and a
+  docstring; the submission omits catalogue attributes as stated in its README.
+- Challenge.lean is a statement-only module that repeats the same type and ends in the
+  deliberate 'sorry' placeholder at Challenge.lean:89 (README: 'It contains one deliberate
+  statement placeholder and is independent of the solution.'). It imports only Mathlib.
+
+### pp.all dump from the built workspace

@@ -1,0 +1,6 @@
+WrongShape.lean:3:22: error: Type mismatch
+  wrong_proof
+has type
+  Nat → Nat
+but is expected to have type
+  official

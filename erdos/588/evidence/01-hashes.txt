@@ -1,0 +1,109 @@
+SHA256 of the files requested by the checklist (all at commit b89ccc79836e967d0941ebc96a7d52ea11cf3a4d)
+
+c00f845f3bcb89c47870275f54ef17dae6e659e95db33eb74a9c9e0ccb1d0ef9  Challenge.lean
+7e5304a1798e89c2174ec4b54147b3e2181f91c14efe4e27fe86d234948f70e2  Submission/E101/Official.lean
+5809922189c9e76d8ebff20d620c751a3d3e81f2ef691ba14ed0d39096b1111a  Submission/E101/OfficialDefs.lean
+9f0d939d88fc2cd0d85b8a56acdccadddc8a58959635249cdf8c0dac8a591db9  Submission/E101/From588.lean
+bdcb813be2b54f6c0a0da117e7df0f1770f2a9cfb430612456b9d6489327c8a2  Submission/E101/Solution.lean
+48411a6c63d8d56164c9dd59dadfe78dd8034b93ac77f5f82de54317cf105cd6  comparator.json
+8270e2ab72faa3a67cbebd9ba2683a26fbc3f0f263086b183b749f89d0d3c8ee  formalization.yaml
+eb2e9467771783040b34185280203cc7a51fdefdb65cf4742a8a133d2103d4d7  lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a  lean-toolchain
+926a5a303a44e6cb595cc9735dcd5b526a2b772215dfc3fd63a7f7552a0bd036  README.md
+1aad47a9a4ea4c9b420b949a551178528036b6ad7980def01de41657031dd407  lake-manifest.json
+
+Aggregate over all 90 Submission/*.lean files:
+f0d0c5e7d261b071115353f250be41df97a0b4a9e5b4cc0cfe7d2865025195fd  -
+
+Per-module line counts (find Submission -name '*.lean' | wc -l = 90 files, 38891 lines total):
+    227 Submission/DenseSums.lean
+     91 Submission/E101/Additive/Certificate.lean
+    390 Submission/E101/Additive/Incid.lean
+    690 Submission/E101/Additive/Packet.lean
+     19 Submission/E101/Additive/PivotAxisCert.lean
+    137 Submission/E101/Additive/PivotChecker.lean
+     17 Submission/E101/Additive/PivotData.lean
+    482 Submission/E101/Additive/PivotFactors.lean
+   1009 Submission/E101/Additive/Pivot.lean
+     32 Submission/E101/Additive/PivotMinors.lean
+     72 Submission/E101/Additive/PivotPhysical.lean
+    106 Submission/E101/Additive/PivotRows.lean
+    133 Submission/E101/Additive/PivotTile.lean
+    965 Submission/E101/Additive/Sampler.lean
+    380 Submission/E101/Additive/SamplerTranscendental.lean
+    235 Submission/E101/Additive/Terminal.lean
+     43 Submission/E101/Additive/TerminalLocal.lean
+    581 Submission/E101/Analysis/FitLaw.lean
+    568 Submission/E101/Analysis/Ridge.lean
+    701 Submission/E101/Bridge/Direction.lean
+    995 Submission/E101/Bridge/Local.lean
+    649 Submission/E101/Bridge/Run.lean
+    217 Submission/E101/Camera/BreadthCamera.lean
+    929 Submission/E101/Camera/BreadthChart.lean
+    363 Submission/E101/Camera/Chart.lean
+     31 Submission/E101/Cap.lean
+    563 Submission/E101/Extract/CuspInfo.lean
+    741 Submission/E101/Extract/CuspSmall.lean
+    647 Submission/E101/Extract/Jensen.lean
+    761 Submission/E101/Extract/RankTree.lean
+    187 Submission/E101/Field/Critical.lean
+    579 Submission/E101/Field/Gauge.lean
+    241 Submission/E101/Field/Periods.lean
+    904 Submission/E101/Field/PeriodsTests.lean
+    172 Submission/E101/From588.lean
+    162 Submission/E101/Geometry/Basic.lean
+    299 Submission/E101/Geometry/Closest.lean
+     93 Submission/E101/Geometry/Crop.lean
+    194 Submission/E101/Geometry/CuspPorts.lean
+     50 Submission/E101/Geometry/DenseSource.lean
+    292 Submission/E101/Geometry/GapPorts.lean
+     40 Submission/E101/Geometry/Intersection.lean
+    203 Submission/E101/Geometry/Pencil.lean
+    373 Submission/E101/Geometry/Quantile.lean
+    572 Submission/E101/Geometry/RankArea.lean
+    533 Submission/E101/Geometry/RankBill.lean
+    460 Submission/E101/Geometry/RankFlags.lean
+    319 Submission/E101/Geometry/RankHarvest.lean
+    783 Submission/E101/Geometry/RankLocal.lean
+    527 Submission/E101/Geometry/Restart.lean
+    390 Submission/E101/Geometry/Shield.lean
+    923 Submission/E101/Linear/Bundle.lean
+    657 Submission/E101/Linear/Gram.lean
+    551 Submission/E101/Linear/Motion.lean
+    631 Submission/E101/Model/Carrier.lean
+    287 Submission/E101/Model/Compare.lean
+    300 Submission/E101/Model/Descent.lean
+    767 Submission/E101/Model/GaugeChart.lean
+    402 Submission/E101/Model/Identify.lean
+    780 Submission/E101/Model/Normalize.lean
+    112 Submission/E101/Model/Probe.lean
+    606 Submission/E101/Model/Refit.lean
+    788 Submission/E101/Model/SceneSample.lean
+     77 Submission/E101/OfficialDefs.lean
+     41 Submission/E101/Official.lean
+     78 Submission/E101/Process/Code.lean
+    688 Submission/E101/Process/Core.lean
+    634 Submission/E101/Process/Encode.lean
+    664 Submission/E101/Process/Marked.lean
+    104 Submission/E101/Process/Mask.lean
+    289 Submission/E101/Process/OrbitLimit.lean
+    196 Submission/E101/Process/Pin.lean
+    293 Submission/E101/Process/Valid.lean
+    499 Submission/E101/Process/Wire.lean
+     23 Submission/E101/Solution.lean
+    431 Submission/E101/Stationary/BoxMean.lean
+    824 Submission/E101/Stationary/Cross.lean
+    506 Submission/E101/Stationary/ErgComponent.lean
+    698 Submission/E101/Stationary/JetSample.lean
+    285 Submission/E101/Stationary/Keep.lean
+    802 Submission/E101/Stationary/Scenery.lean
+    388 Submission/E101/Stationary/Stable.lean
+    662 Submission/E101/Stationary/Strip.lean
+     66 Submission/E101/Sweep/Core.lean
+    331 Submission/E101/Sweep/Epoch.lean
+    293 Submission/E101/Sweep/Motion.lean
+    488 Submission/E101/Topology/Radial.lean
+    851 Submission/E101/Weld/Arithmetic.lean
+   1042 Submission/E101/Weld/TileLocal.lean
+    687 Submission/E101/Weld/TileRates.lean
+  38891 total

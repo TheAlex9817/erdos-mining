@@ -1,0 +1,22 @@
+Problem and statement sources
+- https://www.erdosproblems.com/588
+- https://github.com/google-deepmind/formal-conjectures/blob/e028240a61822d970c933f4656f51da025cf200b/FormalConjectures/ErdosProblems/588.lean
+- https://github.com/google-deepmind/formal-conjectures/blob/e028240a61822d970c933f4656f51da025cf200b/FormalConjecturesForMathlib/Geometry/2d.lean
+
+Proof source (verified commit b89ccc79836e967d0941ebc96a7d52ea11cf3a4d)
+- https://github.com/tokengr1nder/Erdos588
+- https://github.com/tokengr1nder/Erdos588/tree/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/Submission/E101/Official.lean
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/Submission/E101/OfficialDefs.lean
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/Submission/E101/From588.lean
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/Submission/E101/Solution.lean
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/Challenge.lean
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/comparator.json
+- https://github.com/tokengr1nder/Erdos588/blob/b89ccc79836e967d0941ebc96a7d52ea11cf3a4d/formalization.yaml
+
+Upstream and background cited by the proof
+- https://github.com/epoch-research/LeanOpenProblems-results/tree/bc034f995df7176a1a44199f665f936b18ea0d17/runs/bloom68-gpt62astra-long-trajectory/b68p-seq-e101-0jjt5flxutgujf23/Erdos101.erdos_101/Submission
+- https://hexagonmath.org/pdf/2612.01655v1
+
+This evidence package
+- https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/588
