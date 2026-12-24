@@ -1,0 +1,12 @@
+# Exact counts |A ∩ [1,N]| for Erdős #768
+# A = {n>=1 : for every prime p|n there exists divisor d|n, d>1, d ≡ 1 (mod p)}; 1 in A vacuously.
+N	count	density
+10	1	0.1
+100	12	0.12
+1000	93	0.093
+10000	570	0.057
+100000	3276	0.03276
+1000000	18462	0.018462
+10000000	105658	0.0105658
+100000000	609700	0.006097
+EOF

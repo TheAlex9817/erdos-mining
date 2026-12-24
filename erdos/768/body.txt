@@ -1,0 +1,13 @@
+The claim
+Exact counts |A ∩ [1,N]| for Erdos problem #768, where A = {n>=1: for every prime p|n there exists divisor d|n, d>1, d ≡ 1 mod p}, with 1 in A vacuously. Values: N=10:1, 100:12, 1000:93, 10000:570, 100000:3276, 1000000:18462, 10000000:105658, 100000000:609700.
+
+What we checked
+Exhaustive enumeration up to 10^8 via SPF sieve + divisor check (C++ -O2, 2 threads). Independent Python trial-division verification matches for N=10000 and subranges. Random condition cross-checks agree.
+
+Not checked
+Counts above 10^8; the asymptotic constant (cited from referenced proof, not re-derived). No statement about correctness of the Lean formalization.
+
+Context
+OEIS A352287. Recent claimed resolution: Eric Li, arXiv:2606.24872, c=1/(2 sqrt(log 2)). Forum: https://www.erdosproblems.com/768, https://www.erdosproblems.com/forum/discuss/768. No prior published table of exact power-of-ten counts found; OEIS b-file reaches ~4.4e5.
+EOF
+echo done
