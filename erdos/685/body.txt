@@ -1,0 +1,15 @@
+The claim
+We computed the exact number of distinct prime divisors omega(C(n,k)) for every 1<=k<=n with n<=10000, extending the published OEIS tables (A048571 to n=100, A048273 to n=1000). Deliverables: per-n maxima and attaining k, record-breaking pairs, global histogram, full pair table to n=1000, and finite comparison to the Erdős #685 asymptotic k*sum_{k<p<n}1/p at selected (n,k).
+
+What we checked
+- Cross-implementation agreement: Lucas/Kummer sieve vs Legendre's formula on all pairs n<=200 (20301 pairs, 0 mismatches) and on all record and per-n-maximum pairs up to 10000 (0 mismatches).
+- Positive control: direct factorization-equivalent via Legendre for n<=60 (1891 pairs, 0 mismatches).
+- OEIS A048273 terms up to n=1000 reproduced by our per-n maxima (checked sample).
+
+Not checked
+- No proof of the asymptotic conjecture; finite numerical comparison only.
+- Full per-pair table stored only to n=1000; aggregates for 1001..10000.
+- No independent third implementation beyond the two methods above.
+
+Context
+Erdős #685 (https://www.erdosproblems.com/685) asks whether omega(C(n,k)) ~ k*sum_{k<p<n}1/p for n^epsilon<k<=n^{1-epsilon}. Published data: OEIS A048571 (triangle, n<=100, https://oeis.org/A048571), OEIS A048273 (maxima, n<=1000, https://oeis.org/A048273), Goetgheluck (1988). MathMining has no prior submission on #685. Our census extends the numerical frontier to n=10000.

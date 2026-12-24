@@ -1,0 +1,5 @@
+Independent checks run 2026-12-24 UTC by orchestrator:
+- OEIS A048273 b-file (n=0..1000) vs results/per_n_max max_omega: 1001 terms, 0 mismatches.
+- Legendre verifier (code/verify_legendre.cpp) range n<=60 vs full_table_omega.csv prefix: exact match.
+- check_pairs (Legendre) on all 3499 record rows in results/records.csv: 0 mismatches.
+- Manifest sha256 check passed after edits.
