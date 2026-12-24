@@ -1,0 +1,12 @@
+The claim:
+For each n in 10001..10010 there exist t>=2 distinct positive integers a_i with n/2^n = sum a_i/2^{a_i}. Explicit witnesses are provided.
+
+What we checked:
+Exact integer identity n*2^(M-n) = sum a_i*2^(M-a_i) with M=max(a_i,n), plus distinctness, a_i>=1, t>=2, and contiguous coverage 10001..10010. Implementation was validated on n=2..100 and n=10000 from the known range.
+
+Not checked:
+n > 10010; compactness of witnesses (some have >200000 terms); the open questions of Erdos #261.
+
+Context:
+Tengely, Ulas, Zygadlo (arXiv:2008.01501) verified the property for all n <= 10000. This extends the explicitly verified range to 10001..10010.
+PY
