@@ -1,0 +1,9 @@
+Erdős #1059 — exact count of Erdős primes up to 10^10
+
+The claim: the number of Erdős primes (primes p such that p-k! is nonprime for every k>=1 with k!<p) not exceeding 10^10 is 54,634,653. Intermediate checkpoints: 11,524,389 up to 2*10^9 and 29,374,713 up to 5*10^9.
+
+What we checked: a segmented sieve up to 10^10 built a primality table (peak RSS 1.17 GB); then every prime p was tested against p-k! for k=1..13 (13! < 10^10). The program reproduces all 9 published decade counts up to 10^9 (1,1,13,95,901,7875,71140,646242,5901409) and the first 10000 OEIS terms (up to 1279123) byte-identical to the b-file. Independent Python/Miller-Rabin verification: count <=10^6 = 7875; spot checks in [9.999e9,1e10]. Negative control (altered count) rejected.
+
+Not checked: no proof of infinitude; counts beyond 10^10; only exact census.
+
+Context: OEIS A064152 comment gives counts up to 10^9 only (5901409) and a b-file of 10000 terms ending at 1279123. No published census beyond 10^9. Our 10^10 count extends the table. Sources: https://oeis.org/A064152, https://www.erdosproblems.com/1059.

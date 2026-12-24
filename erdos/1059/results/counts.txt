@@ -1,0 +1,21 @@
+Erdos #1059 (OEIS A064152) - Erdős prime counts
+Computed by erdos/1059/code/erdos1059.cpp
+
+Cumulative count of Erdős primes <= X:
+X=10           1
+X=100          1
+X=1000         13
+X=10000        95
+X=100000      901
+X=1000000     7875
+X=10000000    71140
+X=100000000  646242
+X=1000000000 5901409
+X=2000000000 11524389
+X=5000000000 29374713
+X=10000000000 54634653
+
+For N=10^10: sum of Erdős primes = 260543273985643296
+For N=10^10: xor of Erdős primes = 10470645896
+SHA256 of full prime list (deleted, 54634653 terms): f4c78ef45f4860a7f363f4cd76665ec5c3c2a2ad76a24e5257b9d55112abca39
+First 10000 terms (up to 1279123) identical to OEIS b-file (SHA not stored).
