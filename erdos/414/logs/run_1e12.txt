@@ -1,0 +1,72 @@
+k=1000000 N=1000000000000 low=999998000002 high=1000080000000 len=81999999
+primes up to 1000039: 78502
+reference squares count=1
+square=1000030000225 tau=9
+k=1000000 N=1000000000000 low=999998000002 high=1000080000000 len=81999999
+active_deficits=32 frontier_endpoints=27
+reference_length=3495638 max_join_steps=965021
+N_follow: steps=4 common=1000000000195 refidx=13
+all_frontier_meet=true
+checksum64=e20be8e1405051a5
+ACTIVE:
+j=1 tau=256 r=255
+j=2 tau=8 r=6
+j=3 tau=4 r=1
+j=4 tau=72 r=68
+j=5 tau=16 r=11
+j=6 tau=8 r=2
+j=7 tau=16 r=9
+j=8 tau=128 r=120
+j=10 tau=48 r=38
+j=12 tau=24 r=12
+j=13 tau=16 r=3
+j=14 tau=32 r=18
+j=15 tau=32 r=17
+j=16 tau=240 r=224
+j=20 tau=24 r=4
+j=22 tau=64 r=42
+j=25 tau=48 r=23
+j=28 tau=60 r=32
+j=32 tau=48 r=16
+j=34 tau=64 r=30
+j=36 tau=48 r=12
+j=40 tau=128 r=88
+j=44 tau=48 r=4
+j=50 tau=96 r=46
+j=56 tau=64 r=8
+j=64 tau=1008 r=944
+j=92 tau=96 r=4
+j=100 tau=432 r=332
+j=120 tau=128 r=8
+j=140 tau=192 r=52
+j=160 tau=192 r=32
+j=190 tau=320 r=130
+JOINS:
+r=1 steps=0 common=1000000000001 refidx=0
+r=2 steps=965019 common=1000030000878 refidx=1886818
+r=3 steps=18 common=1000000000193 refidx=12
+r=4 steps=965021 common=1000030000878 refidx=1886818
+r=6 steps=965021 common=1000030000878 refidx=1886818
+r=8 steps=965007 common=1000030000878 refidx=1886818
+r=9 steps=0 common=1000000000009 refidx=1
+r=11 steps=17 common=1000000000193 refidx=12
+r=12 steps=965019 common=1000030000878 refidx=1886818
+r=16 steps=965019 common=1000030000878 refidx=1886818
+r=17 steps=0 common=1000000000017 refidx=2
+r=18 steps=965021 common=1000030000878 refidx=1886818
+r=23 steps=8 common=1000000000137 refidx=8
+r=30 steps=965020 common=1000030000878 refidx=1886818
+r=32 steps=965008 common=1000030000878 refidx=1886818
+r=38 steps=965019 common=1000030000878 refidx=1886818
+r=42 steps=965019 common=1000030000878 refidx=1886818
+r=46 steps=965019 common=1000030000878 refidx=1886818
+r=52 steps=965020 common=1000030000878 refidx=1886818
+r=68 steps=965008 common=1000030000878 refidx=1886818
+r=88 steps=965005 common=1000030000878 refidx=1886818
+r=120 steps=965006 common=1000030000878 refidx=1886818
+r=130 steps=965018 common=1000030000878 refidx=1886818
+r=224 steps=965004 common=1000030000878 refidx=1886818
+r=255 steps=19 common=1000000000589 refidx=39
+r=332 steps=964999 common=1000030000878 refidx=1886818
+r=944 steps=964991 common=1000030000878 refidx=1886818
+elapsed=23.03 rss=948500

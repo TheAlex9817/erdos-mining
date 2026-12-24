@@ -1,0 +1,9 @@
+k=1000000 N=1000000000000 low=999998000002 high=1000080000000 len=81999999
+reference squares count=1
+square=1000030000225 tau=9
+k=1000000 N=1000000000000 low=999998000002 high=1000080000000 len=81999999
+active_deficits=32 frontier_endpoints=27
+reference_length=3495638 max_join_steps=965021
+N_follow: steps=4 common=1000000000195 refidx=13
+all_frontier_meet=true
+checksum64=e20be8e1405051a5

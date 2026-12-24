@@ -1,0 +1,16 @@
+The claim
+Exact finite theorem: every pair of starting values 1 <= m,n <= 10^12 has coalescing orbits under T(x)=x+tau(x). Equivalently all integers in [1,10^12] lie in one component of the graph x~x+tau(x).
+
+What we checked
+- Square-frontier reduction for N=10^12 (k=10^6): factored 81,999,999 consecutive integers [999998000002,1000080000000].
+- 32 active deficits, 27 distinct frontier offsets; all 27 frontier orbits meet the reference orbit starting at N+1.
+- Common meeting value 1000030000878 (reference index 1886818); square bridge 1000015^2=1000030000225 has tau=9.
+- N itself reaches the reference orbit in 4 steps.
+- Independent trial-division check of all 32 active deficits: 0 mismatches.
+
+Not checked
+- The infinite statement for all n (uniform square-hitting lemma) is not established.
+- No proof beyond finite 10^12.
+
+Context
+Extends documented finite frontiers: erdosproblemaday working report at 10^10; Mian-Siddique certificates at 10^8. Sources: Erdos-Graham 1980 p.82; OEIS A064491; Li arXiv:2606.17926. This is a finite computational extension, not a solution of Erdős #414.
