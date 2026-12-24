@@ -1,0 +1,43 @@
+The claim
+
+Exact exhaustive census of positive non-representable integers (n = a p^2 + b with
+p prime, a>=1, 0<=b<p) up to 10^9 for Erdős #676:
+55,148,281 positive non-representable integers in [1,10^9] (55,148,282 if 0 is
+included); largest non-representable <= 10^9 is 999,999,998. Checkpoint counts
+in [1,X]: 10 -> 5, 100 -> 27, 1000 -> 180, 10000 -> 1327, 100000 -> 10067,
+1000000 -> 83812, 10000000 -> 713451, 100000000 -> 6198851,
+200000000 -> 11961436, 500000000 -> 28531806, 1000000000 -> 55148281.
+(Including 0, add 1 to every count: 6, 28, 181, 1328, 10068, 83813, 713452,
+6198852, 11961437, 28531807, 55148282.)
+
+Also c_n (minimal c with n = a p^2 + b, 0<=b<c p): max c_n = 2 up to 10^7
+(c=1 for 9,286,549; c=2 for 713,448; undefined for 4 small n). No n requires
+c>=3 up to 10^7.
+
+What we checked
+
+- Method: representable = union over primes p<=sqrt(N) of intervals
+  [a p^2, a p^2 + p-1]; bit array of N+1 bits marked word-wise.
+- Validated against OEIS A390181 b-file: all 100,000 published terms (last 1,211,719)
+  are among our computed non-representable integers for N=2e6; none missing.
+  The b-file has 100,000 terms up to 1,211,719 (OEIS data lists n=1..).
+- Independent recomputation of prefix N=1,000,000 with a simpler per-integer prime
+  check gives identical count 83,813.
+- c_n recomputed independently via the same marking infrastructure.
+
+Not checked
+
+- No asymptotic proof about representability of all sufficiently large integers.
+- c_n statistic only up to 10^7.
+- Full exception list stored only up to 10^7 (55M entries at 10^9 too large).
+- Random-sample verification of individual exceptions/representables at 10^9 not performed.
+
+Context
+
+- Problem: https://www.erdosproblems.com/676
+- OEIS: https://oeis.org/A390181 (b-file 100,000 terms, last 1,211,719)
+- Prior published data reaches 1.2e6; this census extends exact data to 10^9.
+- Page mentions Selfridge-Wagstaff preliminary search and a claim of many exceptions;
+  treated as context, not as our result. Our computation provides exact counts and
+  largest exception in the new range; it does not settle the open question.
+- Code, README, logs: https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/676
