@@ -1,0 +1,17 @@
+The claim
+We computed the exact distribution of f(n)=min{k: phi_k(n)=1} (OEIS A049108) up to 10^9. Maximum is 31, first attained at n=541073537 (last at 999980893); full histogram counts #{n<=10^9: f(n)=k} for k=1..31; mean 25.4975221990, variance 2.5869811245; checkpoints at powers of ten. Records listed in results.
+
+What we checked
+- All A049108 b-file terms n=1..10000 reproduce exactly (0 mismatches).
+- Independent direct-iteration verification (phi by trial division) for n=1..200000 (0 mismatches).
+- Spot checks of claimed maxima by direct iteration.
+- Segmented sieve cross-checked against linear sieve at 10^7.
+
+Not checked
+- No proof of asymptotic distribution; no values beyond 10^9.
+- Population variance only; no higher moments beyond histogram.
+
+Context
+Prior documented frontier: OEIS A049108 b-file n=1..10000 (Zumkeller). Problem page Erdős #408 (erdosproblems.com/408). Known bounds: Pillai log_3 n < f(n) < log_2 n; Shapiro multiplicativity; Erdős-Granville-Pomerance-Spiro distribution conditional on Elliott-Halberstam. No exact distribution beyond 10^4 in these sources.
+EOF
+echo done
