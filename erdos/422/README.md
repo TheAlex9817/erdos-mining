@@ -27,7 +27,7 @@ Intermediate checkpoints every 10^8 are in results/q1e9_ckpt.txt.
 Dynamic programming in C++ (code/qseq.cpp): array Q[1..N] of int32, loop n=3..N,
 with index checks i1=n-Q[n-1], i2=n-Q[n-2]. A bitset (byte array) `seen` of size N+1
 tracks attained values; distinct count incremented on first occurrence. Checkpoints
-written every 10^7 (N=10^8 run) / 10^8 (N=10^9 run). Memory ~4 GB for N=10^9;
+written every 10^7 (N=10^8 run) / 10^8 (N=10^9 run). Memory ~5 GB for N=10^9;
 runtime ~2 min 41 s on one thread. Compiled with g++ -O2.
 
 ## Independent verification

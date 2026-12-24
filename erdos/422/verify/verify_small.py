@@ -1,3 +1,6 @@
+#!/usr/bin/env python3
+import os
+os.makedirs("/tmp/opencode/422", exist_ok=True)
 import subprocess, os
 # Independent Python reference for first N terms, compare to C++ dump
 N=2000
