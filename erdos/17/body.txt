@@ -1,0 +1,24 @@
+The claim
+
+For X = 999,999,999 we classified every odd prime p <= X by the Erdős #17 cluster property (every even positive n <= p-3 is q1-q2 with odd primes q2 < q1 <= p). Exact results: 50,847,533 odd primes, of which 1,059,807 are cluster primes and 49,787,726 are not. In particular 857,599 cluster primes lie in (10^8, 10^9), and 49,777,726 non-cluster primes lie beyond the last explicit OEIS A038133 term (129,737). The complete ascending cluster list (1,059,807 terms), first/last 10,000 noncluster terms, decade counts, record minimal prime-difference witness g(n) summary (16,601,602 records), largest cluster-prime gap below 10^9 (23,426, between 991,571,093 and 991,594,519), and SHA-256 fingerprints are in results/. The full 491 MB noncluster list and 387 MB witness-record file are omitted from git for size; their counts and fingerprints are recorded and code/cluster_fast.cpp regenerates them in 44.7 s.
+
+What we checked
+
+Method (code/cluster_fast.cpp): for even n let g(n) = min{q1 prime : q1 and q1-n are odd primes}; n is representable with primes <= p iff g(n) <= p, so p is cluster iff max_{even n <= p-3} g(n) <= p. One forward pass with an odd-only bitset sieve; 44.7 s and 455 MB RSS.
+
+Independent verification:
+- Literal-definition difference-coverage bitset (code/cluster_bitset.cpp, no g(n)): 11,090,295,846 pair updates up to 1,999,999; exact agreement on all 148,932 odd primes (13,307 cluster, 135,625 non-cluster), covering the new explicit range (10^6, 2*10^6).
+- Deterministic Miller-Rabin audit (code/verify_certificates.cpp, bases 2,3,5,7): all 50,847,533 odd integers <= 10^9 classified with no missing prime, duplicate, or composite; 300 stratified non-cluster primes with exhaustive no-representation certificates; 60,099 explicit cluster witness checks; 100 minimal-witness record checks. VERIFICATION PASS.
+- Documented data: A038133 b-file (10,000 terms), A038134 b-file (8,287 terms), A039506/A039507 decade counts through 10^9, A121044/A121045 boundary primes through 10^9, and the published 10^8 list SHA-256 41c46f29d4a26a62101597e6e9be03fca7bb3383017be871d9aac0053f6a6e9d all match exactly.
+
+Our 10^8 prefix SHA-256 matches that published fingerprint; the new full-list fingerprint is 89312608795afb662ea7841cf3d12ab04598da616576fba8144ea90643e0275d (cluster primes <= 10^9, ascending, packed little-endian uint64).
+
+Not checked
+
+No theorem about infinitude is proved; the Erdős problem remains open (a finite computation cannot settle it). Primality/certificate verification above 2*10^6 is by deterministic Miller-Rabin on all listed numbers plus sampled exhaustive certificates, not a third full independent enumeration. g(n) records stop at n = 999,999,764 because a few even n very near X have no prime-pair representation with q1 <= X; this does not affect classification for p <= X.
+
+Context
+
+Erdős problem #17 (https://www.erdosproblems.com/17; OEIS A038133, A038134, A039506, A039507, A121044, A121045). First non-cluster prime is 97. Blecksmith, Erdős & Selfridge, "Cluster Primes", Amer. Math. Monthly 106 (1999) 43-48, proved C(x) <<_A x/(log x)^A; Elsholtz, Acta Arith. 109 (2003) 281-284, improved to << x exp(-c (log log x)^2) for c < 1/8.
+
+Documented frontier (checked 2026-12-24): aggregate counts and boundary primes are documented to 10^13 in A039506/A039507/A121044/A121045 (T. D. Noe, 2006), so our checkpoint counts are a verification, not a new count record. Explicit published lists stop at 8,287 cluster primes < 10^6 (A038134 b038134.txt) and 10,000 non-cluster primes < 129,737 (A038133 b038133.txt); http://www.erdosproblemaday.com/report/17 (2026-07-26) published a dual-verified explicit cluster-prime list through 10^8 with its SHA-256 fingerprint and largest-gap extrema. Our result extends the explicit-list frontier by 10x in X to 10^9 - 1, giving 857,599 newly enumerated cluster primes in (10^8, 10^9), 49,777,726 newly enumerated non-cluster primes, a new largest cluster-prime gap, and the complete record sequence of minimal prime-difference witnesses g(n).

@@ -1,0 +1,13 @@
+PASS X=3000000 count=222037 last=2999992 maxgap=587 gap2=82044
+== 1. OEIS A002858 / A400867 b-files ==
+PASS: A002858 first 10000 terms and A400867 first 10000 terms reproduced.
+== 2. Direct O(X^2) verification of prefix up to 3,000,000 ==
+PASS: direct representation-count verification up to 3,000,000; A002858 matched.
+== 3. Internal consistency of X=10^8 results ==
+PASS: summary, gap histogram, gap-2 list, extended A400867 consistent.
+== 4. Literature / OEIS cross-checks ==
+PASS: K(N) at all powers of 10 up to 10^8 agrees with Gibbs & McCranie (2017) Table 1.
+PASS: 123 exact A214603 first-occurrence agreements, 26 documented firsts beyond 1e8, all A080288 record gaps <= 587 present.
+== 5. Independent full-census audit (different modulus) ==
+PASS: independent audit reproduces count, full gap histogram hash and gap-2 list hash.
+ALL CHECKS PASSED

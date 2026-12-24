@@ -1,0 +1,30 @@
+The claim
+
+For the Ulam sequence (OEIS A002858) starting a_1=1, a_2=2, we tabulate the exact complete census of consecutive gaps up to X = 10^8 and extend the OEIS census of pairs a, a+2 (A400867):
+
+- There are exactly 7,399,353 Ulam numbers <= 10^8 (empirical density 0.07399353), giving 7,399,352 consecutive gaps.
+- Exactly 2,733,156 consecutive Ulam pairs have gap 2 (36.9378% of all gaps); consequently there are exactly 2,733,158 terms k <= 99,999,998 with k and k+2 both Ulam (A400867), the largest being 99,999,933. This extends A400867 from its documented 10,000 terms (up to 369,257) by a factor of ~273.
+- The largest gap up to 10^8 is 587, occurring once, first at smaller endpoint 933,709. Exactly 123 distinct gap sizes occur among 1..587; gap 1 occurs 4 times (last at 47), gap 4 occurs 2 times, gap 9 occurs 3 times.
+- Full histogram (gap, exact count, first smaller endpoint) for all gap sizes 1..587, all 2,733,156 gap-2 endpoints, and the b-file-style A400867 extension are in results/.
+
+What we checked
+
+- Generator code/ulam_fast.cpp uses exact integer residue pruning: for any modulus lambda, a representation t=x+y forces min(z_x,z_y) <= z_t/2 or max(z_x,z_y) >= (z_t+1)/2; both candidate ranges are scanned with slack, so no representation is missed. One thread, ~100 MB, 515 s for X=10^8.
+- Exact prefix agreement with OEIS A002858 b-file (10,000 terms, up to 132,788) and OEIS A400867 b-file (10,000 terms, up to 369,257).
+- Direct O(X^2) verifier verify.cpp confirmed the greedy Ulam rule, every representation count cnt[m]==1 iff m is Ulam for all m <= 3,000,000, and the gap/gap-2 statistics on that prefix.
+- Independent full-census audit code/audit.cpp with a different rational modulus (2443442968/10^9) reproduced count 7,399,353, the full gap histogram hash 14169437330333269586, and the gap-2 list hash 16200629079027799854 up to 10^8.
+- Published checkpoints match: Gibbs & McCranie (2017) Table 1 K(10^k) for k=1..8; Gibbs (2015) a(10^5),a(10^6),a(10^7),a(10^8); all A080288 record gaps <= 587; 123 exact first-occurrence agreements with A214603 (26 documented firsts lie beyond 10^8, 0 unexpected disagreements); Jon Wharf's 50,000-gap percentages match within ~0.1 percentage point.
+
+Not checked
+
+- No proof is offered for the infinitude of pairs a,a+2, eventual periodicity of differences, or density zero; the data are empirical evidence only.
+- No computation beyond 10^8; Gibbs & McCranie computed Ulam numbers up to 10^12 privately but did not publish a gap-frequency histogram or a gap-2 pair census at scale.
+- Auxiliary outlier counts (243 low, 197 high for lambda = 856371966/350477575) are sensitive to the rational approximation of lambda near z=1/3, 2/3 (Gibbs & McCranie report 198 high outliers at 10^8); this does not affect the gap/count results, which are modulus-independent.
+
+Context
+
+Erdos problem #342 (https://www.erdosproblems.com/342) asks whether infinitely many pairs a,a+2 occur, whether the differences are eventually periodic, and whether the density is 0. Best proved upper bound: a_n <= e^{O(sqrt n)} (Kravitz, https://arxiv.org/pdf/2611.17584); see also Clement-Steinerberger, "Small gaps in the Ulam sequence", https://arxiv.org/abs/2501.16285.
+
+Documented computational frontier before this work: OEIS A002858 b-file (https://oeis.org/A002858/b002858.txt) has 10,000 terms up to 132,788, with comments recording isolated large checkpoints such as a(10^9)=13,517,664,323 and a(28*10^9)=378,485,625,853 (Gibbs & McCranie). OEIS A400867 (https://oeis.org/A400867, b-file https://oeis.org/A400867/b400867.txt) tabulates 10,000 values of k with k,k+2 Ulam, up to 369,257. Gibbs & McCranie, "The Ulam Numbers up to One Trillion" (viXra:1711.0134, https://vixra.org/pdf/1711.0134v1.pdf), computed all Ulam numbers < 10^12 but published only K(N)/outlier counts at powers of 10, small outliers, and record gaps (A080288 up to 1373); OEIS A214603 (https://oeis.org/A214603/a214603.txt) lists only first occurrences of each gap size up to 890. The most detailed published gap frequencies are Jon Wharf's percentages for the first 50,000 gaps on primepuzzles.net/puzzles/puzz_215.htm, and decompwlj.net/seq/A002858 tabulates 100,000 terms (to 1,351,223) noting gap 2 carries ~37% of terms.
+
+Our exact full gap-frequency histogram over 7,399,352 gaps up to 10^8, the exact gap-2 count 2,733,156, and the 2,733,158-term A400867 extension are therefore new tabulated computational results beyond the documented frontier.

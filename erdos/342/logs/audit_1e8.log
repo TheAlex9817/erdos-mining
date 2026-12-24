@@ -1,0 +1,5 @@
+audit t=20000000 n=1480094 maxgap=587 gap2=546723 checks=123307109 elapsed=8s
+audit t=40000000 n=2959301 maxgap=587 gap2=1093128 checks=246706521 elapsed=39s
+audit t=60000000 n=4438237 maxgap=587 gap2=1639043 checks=370264490 elapsed=88s
+audit t=80000000 n=5917948 maxgap=587 gap2=2185671 checks=494056576 elapsed=178s
+audit t=100000000 n=7399353 maxgap=587 gap2=2733156 checks=618192007 elapsed=221s

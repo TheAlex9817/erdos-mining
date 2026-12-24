@@ -1,0 +1,10 @@
+$ ./verify_certificates 999999999 results verify/oeis/b038133.txt verify/oeis/b038134.txt
+loaded cluster=1059807 noncluster=49787726
+MR full classification: odd_primes=50847533 cluster=1059807 noncluster=49787726 ok=1
+OEIS b038133 (10000 terms up to 129737) prefix match=1
+OEIS b038134 (8287 terms up to 999331) prefix match=1
+MR noncluster certificates: 300 checked, max(p-n)=4000
+MR cluster witness checks (largest ~202 even n per sample): 60099
+MR minimal-witness record checks: 100
+VERIFICATION PASS time=116.916s
+elapsed=116.97 maxrss=269536KB

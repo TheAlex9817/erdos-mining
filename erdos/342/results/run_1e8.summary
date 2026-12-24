@@ -1,0 +1,21 @@
+X 100000000
+count_le_X 7399353
+last_ulam 99999999
+n_checks 616639516
+max_gap 587
+gap2_pairs_both_le_X 2733156
+low_outliers 243
+high_outliers 197
+cos_nonneg_violations_after_69 0
+elapsed_seconds 515
+a_n 10000 132788
+a_n 100000 1351223
+a_n 1000000 13509072
+K_x 10 6
+K_x 100 26
+K_x 1000 125
+K_x 10000 827
+K_x 100000 7584
+K_x 1000000 74084
+K_x 10000000 740368
+K_x 100000000 7399353

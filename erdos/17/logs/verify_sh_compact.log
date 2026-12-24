@@ -1,0 +1,49 @@
+== OEIS documented values ==
+A039506 / A039507: counts < 10^n (documented to n=13)
+  10^1: cluster=3 (OEIS 3, match=True), noncluster=0 (OEIS 0, match=True)
+  10^2: cluster=23 (OEIS 23, match=True), noncluster=1 (OEIS 1, match=True)
+  10^3: cluster=99 (OEIS 99, match=True), noncluster=68 (OEIS 68, match=True)
+  10^4: cluster=420 (OEIS 420, match=True), noncluster=808 (OEIS 808, match=True)
+  10^5: cluster=1807 (OEIS 1807, match=True), noncluster=7784 (OEIS 7784, match=True)
+  10^6: cluster=8287 (OEIS 8287, match=True), noncluster=70210 (OEIS 70210, match=True)
+  10^7: cluster=40017 (OEIS 40017, match=True), noncluster=624561 (OEIS 624561, match=True)
+  10^8: cluster=202208 (OEIS 202208, match=True), noncluster=5559246 (OEIS 5559246, match=True)
+  10^9: cluster=1059807 (OEIS 1059807, match=True), noncluster=49787726 (OEIS 49787726, match=True)
+A121044: greatest cluster prime < 10^n (documented to n=13)
+  10^1: 7 (OEIS 7, match=True)
+  10^2: 89 (OEIS 89, match=True)
+  10^3: 983 (OEIS 983, match=True)
+  10^4: 9931 (OEIS 9931, match=True)
+  10^5: 99991 (OEIS 99991, match=True)
+  10^6: 999331 (OEIS 999331, match=True)
+  10^7: 9997879 (OEIS 9997879, match=True)
+  10^8: 99999551 (OEIS 99999551, match=True)
+  10^9: 999998693 (OEIS 999998693, match=True)
+A121045: least cluster prime > 10^n (documented to n=13)
+  10^0: 3 (OEIS A121045[0]=3, match=True)
+  10^1: 11 (OEIS A121045[1]=11, match=True)
+  10^2: 101 (OEIS A121045[2]=101, match=True)
+  10^3: 1013 (OEIS A121045[3]=1013, match=True)
+  10^4: 10141 (OEIS A121045[4]=10141, match=True)
+  10^5: 100153 (OEIS A121045[5]=100153, match=True)
+  10^6: 1000193 (OEIS A121045[6]=1000193, match=True)
+  10^7: 10000763 (OEIS A121045[7]=10000763, match=True)
+  10^8: 100000673 (OEIS A121045[8]=100000673, match=True)
+A038133 b-file: first 10000 noncluster terms (up to 129737) exact match=True
+A038134 b-file: first 8287 cluster terms (up to 999331) exact match=True
+ALL OEIS CHECKS: PASS
+== Summary and SHA-256 list fingerprints ==
+noncluster odd primes <= X = 49787726  [full list omitted; SHA-256 below]
+SHA-256 fingerprints (ascending values packed as little-endian uint64):
+  cluster <= 10^9:               89312608795afb662ea7841cf3d12ab04598da616576fba8144ea90643e0275d
+  cluster in (10^8, 10^9):      da78964e96f8f694a389963918e3510f4d0f4a3b39869f706a2cf99de3083537
+  cluster <= 10^8 (cross-check): 41c46f29d4a26a62101597e6e9be03fca7bb3383017be871d9aac0053f6a6e9d  [matches erdosproblemaday.com/report/17]
+  noncluster <= 10^9:           bd26360d5177322f00664c04b13399d232c66148e452ff0cefa147326348b039  [full list omitted from git]
+  number of records = 16601602
+== Published 10^8 fingerprint cross-check (erdosproblemaday.com/report/17) ==
+PASS: 202208 cluster primes <= 10^8, SHA-256 matches published fingerprint
+== Independent literal-definition bitset classification through 1,999,999 ==
+bitset X=1999999 pairs=11090295846 time=8.3943s cluster=13307 noncluster=135625
+PASS: exact agreement on all 148932 odd primes <= 1999999 (13307 cluster, 135625 noncluster per bitset log)
+== Deterministic Miller-Rabin verification (full primality audit + certificates) ==
+SKIP: results/noncluster_primes.txt not present; regenerate it with code/cluster_fast to rerun the full audit

@@ -1,0 +1,51 @@
+Erdos problem #17 (cluster primes): exact census through 10^9 - 1
+Definition: odd prime p is cluster iff every even positive n <= p-3 equals q1-q2 with odd primes q2<q1<=p.
+
+X = 999999999 (all odd integers <= X tested; prime set audited by Miller-Rabin)
+pi(X) (odd primes <= X) = 50847533
+cluster primes <= X       = 1059807
+noncluster odd primes <= X = 49787726  [full list omitted; SHA-256 below]
+cluster primes in (10^6, 10^9) = 1051520  [explicit list frontier was 10^6]
+cluster primes in (10^8, 10^9) = 857599  [prior full list/fingerprint frontier was 10^8]
+noncluster primes beyond A038133 b-file (129737) = 49777726
+
+Decade counts of cluster primes [10^(k-1), 10^k):
+  [10^0,10^1): 3
+  [10^1,10^2): 20
+  [10^2,10^3): 76
+  [10^3,10^4): 321
+  [10^4,10^5): 1387
+  [10^5,10^6): 6480
+  [10^6,10^7): 31730
+  [10^7,10^8): 162191
+  [10^8,10^9): 857599
+
+Checkpoints (exact counts <= 10^k):
+  10^1: cluster=3 noncluster=0
+  10^2: cluster=23 noncluster=1
+  10^3: cluster=99 noncluster=68
+  10^4: cluster=420 noncluster=808
+  10^5: cluster=1807 noncluster=7784
+  10^6: cluster=8287 noncluster=70210
+  10^7: cluster=40017 noncluster=624561
+  10^8: cluster=202208 noncluster=5559246
+  10^9: cluster=1059807 noncluster=49787726
+
+SHA-256 fingerprints (ascending values packed as little-endian uint64):
+  cluster <= 10^9:               89312608795afb662ea7841cf3d12ab04598da616576fba8144ea90643e0275d
+  cluster in (10^8, 10^9):      da78964e96f8f694a389963918e3510f4d0f4a3b39869f706a2cf99de3083537
+  cluster <= 10^8 (cross-check): 41c46f29d4a26a62101597e6e9be03fca7bb3383017be871d9aac0053f6a6e9d  [matches erdosproblemaday.com/report/17]
+  noncluster <= 10^9:           bd26360d5177322f00664c04b13399d232c66148e452ff0cefa147326348b039  [full list omitted from git]
+  noncluster > 129737:          782d02450d138aa8714e1853581872832999cccfd4b21c7d4b6473343b3cb87c  [full list omitted from git]
+
+Largest gap between consecutive cluster primes <= 10^9: 23426 (991571093 -> 991594519)
+Greatest cluster prime < 10^9: 999998693
+Least cluster prime > 10^8: 100000673
+First 10 cluster primes > 10^8: 100000673, 100001813, 100001819, 100001821, 100001827, 100002613, 100002677, 100003831, 100004521, 100004537
+
+Minimal prime-difference witness records (full 16.6M-line list omitted from git):
+  g(n) = min{q1 prime: q1 and q1-n odd primes}; record new maxima of g(n) for even n <= 10^9-3.
+  number of records = 16601602
+  first records (n, g(n), q2): (2,5,3), (4,7,3), (6,11,5), (10,13,3), (12,17,5)
+  last records (n, g(n), q2):  (999999598,999999677,79), (999999612,999999739,127), (999999622,999999761,139), (999999706,999999929,223), (999999764,999999937,173)
+  largest smaller-prime q2 among all records: 1481 at n=916861118

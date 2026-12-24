@@ -1,0 +1,7 @@
+$ g++ -O3 -march=native -o code/cluster_fast code/cluster_fast.cpp
+$ nice -n 10 /usr/bin/time -f "elapsed=%e maxrss=%MKB" ./code/cluster_fast 999999999 results
+X=999999999 sieve=9.38754s total=44.6557s cluster=1059807 noncluster=49787726 H=18446744073709551615 record_g=999999937 at n=999999764
+elapsed=45.36 maxrss=455308KB
+$ python3 verify/check_oeis.py   (see logs/oeis_checks.log)
+ALL OEIS CHECKS: PASS
+$ python3 verify/make_summary.py  (see logs/summary.log)

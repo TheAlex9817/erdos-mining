@@ -1,0 +1,7 @@
+$ ./cluster_bitset 1999999 verify/bitset_2e6
+bitset X=1999999 pairs=11090295846 time=7.01285s cluster=13307 noncluster=135625
+elapsed=7.01 maxrss=5516KB
+$ diff <(awk '$1<=1999999' results/cluster_primes.txt) verify/bitset_2e6/bitset_cluster_primes.txt
+cluster diff: 0
+$ diff <(awk '$1<=1999999' results/noncluster_primes.txt) verify/bitset_2e6/bitset_noncluster_primes.txt
+noncluster diff: 0

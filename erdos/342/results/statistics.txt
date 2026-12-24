@@ -1,0 +1,95 @@
+Exact Ulam-number census for X = 100000000 (A002858, distinct summands)
+======================================================================
+Number of Ulam numbers <= X: 7399353
+Density N/X = 0.0739935300
+Number of consecutive gaps: 7399352
+Largest gap observed: 587 (first at smaller endpoint 933709)
+Distinct gap sizes occurring: 123 of 1..587
+Pairs (a,a+2) of consecutive Ulam numbers with a+2<=X: 2733156
+A400867 terms k<=99999998 (including 1,2): 2733158; last = 99999933
+Fraction of consecutive gaps equal to 2: 0.369377751
+Representation trials in ulam_fast: 616639516
+Low outliers (z<1/3), high outliers (z>2/3) among Ulam numbers <=X: 243, 197
+cos(2*pi*u/lambda) >= 0 violations for Ulam u>69: 0
+
+Checkpoint values a(n) (from run_1e8.summary):
+  a_n 10000 132788
+  a_n 100000 1351223
+  a_n 1000000 13509072
+  K_x 10 6
+  K_x 100 26
+  K_x 1000 125
+  K_x 10000 827
+  K_x 100000 7584
+  K_x 1000000 74084
+  K_x 10000000 740368
+  K_x 100000000 7399353
+
+Full consecutive-gap histogram (gap count first_smaller_endpoint): see run_1e8.gaps
+Top 20 gap sizes by frequency:
+  gap   2 :  2733156 occurrences (36.9378%)
+  gap   3 :  1013235 occurrences (13.6936%)
+  gap  17 :   633267 occurrences ( 8.5584%)
+  gap  20 :   572866 occurrences ( 7.7421%)
+  gap  25 :   400638 occurrences ( 5.4145%)
+  gap  12 :   366919 occurrences ( 4.9588%)
+  gap  22 :   291163 occurrences ( 3.9350%)
+  gap  15 :   250157 occurrences ( 3.3808%)
+  gap  42 :   240075 occurrences ( 3.2445%)
+  gap  39 :   164431 occurrences ( 2.2222%)
+  gap  34 :    90211 occurrences ( 1.2192%)
+  gap   8 :    89635 occurrences ( 1.2114%)
+  gap   5 :    81997 occurrences ( 1.1082%)
+  gap  47 :    64702 occurrences ( 0.8744%)
+  gap  30 :    48748 occurrences ( 0.6588%)
+  gap  44 :    47334 occurrences ( 0.6397%)
+  gap  56 :    40765 occurrences ( 0.5509%)
+  gap  27 :    26920 occurrences ( 0.3638%)
+  gap  69 :    24192 occurrences ( 0.3269%)
+  gap  37 :    24014 occurrences ( 0.3245%)
+
+Rare gaps (<=5 occurrences):
+  gap   1 : 4 occurrence(s), first at 1
+  gap   4 : 2 occurrence(s), first at 53
+  gap   9 : 3 occurrence(s), first at 38
+  gap 124 : 1 occurrence(s), first at 46086417
+  gap 125 : 2 occurrence(s), first at 70510149
+  gap 146 : 1 occurrence(s), first at 79146237
+  gap 147 : 3 occurrence(s), first at 37492041
+  gap 159 : 4 occurrence(s), first at 19146195
+  gap 168 : 1 occurrence(s), first at 17051165
+  gap 173 : 4 occurrence(s), first at 62267881
+  gap 181 : 3 occurrence(s), first at 227679
+  gap 190 : 2 occurrence(s), first at 20611970
+  gap 193 : 1 occurrence(s), first at 18672064
+  gap 201 : 2 occurrence(s), first at 24390500
+  gap 203 : 1 occurrence(s), first at 65866144
+  gap 212 : 1 occurrence(s), first at 73076148
+  gap 225 : 1 occurrence(s), first at 50727710
+  gap 257 : 1 occurrence(s), first at 28849571
+  gap 276 : 5 occurrence(s), first at 12967001
+  gap 298 : 1 occurrence(s), first at 36339007
+  gap 301 : 1 occurrence(s), first at 13687482
+  gap 337 : 2 occurrence(s), first at 1137001
+  gap 359 : 2 occurrence(s), first at 4397717
+  gap 372 : 3 occurrence(s), first at 9573391
+  gap 403 : 1 occurrence(s), first at 46268045
+  gap 521 : 2 occurrence(s), first at 91806907
+  gap 543 : 3 occurrence(s), first at 14962556
+  gap 587 : 1 occurrence(s), first at 933709
+
+Comparison with Jon Wharf (primepuzzles.net Puzzle 215, first 50000 gaps):
+  gap   our %%    Wharf %%
+    2   36.938    36.896
+    3   13.694    13.678
+    5    1.108     1.236
+    8    1.211     1.204
+   12    4.959     5.034
+   15    3.381     3.448
+   17    8.558     8.326
+   20    7.742     7.660
+   22    3.935     3.916
+   25    5.415     5.342
+   34    1.219     1.224
+   39    2.222     2.212
+   42    3.245     3.260
