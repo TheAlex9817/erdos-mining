@@ -73,6 +73,6 @@ out = {
     "checkpoints": ckpt,
     "runtime_sec": round(time.time()-t0,2),
 }
-with open("/home/alexis/Documentos/git/General/erdos/681/results/scan_1e7.json","w") as f:
+with open("results/scan_1e7.json","w") as f:
     json.dump(out, f, indent=1)
 print("saved", flush=True)

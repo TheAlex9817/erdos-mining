@@ -44,7 +44,7 @@ Code: `code/scan_1e8.py`. A smaller run to `10^7` is in `code/scan.py`.
 ## Reproduction
 
 ```bash
-cd /home/alexis/Documentos/git/General/erdos/681
+cd erdos/681
 nice -n 10 python3 code/scan_1e8.py
 nice -n 10 python3 code/verify.py
 ```
