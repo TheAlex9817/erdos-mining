@@ -1,0 +1,7 @@
+The claim: We extended the exact list of integers k such that (k+1)^2 divides binomial(2k,k) (OEIS A002503) from the documented endpoint k=90311 to k=1,000,000, finding 116,776 total terms of which 106,776 are new. First new term 90314, last new term 999996.
+
+What we checked: All k in [2,10^6] tested via v_p(C(2k,k)) >= 2 v_p(k+1) for all p | (k+1), using a linear spf sieve and Legendre's formula (digit-sum form in C++, independent Legendre implementation in Python). Reproduced all 10,000 OEIS b-file terms exactly (0 mismatches). Independently verified all 106,776 new terms and a 2,000-term random sample with Legendre's formula.
+
+Not checked: No values beyond 10^6. No proof of infinitude (already known, Balakran 1929). No Lean formalization. Did not verify the Timony2008 proof claim.
+
+Context: OEIS A002503 b-file (10000 terms, last 90311): https://oeis.org/A002503/b002503.txt. Erdos problem page: https://www.erdosproblems.com/727. Balakran 1929 proved infinitude. Our contribution is a computational census extension.
