@@ -1,0 +1,7 @@
+The claim: For Hofstadter's Q-sequence (A005185), Q(1)=Q(2)=1, Q(n)=Q(n-Q(n-1))+Q(n-Q(n-2)), the recurrence is well-defined for all n<=10^9, with max Q=530,520,696 and 43,497,538 distinct values attained among the first 10^9 terms (95,545,314 integers in [1,max] not attained).
+
+What we checked: DP up to 10^9 terms (C++, O(N) time/memory), index validity, distinct-value bitset, checkpoints at 10^8/10^9; first 10,000 terms exactly match OEIS b-file; independent Python reference matches for N=2000.
+
+Not checked: infinite missing-values question; values beyond 10^9 terms; globally missed set (A076701) beyond published 6e9-term computation.
+
+Context: OEIS A005185 b-file 10,000 terms (https://oeis.org/A005185/b005185.txt); A076701 missing values 13,805 <=99,998 for 1e9 terms, Chaffin to 6e9 terms (https://oeis.org/A076701/b076701.txt); existence to 4.409e11 (Mantovanelli, OEIS comment); Erdős #422 page https://www.erdosproblems.com/422. Our aggregate distinct/missing-in-prefix counts at 10^8/10^9 are not in those sources.

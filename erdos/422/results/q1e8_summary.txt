@@ -1,0 +1,7 @@
+N_requested=100000000
+N_computed=100000000
+died=NO
+max_value=52858315
+distinct_attained=43435912
+missing_in_[1,max]=9422403
+missing_in_[1,N]=56564088
