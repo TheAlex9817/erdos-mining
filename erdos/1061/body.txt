@@ -1,0 +1,7 @@
+The claim: Exact ordered-pair counts S(x) for sigma(a)+sigma(b)=sigma(a+b), a+b<=x, for x up to 2,000,000: S(10)=8, S(100)=74, S(1000)=1620, S(10000)=30012, S(100000)=529922, S(1000000)=8887844, S(2000000)=20617696. Per-n counts (A110177-style) included.
+
+What we checked: Independent Python brute force for x<=5000 (exact agreement); sigma sieve validated; spot-checked A110177 small terms; exact reproducibility via code/count.cpp.
+
+Not checked: Values beyond 2e6; unordered variants beyond S/2; asymptotic regime.
+
+Context: OEIS A110177 only tabulates per-n counts to n=16384; no published cumulative S(10^k) values found. Li 2026 proves lower bound, not exact counts. Problem remains open.
