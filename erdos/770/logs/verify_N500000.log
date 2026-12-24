@@ -1,0 +1,6 @@
+PASS structural/checksum/checkpoints, N=500000 good=192978
+PASS OEIS A263647: all 10000 terms reproduced (last=24898), plus 182978 new terms
+PASS divisibility closure (bad divisors force bad multiples)
+PASS independent CPython big-int exact GCD at 440 sampled n (including all n<=300)
+PASS 26635 exact prime-factor witnesses (g | 2^n-1 and g | 3^n-1)
+PASS minimal bad divisors table (26842 entries)

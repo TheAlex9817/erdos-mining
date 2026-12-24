@@ -1,0 +1,8 @@
+Independent multiplicative-order sieve cross-check (code/ordersieve.py):
+N=100000, primes p <= 1000000 (78496 primes)
+d_p = lcm(ord_p(2), ord_p(3)); bad[n] = 1 if d_p | n for some p.
+order_sieve_bad = 60490, census_bad = 60645, mismatches = 155.
+The 155 mismatches comprise 152 minimal bad divisors <= 100000 and 3 of their
+multiples (11985, 35955, 67915, all multiples of 3995); all have smallest common
+prime factor > 10^6, e.g. d=3995 with G=gcd(2^3995-1,3^3995-1) a 24-bit prime
+> 10^6.  Every minimal bad divisor is certified exactly in witness_certs.tsv.

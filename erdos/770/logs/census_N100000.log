@@ -1,0 +1,4 @@
+thread 0: n=1..50000 exact=21862 pruned=28138 good=19885
+thread 1: n=50001..100000 exact=21972 pruned=28028 good=19470
+N=100000 exact_gcds=43834 pruned=56166 good=39355 time=51.90s
+minimal bad divisors <= 100000: 4681

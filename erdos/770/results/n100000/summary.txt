@@ -1,0 +1,19 @@
+N 100000
+B 5000
+pruning_divisors 202
+exact_gcds 43834
+pruned_multiples 56166
+good_count 39355
+bad_count 60645
+sum_good 1953127767
+status_fnv1a64 098e17dbfa5bd8b4
+elapsed_seconds 51.899
+threads 2
+checkpoint 100 47
+checkpoint 1000 430
+checkpoint 10000 4089
+checkpoint 20000 8075
+checkpoint 24898 10000
+checkpoint 30000 12007
+checkpoint 50000 19885
+checkpoint 100000 39355

@@ -1,0 +1,14 @@
+N=100000 good=39355 density=0.393550
+new terms beyond OEIS a(10000)=24898: 29355 (first=24899, last=99999)
+  density[1..10] = 6/10 = 0.600000
+  density[1..100] = 47/100 = 0.470000
+  density[1..1000] = 430/1000 = 0.430000
+  density[1..10000] = 4089/10000 = 0.408900
+  density[1..20000] = 8075/20000 = 0.403750
+  density[1..24898] = 10000/24898 = 0.401639
+  density[1..50000] = 19885/50000 = 0.397700
+  density[1..100000] = 39355/100000 = 0.393550
+longest consecutive good run: 3 at n=1..3
+longest consecutive bad run:  17 at n=83410..83426
+largest gap between good n:   18 at 83409 -> 83427
+minimal bad divisors <= N: 4681; largest=99997
