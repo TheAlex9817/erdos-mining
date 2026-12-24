@@ -1,0 +1,7 @@
+The claim: We computed exact values of r(x) for Erdős #853 / OEIS A390769 up to x=10^7: r(10^3)=36, r(10^4)=66, r(10^5)=102, r(10^6)=156, r(10^7)=200, reproducing all 72 published b-file terms exactly.
+
+What we checked: Segmented sieve up to p_{10^7+1}=179424691; independent simple-sieve verifier agrees on all checkpoints and first-occurrence table; b-file terms 1..72 match.
+
+Not checked: x beyond 10^7; asymptotic behavior; any proof.
+
+Context: Published OEIS A390769 b-file has 72 terms (last r(72)=16); sources: https://www.erdosproblems.com/853, https://oeis.org/A390769, https://oeis.org/A390769/b390769.txt. Our values beyond n=72 are new.
