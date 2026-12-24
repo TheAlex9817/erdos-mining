@@ -142,7 +142,7 @@ the incremental engine and the independent Heyman–Miraj + Lehmer verifier
 | 100000000000 | 163168 | 2.596804... | +0.090176... | published (control) |
 | 1000000000000000000 | 397503133 | 2.559085... | +0.052456... | erdosproblemaday (trend only) |
 
-Across the new range `c_n` stays in `[2.59516, 2.59798]` (about `+3.5%` above
+At all recorded checkpoints across the new range `c_n` lies in `[2.59516, 2.59798]` (about `+3.5%` above
 `sqrt(2*pi)`), with the fitted coefficient `(c_n/sqrt(2*pi) - 1)*log n ≈ 0.93–0.94`,
 in agreement with erdosproblemaday's `0.93` at `1e12` and `0.87` at `1e18`.
 The ratio is still slowly decreasing (`~0.004` per decade at `1e15..1e18`), so

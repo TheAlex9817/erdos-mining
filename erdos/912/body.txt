@@ -27,7 +27,8 @@ verifier, code/verify.cxx, using Lehmer prime counting on harmonic intervals):
   h(180000000000) = 216481
   h(200000000000) = 227611
   h(250000000000) = 253282
-Empirical c_n = h(n)/sqrt(n/log n) over the new range lies in [2.59516, 2.59798],
+At the recorded checkpoints spanning the new range, empirical
+c_n = h(n)/sqrt(n/log n) lies in [2.59516, 2.59798],
 about +3.5% above sqrt(2*pi) = 2.506628..., with (c_n/sqrt(2*pi)-1)*log n
 = 0.93..0.94. The ratio decreases slowly with n (our value 2.596804 at 1e11,
 erdosproblemaday's 2.571663 at 1e15 and 2.559085 at 1e18), so the finite-n
