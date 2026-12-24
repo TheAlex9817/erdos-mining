@@ -1,0 +1,7 @@
+Census of coprime triples of 3-powerful numbers a+b=c, max<=X.
+Method: generate all 3-powerful numbers <=X by recursion over primes p<=X^(1/3), exponent>=3; store sorted unique set; iterate unordered pairs a<b, check a+b in set and gcd(a,b)=1.
+X=10^9:  N=3721  triples=1  time 0.10s
+X=10^10: N=8348  triples=1  time 0.39s
+X=10^11: N=18589 triples=1  time 2.20s
+X=10^12: N=41136 triples=1  time 11.81s
+Compiler: g++ -O2 -std=c++17. Threads: 1. Memory <4GB.

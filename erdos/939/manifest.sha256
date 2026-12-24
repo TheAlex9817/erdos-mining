@@ -1,0 +1,10 @@
+48002b4cf2c0ec37aabf6b28c628c4bfff69cc7de796e222c7edc6926b03bdf9  ./body.txt
+3e81c203005ada9a24da48d137c06d99b5c70affb903f770761f6d8fdfabae0b  ./code/census.cpp
+3b248bef13de193d3c1d55e451258445dad41f2fcc0ef6611bf3bf6fe53e7fad  ./code/verify.py
+7546939f10cd467570d835dbd58b5ff4147de943d0ce4f608e0ca3cfc001eb6a  ./logs/run.log
+309476487be7e8bb5832d71fea14de4c3c50e4f16726d2c7941694dc4aeeefdf  ./README.md
+33390fd47c376b0f4527d9af82ba87eb9fad85fb39c574c452c8cbcb29efdfab  ./results/counts.txt
+de48a729d2dd7da4c68fe42f997475affabb3b452b6b800504f8fab340b35f7e  ./results/triples_1e10.txt
+de48a729d2dd7da4c68fe42f997475affabb3b452b6b800504f8fab340b35f7e  ./results/triples_1e11.txt
+de48a729d2dd7da4c68fe42f997475affabb3b452b6b800504f8fab340b35f7e  ./results/triples_1e12.txt
+de48a729d2dd7da4c68fe42f997475affabb3b452b6b800504f8fab340b35f7e  ./results/triples_1e9.txt

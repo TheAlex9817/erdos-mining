@@ -1,0 +1,4 @@
+X=10^9   N_3pow=3721   triples=1   max_c=776151559
+X=10^10  N_3pow=8348   triples=1   max_c=776151559
+X=10^11  N_3pow=18589  triples=1   max_c=776151559
+X=10^12  N_3pow=41136  triples=1   max_c=776151559
