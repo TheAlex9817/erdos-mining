@@ -1,0 +1,4 @@
+X 5000 K 17 distinct 126 max 2 nummax 2
+maxns [1729, 4104]
+witness identities OK
+hist {1: 124, 2: 2}

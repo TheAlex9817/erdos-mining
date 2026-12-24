@@ -1,0 +1,11 @@
+The claim
+We exactly enumerate unordered partitions n=a^3+b^3 (1<=b<=a) for n<=7*10^12. Max partition count is 4, attained uniquely at n=6963472309248 = 19083^3+2421^3 = 18948^3+5436^3 = 18072^3+10200^3 = 16630^3+13322^3. Histogram: r=1:161419436, r=2:96892, r=3:560, r=4:1. Ordered-pair count R(n)=2r(n)-epsilon(n) where epsilon=1 if n/2 is a cube.
+
+What we checked
+Independent Python brute force for X=5000 matches (max 2 at 1729,4104). Witness identities verified by exact integer cubes. Second C++ pass (list_high) reproduces maxima and counts. Checkpoints at 10^k recorded.
+
+Not checked
+Asymptotic bounds; signed/zero-cube variants; ordered-pair enumeration separately (derived); ranges beyond 7*10^12 (Ta(5) etc.).
+
+Context
+Erdos #829 (https://www.erdosproblems.com/829): 1_A*1_A(n) for cubes A. Known: OEIS A025455 table to 100000 (https://oeis.org/A025455); A001235 taxicab numbers, Ta(4)=6963472309248 (https://oeis.org/A001235). Our contribution is exact census/histogram beyond tabulated range; the maximum value itself is known and documented honestly.
