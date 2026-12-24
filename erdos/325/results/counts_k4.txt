@@ -1,0 +1,10 @@
+k=4 (sum of three nonnegative 4th powers)
+X=1 count=2
+X=10 count=4
+X=100 count=15
+X=1000 count=49
+X=10000 count=195
+X=100000 count=950
+X=1000000 count=4845
+X=10000000 count=25697
+X=100000000 count=139393

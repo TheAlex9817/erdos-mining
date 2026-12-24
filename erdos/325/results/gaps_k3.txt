@@ -1,0 +1,7 @@
+k=3 up to 1e8: max gap between consecutive representable sums = 150
+record gaps (start end gap):
+752805 752905 100
+1022952 1023058 106
+1663229 1663344 115
+6006755 6006888 133
+22770965 22771115 150

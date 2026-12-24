@@ -1,0 +1,13 @@
+The claim
+Exact cumulative counts f_{k,3}(X) for k=3,4,5 up to X=10^8, computed by exhaustive enumeration of distinct sums of three nonnegative kth powers. f_{3,3}(10^8)=10172775, f_{4,3}(10^8)=139393, f_{5,3}(10^8)=10148.
+
+What we checked
+- Reproduced all 10000 terms of OEIS A004825 (k=3) exactly (0 mismatches).
+- Independent second implementation (Python sets) matches C++ counts at X=10^6 for k=3,4,5.
+- Checkpoints at powers of 10 recorded; densities consistent with known conjecture.
+
+Not checked
+- X beyond 10^8; representation multiplicity beyond 1e6; proof of density conjecture; Hypothesis K* resolution.
+
+Context
+Problem: https://www.erdosproblems.com/325. OEIS A004825 (https://oeis.org/A004825), A003325 (https://oeis.org/A003325), A051343 (https://oeis.org/A051343). The problem page cites A003325 but that is sum of 2 cubes; f_{k,3} corresponds to A004825. New values beyond published b-files (last 85401).

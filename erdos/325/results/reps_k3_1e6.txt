@@ -1,0 +1,6 @@
+k=3 up to 1e6: representable=107876
+reps=1 count=93546
+reps=2 count=12421
+reps=3 count=1652
+reps=4 count=228
+reps=5 count=29
