@@ -1,0 +1,41 @@
+Problem #130 (https://www.erdosproblems.com/130): an infinite set A in the plane with
+no three collinear points and no four concyclic points, edges between pairs at integer
+distance. How large can the chromatic number and clique number of this graph be? In
+particular, can the chromatic number be infinite? The erdosproblemaday page records:
+the chromatic number can be infinite -- there is an infinite general-position set
+whose integer-distance graph admits no finite proper colouring -- and labels the
+Formal Conjectures statement "research solved"; the clique-number question is not
+addressed there.
+
+What I did: I independently replayed the Lean proof by Star Fleet Math (Colin Snyder)
+in williamjblair/lean-proofs at commit 4f915a323443bfb1709a6805a013812016dca88a,
+directory starfleet/erdos-130 (9 research modules, 4729 lines; terminal theorem
+Erdos130.erdos130_infinite_chromatic in Research/Basic.lean). With Lean 4.31.0 and
+Mathlib fabf563a, `lake build` finished 8568 jobs with exit 0 in 20m32s wall (serial,
+niced; an earlier attempt killed by the machine's resource guard is kept in the log,
+rc=143, no error printed). A scan of the source for sorry, admit, axiom, unsafe,
+native_decide, implemented_by, opaque and extern returned 0 hits. #print axioms reports
+exactly propext, Classical.choice and Quot.sound for both
+Erdos130.InfiniteAssembly.erdos130_infinite_chromatic_solution and
+Erdos130.erdos130_infinite_chromatic.
+
+Formal Conjectures (FormalConjectures/ErdosProblems/130.lean) states
+exists A : Set R^2, A.Infinite and InGeneralPosition A and
+(IntegerDistancePlaneGraph A).chromaticNumber = top. I wrote an adapter,
+Adapter/FC130.lean, proving that exact proposition erdos_130 with the same three
+standard axioms by transporting across R x R ~ R^2 and bridging the collinearity,
+concyclicity, adjacency and k-colourability definitions; the full mapping is in the
+evidence. Negative controls: a planted sorry reports sorryAx; replacing the conclusion
+by chromaticNumber != top is rejected by the type checker (type mismatch, rc=1).
+
+Honest scope: the mathematical proof and the Lean proof are Star Fleet Math's (Colin
+Snyder); the replay, axiom audit, Formal Conjectures adapter and evidence package are
+mine. The clique-number part of erdosproblems.com/130 is not addressed by this Lean
+proof or by the FC statement. Mathlib was reused from its prebuilt cache; I did not run
+leanchecker --fresh over the closure (skipped for resource reasons on this shared
+14 GB machine), and I replayed the Lean formalization, not the prose mathematics line
+by line.
+
+Check: evidence logs, adapter sources, statement mapping and a sha256 manifest are at
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/130 (README.md has the
+exact commands).
