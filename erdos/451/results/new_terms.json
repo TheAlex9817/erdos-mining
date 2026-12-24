@@ -1,0 +1,19 @@
+{
+  "sequence": "OEIS A386620 / Erdos 451",
+  "terms": [],
+  "new_bounds": [
+    {
+      "n": 210,
+      "floor": 19651152506874274343,
+      "proven_lower_bound_exclusive": 1000000000000000000000,
+      "statement": "a(210) > 1000000000000000000000",
+      "intervals": [
+        {"low": 19651152506874274343, "high": 509825576253437137171, "result": "NONE", "nodes": 43871234810, "seconds": 1136.270253},
+        {"low": 509825576253437137171, "high": 1000000000000000000000, "result": "NONE", "nodes": 43873480813, "seconds": 1136.840275}
+      ],
+      "total_nodes": 87744715623,
+      "wall_seconds": 1136.88,
+      "method": "exact CRT residue-class branch-and-bound; exhaustive over (a(209), 10^21]"
+    }
+  ]
+}

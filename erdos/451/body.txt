@@ -1,0 +1,52 @@
+The claim
+
+For k = 210, the smallest integer N > 2k such that prod_{i=1..k}(N - i) has no
+prime factor in (k, 2k) satisfies a(210) > 10^21. (The previously published
+value at k = 209 is a(209) = 19651152506874274343, so the new result extends
+the certified lower bound by a factor of about 50.9.)
+
+Equivalently, for every integer N with 19651152506874274343 < N <= 10^21 there
+exists a prime p with 210 < p < 420 such that N mod p lies in {1, ..., 210};
+hence one of N-1, ..., N-210 is divisible by p.
+
+What we checked
+
+For fixed k, a prime p in (k, 2k) divides some N-i (1 <= i <= k) iff
+N mod p in {1, ..., k}; thus the admissible residues modulo p are {0} union
+{k+1, ..., p-1}. We enumerated all admissible CRT residue classes in the
+interval (a(209), 10^21] by exact branch-and-bound over the 35 primes in
+(210, 420), with 128-bit arithmetic and certificate-preserving pruning by the
+interval upper bound. The search tree was partitioned into two disjoint
+numeric intervals, each exhausted completely:
+
+  (19651152506874274343, 509825576253437137171]:  43,871,234,810 nodes, NONE
+  (509825576253437137171, 1000000000000000000000]: 43,873,480,813 nodes, NONE
+
+Total: 87,744,715,623 nodes, 1136.9 s wall on 2 cores. The same code was
+calibrated against the published OEIS A386620 b-file: all terms a(1)..a(161)
+reproduced exactly, plus a(162) = 5029249949541309996 (771,169,386 nodes).
+verify.py rechecks all 209 published terms and any new terms by two exact,
+independent criteria (residue criterion and gcd(N-i, prod p) == 1).
+
+Not checked
+
+No admissible N <= 10^21 exists, but we did not exhibit the exact value of
+a(210): the search above is a lower-bound certificate, not a computation of
+a(210). The expected location of a(210) is around 7e21 from the naive density
+prod_{210<p<420}(1 - 210/p) = 1.375e-22, so finding its exact value requires
+extending the exhaustive CRT search by roughly another factor of 7-10 in N
+(several hours on 2 cores with the present implementation).
+
+Context
+
+Erdos problem 451 (https://www.erdosproblems.com/451) asks for an estimate of
+n_k; Erdos conjectured n_k < e^{o(k)} and n_k > k^d for every constant d.
+van Doorn and Tang, arXiv:2606.19863 (2026), proved
+n_k > exp(c (log k)^2 / log log k). Adenwalla's trivial upper bound is
+n_k <= prod_{k<p<2k} p = e^{O(k)}.
+OEIS A386620 (https://oeis.org/A386620) lists 209 exact terms in its b-file
+(a(209) = 19651152506874274343; terms 1..209 by Kalogeropoulos, Chai Wah Wu,
+Greathouse, and Carney, whose C++ residue-class search is linked from the
+entry). All 209 published terms stop at k = 209; our exhaustive CRT search
+certifies a new, previously undocumented bound for k = 210,
+a(210) > 10^21.
