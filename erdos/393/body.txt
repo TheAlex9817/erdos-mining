@@ -1,0 +1,19 @@
+The claim
+
+For Erdos problem #393 / OEIS A388302 (offset 2,3), let f(n) be the smallest m >= 1 such that n! = a_1*...*a_t with 1 <= a_1 < ... < a_t = a_1 + m (distinct positive integers). We computed the EXACT value of f(n) for every n = 2..500: 499 consecutive terms, of which 421 (n = 80..500) are new relative to the published OEIS table (78 terms, n = 2..79, a(79)=72). Every value is accompanied by an explicit factorization certificate, and minimality is PROVED by an exhaustive search (not a heuristic).
+
+First new values: f(80..100) = 76, 78, 78, 78, 81, 81, 82, 82, 82, 82, 86, 86, 87, 88, 89, 89, 92, 92, 93, 94, 96; last values f(491..500) = 486, 486, 486, 486, 489, 490, 491, 492, 492, 495. Maximum in range: f(500)=495; 267 record highs in n=2..500. Example certificate: 80! = 96*98*99*100*102*...*170*171*172 (56 distinct factors, span 172-96 = 76 = f(80)); full certificates for all n=80..500 in results/certificates_80_500.txt.
+
+What we checked
+
+Completeness: if n! = prod(a_i) has span m <= n-2 and t factors, then t <= n-1, every a_i divides n!, and with G_t=(n!)^(1/t), b_t=floor(G_t), one has a_1 <= G_t <= a_1+m, so (since n! is never a perfect power, Erdos-Selfridge) a_1 is a divisor of n! in [b_t-(n-2), b_t], and all factors lie in [b_t-(n-2), b_t+(n-2)]. For each t=2..n-1 our C++/GMP program enumerates every such divisor with exact integer nth roots and exact divisibility of n!, enumerates all divisors in each candidate window [x, x+m], and solves the exact exponent-vector subset-product problem by exhaustive DFS with integer suffix-sum pruning; every solution is re-checked with exact big-integer product equality prod(S) == n!. Hence the smallest span found is the exact f(n).
+
+Verification: all 78 known OEIS terms (n=2..79) reproduced exactly; all 499 certificates verified independently in Python arbitrary precision (distinctness, span, product = n!); independent from-scratch exhaustive Python rechecks of the completeness argument for n = 80, 100, 120, 150, 200 all agree (f=76, 96, 114, 146, 193). Total search ~973 s single-core.
+
+Not checked
+
+No values beyond n=500; no asymptotic claim about f(n) (the Erdos question remains open). The Python independent exhaustive recheck is exponential and was run only for n in {80,100,120,150,200}; for all other new n the evidence is the exhaustive C++ search plus exact certificate verification.
+
+Context
+
+Erdos and Graham (Old and new problems and results in combinatorial number theory, 1980, p. 76) asked for the behavior of f(n); Berend-Osgood (1992), Bui-Pratt-Zaharescu (2023), and Luca (2002, conditional on ABC; recent claimed ABC resolution makes it unconditional) study F_m(N) and f(n)->infinity. OEIS A388302 (https://oeis.org/A388302, approved, last modified 2026-12-24) lists only 78 terms n=2..79, from Andrew Howroyd (a(23)-a(40)) and David A. Corneth (a(41)-a(79)); its b-file stops at a(79)=72. Corneth's PARI program and Charlie Liou's geometric-mean heuristic (which computed only n=21..49) restrict attention to heuristic windows near b_t (e.g. [b-2, b+n]) and do not enumerate all possible minimal factors x in [b_t-(n-2), b_t] nor prove minimality. This work is the first documented extension past n=79 (421 new exact values through n=500) and the first exhaustive minimality proof for this sequence range.

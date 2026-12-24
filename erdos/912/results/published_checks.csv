@@ -1,0 +1,16 @@
+n,h_computed,published_h,source,method
+10000,87,87,OEIS A071626 b-file (b071626.txt),incremental h3 (all 10000 terms asserted)
+1000000000,18233,18233,erdosproblemaday #912 working report (Jul 2026) & Nov 2026 entry,verify.cxx lehmer (Heyman-Miraj + Lehmer pi)
+10000000000,54457,54457,erdosproblemaday #912 Nov 2026 entry,verify.cxx lehmer (Heyman-Miraj + Lehmer pi)
+100000000000,163168,163168,erdosproblemaday #912 Nov 2026 entry,verify.cxx lehmer (Heyman-Miraj + Lehmer pi)
+1784800611,23962,23962,Kruis A357391 a(7) left boundary (AUDIT_SUMMARY.txt),code/h3p incremental + verify.cxx lehmer
+1784800612,23962,23962,Kruis A357391 a(7) (OEIS),code/h3p phase1 checkpoint + verify.cxx lehmer
+1784800613,23961,23961,Kruis A357391 a(7) right run (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+1784800614,23960,23960,Kruis A357391 a(7) right run (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+1784800615,23959,23959,Kruis A357391 a(7) right run (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+1784800616,23958,23958,Kruis A357391 a(7) right run (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+1784800617,23957,23957,Kruis A357391 a(7) right run (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+1784800618,23956,23956,Kruis A357391 a(7) right run (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+1784800619,23956,23956,Kruis A357391 a(7) right boundary (AUDIT_SUMMARY.txt),code/h3p phase1 checkpoint
+165493254306,207878,207878,Kruis A357391 a(8) (OEIS),verify.cxx lehmer (Heyman-Miraj + Lehmer pi)
+172750000000,212230,212230,new-range segment junction N1/N2 + independent verify.cxx lehmer,code/h3new N1 checkpoint + N2 init_state_at + verify.cxx lehmer

@@ -1,0 +1,12 @@
+start=172750000001 end=180000000000
+time_s=257.810
+sieve_s=124.326 apply_s=133.305
+steps=7250000000
+oeis_terms_verified=0
+sum_h=1553553128428642
+moves=264022777
+up_steps=132013514
+down_steps=132009263
+max_h=216604 at n=179943064653
+records=4375
+runs_ge8=0

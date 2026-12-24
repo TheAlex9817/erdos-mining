@@ -1,0 +1,98 @@
+The claim
+---------
+Computational partial result for Erdos problem #912 (h(n) = number of distinct
+exponents in the prime factorization of n!). We compute exact h(n) for all
+165,493,254,315 <= n <= 180,000,000,000: 14,506,745,686 consecutive new values
+strictly beyond the largest documented exhaustive computation (Kruis, Sep 2026,
+n <= 165,493,254,314). We do NOT prove the asymptotic h(n) ~ c (n/log n)^{1/2}
+or determine c.
+
+What we checked
+---------------
+Method: for n >= 4, T = floor(sqrt(n+1)), the isolation lemma gives
+  h(n) = pi(T) + #{k >= 1 : exists prime p > T with floor(n/p) = k},
+because each prime q <= T holds its exponent v_q(n!) uniquely and above all
+exponents of primes > T, while v_p(n!) = floor(n/p) for p > T. We maintained
+freqL[k] = #{p in (T,n] : floor(n/p) = k} incrementally, factoring consecutive
+integers by a segmented magic-division sieve. Two segments
+[165493254315, 172750000000] and [172750000001, 180000000000] were initialized
+independently at their starts via exact Lehmer prime counting plus a segmented
+sieve, and run on two threads (256.6 s and 257.8 s).
+
+New exact values (each reproduced by an independent Heyman-Miraj identity
+verifier, code/verify.cxx, using Lehmer prime counting on harmonic intervals):
+  h(165493254315) = 207871  (first n past Kruis's frontier)
+  h(170000000000) = 210609
+  h(172750000000) = 212230  (segment junction, three independent routes)
+  h(180000000000) = 216481
+  h(200000000000) = 227611
+  h(250000000000) = 253282
+Empirical c_n = h(n)/sqrt(n/log n) over the new range lies in [2.59516, 2.59798],
+about +3.5% above sqrt(2*pi) = 2.506628..., with (c_n/sqrt(2*pi)-1)*log n
+= 0.93..0.94. The ratio decreases slowly with n (our value 2.596804 at 1e11,
+erdosproblemaday's 2.571663 at 1e15 and 2.559085 at 1e18), so the finite-n
+excess is consistent with c = sqrt(2*pi) plus positive second-order corrections.
+
+New census statistics over the 14,506,745,686 new n:
+  sum h(n) = 3,077,562,557,790,090, mean = 212,146.9986725;
+  |h(n+1)-h(n)| <= 1 at every step; moves = 528,709,982 (3.64458%),
+  up = 264,359,296, down = 264,350,686;
+  maximum h(n) = 216604, first attained at n = 179943064653;
+  8,734 record values of h(n) in the new range (results/consolidated.json);
+  no strictly decreasing run of length >= 8 occurs in [165493254315, 180000000000],
+  so A357391 a(9) > 180,000,000,000 if it exists.
+
+Verification:
+  - All 10,000 terms of OEIS A071626 b-file (n = 1..10000, last = 87) matched
+    exactly by the incremental engine (asserted; results/oeis_verification.txt).
+  - Published large-n controls reproduced exactly by the independent verifier:
+    h(1e9) = 18233, h(1e10) = 54457, h(1e11) = 163168 (erdosproblemaday);
+    h(1784800612) = 23962 (Kruis A357391 a(7));
+    h(165493254306) = 207878 (Kruis A357391 a(8));
+    all nine values of Kruis's a(7) decreasing run 1784800611..1784800619.
+  - New values at 1.65493254315e11 (first n past frontier), 1.7e11, 1.7275e11
+    (segment junction), 1.8e11, 2e11, 2.5e11 were computed with verify.cxx
+    (Heyman-Miraj + Lehmer pi); the values inside the census agree to the unit,
+    and the segment junction 172750000000 agrees across three independent
+    computations (N1 sweep, N2 Lehmer-initialized state, verify.cxx).
+  - No discrepancy with any published computation was found.
+
+Not checked
+-----------
+No proof of an asymptotic constant c, no analytic error bounds, and no
+computation beyond n = 250,000,000,000 (only isolated independent values
+above 180,000,000,000). Decreasing-run statistics are empirical over the
+computed range only. Diagnostic runs with code/h3p.cxx (results/run_A.log and
+results/run_B.log; duplicated as results/phase1_*) were stopped after ~184 s:
+segment A from n=1 verified all 10,000 OEIS terms before reaching 8.86e9, and
+the Lehmer-initialized segment B reproduced h(1e11)=163168 before reaching
+1.059e11. These partial diagnostic logs are not a contiguous census and are
+not used for the new-range claims.
+
+Context
+-------
+Erdos (1982) and Erdos-Selfridge proved h(n) asymp (n/log n)^{1/2} and asked
+whether h(n) ~ c (n/log n)^{1/2}; Tao (forum comment, 31 Aug 2025) and Sawin
+(MathOverflow 413344, 7 Jan 2022) predict c = sqrt(2*pi) from the Cramer model:
+  https://www.erdosproblems.com/912
+  https://mathoverflow.net/a/413344
+Heyman and Miraj (arXiv:2309.16072, Thm. 2) proved h(n) = |{floor(n/p): p <= n}|:
+  https://arxiv.org/abs/2309.16072
+Gabdullin and Iudelevich (arXiv:2609.25341v1, 21 Sep 2026) proved a refined
+Cramer expansion and noted the empirical ratio 2.57... at n = 1e15:
+  https://arxiv.org/abs/2609.25341
+OEIS A071626 b-file has 10,000 terms (n <= 10000); this is a display convention
+and not the computation frontier:
+  https://oeis.org/A071626
+erdosproblemaday.com (Nov 10, 2026) computed exact h(n) at powers of ten
+10^9..10^18 (h(1e18) = 397,503,133), proved |h(n+1)-h(n)| <= 1 and that h
+almost never moves, and gave a Hardy-Littlewood pair correction for the ratio:
+  https://erdosproblemaday.com/day/912-why-the-ratio-is-2-56-not-2-50
+Wesley Stuart Kruis (Sep 19, 2026) exhaustively computed A071626(k) for every
+k <= 165,493,254,314, establishing A357391 a(8) = 165493254306:
+  https://oeis.org/A357391
+  https://github.com/Xer0H3r0-87/a357391
+Novelty: no source above publishes exact h(n) for non-power-of-ten points above
+165,493,254,314 or an exhaustive census beyond that frontier. Our 14,506,745,686
+new consecutive values, their records/step statistics, the A357391 a(9) lower
+bound, and the independent exact checkpoints at 1.7e11..2.5e11 are new data.

@@ -1,0 +1,12 @@
+N=100000000
+time_s=1.849
+sieve_s=0.813 apply_s=1.034
+steps=100000000
+oeis_terms_verified=10000
+sum_h=418759897380
+moves=4835049
+up_steps=2420609
+down_steps=2414440
+max_h=6182 at n=99746260
+records=6183
+runs_ge8=0

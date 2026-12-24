@@ -1,0 +1,17 @@
+OEIS A071626 b-file exact verification
+======================================
+File: results/A071626_bfile.txt (10000 lines, n = 1..10000; last line "10000 87")
+SHA-256: see manifest.sha256
+
+Observed run:
+  ./code/h3 100000000 scratch/bench
+  -> "DONE n=100000000 time=1.85s max_h=6182 at 99746260 moves=4835049 oeis=10000"
+  -> summary.txt: oeis_terms_verified=10000
+  Assertion in apply_block: h(n) == oeis[n] for every n = 1..10000 (no mismatch).
+  Independent cross-check via Heyman-Miraj identity:
+    ./code/verify direct 99746260 = 6182 ; ./code/verify lehmer 99746260 = 6182
+    ./code/verify direct 120000000 = 6707 ; ./code/verify lehmer 120000000 = 6707
+    ./code/verify lehmer 1000000000 = 18233 ; ./code/verify lehmer 10000000000 = 54457
+    ./code/verify lehmer 100000000000 = 163168
+    ./code/verify lehmer 1784800612 = 23962 ; ./code/verify lehmer 165493254306 = 207878
+    ./code/verify lehmer 172750000000 = 212230
