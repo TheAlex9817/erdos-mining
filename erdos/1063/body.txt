@@ -1,0 +1,18 @@
+The claim
+We extend OEIS A389360 (Erdős #1063) with 16 new terms n_k for k=60..75, each the least n>=2k with (n-i)|C(n,k) for all but exactly one 0<=i<k. Values are in results/candidates.tsv (e.g. k=60: 2117441088029; ... k=75: 32639932074432).
+
+What we checked
+- Exact Python definitional verification of all 16 (verify/erdos1063_verify.py): each has exactly one bad index, always r=n%k; lower bound and D-divisibility hold.
+- Exhaustive minimality sweeps (code/erdos1063_sweep.c) returned HIT at exactly each candidate for all k=60..75, with candidate counts/timings in results/sweep_results.jsonl.
+- Positive controls: 24 published terms k=2..20,29,31,47,53,59 re-derived with zero mismatches (results/positive_controls.jsonl).
+- Selftest green.
+
+Not checked
+- Minimality is conditional on rickyc's published (AI-assisted) progression lemma; not formally proved here.
+- No Lean formalization; machine arithmetic u64 with overflow detection.
+
+Context
+- OEIS b-file ends at k=59: https://oeis.org/A389360/b389360.txt
+- Problem: https://www.erdosproblems.com/1063
+- Forum proof-claim: https://www.erdosproblems.com/forum/thread/1063/proof-claims (rickyc, 26 Jun 2026 and 10 Jul 2026)
+- Repo: https://github.com/TheAlex9817/erdos-mining

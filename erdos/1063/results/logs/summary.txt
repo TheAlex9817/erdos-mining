@@ -1,0 +1,4 @@
+Sweep command: gcc -O3 code/erdos1063_sweep.c -o sweep; ./sweep <k> <n_k+1> minimality
+All k=60..75: verdict HIT at exactly candidate. See sweep_results.jsonl for candidates_tested/wheel_survivors/secs.
+Positive controls: 24 published terms k=2..20,29,31,47,53,59: all HIT matching b-file. See positive_controls.jsonl.
+Verifier: python3 verify/erdos1063_verify.py 30 -> selftest none, control GREEN, validity ALL VALID.

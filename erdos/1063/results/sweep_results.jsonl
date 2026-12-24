@@ -1,0 +1,16 @@
+{"label":"minimality","k":60,"limit":2117441088030,"candidates_tested":25487683,"wheel_survivors":3485,"hit":2117441088029,"hit_r":29,"secs":0.2,"verdict":"HIT"}
+{"label":"minimality","k":61,"limit":569181901,"candidates_tested":569181779,"wheel_survivors":196070,"hit":569181900,"hit_r":50,"secs":5.3,"verdict":"HIT"}
+{"label":"minimality","k":62,"limit":155275274057,"candidates_tested":107928191,"wheel_survivors":2179,"hit":155275274056,"hit_r":8,"secs":0.8,"verdict":"HIT"}
+{"label":"minimality","k":63,"limit":216949362183,"candidates_tested":101513196,"wheel_survivors":5030,"hit":216949362182,"hit_r":35,"secs":0.7,"verdict":"HIT"}
+{"label":"minimality","k":64,"limit":2600001559,"candidates_tested":81250007,"wheel_survivors":8769,"hit":2600001558,"hit_r":22,"secs":0.7,"verdict":"HIT"}
+{"label":"minimality","k":65,"limit":1936512990785,"candidates_tested":4491793410,"wheel_survivors":894902,"hit":1936512990784,"hit_r":34,"secs":43.8,"verdict":"HIT"}
+{"label":"minimality","k":66,"limit":1618958347826,"candidates_tested":9499426,"wheel_survivors":2875,"hit":1618958347825,"hit_r":49,"secs":0.1,"verdict":"HIT"}
+{"label":"minimality","k":67,"limit":1178168707,"candidates_tested":1178168573,"wheel_survivors":692836,"hit":1178168706,"hit_r":37,"secs":16.4,"verdict":"HIT"}
+{"label":"minimality","k":68,"limit":260686545187,"candidates_tested":84565255,"wheel_survivors":2268,"hit":260686545186,"hit_r":34,"secs":0.7,"verdict":"HIT"}
+{"label":"minimality","k":69,"limit":709479687557,"candidates_tested":734056754,"wheel_survivors":44436,"hit":709479687556,"hit_r":28,"secs":6.9,"verdict":"HIT"}
+{"label":"minimality","k":70,"limit":66383308992067,"candidates_tested":287886787,"wheel_survivors":33769,"hit":66383308992066,"hit_r":66,"secs":2.8,"verdict":"HIT"}
+{"label":"minimality","k":71,"limit":13760436551,"candidates_tested":13760436409,"wheel_survivors":3063013,"hit":13760436550,"hit_r":35,"secs":156.1,"verdict":"HIT"}
+{"label":"minimality","k":72,"limit":890473430072,"candidates_tested":250502886,"wheel_survivors":2512,"hit":890473430071,"hit_r":55,"secs":2.9,"verdict":"HIT"}
+{"label":"minimality","k":73,"limit":40861892737,"candidates_tested":40861892591,"wheel_survivors":1040445,"hit":40861892736,"hit_r":21,"secs":415.6,"verdict":"HIT"}
+{"label":"minimality","k":74,"limit":3146202243082,"candidates_tested":466816832,"wheel_survivors":615,"hit":3146202243081,"hit_r":9,"secs":3.9,"verdict":"HIT"}
+{"label":"minimality","k":75,"limit":32639932074433,"candidates_tested":26004489076,"wheel_survivors":99951,"hit":32639932074432,"hit_r":57,"secs":220.0,"verdict":"HIT"}
