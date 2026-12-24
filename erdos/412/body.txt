@@ -1,0 +1,21 @@
+The claim
+
+We computed new exact values of OEIS A216200 (number of disjoint trees under iteration of sigma up to n):
+a(5*10^7)=16362003 and a(10^8)=32725117, reproducing a(10^7)=3272134.
+
+What we checked
+
+- Definition/offset verified against OEIS A216200 and formula a(n)=a(n-1)+1-A054973(n).
+- C sieve verified against all published checkpoints a(10^k) for k=2..7.
+- Independent Python sieve agrees for N<=2000.
+- Runs: N=10^8 in 28s, peak 783MB; logged in logs/.
+
+Not checked
+
+- No proof of Erdos 412 coalescence; finite census only.
+- No values beyond 10^8.
+
+Context
+
+OEIS A216200 documents values up to 10^7 (Hasler 2019) and a b-file to 10^4. No published exact value at 5*10^7 or 10^8 found in OEIS comments/links or cited papers (Cohen & te Riele 1996). Sources: https://oeis.org/A216200, https://www.erdosproblems.com/412.
+EOF
