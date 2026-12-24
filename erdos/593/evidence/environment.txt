@@ -1,0 +1,17 @@
+ENVIRONMENT
+Lean toolchain: leanprover/lean4:v4.28.0
+Mathlib: v4.28.0 (rev 8f9d9cff6bd728b17a24e163c9402775d9e6a365)
+Lake: 5.0.0-src (Lean 4.37.1 host, toolchain 4.28.0 used)
+Host lean version (elan default): 4.37.1
+Build command: LEAN_NUM_THREADS=1 nice -n 19 lake build
+Memory guard: MemAvailable >= 4000 MB before invocation
+Jobs: 8091
+Wall time: ~117 min (12:20-14:17 UTC)
+Exit code: 0
+leanchecker: NOT attempted (resource constraint; recorded as not attempted)
+Mathlib cache: pre-fetched in .lake (no lake exe cache get run)
+Concurrent verifier: single-lean (kept at most one lean from this side)
+Source repo: /home/alexis/r593-verify (clone of ericlisg/erdos-593-1177-lean)
+Source commit: 5dcb6e4906df03f2e4294b21be73b55db7736f5a
+FC mirror commit: d4399c9755950c03b62b547218037120d8d73865
+leanchecker availability: installed at ~/.elan/bin/leanchecker (not run)

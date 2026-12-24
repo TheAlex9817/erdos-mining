@@ -1,0 +1,12 @@
+Erdos593.full_resolution_unconditional.{u} : FullResolution
+'Erdos593.full_resolution_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.classification_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.problem_1177_part1_aleph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.problem_1177_part2_aleph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.problem_1177_part3_aleph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.e2_EH_oddgirth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.e3_EGH_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.e4_Reiher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.e5_HK_loose7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit593.lean:19:8: warning: declaration uses `sorry`
+'planted_sorry_control' depends on axioms: [sorryAx]

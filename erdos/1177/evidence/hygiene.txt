@@ -1,0 +1,89 @@
+=== HYGIENE SCAN: RequestProject/ ===
+Date: jue 24 dic 2026 14:19:27 UTC
+===== sorry =====
+RequestProject/Calibration.lean:26:and is otherwise `sorry`-free.
+RequestProject/Consequences.lean:12:Everything here is `sorry`-free modulo the carried literature inputs E2–E5.
+RequestProject/E2Construction.lean:16:`χ(A) ≤ κ` — is elementary and is formalized here, `sorry`-free, isolating
+RequestProject/E2Genuine.lean:27:Everything below is `sorry`-free and axiom-clean (only `propext`,
+RequestProject/E3Discharged.lean:20:Everything below is `sorry`-free and axiom-clean. -/
+RequestProject/E4Discharged.lean:20:Everything below is `sorry`-free and axiom-clean. -/
+RequestProject/ErdosHajnalGirthGeneral.lean:33:## What is proved here (`sorry`-free, axiom-clean)
+RequestProject/ErdosRado.lean:12:This file develops, `sorry`-free, the two elementary components of the standard
+RequestProject/FinalResultsUnconditional.lean:14:Everything below is `sorry`-free and axiom-clean (only `propext`,
+RequestProject/PartitionCalculus.lean:12:This file begins building that missing foundation from scratch, `sorry`-free.
+RequestProject/Results.lean:8:**`sorry`-free**: the whole file uses no `sorry` and no `axiom`.  The results are
+RequestProject/Results.lean:134:axioms), so that every theorem stated afterwards is `sorry`-free modulo exactly
+RequestProject/Results.lean:199:carried as explicit hypotheses; the theorem itself is `sorry`-free. -/
+RequestProject/Results.lean:221:Proved (sorry-free) from the carried inputs. -/
+RequestProject/Results.lean:234:(sorry-free) from the spectrum dichotomy. -/
+===== admit =====
+RequestProject/AmalgHelpers.lean:135:out-degrees `≤ d`, then any finite vertex set admits a proper `(2d+1)`-colouring
+RequestProject/Compactness.lean:6:If every finite subset of the vertex set of a simple graph admits a proper
+RequestProject/Consequences.lean:329:/-- A finite triple system is a **forest** if its edges admit a rank order in
+RequestProject/Defs.lean:41:/-- A host hypergraph is *uncountably chromatic* if it admits no proper
+RequestProject/E5FiniteBound.lean:43:uncountably chromatic host cannot admit any finite proper colouring.
+RequestProject/PartitionCalculus.lean:15:admits an infinite monochromatic set.  We prove it here; it is the base case
+===== axiom =====
+RequestProject/AxiomAudit.lean:13:#print axioms Erdos593.classification_unconditional
+RequestProject/AxiomAudit.lean:14:#print axioms Erdos593.obligatory_iff_bclass_unconditional
+RequestProject/AxiomAudit.lean:15:#print axioms Erdos593.problem_1177_part1_unconditional
+RequestProject/AxiomAudit.lean:16:#print axioms Erdos593.spectrum_dichotomy_unconditional
+RequestProject/AxiomAudit.lean:17:#print axioms Erdos593.problem_1177_part3_unconditional
+RequestProject/AxiomAudit.lean:18:#print axioms Erdos593.obligatory_stronglyTripartite_unconditional
+RequestProject/AxiomAudit.lean:19:#print axioms Erdos593.cycleExpansion_obligatory_iff_unconditional
+RequestProject/AxiomAudit.lean:20:#print axioms Erdos593.problem_1177_part2_unconditional
+RequestProject/AxiomAudit.lean:21:#print axioms Erdos593.C7_linearlyObligatory_not_obligatory_unconditional
+RequestProject/AxiomAudit.lean:23:#print axioms Erdos593.e2_EH_oddgirth
+RequestProject/AxiomAudit.lean:24:#print axioms Erdos593.e3_EGH_P
+RequestProject/AxiomAudit.lean:25:#print axioms Erdos593.e4_Reiher
+RequestProject/AxiomAudit.lean:26:#print axioms Erdos593.e5_HK_loose7
+RequestProject/AxiomAudit.lean:28:#print axioms Erdos593.problem_1177_part1_aleph_one
+RequestProject/AxiomAudit.lean:29:#print axioms Erdos593.problem_1177_part2_aleph_one
+RequestProject/AxiomAudit.lean:30:#print axioms Erdos593.problem_1177_part3_aleph_one
+RequestProject/AxiomAudit.lean:33:#print axioms Erdos593.full_resolution_unconditional
+RequestProject/E2Construction.lean:61:named proposition (never an `axiom`); its proof is the transfinite construction
+RequestProject/E2Genuine.lean:27:Everything below is `sorry`-free and axiom-clean (only `propext`,
+RequestProject/E3Discharged.lean:20:Everything below is `sorry`-free and axiom-clean. -/
+RequestProject/E4Discharged.lean:20:Everything below is `sorry`-free and axiom-clean. -/
+RequestProject/ErdosHajnalGirthGeneral.lean:33:## What is proved here (`sorry`-free, axiom-clean)
+RequestProject/External.lean:22:`axiom`s** (an `axiom` would compromise soundness).  This is exactly the paper's
+RequestProject/FinalResultsUnconditional.lean:14:Everything below is `sorry`-free and axiom-clean (only `propext`,
+RequestProject/Results.lean:8:**`sorry`-free**: the whole file uses no `sorry` and no `axiom`.  The results are
+RequestProject/Results.lean:10:axioms) — precisely the paper's inputs that are not otherwise formalized in this
+RequestProject/Results.lean:134:axioms), so that every theorem stated afterwards is `sorry`-free modulo exactly
+===== native_decide =====
+(no hits)
+===== unsafe =====
+(no hits)
+===== implemented_by =====
+(no hits)
+===== extern =====
+RequestProject/Attic/E2CoreProof.lean:10:via `Erdos593.E2_of_core`, the external interface `E2_EH_oddgirth`) from the graph
+RequestProject/Attic/E2CoreProof.lean:125:external interface `E2_EH_oddgirth` — would follow, using the cardinality bound
+RequestProject/Calibration.lean:24:Everything is proved from the same carried external inputs as the headline
+RequestProject/Calibration.lean:189:`≤ 2^{2^{ℵ₀}}`.  Proved from the same carried external inputs as the headline
+RequestProject/Consequences.lean:8:(`thm:spectrum`) and the external interface theorems.  In particular it discharges
+RequestProject/E4Discharged.lean:18:paper's external interface; discharging those is out of scope here.
+RequestProject/E5HK.lean:836:/-- Hajnal–Komjáth's loose-seven-cycle corollary (E5), with no external
+RequestProject/External.lean:6:# The external theorem interface: E1–E5
+RequestProject/External.lean:12:its verified source, so that the paper's external interface is transparent and
+RequestProject/External.lean:23:own "external theorem interface" methodology.
+RequestProject/FinalResults.lean:21:This file restates the headline results with the external hypotheses given as the
+RequestProject/Lift.lean:14:in full, with no appeal to any of the paper's imported external results.
+RequestProject/NegativeDirection.lean:11:`FGnonempty` witness, with **no external theorem** required.
+RequestProject/NegativeDirection.lean:125:`ReiherExpansion` (= E4, Reiher, external), `AllLinearExists` (= the §6 reservoir
+RequestProject/NegativeDirection.lean:126:recursion's output `cor:all-linear`), and `E2_EH_oddgirth` (external).  The
+RequestProject/Reservoir.lean:147:as a hypothesis: it is derived from the genuine external Erdős–Galvin–Hajnal
+RequestProject/Reservoir.lean:149:on the external interface theorems `ReiherExpansion` (= E4), `E3_EGH_P` (= E3),
+RequestProject/Reservoir.lean:153:discharged (depending only on the external theorems E4, E3, E2). -/
+RequestProject/Results.lean:132:"external theorem interface" prescribes), and two are the paper's heaviest
+===== opaque =====
+(no hits)
+===== partial =====
+RequestProject/EHGirthChromatic.lean:17:first, at each level we replace the colour of a partial tuple by the colour that
+=== Code-level declarations check (axiom/sorry/admit as declarations) ===
+(none)
+=== @[extern] check ===
+(none)
+=== implemented_by check ===
+(none)

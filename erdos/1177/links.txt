@@ -1,0 +1,5 @@
+https://www.erdosproblems.com/1177
+https://github.com/ericlisg/erdos-593-1177-lean
+https://arxiv.org/abs/2606.24882
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1177
+https://github.com/TheAlex9817/erdos-mining/blob/master/erdos/1177/evidence/statement_comparison.txt

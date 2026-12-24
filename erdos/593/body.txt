@@ -1,0 +1,25 @@
+Erdős Problem #593 — Independent verification summary
+
+Problem statement: Characterize the finite 3-uniform hypergraphs (triple systems) that appear in every 3-uniform hypergraph of chromatic number > aleph_0 (obligatory systems). (Prize problem, $500.)
+
+What the proof proves: Exactly the class B generated from private-vertex expansions of finite bipartite graphs and edgeless systems, under isomorphism, disjoint unions, and one-point amalgamations. Equivalently, after deleting isolated vertices, F is obligatory iff it is linear, every hyperedge-node of its Levi graph is incident with a bridge, and every Berge cycle is even. (classification_unconditional)
+
+What was verified (independent replay):
+- Source: ericlisg/erdos-593-1177-lean @ 5dcb6e4 (git clean)
+- Build: LEAN_NUM_THREADS=1 nice -n 19 lake build → 8091 jobs, exit 0
+- Hygiene: no sorry/admit/axiom/native_decide/unsafe/implemented_by/extern/opaque/partial in code (comments only)
+- Axioms: kernel reports exactly [propext, Classical.choice, Quot.sound] for full_resolution_unconditional and all main theorems (planted-sorry control shows sorryAx)
+- Statement match: aligned with Formal Conjectures ErdosProblems/593.lean (verbatim comparison; FC adapter not compiled due to Lean version mismatch)
+
+How to check: clone ericlisg/erdos-593-1177-lean, checkout 5dcb6e4, ensure Lean 4.28.0 + Mathlib v4.28.0 cache, run: LEAN_NUM_THREADS=1 nice -n 19 lake build. Expect "Build completed successfully (8091 jobs)" and 17 axiom reports listing [propext, Classical.choice, Quot.sound].
+
+Attribution: Proof by Eric Li, "A Resolution of Erdős Problems 593 and 1177", arXiv:2606.24882 (2026). Formalization: ericlisg/erdos-593-1177-lean. This is an independent replay/audit by TheAlex9817/erdos-mining (no claim of original proof).
+
+Links:
+- https://www.erdosproblems.com/593
+- https://github.com/ericlisg/erdos-593-1177-lean (commit 5dcb6e4)
+- https://arxiv.org/abs/2606.24882
+- Formal Conjectures: FormalConjectures/ErdosProblems/593.lean (commit d4399c9755950c03b62b547218037120d8d73865)
+- https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/593
+
+Honest limits: leanchecker --fresh not attempted (resource constraints); Mathlib prebuilt cache used (no lake exe cache get run); FC adapter not compiled (Lean v4.28 vs v4.35); rely on verbatim statement comparison. No submission performed.

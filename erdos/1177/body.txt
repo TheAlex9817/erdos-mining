@@ -1,0 +1,28 @@
+Erdős Problem #1177 — Independent verification summary
+
+Problem statement: For finite 3-uniform hypergraph G, let F_G(kappa) be the collection of 3-uniform hypergraphs of chromatic number exactly kappa containing no copy of G. Three questions about nonemptiness and transfer across uncountable cardinals.
+
+What the proof proves (answers yes / no / yes):
+1. Yes — if F_G(aleph_1) is nonempty, it contains a member on at most 2^(2^aleph_0) vertices.
+2. No — F_G(aleph_1) and F_H(aleph_1) can each be nonempty with no common member.
+3. Yes — nonemptiness at one uncountable cardinal implies nonemptiness at every uncountable cardinal.
+
+What was verified (independent replay, shared with erdos/593):
+- Source: ericlisg/erdos-593-1177-lean @ 5dcb6e4 (git clean)
+- Build: LEAN_NUM_THREADS=1 nice -n 19 lake build → 8091 jobs, exit 0
+- Hygiene: no sorry/admit/axiom/native_decide/unsafe/implemented_by/extern/opaque/partial in code
+- Axioms: [propext, Classical.choice, Quot.sound] for all main theorems
+- Statement match: aligned with Formal Conjectures ErdosProblems/1177.lean (verbatim)
+
+How to check: clone ericlisg/erdos-593-1177-lean, checkout 5dcb6e4, Lean 4.28.0 + Mathlib v4.28.0 cache, run: LEAN_NUM_THREADS=1 nice -n 19 lake build.
+
+Attribution: Proof by Eric Li, arXiv:2606.24882 (2026). Formalization: ericlisg/erdos-593-1177-lean. Independent replay/audit by TheAlex9817/erdos-mining.
+
+Links:
+- https://www.erdosproblems.com/1177
+- https://github.com/ericlisg/erdos-593-1177-lean (commit 5dcb6e4)
+- https://arxiv.org/abs/2606.24882
+- Formal Conjectures: FormalConjectures/ErdosProblems/1177.lean (commit d4399c9755950c03b62b547218037120d8d73865)
+- https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1177
+
+Honest limits: leanchecker --fresh not attempted; Mathlib prebuilt cache used; FC adapter not compiled; verbatim comparison only. No submission performed.

@@ -1,0 +1,58 @@
+STATEMENT COMPARISON — Erdős Problem #593 and #1177
+Source repo: ericlisg/erdos-593-1177-lean @ 5dcb6e4
+Formal Conjectures mirror: /home/alexis/Documentos/git/General/erdos/survey/fc @ d4399c9755950c03b62b547218037120d8d73865
+Files: FormalConjectures/ErdosProblems/593.lean, FormalConjectures/ErdosProblems/1177.lean
+
+=== Repo (PublicationCertificate.lean) FullResolution.problem593 ===
+∀ F : FTS,
+  (FTS.Obligatory F ↔ Bclass F) ∧
+  (Bclass F ↔ F.reduce.IntrinsicObligatory)
+
+=== Repo #1177 part1 (aleph_one) ===
+∀ (G : FTS), G.FGnonempty (aleph 1) →
+  ∃ (W : Type u) (H : Hypergraph W),
+    H.IsTripleSystem ∧ H.HasChromatic (aleph 1) ∧ ¬ G.Embeds H ∧
+    #W ≤ (2)^((2)^(aleph0))
+
+=== Repo #1177 part2 (aleph_one) ===
+∃ (G H : FTS),
+  G.FGnonempty (aleph 1) ∧ H.FGnonempty (aleph 1) ∧
+  ¬ ∃ (W : Type u) (K : Hypergraph W),
+      K.IsTripleSystem ∧ K.HasChromatic (aleph 1) ∧
+      ¬ G.Embeds K ∧ ¬ H.Embeds K
+
+=== Repo #1177 part3 ===
+∀ (G : FTS) (kappa : Cardinal), aleph0 < kappa →
+  G.FGnonempty kappa → ∀ (lam : Cardinal), aleph0 < lam → G.FGnonempty lam
+
+=== FC #593 (erdos_593) ===
+{p : Σ n : ℕ, UniformHypergraph (Fin n) 3 | p.2.IsObligatory} = erdos_593.answer
+(where erdos_593.answer : Set ((n : ℕ) × UniformHypergraph (Fin n) 3) := sorry)
+
+=== FC #1177 parts ===
+i: ∀ (W : Type) [Fintype W] (G : UniformHypergraph W 3),
+    G.HasAvoidingChromaticCardinal aleph1 →
+      ∃ (V : Type) (_ : DecidableEq V) (X : UniformHypergraph V 3),
+        X.chromaticCardinal = aleph1 ∧ ¬ G.Appears X ∧
+        Cardinal.mk V ≤ (2)^((2)^aleph0)
+
+ii: ¬ ∀ (W U : Type) [Fintype W] [Fintype U]
+    (G : UniformHypergraph W 3) (H : UniformHypergraph U 3),
+    G.HasAvoidingChromaticCardinal aleph1 → H.HasAvoidingChromaticCardinal aleph1 →
+      ∃ (V : Type) (_ : DecidableEq V) (X : UniformHypergraph V 3),
+        X.chromaticCardinal = aleph1 ∧ ¬ G.Appears X ∧ ¬ H.Appears X
+
+iii: ∀ (W : Type) [Fintype W] (G : UniformHypergraph W 3)
+    (κ μ : Cardinal), aleph0 < κ → aleph0 < μ →
+      G.HasAvoidingChromaticCardinal κ → G.HasAvoidingChromaticCardinal μ
+
+=== Mapping / definitional differences ===
+- FC uses labelled finite hypergraphs on Fin n / Fintype W; repo uses FTS (finite triple system) with Hypergraph W. The repo's certificate quantifies over all FTS (finite), matching the mathematical statement.
+- FC 593 is stated as a characterization equality with an unspecified answer set (research open); the repo proves the explicit classification (Bclass / IntrinsicObligatory), which is the claimed resolution.
+- FC #1177 part ii negates a universal intersection claim; repo proves existence of two G,H with nonempty avoidance classes but no common member — equivalent.
+- FC uses chromaticCardinal = aleph1 (exact); repo uses HasChromatic aleph1 / FGnonempty. Semantically aligned.
+- FC requires DecidableEq V for V; repo requires Type u with cardinals; no substantive difference.
+- FC is Lean v4.35 (survey/fc); repo is v4.28. A compiled FC adapter was NOT built (toolchain/version mismatch and dependency closure not available in this workspace). Relied on verbatim statement comparison + repo's own certificate interface. No comparator config or transitive certificate shipped in the repo (checked: no comparator files found).
+
+=== FC commit === d4399c9755950c03b62b547218037120d8d73865
+=== Repo commit === 5dcb6e4906df03f2e4294b21be73b55db7736f5a
