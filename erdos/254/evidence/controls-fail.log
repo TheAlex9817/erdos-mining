@@ -1,0 +1,12 @@
+Adapter/ControlsFail.lean:15:2: error: Type mismatch
+  erdos_254
+has type
+  ∀ (A : Set ℕ),
+    (Tendsto (fun x => (A ∩ Icc 1 (2 * x)).ncard - (A ∩ Icc 1 x).ncard) atTop atTop ∧
+        ∀ (θ : ℝ), 0 < θ → θ < 1 → ¬Summable fun n => distToNearestInt (θ * ↑↑n)) →
+      ∀ᶠ (m : ℕ) in atTop, IsSumOfDistinct A m
+but is expected to have type
+  ∀ (A : Set ℕ),
+    (Tendsto (fun x => (A ∩ Icc 1 (2 * x)).ncard - (A ∩ Icc 1 x).ncard) atTop atTop ∧
+        ∀ (θ : ℝ), 0 < θ → θ < 1 → ¬Summable fun n => distToNearestInt (θ * ↑↑n)) →
+      ∀ᶠ (m : ℕ) in atTop, ¬IsSumOfDistinct A m

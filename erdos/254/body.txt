@@ -1,0 +1,40 @@
+Problem #254 (https://www.erdosproblems.com/254): let A subset N such that
+|A cap [1,2x]| - |A cap [1,x]| -> infinity as x -> infinity and
+sum_{n in A} {theta n} = infinity for every theta in (0,1), where {x} is the
+distance of x from the nearest integer. Then every sufficiently large integer is
+the sum of distinct elements of A. Cassels proved it under stronger hypotheses;
+the starfleet proof claims the full statement.
+
+What I did: I independently replayed the Lean proof by Star Fleet Math (Colin
+Snyder) in williamjblair/lean-proofs at commit 4f915a323443bfb1709a6805a013812016dca88a,
+directory starfleet/erdos-254 (58 modules, 6835 lines; terminal theorem
+Erdos254.erdos_254 in Research/Basic.lean, statement pinned in
+Research/Statement.lean). With Lean 4.31.0 and Mathlib fabf563a,
+`LEAN_NUM_THREADS=1 lake build` finished 8617 jobs with exit 0 in 6m45s wall
+(serial, niced; an earlier attempt killed by the machine's resource guard is kept
+in the log, rc=143, no error printed). A scan of the source for sorry, admit,
+axiom, unsafe, native_decide, implemented_by, opaque and extern returned 0 hits
+in Research, Research.lean, Audit.lean and Adapter/FC254.lean (one planted sorry
+in the negative control). #print axioms reports exactly propext, Classical.choice
+and Quot.sound for Erdos254.erdos_254.
+
+Formal Conjectures (FormalConjectures/ErdosProblems/254.lean) states the problem
+with distToNearestInt x = |x - round x|, Set.Icc counting and non-Summable phase
+hypotheses, concluding forall eventually m, IsSumOfDistinct A m. I wrote an
+adapter, Adapter/FC254.lean, proving that exact proposition erdos_254 with the
+same three standard axioms by bridging distToNearestInt to nearestIntegerDistance,
+countingFunction to ncard, non-summability to Tendsto of phase partial sums, and
+IsComplete to eventually; the full mapping is in the evidence. Negative controls:
+a planted sorry reports sorryAx; replacing the conclusion by negated
+IsSumOfDistinct is rejected by the type checker (type mismatch, rc=1).
+
+Honest scope: the mathematical proof and the Lean proof are Star Fleet Math's
+(Colin Snyder); the replay, axiom audit, Formal Conjectures adapter and evidence
+package are mine. Mathlib was reused from its prebuilt cache; I did not run
+leanchecker --fresh over the closure (skipped for resource reasons on this shared
+14 GB machine), and I replayed the Lean formalization, not the prose mathematics
+line by line.
+
+Check: evidence logs, adapter sources, statement mapping and a sha256 manifest are at
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/254 (README.md has the
+exact commands).

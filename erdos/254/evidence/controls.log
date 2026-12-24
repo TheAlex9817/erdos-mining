@@ -1,0 +1,2 @@
+Adapter/Controls.lean:10:8: warning: declaration uses `sorry`
+'FC254.control_planted_sorry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

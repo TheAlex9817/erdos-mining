@@ -1,0 +1,17 @@
+date: 2026-12-23T21:12:47Z
+host: fedora
+Linux fedora 7.3.8-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026 x86_64 GNU/Linux
+cpu:  AMD Ryzen 7 4800H with Radeon Graphics
+cores: 16
+
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       7,8Gi       240Mi       462Mi       7,7Gi       7,2Gi
+Swap:           11Gi       9,3Gi       2,7Gi
+
+lean: project toolchain leanprover/lean4:v4.31.0 (selected by lean-toolchain; the default elan toolchain on PATH reports 4.37.1 and is not used inside the project)
+lake: Lake 5.0.0 bundled with the v4.31.0 toolchain
+toolchain file: leanprover/lean4:v4.31.0
+source repo: williamjblair/lean-proofs @ 4f915a323443bfb1709a6805a013812016dca88a
+mathlib rev: fabf563a7c95a166b8d7b6efca11c8b4dc9d911f
+packages: shared from erdos-130/.lake/packages by symlink (lake-manifest.json byte-identical across 130/254/267/394)
+FC mirror: /home/alexis/Documentos/git/General/erdos/survey/fc @ d4399c9755950c03b62b547218037120d8d73865 (Lean v4.35)

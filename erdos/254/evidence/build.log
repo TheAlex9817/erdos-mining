@@ -1,0 +1,89 @@
+⚠ [8559/8617] Replayed Research.ZModParseval
+warning: Research/ZModParseval.lean:52:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Research/ZModParseval.lean:108:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8561/8617] Built Research.CesaroGeometric (46s)
+✔ [8562/8617] Built Research.AtomicDecomposition (6.6s)
+✔ [8563/8617] Built Research.FiniteCyclicSpectral (7.1s)
+⚠ [8564/8617] Built Research.DenseChunk (6.1s)
+warning: Research/DenseChunk.lean:41:16: This simp argument is unused:
+  hcR
+
+Hint: Omit it from the simp argument list.
+  simp [hcR̵,̵ ̵h̵c̵lo, hchi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8565/8617] Built Research.CrossAlignment (5.0s)
+warning: Research/CrossAlignment.lean:47:55: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.card_product, Finset.card_range,̵ ̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵] at havg
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8566/8617] Built Research.SyndeticDensityBlocks (6.0s)
+✔ [8567/8617] Built Research.TailModularCoverage (6.7s)
+✔ [8568/8617] Built Research.CompactSemigroup (6.1s)
+✔ [8569/8617] Built Research.TailSemigroup (6.4s)
+✔ [8570/8617] Built Research.BalancedReservation (7.2s)
+✔ [8571/8617] Built Research.FiniteCoinCover (6.2s)
+✔ [8572/8617] Built Research.GrowthPartition (7.1s)
+✔ [8573/8617] Built Research.PiecewiseAssembly (6.3s)
+✔ [8574/8617] Built Research.Statement (5.4s)
+✔ [8575/8617] Built Research.AtomlessWiener (6.8s)
+⚠ [8576/8617] Built Research.CyclicSpectralLimit (6.9s)
+warning: Research/CyclicSpectralLimit.lean:27:25: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Research/CyclicSpectralLimit.lean:31:5: Variable name `hcorr_nonneg` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8577/8617] Built Research.VariableReservation (7.4s)
+✔ [8578/8617] Built Research.InfiniteCoinCover (6.1s)
+✔ [8579/8617] Built Research.CompactCorrectionCover (6.2s)
+✔ [8580/8617] Built Research.FiniteEmbeddingPiecewiseBohrOrbit (6.6s)
+✔ [8581/8617] Built Research.CesaroErrorThick (8.2s)
+✔ [8582/8617] Built Research.CirclePiecewiseToAddCircle (6.4s)
+✔ [8583/8617] Built Research.PiecewiseFiniteEmbedding (5.9s)
+✔ [8584/8617] Built Research.PhaseEscape (6.4s)
+✔ [8585/8617] Built Research.Negative (6.1s)
+✔ [8586/8617] Built Research.Growth (5.2s)
+✔ [8587/8617] Built Research.SpectralWienerDecomposition (6.2s)
+✔ [8588/8617] Built Research.IndicatorCyclicLimit (6.8s)
+✔ [8589/8617] Built Research.GrowingReservation (6.1s)
+✔ [8590/8617] Built Research.ReserveGrowth (6.0s)
+✔ [8591/8617] Built Research.FourSyndeticClasses (5.5s)
+✔ [8592/8617] Built Research.ConditionalBohrCriterion (5.6s)
+✔ [8593/8617] Built Research.CircleEscape (5.8s)
+✔ [8594/8617] Built Research.PhaseShellDecomposition (6.0s)
+✔ [8595/8617] Built Research.CountableConvergencePhases (8.6s)
+✔ [8596/8617] Built Research.AtomicBohrLower (7.1s)
+✔ [8597/8617] Built Research.FiniteBlockSpectral (6.1s)
+✔ [8598/8617] Built Research.CanonicalCountableReserve (5.8s)
+✔ [8599/8617] Built Research.CircleDensity (5.9s)
+✔ [8600/8617] Built Research.PowerShellCountablePhases (8.1s)
+✔ [8601/8617] Built Research.SpectralAlmostBohr (5.8s)
+✔ [8602/8617] Built Research.SyndeticCrossSpectralEmbedding (7.8s)
+✔ [8603/8617] Built Research.CountablePhaseSyndeticReserve (5.7s)
+✔ [8604/8617] Built Research.IrrationalDensity (5.6s)
+✔ [8605/8617] Built Research.ReserveComplementPhase (5.0s)
+✔ [8606/8617] Built Research.ScalarOrbit (6.2s)
+✔ [8607/8617] Built Research.UniversalCorrectionPartition (6.5s)
+✔ [8608/8617] Built Research.TorusOrbit (7.2s)
+✔ [8609/8617] Built Research.DisjointCriterionDecomposition (5.8s)
+✔ [8610/8617] Built Research.TorusCorrectionGroup (6.2s)
+✔ [8611/8617] Built Research.ConditionalFinalAssembly (6.2s)
+✔ [8612/8617] Built Research.GeneralBFWReduction (5.0s)
+✔ [8613/8617] Built Research.BFWFromSpectral (7.1s)
+✔ [8614/8617] Built Research.FinalProof (5.6s)
+✔ [8615/8617] Built Research.Basic (5.5s)
+✔ [8616/8617] Built Research (5.5s)
+Build completed successfully (8617 jobs).
+RC=0 wall=405s
