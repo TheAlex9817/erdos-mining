@@ -1,0 +1,2 @@
+$ nice -n 10 env OMP_NUM_THREADS=2 SCRATCH_DIR=/tmp/opencode/452c python3 code/compute.py
+$ nice -n 10 env OMP_NUM_THREADS=2 python3 code/witnesses.py

@@ -1,0 +1,15 @@
+Partial computational contribution to Erdos problem #452 / OEIS A400378 (extension of erdos/452b).
+
+Definition: omega(k)=number of distinct prime divisors of k; good(k) iff omega(k) > ln(ln(k)); a(n)=maximum length of a run of consecutive good integers in [n,2n].
+
+New exact values for n=1,000,001..5,000,000 (4,000,000 new values), extending OEIS b-file (n=2..101), erdos/452 (102..5000) and erdos/452b (5001..1e6). New-range min a=17, max a=25; a(n)=25 for all n in [3,659,912, 5,000,000] (1,340,089 values); first at n=3,659,912 with witness run [7,319,800, 7,319,824]. Global maximum over 2..5,000,000 remains 29 at the same 653 indices in [680,1332] (witness [1332,1360]).
+
+Method: linear omega sieve to 2N, run decomposition and heap scan; compute 54.79 s.
+
+What we checked: independent verify.py recomputes omega by prime sieve + multiples to 10,000,000 and compares: OEIS prefix 2..101 (0 mismatches), 452 range 102..5000 (0), 452b range 5001..1e6 (0), new CSV 1,000,001..5,000,000 (0); min boundary distance 1.4887e-5 at k=1618; factorization checks of witness runs [1332,1360], [1039430,1039452], [7319800,7319824] OK; global max 29 count 653. Logs/verify.log DONE.
+
+Not checked: range limited to 5e6; no new global maximum beyond 29; no formal proof of floating boundary beyond exhaustive gap check.
+
+Context: OEIS A400378 (https://oeis.org/A400378), prior packages erdos/452 and erdos/452b. New data: 4M exact values n=1,000,001..5,000,000.
+
+claim=partial

@@ -1,0 +1,8 @@
+sieve done 11.44557237625122
+runs 2620284 done 25.828733444213867
+compute done 53.64880108833313
+new range 1000001 5000000 min 17 max 25
+global max 29 num indices 653
+csv written /home/alexis/Documentos/git/General/erdos/452c/results/a_values_1000001_5000000.csv
+summary written
+done

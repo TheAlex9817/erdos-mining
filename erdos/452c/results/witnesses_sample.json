@@ -1,0 +1,44 @@
+[
+  {
+    "n": 3659912,
+    "a": 25,
+    "witness_start": 7319800,
+    "witness_end": 7319824
+  },
+  {
+    "n": 4329956,
+    "a": 25,
+    "witness_start": 7319800,
+    "witness_end": 7319824
+  },
+  {
+    "n": 5000000,
+    "a": 25,
+    "witness_start": 7319800,
+    "witness_end": 7319824
+  },
+  {
+    "n": 1000001,
+    "a": 23,
+    "witness_start": 1039430,
+    "witness_end": 1039452
+  },
+  {
+    "n": 5000000,
+    "a": 25,
+    "witness_start": 7319800,
+    "witness_end": 7319824
+  },
+  {
+    "n": 680,
+    "a": 29,
+    "witness_start": 1332,
+    "witness_end": 1360
+  },
+  {
+    "n": 1332,
+    "a": 29,
+    "witness_start": 1332,
+    "witness_end": 1360
+  }
+]

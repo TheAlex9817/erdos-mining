@@ -1,0 +1,33 @@
+$ nice -n 10 env OMP_NUM_THREADS=2 python3 independent/verify.py
+omega done 15.929447174072266
+a computed 56.39668893814087
+OEIS prefix n=2..101 mismatches: 0 of 100
+vs 452 n=102..5000 mismatches: 0
+vs 452b n=5001..1000000 mismatches: 0
+vs new 452c CSV n=1000001..5000000 mismatches: 0
+min boundary diff: 1.4887169558219782e-05 at k= 1618 omega= 2
+run [1332,1360] factorization check: OK
+run [1039430,1039452] factorization check: OK
+run [7319800,7319824] factorization check: OK
+run [7319800,7319824] factorization check: OK
+run [7319800,7319824] factorization check: OK
+run [1039430,1039452] factorization check: OK
+run [7319800,7319824] factorization check: OK
+run [1332,1360] factorization check: OK
+run [1332,1360] factorization check: OK
+global max 29 count 653 range 680 1332
+{
+  "oeis_mismatches": 0,
+  "vs_452_mismatches": 0,
+  "vs_452b_mismatches": 0,
+  "vs_452c_csv_mismatches": 0,
+  "min_boundary_diff": 1.4887169558219782e-05,
+  "min_boundary_k": 1618,
+  "global_max": 29,
+  "global_max_count": 653,
+  "global_max_first": 680,
+  "global_max_last": 1332,
+  "runtime_sec": 69.32
+}
+DONE
+elapsed=70.69 maxrss=718812
