@@ -1,0 +1,19 @@
+== SAT (CaDiCaL) feasibility attempts for additive 2-bases ==
+encoder: code/sat_basis.py (pair Tseitin vars + coverage clauses + Sinz sequential at-most-k counter); solver: ../tools/bin/cadical
+
+sanity check against exact R(11)=46:
+$ nice -n 10 python3 code/sat_basis.py 46 11 --solve --timeout 60
+L=46 k=11 status=SAT time=0.43s
+size=11 A=[0, 1, 2, 5, 7, 11, 15, 19, 21, 22, 24]
+verified_prefix=46
+$ nice -n 10 python3 code/sat_basis.py 47 11 --solve --timeout 60
+L=47 k=11 status=UNSAT time=0.49s
+
+target cases for k=26 (decision: does a 26-element basis cover 0..L?):
+$ nice -n 10 python3 code/sat_basis.py 229 26 --solve --timeout 60
+L=229 k=26 status=TIMEOUT time=60.11s
+$ nice -n 10 python3 code/sat_basis.py 230 26 --solve --timeout 60
+L=230 k=26 status=TIMEOUT time=60.11s
+
+Earlier identical run at L=229 with 150 s timeout returned: L=229 k=26 status=TIMEOUT time=150.12s (no SAT/UNSAT).
+Earlier identical run at L=230 with 120 s timeout returned: L=230 k=26 status=TIMEOUT time=120.12s (no SAT/UNSAT).

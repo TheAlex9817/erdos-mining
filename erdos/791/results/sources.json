@@ -1,0 +1,61 @@
+{
+  "fetched_utc": "2026-12-25",
+  "mathmining": {
+    "url": "https://mathmining.xyz/",
+    "snapshot_sha256": "c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d",
+    "raw_rows": 1712,
+    "raw_problems": 531,
+    "rows_for_791": [],
+    "noorig_entries": 160,
+    "noorig_contains_791": false,
+    "thealex9817_rows_total": 91,
+    "thealex9817_rows_for_791": 0,
+    "conclusion": "problem 791 absent from RAW/NOORIG and has no thealex9817 ruby"
+  },
+  "erdosproblems": {
+    "url": "https://www.erdosproblems.com/791",
+    "snapshot_sha256": "9e8aa08c5fa2dbfafefc03eaf5916f7dedfa8eaae764eb05e070ee99f65f64d8",
+    "statement": "Let g(n) be minimal such that there exists A subset {0,...,n} of size g(n) with {0,...,n} subset A+A. Estimate g(n). In particular is it true that g(n) ~ 2 n^{1/2}?",
+    "known_bounds": "(2.181...+o(1))n <= g(n)^2 <= (3.458...+o(1))n (Yu 2015; Kohonen 2017)",
+    "oeis_link": "A066063",
+    "last_edited": "24 September 2025"
+  },
+  "erdosproblemaday": {
+    "problem_url": "https://erdosproblemaday.com/problem/791",
+    "problem_sha256": "d867233bdc518fcbd8d6b1c43546aa7259453a8b86136b9d3b4fabb43f48ce15",
+    "report_url": "https://erdosproblemaday.com/report/791",
+    "report_sha256": "a3a6e4156861528bbc5606948aff12d8f2a1105957bfe97dfe73208e5dba6073",
+    "report_date": "2026-07-27",
+    "report_claim": "independently verified the exact table g(n) for every 0<=n<=65; #791 remains open between the Yu and Kohonen asymptotic constants",
+    "report_dual_note": "R(k)=max{N: exists A subset N_0, |A|<=k, [0,N] subset A+A}; g(n)=min{k: R(k)>=n}; R(1..13)=(0,2,4,8,12,16,20,26,32,40,46,54,64); Kohonen's 2017 paper states the dual maximal ranges are known through R(25)=212",
+    "submissions_url": "https://erdosproblemaday.com/submissions?problem=791",
+    "submissions_sha256": "89092ec4e50cfde1374e4d0d15004fa446b151d83c8fe348a7dbbfc4a0c66df4",
+    "submissions_791_mentions": 0
+  },
+  "oeis_A066063": {
+    "url": "https://oeis.org/A066063",
+    "page_sha256": "a04e2453a91418e84b656f9444e3c1d0e33120e9126286347822ffcf7ee7b15b",
+    "bfile_url": "https://oeis.org/A066063/b066063.txt",
+    "bfile_sha256": "e0fa56d166a3b442860a8040b943bf22be563d0c5e572391a6ecb50d7a4794da",
+    "bfile_terms": "n=0..65, 66 terms, ending a(65)=14",
+    "extensions": "a(27)-a(50) from Rob Pratt (2020-08-13); a(51)-a(65) from Paul Muljadi (2026-12-04)",
+    "page_last_modified": "December 25 15:48 EST 2026"
+  },
+  "oeis_A001212": {
+    "url": "https://oeis.org/A001212",
+    "page_sha256": "74609924e89751b084a0b5f42e1a2092f5f2520249dead8b89fc8dabec5abf21",
+    "bfile_url": "https://oeis.org/A001212/b001212.txt",
+    "bfile_sha256": "419b1fd1cf0369b6840c8f390100b344efaba39206ba02b50a943b6a5d919363",
+    "bfile_terms": "i=1..24, values 2,4,8,12,16,20,26,32,40,46,54,64,72,80,92,104,116,128,140,152,164,180,196,212",
+    "description": "a(n) = solution to the postage stamp problem with n denominations and 2 stamps; equivalently maximum range R(n+1) of an (n+1)-element additive 2-basis including 0",
+    "mapping": "g(n) = 1 + smallest i with A001212(i) >= n (n>0), from OEIS comment by Tim Peters (2006)"
+  },
+  "kohonen2014": {
+    "url": "https://arxiv.org/abs/1403.5945",
+    "pdf_sha256": "16ff3ea0de780fce7e5d44f35dbf2b60c0266e8af08189c850d3edc45cf1ccf1",
+    "title": "A meet-in-the-middle algorithm for finding extremal restricted additive 2-bases",
+    "journal": "Journal of Integer Sequences 17 (2014), Article 14.6.8",
+    "tables": "Table 1 (k=10 nonrestricted range 46), Table 2 (extremal restricted bases k=1..24, with n*2(k)=n2(k) except k=10), Table 3 (extremal restricted bases k=25..41, ranges 228,244,262,280,298,316,338,360,382,404,426,448,470,492,514,536,562)",
+    "frontier_note": "All extremal bases of lengths k<=24 are known; general n2(k) for k>=25 is not known (restricted ranges in Table 3 are lower bounds)."
+  }
+}

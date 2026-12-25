@@ -1,0 +1,78 @@
+== source snapshot audit (commands + outputs) ==
+fetch date (UTC): 2026-12-25
+scratch: /tmp/opencode/791
+
+$ curl -sS -L -m 60 -o /tmp/opencode/791/mm.html https://mathmining.xyz/
+$ curl -sS -L -m 60 -o /tmp/opencode/791/ep791.html https://www.erdosproblems.com/791
+$ curl -sS -L -m 60 -o /tmp/opencode/791/epad791.html https://erdosproblemaday.com/problem/791
+$ curl -sS -L -m 60 -o /tmp/opencode/791/epad_report791.html https://erdosproblemaday.com/report/791
+$ curl -sS -L -m 60 -o /tmp/opencode/791/epad_submissions791.html "https://erdosproblemaday.com/submissions?problem=791"
+$ curl -sS -L -m 60 -o /tmp/opencode/791/oeis_a066063.html https://oeis.org/A066063
+$ curl -sS -L -m 60 -o /tmp/opencode/791/b066063.txt https://oeis.org/A066063/b066063.txt
+$ curl -sS -L -m 60 -o /tmp/opencode/791/a001212.html https://oeis.org/A001212
+$ curl -sS -L -m 60 -o /tmp/opencode/791/b001212.txt https://oeis.org/A001212/b001212.txt
+$ curl -sS -L -m 60 -o /tmp/opencode/791/work/kohonen2014.pdf https://arxiv.org/pdf/1403.5945
+$ curl -sS -L -m 60 -o /tmp/opencode/791/kohonen_1403.5945.html https://arxiv.org/abs/1403.5945
+
+$ sha256sum /tmp/opencode/791/*.html /tmp/opencode/791/*.txt /tmp/opencode/791/work/kohonen2014.pdf
+c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d  mm.html
+9e8aa08c5fa2dbfafefc03eaf5916f7dedfa8eaae764eb05e070ee99f65f64d8  ep791.html
+d867233bdc518fcbd8d6b1c43546aa7259453a8b86136b9d3b4fabb43f48ce15  epad791.html
+a3a6e4156861528bbc5606948aff12d8f2a1105957bfe97dfe73208e5dba6073  epad_report791.html
+89092ec4e50cfde1374e4d0d15004fa446b151d83c8fe348a7dbbfc4a0c66df4  epad_submissions791.html
+a04e2453a91418e84b656f9444e3c1d0e33120e9126286347822ffcf7ee7b15b  oeis_a066063.html
+e0fa56d166a3b442860a8040b943bf22be563d0c5e572391a6ecb50d7a4794da  b066063.txt
+74609924e89751b084a0b5f42e1a2092f5f2520249dead8b89fc8dabec5abf21  a001212.html
+419b1fd1cf0369b6840c8f390100b344efaba39206ba02b50a943b6a5d919363  b001212.txt
+16ff3ea0de780fce7e5d44f35dbf2b60c0266e8af08189c850d3edc45cf1ccf1  kohonen2014.pdf
+
+MathMining parse (const RAW / const NOORIG):
+$ python3 - <<'PY'
+import re,json
+t=open('/tmp/opencode/791/mm.html',encoding='utf-8',errors='replace').read()
+raw=re.search(r'const RAW\s*=\s*`([^`]*)`',t,flags=re.S).group(1)
+rows=[r for r in raw.strip().split('\n') if r.strip()]
+print('RAW rows',len(rows),'problems',len(set(r.split('|')[1] for r in rows)))
+print('791 rows',[r for r in rows if len(r.split('|'))>1 and r.split('|')[1]=='791'])
+noorig=json.loads(re.search(r'const NOORIG\s*=\s*(\{.*?\})\s*;',t,flags=re.S).group(1))
+print('NOORIG entries',len(noorig),'keys with 791',[k for k in noorig if '791' in k])
+print('thealex rows',len([r for r in rows if r.split('|')[3]=='thealex9817']),'791',[r for r in rows if r.split('|')[3]=='thealex9817' and r.split('|')[1]=='791'])
+PY
+RAW rows 1712 problems 531
+791 rows []
+NOORIG entries 160 keys with 791 []
+thealex rows 91 791 []
+Conclusion: problem 791 is absent from MathMining RAW/NOORIG, and thealex9817 has no existing row for 791 (first-ruby).
+
+erdosproblems.com/791 (text extract):
+- Statement: Let g(n) be minimal such that there exists A subset {0,...,n} of size g(n) with {0,...,n} subset A+A. Estimate g(n). In particular is it true that g(n) ~ 2 n^{1/2}?
+- Known bounds on page: (2.181...+o(1))n <= g(n)^2 <= (3.458...+o(1))n (Yu 2015; Kohonen 2017)
+- OEIS A066063; page last edited 24 September 2025; marked open in local problems.yaml.
+
+erdosproblemaday.com/problem/791 (text extract):
+- Status OPEN (database updated 2025-08-31); OEIS A066063.
+- Attempts: "WORKING REPORT BY THIS SITE · JUL 27, 2026: independently verified the exact table g(n) for every 0<=n<=65; #791 remains open between the Yu and Kohonen asymptotic constants. PARTIAL"
+- Submissions page grep "791": 0 matches (no reader submissions for 791 in snapshot).
+
+erdosproblemaday.com/report/791 (working report, dated 2026-07-27):
+- Reports exact table g(n) for 0<=n<=65 via dual R(k)=max{N: exists A subset N_0, |A|<=k, [0,N] subset A+A}, g(n)=min{k:R(k)>=n}.
+- R(1..13)=(0,2,4,8,12,16,20,26,32,40,46,54,64); exact search counts and 96.16 CPU s.
+- "Kohonen's 2017 paper states that the dual maximal ranges are known through R(25)=212."
+- Notes OEIS A066063 listed terms only through n=50 at time of report (since extended to 65 by Muljadi on 2026-12-04).
+
+OEIS A066063:
+- b-file snapshot results/oeis_a066063_b066063.txt: 66 terms n=0..65; a(0)=1, a(65)=14.
+- EXTENSIONS: a(27)-a(50) from Rob Pratt (Aug 13 2020); a(51)-a(65) from Paul Muljadi (Dec 04 2026).
+- Page last modified December 25 15:48 EST 2026.
+
+OEIS A001212:
+- b-file snapshot results/oeis_a001212_b001212.txt: i=1..24, values 2,4,8,12,16,20,26,32,40,46,54,64,72,80,92,104,116,128,140,152,164,180,196,212.
+- Description: solution to postage stamp problem with n denominations and 2 stamps.
+- Comment (Tim Peters, 2006): for n>0, A066063(n) = 1 + smallest i such that A001212(i) >= n.
+
+Kohonen (2014), arXiv:1403.5945 / JIS 17 (2014) 14.6.8:
+- Defines basis A_k={0=a0<...<a_k}, zero not counted in length k; n2(k)=max range.
+- All extremal bases of lengths k<=24 known; restricted extremal ranges n*2(k)=n2(k) except k=10 (n*2(10)=44 < n2(10)=46).
+- Table 1: k=10 nonrestricted extremal basis {0,1,2,3,7,11,15,19,21,22,24} range 46.
+- Table 2: extremal restricted bases k=1..24 (range 212 at k=24 = R(25)).
+- Table 3: extremal restricted bases k=25..41 (range 228,244,262,280,298,316,338,360,382,404,426,448,470,492,514,536,562). These are lower bounds R(k+1)>=range; general n2(k) for k>=25 is stated unknown.

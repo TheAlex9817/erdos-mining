@@ -1,0 +1,111 @@
+== exhaustive C DFS verification of R(m) = A001212(m-1) ==
+build:
+$ gcc -O3 -march=native -o /tmp/opencode/791/work/exact_dfs code/exact_dfs.c
+build ok
+
+--- m=2 exact R(m)=2 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 2 2
+m=2 N=2 status=FEASIBLE nodes=1
+witness_size=2 witness=0,1
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 2 3
+m=2 N=3 status=INFEASIBLE nodes=1
+exit=10 (10=INFEASIBLE)
+--- m=3 exact R(m)=4 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 3 4
+m=3 N=4 status=FEASIBLE nodes=2
+witness_size=3 witness=0,1,3
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 3 5
+m=3 N=5 status=INFEASIBLE nodes=3
+exit=10 (10=INFEASIBLE)
+--- m=4 exact R(m)=8 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 4 8
+m=4 N=8 status=FEASIBLE nodes=4
+witness_size=4 witness=0,1,3,4
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 4 9
+m=4 N=9 status=INFEASIBLE nodes=6
+exit=10 (10=INFEASIBLE)
+--- m=5 exact R(m)=12 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 5 12
+m=5 N=12 status=FEASIBLE nodes=5
+witness_size=5 witness=0,1,3,5,6
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 5 13
+m=5 N=13 status=INFEASIBLE nodes=21
+exit=10 (10=INFEASIBLE)
+--- m=6 exact R(m)=16 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 6 16
+m=6 N=16 status=FEASIBLE nodes=6
+witness_size=6 witness=0,1,3,5,7,8
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 6 17
+m=6 N=17 status=INFEASIBLE nodes=81
+exit=10 (10=INFEASIBLE)
+--- m=7 exact R(m)=20 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 7 20
+m=7 N=20 status=FEASIBLE nodes=7
+witness_size=7 witness=0,1,3,5,7,9,10
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 7 21
+m=7 N=21 status=INFEASIBLE nodes=399
+exit=10 (10=INFEASIBLE)
+--- m=8 exact R(m)=26 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 8 26
+m=8 N=26 status=FEASIBLE nodes=29
+witness_size=8 witness=0,1,3,5,7,8,17,18
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 8 27
+m=8 N=27 status=INFEASIBLE nodes=1624
+exit=10 (10=INFEASIBLE)
+--- m=9 exact R(m)=32 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 9 32
+m=9 N=32 status=FEASIBLE nodes=25
+witness_size=9 witness=0,1,3,5,7,9,10,21,22
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 9 33
+m=9 N=33 status=INFEASIBLE nodes=7486
+exit=10 (10=INFEASIBLE)
+--- m=10 exact R(m)=40 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 10 40
+m=10 N=40 status=FEASIBLE nodes=9503
+witness_size=10 witness=0,1,3,4,9,11,16,17,19,20
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 10 41
+m=10 N=41 status=INFEASIBLE nodes=24625
+exit=10 (10=INFEASIBLE)
+--- m=11 exact R(m)=46 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 11 46
+m=11 N=46 status=FEASIBLE nodes=128525
+witness_size=11 witness=0,1,2,3,7,11,15,19,21,22,24
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 11 47
+m=11 N=47 status=INFEASIBLE nodes=180776
+exit=10 (10=INFEASIBLE)
+--- m=12 exact R(m)=54 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 12 54
+m=12 N=54 status=FEASIBLE nodes=133836
+witness_size=12 witness=0,1,3,5,6,13,14,21,22,24,26,27
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 12 55
+m=12 N=55 status=INFEASIBLE nodes=907835
+exit=10 (10=INFEASIBLE)
+--- m=13 exact R(m)=64 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 13 64
+m=13 N=64 status=FEASIBLE nodes=1298226
+witness_size=13 witness=0,1,3,4,9,11,16,21,23,28,29,31,32
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 13 65
+m=13 N=65 status=INFEASIBLE nodes=3293675
+exit=10 (10=INFEASIBLE)
+--- m=14 exact R(m)=72 ---
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 14 72
+m=14 N=72 status=FEASIBLE nodes=14377651
+witness_size=14 witness=0,1,3,4,9,11,16,20,25,27,32,33,35,36
+exit=0
+$ nice -n 10 /tmp/opencode/791/work/exact_dfs 14 73
+m=14 N=73 status=INFEASIBLE nodes=60221101
+Command exited with non-zero status 10
+time=74.24 s maxrss=124064 KB
+exit=10 (10=INFEASIBLE)
