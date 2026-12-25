@@ -1,0 +1,88 @@
+Session date: 2026-12-25. Working directories: /home/alexis/Documentos/git/General/erdos/365
+and scratch /tmp/opencode/365. Resource settings: nice -n 10, single-thread environment
+variables (OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1),
+no file above 100 MB, all writes under erdos/365 or /tmp/opencode/365.
+
+Live fetch commands (all HTTP 200; saved under /tmp/opencode/365/live; URLs, byte sizes and
+SHA-256 hashes are recorded in results/live_sources.json):
+
+curl -sS -L --max-time 30 https://mathmining.xyz -o /tmp/opencode/365/live/mathmining.html
+curl -sS -L --max-time 30 https://www.erdosproblems.com/365 -o /tmp/opencode/365/live/erdosproblems.html
+curl -sS -L --max-time 30 https://erdosproblemaday.com/problem/365 -o /tmp/opencode/365/live/epday.html
+curl -sS -L --max-time 30 https://erdosproblemaday.com/report/365 -o /tmp/opencode/365/live/epday_report.html
+curl -sS -L --max-time 30 https://www.erdosproblems.com/history/365 -o /tmp/opencode/365/live/history365.html
+curl -sS -L --max-time 30 https://www.erdosproblems.com/forum/thread/365/proof-claims -o /tmp/opencode/365/live/forum_proof_claims_365.html
+curl -sS -L --max-time 30 https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/365.lean -o /tmp/opencode/365/live/formal_conjectures_365.lean
+curl -sS -L --max-time 30 https://www.primepuzzles.net/problems/prob_053.htm -o /tmp/opencode/365/live/primepuzzles_053.html
+curl -sS -L --max-time 30 https://oeis.org/A060355 -o /tmp/opencode/365/live/oeis_A060355.html
+curl -sS -L --max-time 30 https://oeis.org/A060355/b060355.txt -o /tmp/opencode/365/live/A060355_b.txt
+curl -sS -L --max-time 30 https://oeis.org/A060859 -o /tmp/opencode/365/live/oeis_A060859.html
+curl -sS -L --max-time 30 https://oeis.org/A060859/b060859.txt -o /tmp/opencode/365/live/A060859_b.txt
+curl -sS -L --max-time 30 https://oeis.org/A175155 -o /tmp/opencode/365/live/oeis_A175155.html
+curl -sS -L --max-time 30 https://oeis.org/A175155/b175155.txt -o /tmp/opencode/365/live/A175155_b.txt
+curl -sS -L --max-time 30 "https://oeis.org/search?q=68272646647195749782087&fmt=json" -o /tmp/opencode/365/live/oeis_search_new_term1.json
+curl -sS -L --max-time 30 "https://oeis.org/search?q=1394459165294282090654298769462387200&fmt=json" -o /tmp/opencode/365/live/oeis_search_new_term2.json
+
+Copies of the three OEIS b-files used by the package are in results/:
+cp /tmp/opencode/365/live/A060355_b.txt results/oeis_A060355_b.txt
+cp /tmp/opencode/365/live/A060859_b.txt results/oeis_A060859_b.txt
+cp /tmp/opencode/365/live/A175155_b.txt results/oeis_A175155_b.txt
+
+Live parse command:
+cd /home/alexis/Documentos/git/General/erdos/365
+nice -n 10 python3 code/check_live_sources.py > logs/live_checks.log 2> logs/live_checks.err
+Exit status: 0. Full output in logs/live_checks.log. Key lines:
+mathmining RAW rows: 1712
+mathmining NOORIG keys: 160
+365 rows on mathmining: [{"slug":"2hw4be","problem":"365","date":"2026-12-04","player":"Aryan Hussain Sahir","claimed":"PARTIAL","verdict":"EXPOSITION","in_noorig":false,"noorig_reason":null}]
+365 in NOORIG keys/values: False
+thealex9817 rows total: 91; rows for 365: 0; has thealex9817 ruby for 365: False
+counted ruby rows for 365 (any player): 0
+erdosproblems: statement_present true, first_question_present true, counting_question_present true, oeis_links ["A060355","A060859","A175155"], last_edited "20 December 2026"
+epday: status_open true, database_updated "2025-09-20", mentions_report_partial true, aryan_hussain_sahir_attempt true
+epday_report: outcome_partial true, s10_16_26 true, five_non_square_pairs true, bound_29_100 true, wave_date "2026-07-28"
+OEIS A060355 terms=39 last=3887785221910670811499 (digits=22)
+OEIS A060859 terms=55 last=173458377987059327318194778265794400 (digits=36)
+OEIS A175155 numeric lines=292 last=5067906578018144... (digits=1000)
+primepuzzles Wroblewski rows=5 max_n_digits=129
+primepuzzles Vantieghem x digits=95 factorization_checks=True/True
+wrote results/live_sources.json
+
+Main computation command:
+cd /home/alexis/Documentos/git/General/erdos/365
+nice -n 10 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 /usr/bin/time -v python3 code/pell_extension.py > logs/compute.log 2> logs/compute.time
+Exit status: 0; elapsed 0:00.40; maximum resident set size 16232 kbytes; user time 0.32 s.
+Full output in logs/compute.log. Key lines:
+published A060355 terms canonicalized: 39
+non-d=1 families: [(1, 5), (3, 7), (7, 2), (19, 35), (23, 2), (79, 23), (1022, 57)]
+d=1 families: [2, 3, 5, 6, 7, 10, 11, 14, 15, 21, 46, 430, 1817]
+new certificate rows: 43
+43 rows written (all in results/new_terms.tsv)
+wrote results/new_terms.tsv
+wrote results/summary.json
+wrote results/a060355_canonical.tsv
+wrote results/a060859_families.tsv
+status=OK
+Summary: new_terms_total=43; 43 absent from both A060355 and A060859 b-files;
+left_square_rows_implicit_in_A175155=3; wroblewski_primepuzzles_reproduced=true;
+smallest neither-square beyond A060355 last: n=68272646647195749782087 (23 digits);
+smallest right-square beyond A060859 last: n=1394459165294282090654298769462387200 (37 digits);
+smallest term beyond checked PrimePuzzles max (129 digits): n=102463758474455465931490664257583475133394709354711009227461705329167731194951307702855716386486568009255320422349098480128643200 (129 digits).
+
+Independent verification command:
+cd /home/alexis/Documentos/git/General/erdos/365
+nice -n 10 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 /usr/bin/time -v python3 independent_verification/verify_new_terms.py > logs/independent_verify.log 2> logs/independent_verify.time
+Exit status: 0; elapsed 0:00.18; maximum resident set size 18184 kbytes; user time 0.18 s.
+Output (logs/independent_verify.log):
+checks=1475 failures=0
+new certificate rows verified: 43
+published A060355 canonical rows verified: 39
+published A060859 family rows verified: 55
+largest file in package: 148835 bytes
+status=PASS
+
+Manifest generation command (run last from package root):
+cd /home/alexis/Documentos/git/General/erdos/365 && find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+Verification command (run after generation; output retained at /tmp/opencode/365/manifest_check.log):
+cd /home/alexis/Documentos/git/General/erdos/365 && sha256sum -c manifest.sha256
+Result: all listed files OK (exit status 0).

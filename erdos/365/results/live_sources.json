@@ -1,0 +1,274 @@
+{
+  "checked_utc": "2026-12-25",
+  "source_files": {
+    "mathmining.html": {
+      "url": "https://mathmining.xyz",
+      "present": true,
+      "bytes": 484856,
+      "sha256": "c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d"
+    },
+    "erdosproblems.html": {
+      "url": "https://www.erdosproblems.com/365",
+      "present": true,
+      "bytes": 30045,
+      "sha256": "4327fa2679f928a7d61d66602ab23b6dfef76741b2f60c458bfc80d2ca0e95ac"
+    },
+    "epday.html": {
+      "url": "https://erdosproblemaday.com/problem/365",
+      "present": true,
+      "bytes": 56008,
+      "sha256": "5886ed1b6341a146a888ff6f36ee105333deb51c9647c2e6fa5f59f6ead169e9"
+    },
+    "epday_report.html": {
+      "url": "https://erdosproblemaday.com/report/365",
+      "present": true,
+      "bytes": 68013,
+      "sha256": "24c19c6b3e1fffc8021f2e991a31fa7e3172ec530c13c3f33f0ec4ee97cd7b81"
+    },
+    "history365.html": {
+      "url": "https://www.erdosproblems.com/history/365",
+      "present": true,
+      "bytes": 29588,
+      "sha256": "b6b5b31cc8ee37823a8f0693d1af3ebba1ea08299b53a596f78e7fb2b64cbf77"
+    },
+    "forum_proof_claims_365.html": {
+      "url": "https://www.erdosproblems.com/forum/thread/365/proof-claims",
+      "present": true,
+      "bytes": 35679,
+      "sha256": "ada369a4673cdb48d0d7546faa3213a05a1ebeaf84b3f53279482942074ca1ae"
+    },
+    "formal_conjectures_365.lean": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/365.lean",
+      "present": true,
+      "bytes": 3643,
+      "sha256": "1517c6455927b84159b07f4aa81a299bb4422923fec4da551b122237062e082a"
+    },
+    "primepuzzles_053.html": {
+      "url": "https://www.primepuzzles.net/problems/prob_053.htm",
+      "present": true,
+      "bytes": 12863,
+      "sha256": "0f49c67ab5f00acd6985f1c96129802ac4f2716e3c171b601e8bf558bb3db9b7"
+    },
+    "oeis_A060355.html": {
+      "url": "https://oeis.org/A060355",
+      "present": true,
+      "bytes": 25389,
+      "sha256": "a96d2c9dda2ce59cad65e7df39c6da3b6c42c7cc796434fc2cfa92c60fc6fe69"
+    },
+    "A060355_b.txt": {
+      "url": "https://oeis.org/A060355/b060355.txt",
+      "present": true,
+      "bytes": 645,
+      "sha256": "adc4275076b660e4988aa81efc67f6a85715549a541c749c756671e034562be2"
+    },
+    "oeis_A060859.html": {
+      "url": "https://oeis.org/A060859",
+      "present": true,
+      "bytes": 20192,
+      "sha256": "a0f7677f64e624ccb83ab93281ee1aa791038dba4f77eeddd5998997ac50469a"
+    },
+    "A060859_b.txt": {
+      "url": "https://oeis.org/A060859/b060859.txt",
+      "present": true,
+      "bytes": 1306,
+      "sha256": "365eb4916fe19c86d028179a11687760edf146b1461915ac8afab3e88add42f1"
+    },
+    "oeis_A175155.html": {
+      "url": "https://oeis.org/A175155",
+      "present": true,
+      "bytes": 27599,
+      "sha256": "38999eb044d209d5ebb331e4acbc9e3b8e49dc56eda1a4790addea5622dbb074"
+    },
+    "A175155_b.txt": {
+      "url": "https://oeis.org/A175155/b175155.txt",
+      "present": true,
+      "bytes": 148835,
+      "sha256": "8c11eade06c93d96f88bce090ab02edc155b64e89be4fc7be8d1403f637e8007"
+    },
+    "oeis_search_new_term1.json": {
+      "url": "https://oeis.org/search?q=68272646647195749782087&fmt=json",
+      "present": true,
+      "bytes": 4,
+      "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "oeis_search_new_term2.json": {
+      "url": "https://oeis.org/search?q=1394459165294282090654298769462387200&fmt=json",
+      "present": true,
+      "bytes": 4,
+      "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  },
+  "mathmining": {
+    "raw_row_count": 1712,
+    "noorig_key_count": 160,
+    "rows_for_365": [
+      {
+        "slug": "2hw4be",
+        "problem": "365",
+        "date": "2026-12-04",
+        "player": "Aryan Hussain Sahir",
+        "claimed": "PARTIAL",
+        "verdict": "EXPOSITION",
+        "in_noorig": false,
+        "noorig_reason": null
+      }
+    ],
+    "problem_365_in_noorig": false,
+    "any_noorig_value_mentions_365": [],
+    "thealex9817_rows_total": 91,
+    "thealex9817_rows_for_365": 0,
+    "has_thealex9817_ruby_for_365": false,
+    "counted_ruby_rows_for_365_any_player": []
+  },
+  "erdosproblems": {
+    "statement_present": true,
+    "first_question_present": true,
+    "counting_question_present": true,
+    "oeis_links": [
+      "A060355",
+      "A060859",
+      "A175155"
+    ],
+    "last_edited": "20 December 2026",
+    "golomb_12167_mention": true,
+    "walker_family_mention": true
+  },
+  "epday": {
+    "status_open": true,
+    "database_updated": "2025-09-20",
+    "mentions_report_partial": true,
+    "aryan_hussain_sahir_attempt": true,
+    "attempt_claimed_partial": true
+  },
+  "epday_report": {
+    "outcome_partial": true,
+    "s10_16_26": true,
+    "five_non_square_pairs": true,
+    "bound_29_100": true,
+    "wave_date": "2026-07-28"
+  },
+  "prime_puzzles": {
+    "wroblewski_rows": [
+      {
+        "index": 0,
+        "c": "376766",
+        "d": "1342879",
+        "c_digits": 6,
+        "d_digits": 7,
+        "n": "48689748233307",
+        "n_digits": 14,
+        "identity_27d2_plus_1_eq_343c2": true
+      },
+      {
+        "index": 1,
+        "c": "73378566731480957414",
+        "d": "261537761671184312049",
+        "c_digits": 20,
+        "d_digits": 21,
+        "n": "1846854021059276557510708523604613977616827",
+        "n_digits": 43,
+        "identity_27d2_plus_1_eq_343c2": true
+      },
+      {
+        "index": 2,
+        "c": "14291135759507045763965540575090454",
+        "d": "50936831077090977385276030140145391",
+        "c_digits": 35,
+        "d_digits": 35,
+        "n": "70053140524754731842187367366235361456799233983654311363297146700657787",
+        "n_digits": 71,
+        "identity_27d2_plus_1_eq_343c2": true
+      },
+      {
+        "index": 3,
+        "c": "2783327208393663274732558923371899994022551429006",
+        "d": "9920405923784291913924768096855946930622570930881",
+        "c_digits": 49,
+        "d_digits": 49,
+        "n": "2657190249701670696105662955409053322782752795657562715174640800102492985387290097075226941744776347",
+        "n_digits": 100,
+        "identity_27d2_plus_1_eq_343c2": true
+      },
+      {
+        "index": 4,
+        "c": "542078004110408249263550623360891312259489327239068251468178926",
+        "d": "1932088267205077938842953341158497093365330223626511071637930239",
+        "c_digits": 63,
+        "d_digits": 64,
+        "n": "100790056951331057494922278075364143749092071030721063193610198354023655104498194713317788169912395167397427447983287051426122267",
+        "n_digits": 129,
+        "identity_27d2_plus_1_eq_343c2": true
+      }
+    ],
+    "wroblewski_max_n": "100790056951331057494922278075364143749092071030721063193610198354023655104498194713317788169912395167397427447983287051426122267",
+    "vantieghem_pair": {
+      "x": "36583812987296850414330193015289231087328911108609711161608592591623193849546187842072422016467",
+      "digits": 95,
+      "x_factorization_checks": true,
+      "x_plus_1_factorization_checks": true
+    },
+    "max_explicit_n_found": "100790056951331057494922278075364143749092071030721063193610198354023655104498194713317788169912395167397427447983287051426122267",
+    "max_explicit_digits": 129,
+    "known_explicit_n_values": [
+      "48689748233307",
+      "1846854021059276557510708523604613977616827",
+      "70053140524754731842187367366235361456799233983654311363297146700657787",
+      "36583812987296850414330193015289231087328911108609711161608592591623193849546187842072422016467",
+      "2657190249701670696105662955409053322782752795657562715174640800102492985387290097075226941744776347",
+      "100790056951331057494922278075364143749092071030721063193610198354023655104498194713317788169912395167397427447983287051426122267"
+    ]
+  },
+  "oeis": {
+    "A060355": {
+      "b_file_terms": 39,
+      "first_term": "8",
+      "last_term": "3887785221910670811499",
+      "last_index": 39,
+      "last_digits": 22,
+      "comment_lines": [],
+      "url": "https://oeis.org/A060355"
+    },
+    "A060859": {
+      "b_file_terms": 55,
+      "first_term": "8",
+      "last_term": "173458377987059327318194778265794400",
+      "last_index": 55,
+      "last_digits": 36,
+      "comment_lines": [],
+      "url": "https://oeis.org/A060859"
+    },
+    "A175155": {
+      "b_file_numeric_lines": 292,
+      "first_term": "0",
+      "last_term": "5067906578018144319736329569723886775044538009027949070563405209002966631287046222573852815233375215103622993441703557472021724765019848694284283533891856078332631204330545308317140081728495500183059481700031469554596219905276076858058789273735628993971421820135245060125923495774613477127157773950134897920708583111337847879802204360282496032605653748643483330323073973252370766680711219778981722278101785243185815561826220218191104442660425250113232771761934128587938342475735446216492907212285787723314968159511879570594066182629872818773645102602916219390438858191731096524828642978657009872898674552412444145019134345824860261421877222535954014144942590400753851695958831425956588223141534846839398010922064537171947122557675960844372305802198303847982937015719671459492836268384990633410080113850388632552962590415933284113017694418637884343438106039305892870077328829341173343713620858693941767066220045132867154040168030739617684568318851589544496535903874497103946211433668197618494571919318",
+      "last_index": 292,
+      "last_digits": 1000,
+      "comment_lines": [
+        "# This is the b175155.txt text file.",
+        "# A175155: Numbers n satisfying n^2 + 1 = x^2*y^3.",
+        "# Dated 17 Nov 2012, revised 22 May 2014.",
+        "# duplicates removed 15 March 2016"
+      ],
+      "url": "https://oeis.org/A175155"
+    }
+  },
+  "oeis_searches": {
+    "oeis_search_new_term1.json": {
+      "raw": "null",
+      "no_results_null": true
+    },
+    "oeis_search_new_term2.json": {
+      "raw": "null",
+      "no_results_null": true
+    }
+  },
+  "formal_conjectures": {
+    "bytes": 3643,
+    "contains_erdos_365_namespace": true,
+    "contains_golomb_pair": true
+  },
+  "forum": {
+    "proof_claims_page_present": true,
+    "says_no_proof_claims": true
+  }
+}

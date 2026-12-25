@@ -1,0 +1,147 @@
+The claim.
+
+This is a finite exact computational package for Erdos problem #365. It does not
+resolve the open counting question. It certifies 43 explicit pairs (n, n+1) of
+consecutive powerful numbers beyond the endpoints of the live OEIS b-files for
+A060355 and A060859, and states their exact canonical certificates
+n = a^2 b^3, n+1 = c^2 d^3 with b,d squarefree (so both endpoints are powerful
+by direct integer identity, with no reliance on factoring the large endpoints).
+All 43 terms are absent from both b-files and exceed the A060355 last term
+3887785221910670811499. Of the 43 rows: 14 have neither endpoint square (12 also
+exceed the A060859 last term 173458377987059327318194778265794400); 26 have n+1
+square and exceed the A060859 last term; 3 have n square and their square roots
+appear in the A175155 b-file (so those three are implicit there). One row, the
+(3,7) family at orbit step 7, matches Wroblewski's published c[1] on Prime
+Puzzles; the code also reproduces Wroblewski c[1..4], including the 129-digit
+largest pair displayed there. Twenty rows exceed that 129-digit checked
+PrimePuzzles maximum and none of those 20 is on the checked page; six of them
+are neither-square pairs.
+
+Selected exact claims (full table in results/new_terms.tsv):
+
+  n = 68272646647195749782087 (23 digits), a=2368817569, b=23,
+      c=92380088931, d=2;
+      2368817569^2 * 23^3 = 68272646647195749782087,
+      92380088931^2 * 2^3  = 68272646647195749782088.
+      This is the smallest neither-square term in our table beyond the A060355
+      b-file last term.
+
+  n = 1394459165294282090654298769462387200 (37 digits),
+      a=417501372047787720, b=2, c=1180872205318713601, d=1;
+      a^2 * 2^3 = n, c^2 = n+1.
+      This is the smallest right-square term in our table beyond the A060859
+      b-file last term (and > 10^36, matching that b-file's stated cut).
+
+  n = 59154640946468708158801820076378820720833104681280992988333981022457954308293482803226842499838238586360020642277474566723142965690567
+      (134 digits), a=415286058094915734447184278603493097921591621502753328651458740713,
+      b=7, c=2719251757066378824600649391286205356910535238072697490799797520389,
+      d=2; family (7,2), orbit step 42.
+      This is the smallest neither-square term in our table exceeding the
+      129-digit largest explicit pair found on the checked PrimePuzzles page.
+
+  n = 102463758474455465931490664257583475133394709354711009227461705329167731194951307702855716386486568009255320422349098480128643200
+      (129 digits), a=3578822405387969686957100146214204796279034658098867281517177020,
+      b=2, c=10122438366048739045860854232589359916350238648910515500799041601,
+      d=1; family b=2 at Pell power 84. This is the smallest row in our table
+      exceeding the checked PrimePuzzles maximum.
+
+What we checked.
+
+- Live sources fetched 2026-12-25 and parsed offline (raw URLs, sizes, SHA-256
+  hashes and parse results in results/live_sources.json; fetch commands in
+  logs/commands.txt; parse log logs/live_checks.log):
+  * mathmining.xyz embedded RAW has 1712 rows and NOORIG has 160 keys. Problem
+    365 has one row: slug 2hw4be, player Aryan Hussain Sahir, claimed PARTIAL,
+    verdict EXPOSITION, not in NOORIG. Under the site gem logic EXPOSITION is
+    not a ruby (car), and thealex9817 has 91 rows globally and 0 rows for 365.
+    Thus problem 365 is not NOORIG and has no thealex9817 ruby.
+  * erdosproblems.com/365 (last edited 20 December 2026) has the two questions
+    (Pell/square question answered no via Golomb 12167 and Walker's 7^3 family;
+    counting S(x) << (log x)^{O(1)} open), OEIS links A060355, A060859, A175155.
+  * erdosproblemaday.com/problem/365 is OPEN (database updated 2025-09-20); its
+    working report /report/365 (2026-07-28) is PARTIAL, certifies S(10^16)=26
+    with five non-square/non-square pairs, and quotes the located bound
+    S(x) << x^{29/100+eps}. The site lists an Aryan Hussain Sahir attempt
+    (2026-12-04, claimed PARTIAL).
+  * OEIS A060355 b-file has 39 terms ending 3887785221910670811499 (22 digits;
+    terms < 10^22); A060859 b-file has 55 terms ending
+    173458377987059327318194778265794400 (36 digits; terms below 10^36);
+    A175155 b-file has 292 numeric terms (not proved complete; search y<100000).
+    OEIS searches for 68272646647195749782087 and
+    1394459165294282090654298769462387200 returned null (no result).
+  * Prime Puzzles problem 53 (linked from A060355): Wroblewski's (3,7) family
+    values c[0..4] and Vantieghem's 95-digit pair were parsed; both Vantieghem
+    factorization identities were verified arithmetically; the largest
+    displayed explicit pair is Wroblewski c[4]/d[4], n = 27*d[4]^2, 129 digits.
+    Wroblewski's reported exhaustive non-square search to 500^6 = 1.5625e16
+    matches the five pairs at 10^16 in the epday report.
+- Construction and exact proof of each row: every powerful integer is uniquely
+  n = a^2 b^3 with b squarefree. For each non-d=1 family (b,d) among the 39
+  A060355 canonical decompositions, the code starts from the smallest published
+  seed (X,Y)=(cd,ab) and advances by the fundamental unit A+B*sqrt(bd) of
+  Q(sqrt(bd)) via X'=A X+B b Y, Y'=B d X+A Y, keeping d|X and b|Y. For each
+  d=1 family b among the 55 A060859 terms, it powers the fundamental unit of
+  Q(sqrt(b)) and keeps b|Y. Every emitted row was re-certified directly by
+  n=a^2 b^3, n+1=c^2 d^3 with b,d squarefree (trial division), plus exact
+  d X^2 - b Y^2 = 1 with X=cd, Y=ab. The 7 non-d=1 families are
+  (1,5),(3,7),(7,2),(19,35),(23,2),(79,23),(1022,57); the 13 d=1 families are
+  2,3,5,6,7,10,11,14,15,21,46,430,1817. Canonical decompositions of all 39
+  published A060355 terms and all 55 A060859 terms are in
+  results/a060355_canonical.tsv and results/a060859_families.tsv.
+- Independent verification: independent_verification/verify_new_terms.py uses
+  only stdlib integer arithmetic, does not import the generator, and rechecks
+  all 43 certificates directly (identities, squarefree b,d via trial division,
+  gcd(b,d)=1, Pell identity, square flags, threshold flags, absence from both
+  b-files, A175155 membership flags), all 39+55 published canonical rows, the
+  copied b-file SHA-256 hashes against results/live_sources.json, live-source
+  assertions, Wroblewski reproduction, summary consistency and file sizes.
+  Result: checks=1475 failures=0, status=PASS (logs/independent_verify.log;
+  0.18 s wall, 18,184 KB max RSS).
+- Reproducibility and resources: main run 0.40 s wall, 16,232 KB max RSS,
+  single-thread env, nice -n 10 (logs/compute.log, logs/compute.time);
+  independent run 0.18 s, 18,184 KB (logs/independent_verify.time). Largest
+  package file is results/oeis_A175155_b.txt at 148,835 bytes; all results
+  files are far below 100 MB. Books: results/new_terms.tsv has all 43 rows;
+  results/summary.json has frontier/headline summary.
+
+Not checked.
+
+- No proof of the polylogarithmic upper bound S(x) << (log x)^{O(1)} and no
+  resolution of Erdos #365; the classical infinite Pell families prove only
+  infinitude, not the counting law.
+- No exhaustive enumeration of consecutive powerful numbers above 10^16 or
+  above 3.887e21; the new rows are structured Pell-recurrence terms, not an
+  exhaustive list. No claim that any listed term is the next term of A060355 or
+  A060859, that it is the smallest unrecorded term, or that no other unrecorded
+  pair lies below it.
+- No claim that the infinite families themselves are new (Mahler, Walker,
+  Wroblewski and the small-kernel families are classical), and no exhaustive
+  literature/web search for every explicit huge example; "not found in checked
+  sources" is not a global novelty claim. The three left-square rows have roots
+  already listed in A175155, and the (3,7) step-7 row is Wroblewski's c[1].
+- No inspection or verification of OpenAI's 2026 preprint or any proof claim in
+  the #364/#365 orbit; forum proof-claims page says no proof claims submitted;
+  no Lean formalization was checked.
+- No MathMining submission/ruby was created and no OEIS edit was made; no git
+  add/commit/push; writes were confined to erdos/365 and /tmp/opencode/365.
+
+Context.
+
+Erdos #365 asks whether consecutive powerful pairs must come from Pell
+equations (i.e. have a square endpoint) and whether their counting function is
+poly-logarithmic. The live page records that the first question is no (Golomb's
+12167, 12168; Walker's 7^3 x^2 = 3^3 y^2 + 1 infinite family), while the second
+remains open. The epday working report (2026-07-28) records the current located
+bound S(x) << x^{29/100+eps} and the exhaustive finite certificate S(10^16)=26
+with five non-square pairs. The OEIS b-files record 39 terms of A060355 only
+below 10^22 and 55 terms of A060859 (right-square pairs) below 10^36;
+A175155 records 292 values m with m^2+1 = x^2 y^3 (not proved complete), and
+Prime Puzzles problem 53 records Wroblewski's family values up to a 129-digit
+pair and Vantieghem's 95-digit pair. This package rewrites the published terms
+in the canonical a^2 b^3 / c^2 d^3 | d X^2 - b Y^2 = 1 form and advances the
+corresponding Pell orbits to produce 43 directly certified explicit pairs beyond
+the two b-file endpoints (20 beyond the 129-digit checked PrimePuzzles maximum),
+with an independent 1475-check verifier. It is an exact finite/structured partial
+result only, not a solution of the open counting question.
+
+claim=partial

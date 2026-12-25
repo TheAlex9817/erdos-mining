@@ -1,0 +1,52 @@
+published A060355 terms canonicalized: 39
+non-d=1 families: [(1, 5), (3, 7), (7, 2), (19, 35), (23, 2), (79, 23), (1022, 57)]
+d=1 families: [2, 3, 5, 6, 7, 10, 11, 14, 15, 21, 46, 430, 1817]
+new certificate rows: 43
+  family=(23,2) gen=orbit_step step=2 digits=23 tags=gt_A060355_last knownPP=0 square=(0,0)
+  family=(7,2) gen=orbit_step step=7 digits=31 tags=gt_A060355_last knownPP=0 square=(0,0)
+  family=(1,5) gen=orbit_step step=10 digits=31 tags=gt_A060355_last knownPP=0 square=(1,0)
+  family=(2,1) gen=d1_power step=24 digits=37 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(46,1) gen=d1_power step=4 digits=37 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(5,1) gen=d1_power step=15 digits=38 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(3,1) gen=d1_power step=33 digits=38 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(430,1) gen=d1_power step=3 digits=40 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(79,23) gen=orbit_step step=1 digits=41 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,0)
+  family=(14,1) gen=d1_power step=14 digits=41 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(6,1) gen=d1_power step=21 digits=42 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(23,2) gen=orbit_step step=4 digits=42 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,0)
+  family=(3,7) gen=orbit_step step=7 digits=43 tags=gt_A060355_last;gt_A060859_last knownPP=1 square=(0,0)
+  family=(1,5) gen=orbit_step step=15 digits=44 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(1,0)
+  family=(10,1) gen=d1_power step=15 digits=47 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(7,1) gen=d1_power step=21 digits=50 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(7,2) gen=orbit_step step=14 digits=52 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,0)
+  family=(15,1) gen=d1_power step=30 digits=54 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(1817,1) gen=d1_power step=2 digits=55 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(21,1) gen=d1_power step=14 digits=57 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(11,1) gen=d1_power step=22 digits=57 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,1)
+  family=(1022,57) gen=orbit_step step=1 digits=62 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,0)
+  family=(19,35) gen=orbit_step step=5 digits=66 tags=gt_A060355_last;gt_A060859_last knownPP=0 square=(0,0)
+  family=(2,1) gen=d1_power step=84 digits=129 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(3,1) gen=d1_power step=114 digits=130 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(46,1) gen=d1_power step=14 digits=131 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(6,1) gen=d1_power step=66 digits=131 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(1,5) gen=orbit_step step=50 digits=132 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(1,0)
+  family=(7,2) gen=orbit_step step=42 digits=134 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,0)
+  family=(15,1) gen=d1_power step=75 digits=134 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(7,1) gen=d1_power step=56 digits=135 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(430,1) gen=d1_power step=10 digits=135 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(23,2) gen=orbit_step step=14 digits=136 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,0)
+  family=(1817,1) gen=d1_power step=5 digits=137 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(5,1) gen=d1_power step=55 digits=138 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(10,1) gen=d1_power step=45 digits=142 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(21,1) gen=d1_power step=35 digits=143 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(11,1) gen=d1_power step=55 digits=143 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(14,1) gen=d1_power step=49 digits=145 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,1)
+  family=(1022,57) gen=orbit_step step=3 digits=146 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,0)
+  family=(79,23) gen=orbit_step step=5 digits=150 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,0)
+  family=(19,35) gen=orbit_step step=15 digits=155 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,0)
+  family=(3,7) gen=orbit_step step=35 digits=157 tags=gt_A060355_last;gt_A060859_last;gt_primepuzzles_max knownPP=0 square=(0,0)
+wrote results/new_terms.tsv
+wrote results/summary.json
+wrote results/a060355_canonical.tsv
+wrote results/a060859_families.tsv
+status=OK

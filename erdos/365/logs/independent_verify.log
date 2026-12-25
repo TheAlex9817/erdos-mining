@@ -1,0 +1,6 @@
+checks=1475 failures=0
+new certificate rows verified: 43
+published A060355 canonical rows verified: 39
+published A060859 family rows verified: 55
+largest file in package: 148835 bytes
+status=PASS

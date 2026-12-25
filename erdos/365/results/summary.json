@@ -1,0 +1,139 @@
+{
+  "frontier": {
+    "A060355_b_file_terms": 39,
+    "A060355_last_n": "3887785221910670811499",
+    "A060355_last_digits": 22,
+    "A060859_b_file_terms": 55,
+    "A060859_last_n": "173458377987059327318194778265794400",
+    "A060859_last_digits": 36,
+    "primepuzzles_max_explicit_n": "100790056951331057494922278075364143749092071030721063193610198354023655104498194713317788169912395167397427447983287051426122267",
+    "primepuzzles_max_explicit_digits": 129
+  },
+  "families": {
+    "non_d1_families_from_A060355": [
+      [
+        1,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        19,
+        35
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        79,
+        23
+      ],
+      [
+        1022,
+        57
+      ]
+    ],
+    "d1_families_from_A060859": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      11,
+      14,
+      15,
+      21,
+      46,
+      430,
+      1817
+    ],
+    "orbit_cache": {
+      "wroblewski_steps_7_14_21_28": [
+        "1846854021059276557510708523604613977616827",
+        "70053140524754731842187367366235361456799233983654311363297146700657787",
+        "2657190249701670696105662955409053322782752795657562715174640800102492985387290097075226941744776347",
+        "100790056951331057494922278075364143749092071030721063193610198354023655104498194713317788169912395167397427447983287051426122267"
+      ]
+    }
+  },
+  "new_terms_total": 43,
+  "new_terms_not_in_A060355_or_A060859_b_files": 43,
+  "left_square_rows_implicit_in_A175155": 3,
+  "smallest_neither_square_beyond_A060355": {
+    "family_b": 23,
+    "family_d": 2,
+    "generator": "orbit_step",
+    "step": 2,
+    "n_digits": 23,
+    "n": "68272646647195749782087",
+    "a": "2368817569",
+    "b": 23,
+    "c": "92380088931",
+    "d": 2,
+    "neither_square": true,
+    "right_square": false,
+    "threshold_tags": "gt_A060355_last",
+    "in_checked_primepuzzles": false,
+    "left_root_in_A175155_bfile": false
+  },
+  "smallest_right_square_beyond_A060859": {
+    "family_b": 2,
+    "family_d": 1,
+    "generator": "d1_power",
+    "step": 24,
+    "n_digits": 37,
+    "n": "1394459165294282090654298769462387200",
+    "a": "417501372047787720",
+    "b": 2,
+    "c": "1180872205318713601",
+    "d": 1,
+    "neither_square": false,
+    "right_square": true,
+    "threshold_tags": "gt_A060355_last;gt_A060859_last",
+    "in_checked_primepuzzles": false,
+    "left_root_in_A175155_bfile": false
+  },
+  "smallest_left_square_beyond_A060355": {
+    "family_b": 1,
+    "family_d": 5,
+    "generator": "orbit_step",
+    "step": 10,
+    "n_digits": 31,
+    "n": "5572961543154964861345352253124",
+    "a": "2360712083917682",
+    "b": 1,
+    "c": "211148507797805",
+    "d": 5,
+    "neither_square": false,
+    "right_square": false,
+    "threshold_tags": "gt_A060355_last",
+    "in_checked_primepuzzles": false,
+    "left_root_in_A175155_bfile": true
+  },
+  "smallest_term_beyond_primepuzzles_max": {
+    "family_b": 2,
+    "family_d": 1,
+    "generator": "d1_power",
+    "step": 84,
+    "n_digits": 129,
+    "n": "102463758474455465931490664257583475133394709354711009227461705329167731194951307702855716386486568009255320422349098480128643200",
+    "a": "3578822405387969686957100146214204796279034658098867281517177020",
+    "b": 2,
+    "c": "10122438366048739045860854232589359916350238648910515500799041601",
+    "d": 1,
+    "neither_square": false,
+    "right_square": true,
+    "threshold_tags": "gt_A060355_last;gt_A060859_last;gt_primepuzzles_max",
+    "in_checked_primepuzzles": false,
+    "left_root_in_A175155_bfile": false
+  },
+  "wroblewski_primepuzzles_reproduced": true
+}
