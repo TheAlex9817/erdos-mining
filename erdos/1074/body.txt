@@ -1,0 +1,8 @@
+Partial computational extension of OEIS A064164 (EHS numbers): k such that some prime p | k!+1 has p mod k != 1.
+
+New certified terms (k, witness p) for 141..200:
+141 12373; 142 5813; 143 28949; 144 227; 145 1151; 146 4219; 148 16111; 149 130973; 151 463; 153 251; 158 2879; 159 1847; 160 10133; 161 163517; 162 823; 165 227; 167 563; 172 2069; 173 401; 174 2371; 177 271; 181 3271; 188 557; 189 647; 190 8537; 191 569; 192 1117; 193 6121; 194 12907; 195 28109; 196 32423; 198 389; 199 967667; 200 1553.
+
+Method: trial division of k!+1 up to 10^6 (PARI/GP factor(n,1000000)); witnesses are primes certified by deterministic primality tests and satisfy p | k!+1, p mod k != 1. Independent verification script checks all 34.
+
+Unresolved (no certified witness under this method): 140, 147, 150, 152, 154, 155, 156, 157, 163, 164, 166, 168, 169, 170, 171, 175, 176, 178, 179, 180, 182, 183, 184, 185, 186, 187, 197. Prefix checked against 120-term b-file (last 139). Claim: partial.

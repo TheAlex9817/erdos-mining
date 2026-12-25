@@ -1,0 +1,33 @@
+{
+  "unresolved_k": [
+    140,
+    147,
+    150,
+    152,
+    154,
+    155,
+    156,
+    157,
+    163,
+    164,
+    166,
+    168,
+    169,
+    170,
+    171,
+    175,
+    176,
+    178,
+    179,
+    180,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    197
+  ],
+  "trial_bound": 1000000,
+  "note": "No prime factor <1e6 found, or all small factors are 1 mod k with unfactored cofactor."
+}

@@ -1,0 +1,2 @@
+checked 61 values k=140..200; 34 EHS witnesses; 27 unresolved
+CLASSIFICATION_OK

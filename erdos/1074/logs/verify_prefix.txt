@@ -1,0 +1,13 @@
+num terms: 120
+first: [8, 9, 13, 14, 15] last: [137, 138, 139]
+1 8 61 True
+2 9 71 True
+3 13 83 True
+4 14 23 True
+5 15 59 True
+6 16 61 True
+7 17 661 True
+8 18 23 True
+9 19 71 True
+10 20 20639383 True
+PREFIX_AND_FIRST_10_WITNESSES_OK

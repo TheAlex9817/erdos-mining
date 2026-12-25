@@ -1,0 +1,308 @@
+[
+  {
+    "k": 141,
+    "p": 12373,
+    "status": "EHS",
+    "small_factors": [
+      12373,
+      114479
+    ]
+  },
+  {
+    "k": 142,
+    "p": 5813,
+    "status": "EHS",
+    "small_factors": [
+      5813
+    ]
+  },
+  {
+    "k": 143,
+    "p": 28949,
+    "status": "EHS",
+    "small_factors": [
+      28949
+    ]
+  },
+  {
+    "k": 144,
+    "p": 227,
+    "status": "EHS",
+    "small_factors": [
+      227,
+      2371,
+      62801
+    ]
+  },
+  {
+    "k": 145,
+    "p": 1151,
+    "status": "EHS",
+    "small_factors": [
+      1151
+    ]
+  },
+  {
+    "k": 146,
+    "p": 4219,
+    "status": "EHS",
+    "small_factors": [
+      4219,
+      9341
+    ]
+  },
+  {
+    "k": 148,
+    "p": 16111,
+    "status": "EHS",
+    "small_factors": [
+      149,
+      16111
+    ]
+  },
+  {
+    "k": 149,
+    "p": 130973,
+    "status": "EHS",
+    "small_factors": [
+      130973
+    ]
+  },
+  {
+    "k": 151,
+    "p": 463,
+    "status": "EHS",
+    "small_factors": [
+      463,
+      2711
+    ]
+  },
+  {
+    "k": 153,
+    "p": 251,
+    "status": "EHS",
+    "small_factors": [
+      251
+    ]
+  },
+  {
+    "k": 158,
+    "p": 2879,
+    "status": "EHS",
+    "small_factors": [
+      2879,
+      5227
+    ]
+  },
+  {
+    "k": 159,
+    "p": 1847,
+    "status": "EHS",
+    "small_factors": [
+      1847
+    ]
+  },
+  {
+    "k": 160,
+    "p": 10133,
+    "status": "EHS",
+    "small_factors": [
+      10133
+    ]
+  },
+  {
+    "k": 161,
+    "p": 163517,
+    "status": "EHS",
+    "small_factors": [
+      163517,
+      389911
+    ]
+  },
+  {
+    "k": 162,
+    "p": 823,
+    "status": "EHS",
+    "small_factors": [
+      163,
+      823
+    ]
+  },
+  {
+    "k": 165,
+    "p": 227,
+    "status": "EHS",
+    "small_factors": [
+      227,
+      18637
+    ]
+  },
+  {
+    "k": 167,
+    "p": 563,
+    "status": "EHS",
+    "small_factors": [
+      563
+    ]
+  },
+  {
+    "k": 172,
+    "p": 2069,
+    "status": "EHS",
+    "small_factors": [
+      173,
+      2069
+    ]
+  },
+  {
+    "k": 173,
+    "p": 401,
+    "status": "EHS",
+    "small_factors": [
+      347,
+      401,
+      30491,
+      725161
+    ]
+  },
+  {
+    "k": 174,
+    "p": 2371,
+    "status": "EHS",
+    "small_factors": [
+      2371,
+      42323
+    ]
+  },
+  {
+    "k": 177,
+    "p": 271,
+    "status": "EHS",
+    "small_factors": [
+      271
+    ]
+  },
+  {
+    "k": 181,
+    "p": 3271,
+    "status": "EHS",
+    "small_factors": [
+      3271,
+      794137
+    ]
+  },
+  {
+    "k": 188,
+    "p": 557,
+    "status": "EHS",
+    "small_factors": [
+      557,
+      1033,
+      3613,
+      225779
+    ]
+  },
+  {
+    "k": 189,
+    "p": 647,
+    "status": "EHS",
+    "small_factors": [
+      647,
+      881,
+      38461
+    ]
+  },
+  {
+    "k": 190,
+    "p": 8537,
+    "status": "EHS",
+    "small_factors": [
+      191,
+      8537,
+      13291
+    ]
+  },
+  {
+    "k": 191,
+    "p": 569,
+    "status": "EHS",
+    "small_factors": [
+      383,
+      569,
+      2503,
+      6607,
+      15467
+    ]
+  },
+  {
+    "k": 192,
+    "p": 1117,
+    "status": "EHS",
+    "small_factors": [
+      193,
+      1117,
+      5647
+    ]
+  },
+  {
+    "k": 193,
+    "p": 6121,
+    "status": "EHS",
+    "small_factors": [
+      6121
+    ]
+  },
+  {
+    "k": 194,
+    "p": 12907,
+    "status": "EHS",
+    "small_factors": [
+      12907
+    ]
+  },
+  {
+    "k": 195,
+    "p": 28109,
+    "status": "EHS",
+    "small_factors": [
+      28109
+    ]
+  },
+  {
+    "k": 196,
+    "p": 32423,
+    "status": "EHS",
+    "small_factors": [
+      197,
+      32423,
+      824401
+    ]
+  },
+  {
+    "k": 198,
+    "p": 389,
+    "status": "EHS",
+    "small_factors": [
+      199,
+      389,
+      932231
+    ]
+  },
+  {
+    "k": 199,
+    "p": 967667,
+    "status": "EHS",
+    "small_factors": [
+      967667
+    ]
+  },
+  {
+    "k": 200,
+    "p": 1553,
+    "status": "EHS",
+    "small_factors": [
+      1553,
+      826069
+    ]
+  }
+]
