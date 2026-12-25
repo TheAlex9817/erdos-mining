@@ -1,0 +1,2 @@
+$ g++ -O2 -std=c++17 code/compute.cpp -o code/compute
+$ nice -n 10 ./code/compute 5000000 results/a_n_up_to_5000000.tsv

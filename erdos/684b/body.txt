@@ -1,0 +1,15 @@
+Erdos #684 / OEIS A392019 - exact a(n) table extended to n=5,000,000.
+
+The claim
+Exact values of a(n) = least k in [0,n] such that writing C(n,k)=u*v with prime factors of u <= k and of v > k gives u > n^2 (0 if none) for n=1..5,000,000: 3,000,000 new terms beyond our previous package erdos/684 (n<=2,000,000) and OEIS (73 terms, n<=73). Nonzero 4,999,982; zeros 18 at 1..9,11..15,17,19,20,23; max a(n)=114 at n=1,772,414; 38 record maxima (none new after 2e6).
+
+What we checked
+Exact Python implementation with Legendre valuations reproduces all 73 OEIS terms (0 mismatches), matches the entire prefix n<=2,000,000 from erdos/684 (0 mismatches), and agrees on 247 independent exact samples including n=1000,5000,10000,100000,1000000,2000000,5000000 (0 mismatches). C++ run: 30m59.6s, 120 MB RSS.
+
+Not checked
+n > 5,000,000; no proof of asymptotic; floating log used away from threshold with exact capped integer checks near it.
+
+Context
+OEIS A392019 (73 terms, n<=73), previous package erdos/684 (n<=2,000,000). New exact data are n=2,000,001..5,000,000. Full table in results/a_n_up_to_5000000.tsv.gz; stats and records included.
+
+claim=partial

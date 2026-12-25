@@ -1,0 +1,5 @@
+loaded 5000000 values; max n 5000000
+OEIS prefix terms: 73 offset 1 mismatches: 0
+independent exact samples checked: 247 mismatches: 0
+nonzero=4999982 zeros=18 zeros_list=[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17, 19, 20, 23]
+max a(n)=114 at n=[1772414]
