@@ -1,0 +1,6 @@
+Command:
+  nice -n 10 env PYTHONPATH=/tmp/opencode/1206/pylib python3 -u solver_N.py 444 120
+Output (real run, 2026-12-25):
+  N 444 Time limit reached obj 90 dual 87 nodes 14768 |D| 90 hits True time 120.09
+Note: plain HiGHS MIP without prefix rows; did not settle optimality.
+A later 240 s prefix-row attempt is in attempt_N444_prefix.log.

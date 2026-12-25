@@ -1,0 +1,25 @@
+{
+  "exact_range": [440, 443],
+  "rows": {
+    "440": {
+      "a": 351,
+      "tau": 89,
+      "upper_bound": "solver-trusted: HiGHS 1.16.1 MIP optimal obj=89 dual_bound=89 nodes=15642 time=137.41s (logs/highs_N440.log); not an independently checkable integer certificate tree"
+    },
+    "441": {
+      "a": 352,
+      "tau": 89,
+      "upper_bound": "tau=89: <= explicit 89-element hitting set in results/witness_D_440_443.json hitting all quadruples <=443; >= tau(440)=89 by monotonicity, conditional on solver-trusted tau(440)>=89"
+    },
+    "442": {
+      "a": 353,
+      "tau": 89,
+      "upper_bound": "tau=89: <= explicit 89-element hitting set in results/witness_D_440_443.json hitting all quadruples <=443; >= tau(440)=89 by monotonicity, conditional on solver-trusted tau(440)>=89"
+    },
+    "443": {
+      "a": 354,
+      "tau": 89,
+      "upper_bound": "tau=89: <= explicit 89-element hitting set in results/witness_D_440_443.json hitting all quadruples <=443; >= tau(440)=89 by monotonicity, conditional on solver-trusted tau(440)>=89"
+    }
+  }
+}

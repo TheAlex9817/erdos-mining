@@ -1,0 +1,10 @@
+cube-sum collision quadruples up to 500: 566 (4 distinct vertices each)
+baseline table N<=439 OK: anchors, tau steps, 89 upper hitting sets, checker log present
+N=440: exact a=351, tau=89, witness Sidon and hitting-set complement OK
+N=441: exact a=352, tau=89, witness Sidon and hitting-set complement OK
+N=442: exact a=353, tau=89, witness Sidon and hitting-set complement OK
+N=443: exact a=354, tau=89, witness Sidon and hitting-set complement OK
+shared D size 89 hits all quadruples <=443: upper bound tau<=89 for 440..443 OK
+lower-bound Sidon witnesses OK for N=444..500: 57 sets, min size 354, max size 383
+negative controls OK: taxicab four-set, colliding add, drop, duplicate rejected
+ALL CHECKS PASSED

@@ -1,0 +1,49 @@
+Commands run (2026-12-25, working dir /home/alexis/Documentos/git/General/erdos/1206, scratch /tmp/opencode/1206)
+==========================================================================================================
+
+Frontier:
+  curl -sL https://erdosproblemaday.com/problem/1206        (submission slugs extracted)
+  curl -sL https://erdosproblemaday.com/problem/1206 | grep -oE '/submission/[a-z0-9]+'
+  curl -sL https://erdosproblemaday.com/submission/{5ahwph,amrm7c,gb3dk7,smsbjp,tzjs2f}
+  curl -sL https://erdosproblemaday.com/report/1206
+  curl -sL https://mathmining.xyz        (parsed const RAW= rows; see logs/frontier_check.log)
+  curl -sL https://oeis.org/A401479
+  curl -sL https://oeis.org/A401479/b401479.txt   (300 terms; copied results/ref_oeis_A401479_300.txt)
+  curl -sL https://github.com/backlands420/erdos-1206-exact-to-439/archive/refs/heads/main.tar.gz
+  sha256sum -c SHA256SUMS                 (in upstream repo; all matched)
+  outputs: logs/frontier_check.log
+
+Baseline re-verification:
+  python3 check.py                        (upstream backlands420 repo commit ad3e22d)
+  output: logs/baseline_backlands_check.log
+  (verified 89 upper witness sets and all 88 lower-bound certificates; 207,830 nodes)
+
+Exact solver run N=440 (two threads, nice -n 10):
+  nice -n 10 env PYTHONPATH=/tmp/opencode/1206/pylib python3 -u solver_N.py 440 300
+  output: logs/highs_N440.log
+  (HiGHS 1.16.1, Optimal obj=89 dual=89, 15642 nodes, 137.41 s)
+
+Witness and lower-bound generation (nice -n 10):
+  nice -n 10 python3 gen_lower.py         (uses results/witness_D_440_443.json, D from optimal N=443)
+  output: logs/gen_lower.log, results/lower_bounds_444_500.json
+  exact witnesses built from D:
+  python3 -c ... results/exact_witnesses.json
+
+Attempted extension at N=444 (did not settle optimality within limit):
+  nice -n 10 env PYTHONPATH=/tmp/opencode/1206/pylib python3 -u solver_N.py 444 120
+  -> HiGHS Time limit reached, feasible obj=90, dual bound 87, 14768 nodes, 120.09 s
+     (logs/attempt_N444_plain.log).
+  nice -n 10 env PYTHONPATH=/tmp/opencode/1206/pylib python3 -u solver_N_prefix.py 444 240
+  -> HiGHS Time limit reached, feasible obj=91, dual bound 89, 12259 nodes, 240.06 s
+     (logs/attempt_N444_prefix.log).
+  CP-SAT cap-89 checks at N=444 returned UNKNOWN / time limits.
+  An upstream-style integer certificate generator for N=440 did not finish
+  within the time budget (aborted after >9.5 min).
+
+Verification:
+  nice -n 10 python3 verify.py
+  output: logs/verify.log (ALL CHECKS PASSED, ~2.2 s)
+
+Manifest:
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256

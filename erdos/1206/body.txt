@@ -1,0 +1,99 @@
+The claim
+=========
+
+For Erdős problem #1206 (OEIS A401479), let a(N) be the largest size of
+A subset of {1,...,N} whose cubes form a Sidon set (all unordered sums
+a^3+b^3, a<=b in A, distinct). Equivalently a(N) = N - tau(N), where
+tau(N) is the minimum size of a set D meeting every taxicab quadruple
+{a,b,c,d} with a^3+b^3=c^3+d^3 and four distinct terms in {1,...,N}.
+
+Extending the published verified frontier N <= 439 of backlands420
+(a(439)=351, tau(439)=88), we give four new exact values:
+a(440)=351, a(441)=352, a(442)=353, a(443)=354 (tau=89 for all four).
+
+We also give explicit verified cube-Sidon subsets A subset of {1,...,N}
+for every N=444..500, proving lower bounds a(N) >= |A| (from 354 at
+N=444 to 383 at N=500). These are lower bounds only, NOT exact values.
+
+Upper-bound proof status: for N=440, tau(440)>=89 is solver-trusted:
+HiGHS 1.16.1 solved the hitting-set MIP to status Optimal, objective 89,
+dual bound 89 (15,642 nodes, 137.41 s). It is not an independently
+checkable integer certificate tree. For N=441..443, tau(N)<=89 follows
+from the explicit 89-element hitting set in
+results/witness_D_440_443.json hitting every quadruple <=443, and
+tau(N)>=tau(440)>=89 by monotonicity, conditional on the same
+solver-trusted bound at N=440. The explicit Sidon witnesses A_N for
+N=440..443 are in results/exact_witnesses.json.
+
+What we checked
+===============
+
+- Rebuilt all collision quadruples from exact integer cube sums up to
+  N=500 (455 up to 439, 458 at 440, 463 at 443, 566 at 500); every edge
+  has four distinct vertices and there is no diagonal a=b collision.
+- Ran the upstream backlands420 check.py (commit ad3e22d, repo
+  github.com/backlands420/erdos-1206-exact-to-439) on the full baseline
+  chain: 89 upper witness sets and all 88 lower-bound certificates pass
+  (207,830 tree nodes); anchors a(191)=159, a(300)=244, a(439)=351
+  match; SHA256SUMS checked.
+- Exact N=440..443: each explicit A_N is a sorted subset of {1..N} of
+  size a(N); all |A|(|A|+1)/2 unordered cube sums are distinct in exact
+  integer arithmetic; its complement D hits every collision quadruple
+  <=N. A shared 89-element D hits every quadruple <=443.
+- Lower bounds N=444..500: for every N an explicit A_N is checked to
+  be a cube-Sidon subset of the reported size (354..383).
+- verify.py recomputes all these checks independently with Python
+  standard library integers only, and rejects negative controls:
+  {1,9,10,12} (1^3+12^3=9^3+10^3), adding the fourth vertex of a
+  collision edge to an exact witness, dropping or duplicating an
+  element.
+- Frontier (dated 2026-12-25): problem page lists 5ahwph backlands420
+  VERIFIED (exact N<=439; a(401)=323, a(425)=341, a(439)=351), tzjs2f
+  Bitmatico VERIFIED (upper bounds only), gb3dk7 jartox11 PARTIAL
+  (exact N=375..400), two Txena PARTIAL submissions; working report
+  exact only to N=191 (g3(191)=159); OEIS A401479 b-file has 300 terms
+  ending a(300)=244; MathMining RAW has zero thealex9817 rows on 1206.
+  No published exact value beyond N=439 was found on these pages.
+
+Not checked
+===========
+
+- No exact values are claimed for N>=444: only the stated lower bounds
+  via explicit Sidon subsets. Deciding tau(444)=89 or 90 (and later)
+  was not completed: HiGHS at N=444 found a feasible size-90 hitting
+  set but hit a 120 s limit with dual bound 87; CP-SAT did not settle
+  cap-89 feasibility; upstream-style integer certificate generation for
+  N=440 did not finish in budget.
+- The N=440 upper bound rests on solver optimality (HiGHS 1.16.1), not
+  on a checkable integer certificate; N=441..443 inherit this through
+  monotonicity. Only the lower-bound direction is directly certified by
+  explicit Sidon sets.
+- No asymptotic result a(N) >> N, no Lean formalization, no human
+  referee. Only finite table values for the N ranges listed above, not
+  any structural result for all N.
+
+Context (URLs, prior frontier, novelty)
+=======================================
+
+- Problem: https://erdosproblemaday.com/problem/1206 (OPEN, updated
+  2026-04-04); working report: https://erdosproblemaday.com/report/1206
+  (exact table through N=191, g3(191)=159).
+- Prior submissions: https://erdosproblemaday.com/submission/5ahwph
+  (backlands420, VERIFIED 2026-12-25; exact N<=439, 39 new values
+  401..439, a(401)=323, a(425)=341, a(439)=351;
+  https://github.com/backlands420/erdos-1206-exact-to-439 commit
+  ad3e22d); https://erdosproblemaday.com/submission/gb3dk7 (jartox11,
+  PARTIAL 2026-12-21; exact N=375..400); tzjs2f (Bitmatico, upper bound
+  0.9N for N>=34, lim sup <=0.898373); amrm7c and smsbjp (Txena, large
+  sets and Lean bounds, not exact table).
+- OEIS A401479: https://oeis.org/A401479 and b-file
+  https://oeis.org/A401479/b401479.txt (300 terms, last a(300)=244,
+  read 2026-12-25).
+- MathMining https://mathmining.xyz (fetched 2026-12-25) RAW rows for
+  1206: tzjs2f, amrm7c, smsbjp, gb3dk7, 5ahwph; zero thealex9817 rows
+  on 1206.
+- Novelty: extends the published exact frontier from N=439 to N=443
+  (4 new exact values) and provides explicit verified Sidon lower-bound
+  witnesses through N=500. Dated search result, not a priority claim.
+
+claim=partial

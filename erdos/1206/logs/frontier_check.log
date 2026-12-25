@@ -1,0 +1,23 @@
+== frontier check vie 25 dic 2026 19:04:06 UTC ==
+Problem page https://erdosproblemaday.com/problem/1206 submission links:
+/submission/5ahwph
+/submission/amrm7c
+/submission/gb3dk7
+/submission/smsbjp
+/submission/tzjs2f
+MathMining https://mathmining.xyz RAW rows with |1206|:
+tzjs2f|1206|2026-12-23|Bitmatico|PARTIAL|VERIFIED
+amrm7c|1206|2026-12-21|Txena|PARTIAL|PARTIAL
+smsbjp|1206|2026-12-21|Txena|PARTIAL|PARTIAL
+gb3dk7|1206|2026-12-21|jartox11|PARTIAL|PARTIAL
+5ahwph|1206|2026-12-25|backlands420|PARTIAL|VERIFIED
+thealex9817 on 1206: 0
+OEIS A401479 b-file lines, first/last:
+300 refs/b401479.txt
+1 1
+2 2
+3 3
+299 243
+300 244
+Backlands repo HTTP/tarball commit ad3e22d; SHA256SUMS check:
+repo_http=200
