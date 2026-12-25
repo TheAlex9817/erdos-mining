@@ -1,0 +1,12 @@
+$ python3 independent/verify.py
+entries streamed: 300000000
+bfile prefix 1..10000 mismatches: 0
+old prefix 1..2e8 mismatches: 0
+records: 27 direct mismatches: 0
+samples checked: 3000 mismatches: 0
+global max: 10871635968 at n= 134217728
+first record: (1, 2) last record: (134217728, 10871635968)
+new records beyond 2e8: 0 []
+last n value: 768
+VERIFICATION OK
+elapsed=76.06 maxrss=17320
