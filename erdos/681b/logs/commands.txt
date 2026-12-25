@@ -1,0 +1,2 @@
+$ nice -n 10 python3 code/scan_2e8.py
+

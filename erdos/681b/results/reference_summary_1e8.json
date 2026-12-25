@@ -1,0 +1,185 @@
+{
+ "N": 100000000,
+ "checked_n": 99340142,
+ "num_exceptions": 659858,
+ "last_exception": 99999562,
+ "max_exception": 99999562,
+ "max_minimal_k": 99,
+ "max_minimal_k_n": 98823382,
+ "max_minimal_k_m": 98823481,
+ "distribution_minimal_k": {
+  "1": 94238545,
+  "3": 1360149,
+  "5": 815101,
+  "7": 841316,
+  "9": 236851,
+  "11": 334136,
+  "13": 287733,
+  "15": 135488,
+  "17": 118219,
+  "19": 178090,
+  "21": 73744,
+  "23": 87447,
+  "25": 108849,
+  "27": 42755,
+  "29": 60022,
+  "31": 84172,
+  "33": 18636,
+  "35": 31321,
+  "37": 48063,
+  "39": 19628,
+  "41": 29327,
+  "43": 34380,
+  "45": 12060,
+  "47": 14868,
+  "49": 23371,
+  "51": 10669,
+  "53": 11578,
+  "55": 16202,
+  "57": 6978,
+  "59": 8252,
+  "61": 13954,
+  "63": 2836,
+  "65": 4835,
+  "67": 8014,
+  "69": 3044,
+  "71": 4749,
+  "73": 3535,
+  "75": 1717,
+  "77": 1707,
+  "79": 2869,
+  "81": 1144,
+  "83": 911,
+  "85": 1385,
+  "87": 362,
+  "89": 371,
+  "91": 546,
+  "93": 86,
+  "95": 80,
+  "97": 46,
+  "99": 1
+ },
+ "checkpoints": {
+  "5000000": {
+   "maxk_so_far": 45,
+   "exceptions_so_far": 98714,
+   "last_exc_so_far": 4999962,
+   "time": 5.6
+  },
+  "10000000": {
+   "maxk_so_far": 55,
+   "exceptions_so_far": 157344,
+   "last_exc_so_far": 9999972,
+   "time": 11.31
+  },
+  "15000000": {
+   "maxk_so_far": 61,
+   "exceptions_so_far": 205377,
+   "last_exc_so_far": 14999968,
+   "time": 17.11
+  },
+  "20000000": {
+   "maxk_so_far": 65,
+   "exceptions_so_far": 247649,
+   "last_exc_so_far": 19999980,
+   "time": 22.79
+  },
+  "25000000": {
+   "maxk_so_far": 69,
+   "exceptions_so_far": 285409,
+   "last_exc_so_far": 24999982,
+   "time": 28.37
+  },
+  "30000000": {
+   "maxk_so_far": 73,
+   "exceptions_so_far": 320137,
+   "last_exc_so_far": 29999898,
+   "time": 33.95
+  },
+  "35000000": {
+   "maxk_so_far": 75,
+   "exceptions_so_far": 352403,
+   "last_exc_so_far": 34999948,
+   "time": 39.67
+  },
+  "40000000": {
+   "maxk_so_far": 79,
+   "exceptions_so_far": 382780,
+   "last_exc_so_far": 39999906,
+   "time": 45.27
+  },
+  "45000000": {
+   "maxk_so_far": 81,
+   "exceptions_so_far": 411206,
+   "last_exc_so_far": 44998998,
+   "time": 50.8
+  },
+  "50000000": {
+   "maxk_so_far": 83,
+   "exceptions_so_far": 438361,
+   "last_exc_so_far": 49999920,
+   "time": 56.4
+  },
+  "55000000": {
+   "maxk_so_far": 85,
+   "exceptions_so_far": 464444,
+   "last_exc_so_far": 54999906,
+   "time": 62.38
+  },
+  "60000000": {
+   "maxk_so_far": 87,
+   "exceptions_so_far": 489375,
+   "last_exc_so_far": 59999982,
+   "time": 68.55
+  },
+  "65000000": {
+   "maxk_so_far": 89,
+   "exceptions_so_far": 513018,
+   "last_exc_so_far": 64999372,
+   "time": 74.77
+  },
+  "70000000": {
+   "maxk_so_far": 91,
+   "exceptions_so_far": 536254,
+   "last_exc_so_far": 69998926,
+   "time": 80.84
+  },
+  "75000000": {
+   "maxk_so_far": 91,
+   "exceptions_so_far": 558187,
+   "last_exc_so_far": 74999656,
+   "time": 87.01
+  },
+  "80000000": {
+   "maxk_so_far": 93,
+   "exceptions_so_far": 579761,
+   "last_exc_so_far": 79997346,
+   "time": 93.08
+  },
+  "85000000": {
+   "maxk_so_far": 95,
+   "exceptions_so_far": 600645,
+   "last_exc_so_far": 84999730,
+   "time": 99.02
+  },
+  "90000000": {
+   "maxk_so_far": 97,
+   "exceptions_so_far": 620951,
+   "last_exc_so_far": 89999562,
+   "time": 106.0
+  },
+  "95000000": {
+   "maxk_so_far": 97,
+   "exceptions_so_far": 640857,
+   "last_exc_so_far": 94999542,
+   "time": 111.85
+  },
+  "100000000": {
+   "maxk_so_far": 99,
+   "exceptions_so_far": 659858,
+   "last_exc_so_far": 99999562,
+   "time": 118.01
+  }
+ },
+ "runtime_sec": 176.06
+}

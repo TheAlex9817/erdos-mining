@@ -1,0 +1,314 @@
+{
+ "N": 200000000,
+ "checked_n": 199031659,
+ "num_exceptions": 968341,
+ "last_exception": 199999672,
+ "max_exception": 199999672,
+ "max_minimal_k": 117,
+ "max_minimal_k_n": 189585100,
+ "max_minimal_k_m": 189585217,
+ "distribution_minimal_k": {
+  "1": 188921063,
+  "3": 2649296,
+  "5": 1600218,
+  "7": 1649392,
+  "9": 463175,
+  "11": 658237,
+  "13": 562617,
+  "15": 265334,
+  "17": 231635,
+  "19": 348704,
+  "21": 142598,
+  "23": 172180,
+  "25": 214803,
+  "27": 84619,
+  "29": 120469,
+  "31": 168100,
+  "33": 36923,
+  "35": 63781,
+  "37": 98676,
+  "39": 40616,
+  "41": 61491,
+  "43": 72626,
+  "45": 25825,
+  "47": 31597,
+  "49": 51423,
+  "51": 23722,
+  "53": 26267,
+  "55": 37902,
+  "57": 16570,
+  "59": 20137,
+  "61": 34585,
+  "63": 7387,
+  "65": 12631,
+  "67": 21606,
+  "69": 8392,
+  "71": 14274,
+  "73": 11050,
+  "75": 5835,
+  "77": 6362,
+  "79": 11531,
+  "81": 4888,
+  "83": 4422,
+  "85": 7563,
+  "87": 2182,
+  "89": 3174,
+  "91": 5555,
+  "93": 1153,
+  "95": 1647,
+  "97": 2464,
+  "99": 987,
+  "101": 1186,
+  "103": 1121,
+  "105": 435,
+  "107": 396,
+  "109": 496,
+  "111": 166,
+  "113": 107,
+  "115": 59,
+  "117": 9
+ },
+ "checkpoints": {
+  "5000000": {
+   "maxk_so_far": 45,
+   "exceptions_so_far": 98714,
+   "last_exc_so_far": 4999962,
+   "time": 6.49
+  },
+  "10000000": {
+   "maxk_so_far": 55,
+   "exceptions_so_far": 157344,
+   "last_exc_so_far": 9999972,
+   "time": 13.04
+  },
+  "15000000": {
+   "maxk_so_far": 61,
+   "exceptions_so_far": 205377,
+   "last_exc_so_far": 14999968,
+   "time": 19.54
+  },
+  "20000000": {
+   "maxk_so_far": 65,
+   "exceptions_so_far": 247649,
+   "last_exc_so_far": 19999980,
+   "time": 26.01
+  },
+  "25000000": {
+   "maxk_so_far": 69,
+   "exceptions_so_far": 285409,
+   "last_exc_so_far": 24999982,
+   "time": 32.48
+  },
+  "30000000": {
+   "maxk_so_far": 73,
+   "exceptions_so_far": 320137,
+   "last_exc_so_far": 29999898,
+   "time": 39.1
+  },
+  "35000000": {
+   "maxk_so_far": 75,
+   "exceptions_so_far": 352403,
+   "last_exc_so_far": 34999948,
+   "time": 45.66
+  },
+  "40000000": {
+   "maxk_so_far": 79,
+   "exceptions_so_far": 382780,
+   "last_exc_so_far": 39999906,
+   "time": 52.04
+  },
+  "45000000": {
+   "maxk_so_far": 81,
+   "exceptions_so_far": 411206,
+   "last_exc_so_far": 44998998,
+   "time": 58.29
+  },
+  "50000000": {
+   "maxk_so_far": 83,
+   "exceptions_so_far": 438361,
+   "last_exc_so_far": 49999920,
+   "time": 64.41
+  },
+  "55000000": {
+   "maxk_so_far": 85,
+   "exceptions_so_far": 464444,
+   "last_exc_so_far": 54999906,
+   "time": 70.59
+  },
+  "60000000": {
+   "maxk_so_far": 87,
+   "exceptions_so_far": 489375,
+   "last_exc_so_far": 59999982,
+   "time": 76.97
+  },
+  "65000000": {
+   "maxk_so_far": 89,
+   "exceptions_so_far": 513018,
+   "last_exc_so_far": 64999372,
+   "time": 83.58
+  },
+  "70000000": {
+   "maxk_so_far": 91,
+   "exceptions_so_far": 536254,
+   "last_exc_so_far": 69998926,
+   "time": 90.14
+  },
+  "75000000": {
+   "maxk_so_far": 91,
+   "exceptions_so_far": 558187,
+   "last_exc_so_far": 74999656,
+   "time": 96.9
+  },
+  "80000000": {
+   "maxk_so_far": 93,
+   "exceptions_so_far": 579761,
+   "last_exc_so_far": 79997346,
+   "time": 103.65
+  },
+  "85000000": {
+   "maxk_so_far": 95,
+   "exceptions_so_far": 600645,
+   "last_exc_so_far": 84999730,
+   "time": 110.4
+  },
+  "90000000": {
+   "maxk_so_far": 97,
+   "exceptions_so_far": 620951,
+   "last_exc_so_far": 89999562,
+   "time": 117.16
+  },
+  "95000000": {
+   "maxk_so_far": 97,
+   "exceptions_so_far": 640857,
+   "last_exc_so_far": 94999542,
+   "time": 123.46
+  },
+  "100000000": {
+   "maxk_so_far": 99,
+   "exceptions_so_far": 659858,
+   "last_exc_so_far": 99999562,
+   "time": 129.47
+  },
+  "105000000": {
+   "maxk_so_far": 99,
+   "exceptions_so_far": 678420,
+   "last_exc_so_far": 104999752,
+   "time": 135.75
+  },
+  "110000000": {
+   "maxk_so_far": 101,
+   "exceptions_so_far": 696799,
+   "last_exc_so_far": 109999458,
+   "time": 142.09
+  },
+  "115000000": {
+   "maxk_so_far": 103,
+   "exceptions_so_far": 714469,
+   "last_exc_so_far": 114998508,
+   "time": 148.37
+  },
+  "120000000": {
+   "maxk_so_far": 103,
+   "exceptions_so_far": 731686,
+   "last_exc_so_far": 119999782,
+   "time": 154.61
+  },
+  "125000000": {
+   "maxk_so_far": 105,
+   "exceptions_so_far": 748595,
+   "last_exc_so_far": 124999890,
+   "time": 161.08
+  },
+  "130000000": {
+   "maxk_so_far": 105,
+   "exceptions_so_far": 765297,
+   "last_exc_so_far": 129999742,
+   "time": 167.75
+  },
+  "135000000": {
+   "maxk_so_far": 107,
+   "exceptions_so_far": 781228,
+   "last_exc_so_far": 134999562,
+   "time": 174.08
+  },
+  "140000000": {
+   "maxk_so_far": 107,
+   "exceptions_so_far": 797131,
+   "last_exc_so_far": 139999602,
+   "time": 180.39
+  },
+  "145000000": {
+   "maxk_so_far": 109,
+   "exceptions_so_far": 812773,
+   "last_exc_so_far": 144999730,
+   "time": 186.91
+  },
+  "150000000": {
+   "maxk_so_far": 109,
+   "exceptions_so_far": 828025,
+   "last_exc_so_far": 149999502,
+   "time": 193.38
+  },
+  "155000000": {
+   "maxk_so_far": 111,
+   "exceptions_so_far": 842913,
+   "last_exc_so_far": 154998858,
+   "time": 199.87
+  },
+  "160000000": {
+   "maxk_so_far": 111,
+   "exceptions_so_far": 857837,
+   "last_exc_so_far": 159999642,
+   "time": 206.37
+  },
+  "165000000": {
+   "maxk_so_far": 113,
+   "exceptions_so_far": 872430,
+   "last_exc_so_far": 164999850,
+   "time": 212.82
+  },
+  "170000000": {
+   "maxk_so_far": 113,
+   "exceptions_so_far": 886745,
+   "last_exc_so_far": 169999728,
+   "time": 219.31
+  },
+  "175000000": {
+   "maxk_so_far": 113,
+   "exceptions_so_far": 901315,
+   "last_exc_so_far": 174999982,
+   "time": 226.58
+  },
+  "180000000": {
+   "maxk_so_far": 113,
+   "exceptions_so_far": 915313,
+   "last_exc_so_far": 179999802,
+   "time": 234.16
+  },
+  "185000000": {
+   "maxk_so_far": 115,
+   "exceptions_so_far": 928819,
+   "last_exc_so_far": 184998378,
+   "time": 244.93
+  },
+  "190000000": {
+   "maxk_so_far": 117,
+   "exceptions_so_far": 942027,
+   "last_exc_so_far": 189999786,
+   "time": 255.03
+  },
+  "195000000": {
+   "maxk_so_far": 117,
+   "exceptions_so_far": 955382,
+   "last_exc_so_far": 194999872,
+   "time": 262.9
+  },
+  "200000000": {
+   "maxk_so_far": 117,
+   "exceptions_so_far": 968341,
+   "last_exc_so_far": 199999672,
+   "time": 269.9
+  }
+ },
+ "runtime_sec": 403.52
+}

@@ -1,0 +1,15 @@
+Partial computational contribution to Erdos problem #681 (extension of erdos/681).
+
+Definition checked: for n>=1, does there exist k>=1 such that m=n+k is composite and its least prime factor p(m) satisfies p(m) > k^2?
+
+New exact census for 1<=n<=200,000,000: 199,031,659 values have a witness; 968,341 exceptions (no witness); largest exception 199,999,672; maximum minimal witness k=117 at n=189,585,100 (m=189,585,217). Prefix n<=10^8 exceptions match erdos/681 exactly (659,858).
+
+Method: smallest-prime-factor sieve up to N+300 (N=2*10^8) and per-n scan of minimal k with cutoff k^4<n+k; single thread, nice 10, total runtime 403.52s. Exception list and summary checkpoints every 5*10^6 in results/.
+
+What we checked: verify.py independently confirms the prefix equality with erdos/681, all 40 checkpoints, distribution sums, the max-k witness by direct trial division, 60 random new exceptions with no witness, and 150 random n in (1e8,2e8] matching membership; positive controls. Logs/verify.log ends ALL CHECKS PASSED.
+
+Not checked: computational only, no proof; only minimal-k distribution stored, not a full k(n) table; exceptions persist through 2e8.
+
+Context: problem https://www.erdosproblems.com/681; related OEIS A389680 uses i>1. Prior package erdos/681 covers 1e8 (659,858 exceptions). New data: exceptions and maximal minimal witness to 2*10^8.
+
+claim=partial
