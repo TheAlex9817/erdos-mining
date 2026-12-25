@@ -1,0 +1,2 @@
+$ ./code/scan_min t Nlim 1048576  (full commands in logs/scan_summary.txt; spot re-runs in logs/scan_spot.log)
+$ python3 code/verify_min.py <t> <n>  (row-by-row output in logs/verify_min.log)

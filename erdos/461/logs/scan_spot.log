@@ -1,0 +1,9 @@
+$ gcc -O3 -march=native -fopenmp -o code/scan_min code/scan_min.c
+$ OMP_NUM_THREADS=2 nice -n 10 ./code/scan_min 14 400000 1048576
+t=14 Q=10821610800 Nmax=400000 best_f=8 best_n=360352
+$ OMP_NUM_THREADS=2 nice -n 10 ./code/scan_min 16 400000 1048576
+t=16 Q=10821610800 Nmax=400000 best_f=9 best_n=360351
+$ OMP_NUM_THREADS=2 nice -n 10 ./code/scan_min 18 13000000 1048576
+t=18 Q=6254891042400 Nmax=13000000 best_f=10 best_n=12252230
+$ OMP_NUM_THREADS=2 nice -n 10 ./code/scan_min 19 74000000 1048576
+t=19 Q=6254891042400 Nmax=74000000 best_f=10 best_n=73513430

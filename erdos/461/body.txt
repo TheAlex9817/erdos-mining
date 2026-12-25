@@ -1,0 +1,17 @@
+Erdos #461 (distinct t-smooth components in short intervals) - partial computation.
+
+The claim
+Let s_t(m) be the largest divisor of m with all prime factors < t, and f(n,t) the number of distinct s_t(m) for m in [n+1, n+t].
+We reproduce the documented minima exhaustively for t=13..17 (t=13: f=7 at n=55433; t=14,15: f=8 at n=360352; t=16: f=9 at n=360351; t=17: f=9 at n=2162151; t=14..17 matches backlands420, 24 Dec 2026).
+New: searching n < 10^10 gives attained values f(12252230,18)=10, f(73513430,19)=10, f(1396755349,20)=11, f(3491888389,21)=11, f(3491888388,22)=12. These are best-found values in the searched range, not proven minima.
+
+What we checked
+Exact segmented label sieve over a full period Q_t for t=13..17 (Q_t = product_{p<t} p^{ceil(log_p t)}), exhaustive over n mod Q_t; reproduced known minima. For t=18..22 we scanned n in [0,10^10) (2 threads) and verified the 10 witness values by an independent direct-definition implementation (uncapped factorization, explicit factor product) with 0 mismatches. Bounded re-scans reproduce the t=14,16,18,19 witnesses.
+
+Not checked
+No proof that t=18..22 entries are global minima (scans are truncated at 1e10). No data beyond t=22. No asymptotic bounds.
+
+Context
+Problem: https://erdosproblemaday.com/problem/461 and https://www.erdosproblems.com/461 . OEIS array: https://oeis.org/A401328 . Frontier checked 2026-12-25: problem-page note by backlands420 (24 Dec 2026) extends exact minima to t<=17 (values 8,8,9,9 for t=14..17); no published data for t>=18. Method: capped-label sliding-window sieve (labels >= t can be counted individually because two distinct m in a window of length t cannot share a smooth component >= t).
+
+claim=partial

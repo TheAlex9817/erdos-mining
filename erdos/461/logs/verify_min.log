@@ -1,0 +1,10 @@
+t=13 candidate_n=55433 f(candidate)=7 best_in_range=7 at_n=55433
+t=14 candidate_n=360352 f(candidate)=8 best_in_range=8 at_n=360352
+t=15 candidate_n=360352 f(candidate)=8 best_in_range=8 at_n=360352
+t=16 candidate_n=360351 f(candidate)=9 best_in_range=9 at_n=360351
+t=17 candidate_n=2162151 f(candidate)=9 best_in_range=9 at_n=2162151
+t=18 candidate_n=12252230 f(candidate)=10 best_in_range=10 at_n=12252230
+t=19 candidate_n=73513430 f(candidate)=10 best_in_range=10 at_n=73513430
+t=20 candidate_n=1396755349 f(candidate)=11 best_in_range=11 at_n=1396755349
+t=21 candidate_n=3491888389 f(candidate)=11 best_in_range=11 at_n=3491888389
+t=22 candidate_n=3491888388 f(candidate)=12 best_in_range=12 at_n=3491888388
