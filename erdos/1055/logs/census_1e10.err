@@ -1,0 +1,62 @@
+[init] N=10000000000 qmax=100000 odd_small_primes=9591 (0.002 s)
+[block 256] lo=267386883 hi=268435457 elapsed=1.8 s
+[block 512] lo=535822339 hi=536870913 elapsed=3.6 s
+[block 768] lo=804257795 hi=805306369 elapsed=5.5 s
+[block 1024] lo=1072693251 hi=1073741825 elapsed=7.2 s
+[block 1280] lo=1341128707 hi=1342177281 elapsed=9.0 s
+[block 1536] lo=1609564163 hi=1610612737 elapsed=11.0 s
+[block 1792] lo=1877999619 hi=1879048193 elapsed=12.8 s
+[block 2048] lo=2146435075 hi=2147483649 elapsed=14.5 s
+[block 2304] lo=2414870531 hi=2415919105 elapsed=16.2 s
+[block 2560] lo=2683305987 hi=2684354561 elapsed=18.1 s
+[block 2816] lo=2951741443 hi=2952790017 elapsed=20.0 s
+[block 3072] lo=3220176899 hi=3221225473 elapsed=21.8 s
+[block 3328] lo=3488612355 hi=3489660929 elapsed=23.7 s
+[block 3584] lo=3757047811 hi=3758096385 elapsed=25.6 s
+[block 3840] lo=4025483267 hi=4026531841 elapsed=27.3 s
+[block 4096] lo=4293918723 hi=4294967297 elapsed=29.0 s
+[block 4352] lo=4562354179 hi=4563402753 elapsed=31.0 s
+[block 4608] lo=4830789635 hi=4831838209 elapsed=33.2 s
+[block 4864] lo=5099225091 hi=5100273665 elapsed=35.4 s
+[block 5120] lo=5367660547 hi=5368709121 elapsed=37.3 s
+[block 5376] lo=5636096003 hi=5637144577 elapsed=39.1 s
+[block 5632] lo=5904531459 hi=5905580033 elapsed=41.0 s
+[block 5888] lo=6172966915 hi=6174015489 elapsed=42.9 s
+[block 6144] lo=6441402371 hi=6442450945 elapsed=44.8 s
+[block 6400] lo=6709837827 hi=6710886401 elapsed=46.6 s
+[block 6656] lo=6978273283 hi=6979321857 elapsed=48.4 s
+[block 6912] lo=7246708739 hi=7247757313 elapsed=50.2 s
+[block 7168] lo=7515144195 hi=7516192769 elapsed=52.1 s
+[block 7424] lo=7783579651 hi=7784628225 elapsed=53.9 s
+[block 7680] lo=8052015107 hi=8053063681 elapsed=56.1 s
+[block 7936] lo=8320450563 hi=8321499137 elapsed=58.3 s
+[block 8192] lo=8588886019 hi=8589934593 elapsed=60.5 s
+[block 8448] lo=8857321475 hi=8858370049 elapsed=62.6 s
+[block 8704] lo=9125756931 hi=9126805505 elapsed=64.8 s
+[block 8960] lo=9394192387 hi=9395240961 elapsed=67.0 s
+[block 9216] lo=9662627843 hi=9663676417 elapsed=69.2 s
+[block 9472] lo=9931063299 hi=9932111873 elapsed=71.6 s
+[done] blocks=9537 primes=455052511 elapsed=72.102 s
+	Command being timed: "nice -n 10 ./code/census1055 10000000000 19 13"
+	User time (seconds): 70.99
+	System time (seconds): 1.25
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:12.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1227480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 612012
+	Voluntary context switches: 72
+	Involuntary context switches: 338
+	Swaps: 0
+	File system inputs: 64
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

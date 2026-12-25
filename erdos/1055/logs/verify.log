@@ -1,0 +1,9 @@
+Parsed results/counts.txt: N=10000000000, total=455052511, maxclass=14
+Checkpoints (sum of classes) match pi(10^k): 1000000:78498, 10000000:664579, 100000000:5761455, 1000000000:50847534, 10000000000:455052511
+Published checkpoints 10^6, 10^7, 10^8, 10^9 (tyywv7, 2026-12-25): all classes MATCH
+Least primes classes 1..13 match published table; classes 1..14 match OEIS A005113
+Brute-force direct factorization census to 1100000: 10^6 counts match; least primes classes 1..10 match
+High-class list: 131 primes (127 class 13, 4 class 14); all primality and independent recursive classes verified
+Class-13 <= 10^9: exactly 2 primes, first 545587687 (matches published)
+Negative controls: perturbed counts/first-prime/high-class rejected
+ALL CHECKS PASSED

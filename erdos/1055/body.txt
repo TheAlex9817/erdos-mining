@@ -1,0 +1,23 @@
+The claim: For all primes p <= 10^10 (total 455,052,511 = pi(10^10)), the exact Erdős–Selfridge class counts and least primes are:
+class 1: 66, least 2
+class 2: 137,037, least 13
+class 3: 21,318,177, least 37
+class 4: 135,237,003, least 73
+class 5: 169,186,048, least 1,021
+class 6: 90,617,301, least 2,917
+class 7: 29,918,696, least 15,013
+class 8: 7,121,503, least 49,681
+class 9: 1,307,838, least 532,801
+class 10: 186,089, least 1,065,601
+class 11: 20,749, least 8,524,807
+class 12: 1,873, least 68,198,461
+class 13: 127, least 545,587,687
+class 14: 4, least 1,704,961,513
+class >= 15: 0.
+Largest class up to 10^10 is 14; the four class-14 primes are 1,704,961,513, 7,281,416,041, 7,638,227,617, 9,462,536,833. This strictly extends the verified 10^9 table to 10^10.
+
+What we checked: Single-thread C segmented sieve and simultaneous factorization of p+1 (nice -n 10, 1.23 GB peak RSS, ~72 s) produced counts. Our 10^6, 10^7, 10^8 and 10^9 checkpoint tables match the published VERIFIED tyywv7 census1055-1e9.log class by class; at 10^9 the prime total is 50,847,534, classes 11+12+13 sum to 1011, and class 13 has 2 primes with first 545,587,687. Checkpoint sums match known pi(10^k) (OEIS A006880), and the 10^10 total is 455,052,511. Least primes classes 1..13 match the published table and classes 1..14 match OEIS A005113. verify.py independently recomputed counts to 1,100,000 by direct trial-division factorization of p+1 and the defining recursion: 10^6 counts and least primes through class 10 match. verify.py also independently checks primality (deterministic Miller-Rabin) and recursive class of all 131 primes of class >= 13 (127 class 13, 4 class 14), and its negative controls reject perturbed counts/first primes/classes. Logs: logs/census_1e10.out, logs/census_1e10.err, logs/verify.log (ends ALL CHECKS PASSED).
+
+Not checked: No proof or disproof of the infinitude of any class or any open part of problem #1055; this is a finite census only. The range (10^9, 10^10] rests on one C implementation (not re-run by a second complete independent implementation to 10^10), though its full 10^9 prefix matches the independently verified published table, its small-range brute force matches, and its total matches pi(10^10). No new least prime is claimed: least primes 1..14 agree with OEIS A005113. No exhaustive literature search beyond the listed pages.
+
+Context: On 2026-12-25 https://erdosproblemaday.com/problem/1055 lists tyywv7 (David Balsa, VERIFIED 2026-12-25) as the current class-count frontier up to 10^9: 13 classes, 2 primes in class 13 with first 545,587,687 (repository https://github.com/davidbp87-droid/erdos-1055-selfridge-classes-1e9). Other entries pchg5n (PARTIAL, analytic bounds) and k2gvf3 (VERIFIED, Lean least primes 1..7) give no class-count table; https://mathmining.xyz was also checked. Our 10^10 census and high-class list are new relative to this frontier and extend the verified table from 10^9 to 10^10 (class 13 grows from 2 to 127; class 14 appears 4 times, its least prime 1,704,961,513 agreeing with OEIS A005113 a(14)). Sources: https://erdosproblemaday.com/problem/1055, https://erdosproblemaday.com/submission/tyywv7, https://github.com/davidbp87-droid/erdos-1055-selfridge-classes-1e9, https://oeis.org/A005113, https://oeis.org/A006880, https://www.erdosproblems.com/1055, https://mathmining.xyz.
