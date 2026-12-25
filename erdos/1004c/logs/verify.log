@@ -1,0 +1,9 @@
+$ python3 independent_verification/verify.py
+loaded 573 values; max_n 573
+prefix_1_50_mismatches_vs_oeis 0
+prefix_1_489_mismatches_vs_1004b 0 compared 489
+monotonic_violations 0
+sample_checked 17 bad 0 ns [1, 2, 10, 50, 51, 100, 200, 300, 400, 489, 490, 491, 500, 518, 533, 550, 573]
+a(490)= 106673497 a(491)= 106673497 a(518)= 108387730 a(533)= 133180774 a(573)= 167135079
+out_of_bound 0 sequential_1_to_max True
+ALL CHECKS PASSED

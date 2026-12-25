@@ -1,0 +1,4 @@
+sieve_done 271.8 N 200000000
+scan_done 439.476 maxrun 573 at 167135079
+maxrun_exact 573 at 167135079 truncated_runs 86
+max_n_resolved 573
