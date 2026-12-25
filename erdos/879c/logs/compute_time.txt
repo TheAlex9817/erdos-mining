@@ -1,0 +1,2 @@
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/compute_range 50001 100000 > results/G_50001_100000.txt
+elapsed=876.45 maxrss=6884

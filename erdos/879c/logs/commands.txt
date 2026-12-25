@@ -1,0 +1,5 @@
+$ g++ -O3 -march=native code/compute_range.cpp -o code/compute_range
+$ /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ./code/compute_range 50001 100000 > logs/run_stdout.log 2> logs/run_stderr.log
+# logs/run_stdout.log (50,000 lines) moved to results/G_50001_100000.txt
+$ python3 code/verify_sample.py
+$ python3 code/verify_exact.py

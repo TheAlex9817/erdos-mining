@@ -1,0 +1,2 @@
+$ python3 code/verify_sample.py
+sample_count=52 mismatches=0 min=50001 max=100000

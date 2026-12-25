@@ -1,0 +1,17 @@
+Partial computational contribution to Erdos problem #879 / OEIS A186736.
+
+Definition: G(n) is the maximum sum of a subset of {1,...,n} whose elements are pairwise coprime.
+
+Published frontier: OEIS A186736 b-file has 2500 terms (G(2500)=455192); our prior packages erdos/879 extended to 10000 and erdos/879b to 50000. Sources: https://www.erdosproblems.com/879, https://oeis.org/A186736, https://oeis.org/A186736/b186736.txt.
+
+New exact result: G(n) for n=50001..100000 (50000 new values). Endpoints: G(50001)=123340388, G(60000)=174949682, G(75000)=266312103, G(100000)=460762887. Full table in results/G_50001_100000.txt; combined 1..100000 table in results/G_1_100000.txt.
+
+Method: same exact min-cost-flow algorithm as erdos/879b adapted from the OEIS-linked C++ program; single thread, nice 10, elapsed 876.45s, max RSS 6884 KB.
+
+What we checked: prefix n=1..50000 vs erdos/879b combined table (50000 rows, 0 mismatches); n sequential 1..100000; nondecreasing; 52 sampled n across 50001..100000 recomputed with the independent fast implementation (0 mismatches); independent exact Python implementation matches at n=100,200,500 with pairwise-coprime extremal sets (ALL_EXACT_CHECKS_PASSED). Logs: logs/prefix_check.txt, logs/verify_sample_check.txt, logs/verify_exact_check.txt.
+
+Not checked: computational extension only, not a proof of the Erdos asymptotic statements; the fast method's reduction is taken from the OEIS-linked implementation and validated by checks, not re-proved.
+
+Novelty: values for n=50001..100000 are not in the published OEIS table or our prior packages (up to 50000).
+
+claim=partial

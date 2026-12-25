@@ -1,0 +1,16 @@
+$ python3 code/verify_exact.py
+example n=30: pairwise_coprime=True sum=193
+example n=51: pairwise_coprime=True sum=453
+python_exact n=1: G=1 set_size=1 pairwise=True max=1 time=0.0000s
+python_exact n=2: G=3 set_size=2 pairwise=True max=2 time=0.0000s
+python_exact n=5: G=13 set_size=4 pairwise=True max=5 time=0.0000s
+python_exact n=10: G=30 set_size=5 pairwise=True max=9 time=0.0000s
+python_exact n=30: G=193 set_size=10 pairwise=True max=29 time=0.0001s
+python_exact n=51: G=453 set_size=14 pairwise=True max=51 time=0.0002s
+python_exact n=100: G=1356 set_size=23 pairwise=True max=97 time=0.0005s
+
+Cross-check Python exact vs fast C++:
+n=100: python=1356 fast=1356 match=True python_time=0.0005s
+n=200: python=5105 fast=5105 match=True python_time=0.0039s
+n=500: python=24915 fast=24915 match=True python_time=0.0166s
+ALL_EXACT_CHECKS_PASSED

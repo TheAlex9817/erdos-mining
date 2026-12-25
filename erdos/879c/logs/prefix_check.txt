@@ -1,0 +1,6 @@
+--- prefix check: combined 1..100000 vs 879b 1..50000 ---
+combined rows: 100000 new rows: 50000
+prefix 1..50000 vs 879b combined table: 50000 rows, mismatches: 0
+sequential 1..100000: True
+boundary G(50000),G(50001): 50000 123340388 50001 123340388
+monotone nondecreasing violations: 0
