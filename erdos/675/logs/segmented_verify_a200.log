@@ -1,0 +1,6 @@
+=== search n=200: 1..K1-1 ===
+range 1..3609452699 count=3609452699 J=200 found=0 first=0
+elapsed=16.81 maxrss=3000KB
+=== check K1 works for n=200 ===
+FOUND 3609452700
+range 3609452700..3609452700 count=1 J=200 found=1 first=3609452700

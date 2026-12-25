@@ -1,0 +1,17 @@
+Partial computational extension of OEIS A401757 / Erdos problem #675.
+
+Definition: least positive k such that for all j=1..n, j is squarefree iff j+k is squarefree.
+
+Documented frontier (verified 2026-12-25): OEIS b-file has 200 terms; a(198)=a(199)=a(200)=3609452700. Sources: https://oeis.org/A401757 , https://oeis.org/A401757/b401757.txt , https://www.erdosproblems.com/675 .
+
+New results (88 new terms, extending the table from n=200 to n=288):
+- a(n)=3609452700 for n=201..241 (41 terms). K1=3609452700 satisfies all j=1..241 and first fails at j=242.
+- a(242)=4108797000, and a(n)=4108797000 for n=242..288 (47 terms). K2=4108797000 satisfies all j=1..288 and first fails at j=289.
+- Exact lower bound: a(289) > 14108797000.
+
+Method and checks:
+- Independent exact segmented squarefree sieve (code/search_segmented.c): exhaustive search for n=200 over k=1..3609452699 finds no solution and K1 works, certifying a(200)=K1; exhaustive search for n=242 over k=3609452701..4108796999 finds no solution and K2 works, certifying a(242)=K2; plateau values then follow by monotonicity in n; exhaustive search for n=289 over k=4108797001..14108797000 finds no solution.
+- Independent deterministic trial-division check (code/verify_squarefree.py) confirms K1 works for j=1..241 and fails first at j=242, and K2 works for j=1..288 and fails first at j=289.
+- PARI/GP recomputation of a(1)..a(60) matches the OEIS b-file with 0 mismatches.
+
+Limitations: a(289) and later are not determined; finite computation only, no classification claim.

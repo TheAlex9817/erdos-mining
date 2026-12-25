@@ -1,0 +1,5 @@
+=== search n=242: K1+1..K2-1 ===
+range 3609452701..4108796999 count=499344299 J=242 found=0 first=0
+=== check K2 works for n=242 ===
+FOUND 4108797000
+range 4108797000..4108797000 count=1 J=242 found=1 first=4108797000

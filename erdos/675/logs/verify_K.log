@@ -1,0 +1,1 @@
+K mismatches 1..241: 0; first mismatch j=242 (sf(j)=False, sf(j+K)=True)

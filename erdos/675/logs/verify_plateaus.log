@@ -1,0 +1,9 @@
+=== verify plateaus ===
+K1=3609452700 mismatches 1..241: 0
+K1=3609452700 mismatches 1..242: [242]
+K2=4108797000 mismatches 1..288: 0
+K2=4108797000 mismatches 1..289: [289]
+OK
+=== factors ===
+factor(K1)=[2, 2; 3, 2; 5, 2; 7, 2; 81847, 1]
+factor(K2)=[2, 3; 3, 2; 5, 3; 7, 3; 11, 3]
