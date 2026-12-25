@@ -1,0 +1,3 @@
+command: nice -n 10 compute_range 1 2500
+elapsed: 0.31s
+max_rss_kb: 4004

@@ -1,0 +1,11 @@
+n=1: G_python=1 G_fast=1 match=True set_size=1 pairwise=True max=1 sum_check=True time=0.0000s
+n=2: G_python=3 G_fast=3 match=True set_size=2 pairwise=True max=2 sum_check=True time=0.0000s
+n=5: G_python=13 G_fast=13 match=True set_size=4 pairwise=True max=5 sum_check=True time=0.0000s
+n=8: G_python=24 G_fast=24 match=True set_size=5 pairwise=True max=8 sum_check=True time=0.0000s
+n=10: G_python=30 G_fast=30 match=True set_size=5 pairwise=True max=9 sum_check=True time=0.0001s
+n=30: G_python=193 G_fast=193 match=True set_size=10 pairwise=True max=29 sum_check=True time=0.0001s
+n=51: G_python=453 G_fast=453 match=True set_size=14 pairwise=True max=51 sum_check=True time=0.0004s
+n=100: G_python=1356 G_fast=1356 match=True set_size=23 pairwise=True max=97 sum_check=True time=0.0008s
+n=200: G_python=5105 G_fast=5105 match=True set_size=42 pairwise=True max=199 sum_check=True time=0.0060s
+n=500: G_python=24915 G_fast=24915 match=True set_size=88 pairwise=True max=499 sum_check=True time=0.0235s
+ALL_SET_CHECKS_PASSED

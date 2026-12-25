@@ -1,0 +1,13 @@
+Partial computational contribution to Erdős problem #879 / OEIS A186736.
+
+Definition: G(n) is the maximum sum of a subset of {1,...,n} whose elements are pairwise coprime.
+
+Published frontier: OEIS A186736 b-file has 2500 terms, with G(2500)=455192. Sources: https://www.erdosproblems.com/879, https://oeis.org/A186736, https://oeis.org/A186736/b186736.txt.
+
+New exact result: G(n) for n=10001..50000. Representative endpoints: G(10001)=5973222 and G(50000)=123340388. Full table in results/G_10001_50000.txt; combined table in results/G_1_50000.txt.
+
+Method: adapted the OEIS-linked exact C++ min-cost-flow algorithm. Complete prefix n=1..2500 was recomputed and matched the published b-file with 0 mismatches. Prior range n=2501..10000 matched the checked table with 0 mismatches. An independent Python exact implementation matched for n<=500. Extremal sets were checked for pairwise coprimality and sum equality, including OEIS examples n=30 (sum 193) and n=51 (sum 453). A sample of 101 new values, including 50000, matched an independent compile with 0 mismatches.
+
+Timing/memory: 10001..50000 in 4m32.71s, max RSS 5368 KB.
+
+Novelty: the values for n=10001..50000 are not in the accessible published OEIS table. This is a computational extension only, not a proof of the Erdős asymptotic statements.
