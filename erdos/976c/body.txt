@@ -1,0 +1,15 @@
+Partial computational contribution to Erdos problem #976 (extension of erdos/976b).
+
+Definition: F(N) is the greatest prime divisor of prod_{m=1..N} (m^2+1), i.e. the running maximum of the largest prime factor of m^2+1.
+
+New exact range: N = 50,000,000, extending erdos/976b (N=10,000,000) and OEIS A219586/A014442 tables (n<=10000). Checkpoints: F(1e6)=999920001601, F(1e7)=99999200001601, F(5e7)=2499996600001157. Full exact record list: 2,059,568 pairs in results/records.csv (1,603,205 new beyond 1e7); last record m=49999966, p=2499996600001157.
+
+Method: same C++ sieve and factorization algorithm as erdos/976b (no shortcuts beyond the proven residual-prime property); single thread, nice 10, elapsed 134.65s, max RSS 845,616 KB.
+
+What we checked: prefix records m<=1e7 are byte-identical to erdos/976b records.csv (456,363 records, 0 mismatches); independent verify_indep checks deterministic Miller-Rabin primality, divisibility p | m^2+1, and strict running-max for all 2,059,568 records, all checkpoints, 5,012 sampled records independently factored (Pollard rho), and 10,000 sampled positions in [1,000,001,50,000,000]; all 0 mismatches. Logs: logs/prefix_check.txt, logs/verify.log.
+
+Not checked: computational data only, no asymptotic proof; single polynomial x^2+1; no checkpoints between 1e7 and 5e7 besides the endpoint.
+
+Context: https://www.erdosproblems.com/976; OEIS A219586 and A014442 (tables to 10000). Our prior packages erdos/976 (1e6) and erdos/976b (1e7). New data to 5*10^7.
+
+claim=partial

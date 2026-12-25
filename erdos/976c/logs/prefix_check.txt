@@ -1,0 +1,5 @@
+--- prefix check vs 976b (m <= 1e7) ---
+  456364 /tmp/opencode/976c_prefix.csv
+  456364 ../976b/results/records.csv
+  912728 total
+PREFIX_MATCH 0 mismatches

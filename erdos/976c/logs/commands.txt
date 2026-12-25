@@ -1,0 +1,3 @@
+$ g++ -O2 -std=c++17 -o code/compute code/compute.cpp
+$ g++ -O2 -std=c++17 -o code/verify_indep code/verify_indep.cpp
+$ cd results && /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ../code/compute 50000000

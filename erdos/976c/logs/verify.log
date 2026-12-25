@@ -1,0 +1,14 @@
+$ cd results && nice -n 10 ../code/verify_indep 50000000 records.csv
+records=2059568 mismatches_basic=0 finalF=2499996600001157
+checkpoint 10 F=101
+checkpoint 100 F=8837
+checkpoint 1000 F=972197
+checkpoint 10000 F=99800101
+checkpoint 100000 F=9999200017
+checkpoint 1000000 F=999920001601
+checkpoint 10000000 F=99999200001601
+checkpoint 50000000 F=2499996600001157
+sampled records factored=5012 mismatches=0
+sampled positions=10000 mismatches=0
+VERIFY_DONE basic_mismatches=0 sample_record_mismatches=0 sample_pos_mismatches=0
+elapsed=11.94 maxrss=36700
