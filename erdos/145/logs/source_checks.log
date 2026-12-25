@@ -1,0 +1,48 @@
+=== Live source checks for Erdos #145 ===
+UTC: 2026-12-25T20:42:40Z
+
+$ curl -fsSL https://mathmining.xyz -o mathmining.html
+$ curl -fsSL https://www.erdosproblems.com/145 -o erdos145.html
+$ curl -fsSL https://erdosproblemaday.com/problem/145 -o epad145.html
+$ curl -fsSL https://oeis.org/A005117/b005117.txt -o b005117.txt
+$ curl -fsSL https://oeis.org/A076259/b076259.txt -o b076259.txt
+c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d  mathmining.html
+926ae0996e588925b7368e6adc349d7c2d8faea13b452a53b25f0cb7a01982c1  erdos145.html
+b4c3f029ef401a7a646827135dbac49a5db967742c5fa0108725eb77a8507dd2  epad145.html
+e6dd24e74e6d93ad8533b1d111943240a9f20f1da2a34576e6aed2de6c8d2a71  b005117.txt
+1effa6396d4e171f2be8bd046ecd05fc24df3f286b0d8a83e9e0aa87aee20cd2  b076259.txt
+
+mathmining.xyz parsed:
+  RAW rows=1712, fields=6, problem id range=2..1221
+  RAW rows with problem field 145: 0
+  RAW rows containing substring 145 in any field: 0
+  rows by who=thealex9817: 91; of those problem 145: 0
+  NOORIG entries: 160; keys equal 145: 0; values containing 145: 0
+  PMETA key "145" present: False
+  conclusion: no submission (and therefore no existing ruby) for problem 145.
+
+erdosproblems.com/145 excerpts:
+  statement: Let $s_1<s_2<\cdots$ be the sequence of squarefree numbers. Is it true that, for any $\alpha \geq 0$,\[\lim_{x\to \infty}\frac{1}{x}\sum_{s_n\leq x}(s_{n+1}-s_n)^\alpha\]exists? 
+  known results: Erdős [Er51] proved this for all $0\leq \alpha \leq 2$, and Hooley [Ho73] extended this to all $\alpha \leq 3$. Greaves, Harman, and Huxley showed (in Chapter 11 of [GHH97] ) that this is true for $\alpha \leq 11/3$. Chan [Ch23c] has extended this to $\alpha \leq 3.75$. Granville [Gr98] proved that this follows (for all $\alpha \geq 0$) from the ABC conjecture . 
+  recent developments: Recent developments To help readers keep track of recent (i.e. 2026 onwards) work on this problem. Inclusion here is not an endorsement of the correctness of any claims. This is not intended to be a comprehensive record of the history of AI-generated work on this problem, but rather to record what seems most mathematically significant. I may replace links as better sources become available. If you are aware of any flaws in the proofs linked to here, please let me know. The resolution of the ABC conjecture makes Granville's proof unconditional. 
+  last edited: This page was last edited 20 December 2026. 
+
+erdosproblemaday.com/problem/145 excerpts:
+  status: Erdős Problem #145: Gaps between squarefree numbers — Open Erdős Problem a Day the open tracker ☰ Board Guide Submit Submissions Our attempts About The board / number theory / #145 Erdős Problem #145 Asks whether, for every exponent alpha at least 0, the average over x of the alpha-th powers of consecutive gaps between squarefree numbers up to x has a limit as x tends to infinity. Our one-line summary. 
+  open note: OPEN database updated 2025-08-31 No proof or disproof is known, and it isn't known whether a finite computation could settle it. 
+  attempts: Attempts 
+
+OEIS local b-files:
+  b005117.txt lines 60794, first 1 1, last 60794 99998
+  b076259.txt lines 10000, first 1 1, last 10000 1
+  Source URLs: https://oeis.org/A005117/b005117.txt ; https://oeis.org/A076259/b076259.txt
+  OEIS A005117 name: Squarefree numbers: numbers that are not divisible by a square greater than 1.
+  OEIS A076259 name: Gaps between squarefree numbers: a(n) = A005117(n+1) - A005117(n).
+  OEIS A076259 formula: asymptotic mean gap = Pi^2/6; occurrence densities 1 -> 0.530711..., 2 -> 0.324294...
+  OEIS A020753 record gap sizes (live page): 1,2,3,4,5,6,7,8,9,10,12,13,14,15,16,17,18,19
+  OEIS A020754 record lower ends (live page): 1,3,7,47,241,843,22019,217069,1092746,8870023,221167421,...
+  OEIS A020754 comment: first gap of size 12 occurs at 221167421 before first gap of size 11 at 262315466.
+
+Additional erdosproblemaday extraction from the fetched page:
+  tatement as formalized in Formal Conjectures (Google DeepMind, Apache-2.0) · their label: research open · 3 further variants / known partial results in the Lean file. The authoritative wording is on erdo
+  : this browser remembers your confirmed address. Manage your emails Attempts submit one → NOBODY HAS SENT US AN ATTEMPT YET If you take a run at this one — with your own AI subscription or without — the guide says how, and 

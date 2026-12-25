@@ -1,0 +1,14 @@
+$ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 nice -n 10 python3 independent_verification/verify_sqfree.py
+=== independent verification: erdos/145 ===
+results dir: /home/alexis/Documentos/git/General/erdos/145/results
+PASS OEIS control: A005117 60794 terms through 99998 all squarefree; A076259 first 10000 gaps match; complete through 10000
+PASS structural consistency for all 7 reported X values (up to 10000000000)
+PASS OEIS X=10000: X=10000 N=6083 sum_sq=20364 L2=2.036400000000 max_gap=6
+linear Möbius sieve: limit=10001000, primes=664640, time=6.05s
+linear scan: time=2.61s
+PASS linear sieve: X=10000 N=6083 sum_sq=20364 L2=2.036400000000 max_gap=6
+PASS linear sieve: X=100000 N=60794 sum_sq=204128 L2=2.041280000000 max_gap=7
+PASS linear sieve: X=1000000 N=607926 sum_sq=2040726 L2=2.040726000000 max_gap=8
+PASS linear sieve: X=10000000 N=6079291 sum_sq=20407078 L2=2.040707800000 max_gap=10
+ALL INDEPENDENT CHECKS PASSED
+elapsed=9.25 s user=9.17 s sys=0.04 s maxrss=40376 KB

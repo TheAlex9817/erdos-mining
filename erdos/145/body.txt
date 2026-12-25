@@ -1,0 +1,96 @@
+The claim
+
+Erdos #145 (https://www.erdosproblems.com/145) asks whether, for every alpha >= 0,
+the limit of x^{-1} sum_{s_n <= x} (s_{n+1}-s_n)^alpha exists, where s_1 < s_2 < ...
+are the squarefree positive integers. This package makes only an exact FINITE
+computational claim.
+
+Conventions: s_1=1, N(X)=#{n: s_n<=X}, g_n=s_{n+1}-s_n,
+Q_2(X)=sum_{s_n<=X} g_n^2 (N(X) terms, including the crossing gap from the last
+squarefree number <= X to the first squarefree number > X),
+L_2(X)=Q_2(X)/X, and G_2(X)=Q_2(X)/N(X).
+
+Exact finite values:
+
+X           N(X)         Q_2(X)         L_2(X)        G_2(X)       max gap
+10^6          607,926       2,040,726   2.040726000000  3.356865802746       8
+10^7        6,079,291      20,407,078   2.040707800000  3.356818747449      10
+10^8       60,792,694     204,071,106   2.040711060000  3.356836036909      10
+10^9      607,927,124   2,040,711,434   2.040711434000  3.356835636108      12
+10^10   6,079,270,942  20,407,099,032   2.040709903200  3.356833282592      12
+
+The exact gap counts at the three requested cutoffs are:
+X=10^6: gaps 1..8 = 322619, 197189, 71626, 14979, 938, 509, 63, 3.
+X=10^7: gaps 1..10 = 3226343, 1971522, 716584, 149793, 9349, 5004, 652, 41, 2, 1.
+X=10^8: gaps 1..10 = 32263377, 19714718, 7166121, 1497706, 93929, 50034, 6347, 441, 16, 5.
+The full distributions for X=10^4,10^5,10^6,10^7,10^8,10^9,10^10 are in
+results/gap_distribution_<X>.csv and all exact moments are in results/moments.csv.
+
+What we checked
+
+1. Definitions and endpoints: every gap with left endpoint s_n <= X is counted,
+   including the final crossing gap to the first squarefree number > X; hence the
+   number of gaps is exactly N(X). For these power-of-ten cutoffs the next
+   squarefree number is X+1, so sum of gaps telescopes to X; this is a check, not
+   the definition of L_2.
+
+2. Computation: code/sqfree_moments.c uses a segmented sieve marking multiples of
+   p^2 for primes p <= sqrt(R), with 1 kept as squarefree. It scans to 10^10 in one
+   single-threaded pass, nice -n 10. Final run: 40.91 s, max RSS 9,316 KB
+   (logs/run_main.log). Exact integer accumulators give the moments and histograms.
+
+3. Independent verification: independent_verification/verify_sqfree.py uses a
+   different algorithm (Euler linear sieve of the Mobius function; n squarefree
+   iff mu(n) != 0) and a different language (Python). It exactly reproduces N,
+   Q_2, next squarefree, max gap and every gap count at X=10^4,10^5,10^6,10^7
+   (logs/independent_verification.log, ALL INDEPENDENT CHECKS PASSED). It also
+   checks all 60,794 bundled OEIS A005117 terms are squarefree by trial division,
+   checks the first 10,000 A076259 gaps against A005117 differences, and
+   reconstructs X=10,000 from OEIS. For every reported X through 10^10 it checks
+   internal consistency of histogram counts with moments.
+
+4. Controls against published data: max gap 10 at 10^8 and 12 at 10^9,10^10 match
+   OEIS A020753/A020754 (first gap 12 at 221,167,421; first gap 13 at 47,255,689,914).
+   Empirical gap-1 and gap-2 frequencies at 10^10 (0.5307118118, 0.3242940221)
+   are consistent with the known limiting densities in OEIS A076259.
+
+5. Live sources checked on 2026-12-25 (logs/source_checks.log): mathmining.xyz
+   RAW has 1712 submissions and NOORIG has 160 entries; neither contains problem
+   145, PMETA has no 145 entry, and thealex9817 has no submission at 145 (so no
+   existing ruby there for this problem). erdosproblems.com/145 gives the exact
+   statement and historical alpha bounds (Erdos <=2, Hooley <=3, GHH <=11/3,
+   Chan <=3.75, Granville from ABC) plus a recent line that the ABC resolution
+   makes Granville's proof unconditional; erdosproblemaday.com/problem/145 labels
+   it OPEN (database updated 2025-08-31) and says no proof or disproof is known.
+   OEIS A005117/A076259 provide definitions and initial terms.
+
+Not checked
+
+- No proof of the existence of the limit for alpha=2 or any alpha; this is finite
+  computation only.
+- The independent second implementation was run only through 10^7 (plus OEIS data
+  through 99,998); results at 10^8,10^9,10^10 rely on the C sieve and pass
+  internal histogram/moment consistency checks, not a second full sieve.
+- No exhaustive search of all literature or web sources for prior finite tables;
+  "not found in the checked sources" is not a priority claim.
+- No verification of the ABC resolution or of the differing proof-status statements
+  on the live problem pages.
+- Only the crossing-gap-inclusive convention required by the displayed sum was
+  tabulated; the alternative strict-internal-endpoint convention was not reported.
+
+Context
+
+The problem page records proved existence for alpha <= 2 (Erdos), alpha <= 3
+(Hooley), alpha <= 11/3 (Greaves-Harman-Huxley), alpha <= 3.75 (Chan), and all
+alpha >= 0 conditionally from ABC (Granville); its 2026 Recent developments line
+says the ABC resolution makes that unconditional. erdosproblems.com was last edited
+20 December 2026; erdosproblemaday.com still records OPEN at database update
+2025-08-31 and no submitted attempts. OEIS A076259 records asymptotic mean gap
+pi^2/6 and limiting gap-1/gap-2 densities 0.530711... and 0.324294...; OEIS
+A020753/A020754 record increasing gap sizes and locations. The checked sources
+contain initial terms and asymptotic results, but no exact finite table of L_2(X)
+or complete finite gap histograms at 10^6-10^10. This package supplies such an
+exact finite table through 10^10, extending the requested frontier 100-fold,
+without claiming a proof or settling the problem.
+
+claim=partial
