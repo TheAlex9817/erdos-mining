@@ -1,0 +1,1 @@
+{"N": 100000000, "sieve_seconds": 207.609, "scan_seconds": 331.328, "maxrun_truncated": 489, "maxrun_truncated_k": 72730447, "maxrun_exact": 489, "maxrun_exact_k": 72730447, "truncated_runs": 43, "max_n_resolved": 489, "num_a": 489}

@@ -1,0 +1,11 @@
+loaded 489 values; max_n 489
+prefix_1_50_mismatches_vs_oeis 0
+prefix_51_100_mismatches_vs_existing 0
+monotonic_violations 0
+sample_checked 9 bad 0 ns [1, 2, 10, 50, 51, 100, 200, 300, 489]
+--- max_run.txt ---
+maxrun_truncated=489 at k=72730447
+maxrun_exact=489 at k=72730447
+truncated_runs=43
+max_n_resolved=489
+a_values_with_window_past_1e8 0

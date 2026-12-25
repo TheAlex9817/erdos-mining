@@ -1,0 +1,14 @@
+Partial computational extension of Erdos problem #1004 / OEIS A079008.
+
+A079008(n) is the smallest k such that phi(k),...,phi(k+n-1) are all distinct.
+
+Using an exact Euler phi sieve to N = 100,000,000 and a sliding-window
+distinctness scan, we obtain exact a(n) for n = 1..489. The maximum run
+length of consecutive distinct totient values with k <= 10^8 is 489,
+first attained at k = 72730447. Prefix n = 1..50 matches the OEIS b-file
+(0 mismatches); n = 51..100 match the prior extension (0 mismatches).
+Monotonicity holds and sample windows were independently verified by direct
+totient computation, including minimality and boundary checks.
+
+Claim: partial (computational extension). No proof of minimality beyond
+exhaustive scan up to the bound.
