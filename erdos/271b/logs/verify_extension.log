@@ -1,0 +1,13 @@
+loaded 400001 terms; last 3820333005
+prefix vs erdos/271 (200001 terms): mismatches=0
+prefix vs OEIS b-file (10001 terms): mismatches=0
+independent greedy regeneration first 10000 terms: mismatches=0
+sampled 3-free check on 35 new terms: PASS
+SHA256(le64 a_0..a_400000): 1b74575fc1d01d459bd426f381287b6fbd891a6e46c696ca86a14926146152ea
+j=0 a_j=0
+j=10000 a_j=5159756
+j=200000 a_j=1333042839
+j=200001 a_j=1333051934
+j=300000 a_j=3196823860
+j=399999 a_j=3820327932
+j=400000 a_j=3820333005

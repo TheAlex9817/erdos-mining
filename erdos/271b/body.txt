@@ -1,0 +1,15 @@
+Erdos #271 / OEIS A005487 - Stanley S(0,4) extended to 400,001 terms.
+
+The claim
+We extend the greedy Stanley sequence S(0,4) (A005487, Erdos #271) from the documented 20,000-term frontier and our previous 200,001-term package to 400,001 terms (indices 0..400,000), last term a(400000)=3,820,333,005 (a(300000)=3,196,823,860; new range a(200001)..a(400000)).
+
+What we checked
+C bitset O(N^2) greedy generator (nice 10, 2475 s); independent Python script verifies prefix 0..200000 matches erdos/271 with 0 mismatches, prefix 0..10000 matches fresh OEIS b005487.txt with 0 mismatches, direct set-based greedy regeneration of first 10,000 terms 0 mismatches, 35 sampled new terms have no 3-AP against all 400,001 terms, SHA256(le64)=1b74575fc1d01d459bd426f381287b6fbd891a6e46c696ca86a14926146152ea; earlier verifier checks 3-free first 20,000 terms and greedy completeness to index 4999 (0 uncovered).
+
+Not checked
+Exhaustive 3-freeness of all 400,001 terms beyond sampled new terms; greedy completeness beyond index 4999; asymptotic growth.
+
+Context
+OEIS A005487 b-file has 10,001 terms; wave8p/Sothanaphan 2025 used 20,000 terms; our erdos/271 package reached 200,001 terms. This adds 200,000 new exact terms. Problem: https://www.erdosproblems.com/271 . Computational evidence only.
+
+claim=partial

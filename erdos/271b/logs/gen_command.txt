@@ -1,0 +1,1 @@
+Command: nice -n 10 ./code/gen_stanley 400000 results/terms.txt
