@@ -1,0 +1,12 @@
+Claim (partial): For every prime p <= 2,000,000 we computed the minimal integer block length L(p) such that every block of L(p) consecutive integers contains a, b with a*b ≡ 1 (mod p). All 148,932 primes satisfy L(p) <= p^{3/4}; worst ratio 0.9470557123 at p = 47 (L = 17); largest L(p) = 8979 at p = 1,358,741 (start residue 674882). No counterexample found.
+
+What we checked
+Exact O(p) per-prime census to 2,000,000 (all 148,932 primes, C++ 2 threads, 50.0 min wall, 76 MB RSS); prefix p <= 1,000,000 verified against erdos/445b (78,497 primes, 0 mismatches); independent O(p^2) brute-force verification for p <= 200 (45 primes, 0 mismatches); independent O(p) recompute of sampled primes including p=47, max-L p=1,358,741 and first primes beyond 1,000,000 (0 mismatches); ratio violations 0. New range (1e6, 2e6]: 70,435 new primes, max L 8979 at 1,358,741, min L 3219.
+
+Not checked
+Asymptotic statement for all large primes; primes beyond 2,000,000; variant excluding self-inverse pairs; real-endpoint sub-integer conventions.
+
+Context
+Erdos #445 asks whether for c > 1/2 and large prime p every interval of length p^c contains a, b with ab ≡ 1 mod p; Heath-Brown proved c > 3/4. Sources: https://www.erdosproblems.com/445, https://erdosproblems.ai/wiki/problems/diophantine_problems/E0445, MathOverflow 69509, Heath-Brown [He00]. Prior packages erdos/445 (p <= 200,000) and erdos/445b (p <= 1,000,000). This is finite computational evidence consistent with the p^{3/4} bound; it does not prove the asymptotic statement.
+
+claim=partial

@@ -1,0 +1,2 @@
+$ g++ -O2 -fopenmp code/scan.cpp -o code/scan
+$ /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ./code/scan 2000000 2 > results/scan_2000000.csv

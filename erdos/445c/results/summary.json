@@ -1,0 +1,40 @@
+{
+  "P": 1999993,
+  "num_primes": 148932,
+  "max_L": 8979,
+  "max_L_prime": 1358741,
+  "max_ratio_p0.75": 0.9470557122942566,
+  "max_ratio_prime": 47,
+  "all_ratio_le_1": true,
+  "violations_count": 0,
+  "ranges": {
+    "100000": {
+      "primes": 9591,
+      "max_L": 2171,
+      "max_L_prime": 87977,
+      "max_ratio": 0.9470557122942566,
+      "max_ratio_prime": 47
+    },
+    "200000": {
+      "primes": 17983,
+      "max_L": 2625,
+      "max_L_prime": 197599,
+      "max_ratio": 0.9470557122942566,
+      "max_ratio_prime": 47
+    },
+    "1000000": {
+      "primes": 78497,
+      "max_L": 6303,
+      "max_L_prime": 899209,
+      "max_ratio": 0.9470557122942566,
+      "max_ratio_prime": 47
+    },
+    "2000000": {
+      "primes": 148932,
+      "max_L": 8979,
+      "max_L_prime": 1358741,
+      "max_ratio": 0.9470557122942566,
+      "max_ratio_prime": 47
+    }
+  }
+}

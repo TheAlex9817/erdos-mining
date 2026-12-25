@@ -1,0 +1,12 @@
+$ python3 code/verify.py
+new primes: 148932 max p: 1999993 reference primes: 78497
+prefix 445b primes matched: 78497 mismatches: 0
+brute p<=200 checked: 45 mismatches: 0
+independent O(p) samples checked: 7 mismatches: 0 maxLp: 1358741 maxrp: 47
+ratio violations: 0
+range <= 100000: primes=9591 maxL=2171 at 87977
+range <= 200000: primes=17983 maxL=2625 at 197599
+range <= 1000000: primes=78497 maxL=6303 at 899209
+range <= 2000000: primes=148932 maxL=8979 at 1358741
+ALL CHECKS PASSED
+elapsed=16.65 maxrss=128700
