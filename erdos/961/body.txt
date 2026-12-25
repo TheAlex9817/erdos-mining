@@ -1,0 +1,16 @@
+Erdos #961 (OEIS A213253) partial result.
+
+Definition: f(k) is the least n such that every set of n consecutive integers > k contains an integer divisible by a prime > k. Equivalently f(k)=L(k)+1 where L(k) is the maximum run of consecutive integers > k all of whose prime factors are <= k. OEIS A213253 has a(n)=f(n), published table n=1..268 (Najman).
+
+Prior frontier: erdosproblemaday submission gfpgb8 (Balsa 2026-12-23) gives lower bounds f(269)>=18 and f(k)>=34 for 677<=k<=1327, search below 10^9.
+
+New results: exact maximal runs within [k+1,10^8] and rigorous lower bounds f(k)>=L+1 for k=269..500 (equality with global f(k) not claimed):
+- k=269..442: L+1 = 18 (witness run 524..540, 17 smooth numbers)
+- k=443..448: L+1 = 19 (witness run 1328..1345, 18 smooth numbers)
+- k=449..500: L+1 = 20 (witness run 888..906, 19 smooth numbers)
+
+Method: sieve largest prime factor up to 10^8 (independently also 10^7), scan for longest run of consecutive integers > k with largest prime factor <= k. Verified prefix k=1..268 against OEIS b-file with 0 mismatches; independent trial-division verification of all witness runs and their immediate non-smooth neighbors; recomputation at 10^8 agrees with 10^7.
+
+Limitations: exhaustiveness certified only up to 10^8; no proof of absence of longer runs beyond that bound. This is a partial table extension, not a solution to the problem.
+
+Novelty: new bound-certified lower bounds and exact maximal smooth runs within [k+1,10^8] for 269<=k<=500, beyond the published table ending at 268 and prior bound f(269)>=18.

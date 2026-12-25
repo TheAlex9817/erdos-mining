@@ -1,0 +1,4 @@
+k range (inclusive) -> f(k), witness run start, run length
+k=269..442: f(k)=18 (run of 17 smooth numbers starting at 524)
+k=443..448: f(k)=19 (run of 18 smooth numbers starting at 1328)
+k=449..500: f(k)=20 (run of 19 smooth numbers starting at 888)

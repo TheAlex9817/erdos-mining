@@ -1,0 +1,8 @@
+prefix mismatches k=1..268: 0
+claimed runs all k-smooth: True
+k=269 neighbor 523 LPF=523 (>k? True)
+k=269 neighbor 541 LPF=541 (>k? True)
+k=443 neighbor 1327 LPF=1327 (>k? True)
+k=443 neighbor 1346 LPF=673 (>k? True)
+k=449 neighbor 887 LPF=887 (>k? True)
+k=449 neighbor 907 LPF=907 (>k? True)
