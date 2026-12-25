@@ -1,0 +1,50 @@
+Erdos problem #788 / OEIS A401830 - package summary (2026-12-25)
+
+EXACT DEFINITION (from live erdosproblems.com/788 and OEIS A401830)
+  a(n) = min_{B subset of {2n+1,...,4n-1}} ( |B| + max{ |C| :
+        C subset of {n+1,...,2n-1}, c1+c2 not in B for all distinct c1,c2 in C} ).
+  Equivalently f(n) = min_B (|B| + alpha(G_B)); offset 1; a(1)=0.
+  Shifted finite form used in code: N=n-1, vertices 1..N, T subset {3,...,2N-1},
+  G_T edges i--j (i!=j) iff i+j in T; g(N)=a(n)=min_T(|T|+alpha(G_T)).
+  Witness conversion back: B = {2n+t : t in T}, C = {n+i : i in C_indices}.
+  Published frontier: OEIS A401830 b-file has exactly 40 terms n=1..40:
+  0,1,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,13,14,14,
+  15,15,15,16,16,16,17,17,17,18,18,18.
+  Formula on OEIS: a(n-1) <= a(n) <= a(n-1)+1 for n>=2.
+
+WHAT WAS ACTUALLY CERTIFIED IN THIS PACKAGE
+  1. Independent direct original-definition brute force: n=1..8 matches OEIS
+     exactly (code/verify_independently.py).
+  2. Exact exhaustive C++ search (code/exact_search.cpp, fixed Tomita MIS):
+     g(N) for N=0..16 (n=1..17), all B/T subsets up to symmetry; matches OEIS
+     prefix n=1..17. Witnesses T and C are rechecked by independent Python MIS.
+     N=17 (n=18) did not finish within an 80 s cutoff in the final run, so it is
+     NOT included in the certified exact range.
+  3. Exact exhaustive auxiliary table beta(N,k)=min_{|T|=k} alpha(G_T) for
+     N=4..26 and k=1..5 (115 exhaustive entries) with witnesses; min_k
+     (k+beta(N,k)) matches published a(n) for n=5..27.  (N=27 partial rows were
+     discarded at the timeout.)
+  4. Stochastic upper-bound witnesses (code/sa_witness.cpp; fixed code):
+       N=32 (n=33): T={24,30,34,42}, k=4, alpha=12, value=16
+                    (matches published a(33)=16).
+       N=39 (n=40): T={14,38,40,44,50,54}, k=6, alpha=13, value=19
+                    (weaker than published 18; kept only as honest upper-bound log).
+       N=40 (n=41): T={22,34,38,42,44,56}, k=6, alpha=13, value=19.
+     By OEIS monotonicity a(41)>=a(40)=18, hence 18 <= a(41) <= 19.
+     This does NOT certify the exact value of a(41).
+  5. Independent verifier: 155 checks, 0 failures (logs/independent_verify.log).
+
+NOT ACHIEVED / LIMITATIONS
+  - No new exact term beyond the published frontier n=40 was certified.
+    In particular the requested exact extension to n=500-1000 was infeasible
+    in the ~45 min budget.  Exact optimization is a min over all B of
+    |B|+alpha(G_B), an NP-hard-looking bi-level problem (the inner alpha is
+    a maximum independent set); proving lower bounds a(n)>=m requires
+    excluding all B with |B|+alpha(G_B)<m.  We did not find a valid certificate
+    ruling out 18 at n=41, so a(41) is only bracketed 18..19.
+  - The SA witnesses are heuristic; their alpha values are rechecked exactly,
+    so the upper bounds they give are rigorous, but they have no lower-bound
+    certificates except where matching published terms or monotonicity.
+  - Live MathMining RAW/NOORIG check: problem 788 appears in RAW only as
+    zsq9qp|788|2026-12-15|Colby J|SOLVED|EXPOSITION; it is NOT in NOORIG and
+    no row signed thealex9817 exists (no our ruby).  MathMining raw rows=1712.

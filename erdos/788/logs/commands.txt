@@ -1,0 +1,49 @@
+Commands and observed outputs (2026-12-25, all computations single-threaded,
+nice -n 10, taskset -c 0, scratch /tmp/opencode/788)
+
+1. Live sources:
+$ curl -sS https://oeis.org/A401830/b401830.txt > results/oeis_A401830_b_file.txt
+  -> 40 lines n=1..40 (header: "# A401830 (b-file synthesized from sequence entry)")
+$ curl -sS 'https://oeis.org/search?q=id:A401830&fmt=text' > results/oeis_A401830_metadata.txt
+  -> OFFSET 1,3; Name/comment/formula as saved; 40 terms.
+$ curl -sS https://mathmining.xyz/ -o /tmp/opencode/788/mathmining.html
+  -> parsed const RAW (1712 rows): 788 row = zsq9qp|788|2026-12-15|Colby J|SOLVED|EXPOSITION;
+     788 in NOORIG = False; no thealex9817 row for 788.
+  See logs/live_sources.log, results/mathmining_check.txt, results/live_sources_checks.txt.
+
+2. Compile:
+$ g++ -O3 -march=native -std=c++17 code/exact_search.cpp -o code/exact_search
+$ g++ -O3 -march=native -std=c++17 code/beta_table.cpp  -o code/beta_table
+$ g++ -O3 -march=native -std=c++17 code/sa_witness.cpp  -o code/sa_witness
+  (logs/compile_*.log; no warnings/errors)
+
+3. Exact exhaustive search:
+$ nice -n 10 taskset -c 0 code/exact_search 0 16 > results/exact_n1_17.txt
+  -> n=1..17 values 0,1,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9 matching OEIS;
+     all witnesses C and T saved; see logs/exact_search_n1_17.log.
+  Earlier final fixed-code attempt `code/exact_search 17 18` hit an 80 s
+  timeout before N=17 completed, so n=18..19 are NOT claimed exact.
+  Peak RSS measured 4084 KB for the earlier full 0..18-equivalent run
+  (logs/exact_search_time.log).
+
+4. Auxiliary exact beta table:
+$ nice -n 10 taskset -c 0 code/beta_table 4 26 1 5 > results/beta_table_k1_5_N4_26.tsv
+  (derived by trimming the run that reached N=27 k1..4 before timeout; all
+   rows N=4..26,k=1..5 = 115 rows kept).  min_k(k+beta) matches published
+   a(n) for n=5..27.  See logs/beta_table_run.err and results file.
+
+5. Stochastic upper-bound witnesses (fixed 128-bit sum masks):
+$ nice -n 10 taskset -c 0 code/sa_witness 32 4 1 1.5  -> K=4 alpha=12 value=16 T=24,30,34,42
+$ nice -n 10 taskset -c 0 code/sa_witness 39 6 1 6    -> K=6 alpha=13 value=19 T=14,38,40,44,50,54
+$ nice -n 10 taskset -c 0 code/sa_witness 40 6 1 5    -> K=6 alpha=13 value=19 T=22,34,38,42,44,56
+  See results/sa_upper_bound_raw.txt.  These are upper bounds only.
+
+6. Independent verification:
+$ nice -n 10 taskset -c 0 python3 code/verify_independently.py > logs/independent_verify.log
+  -> SUMMARY: 155 checks, 0 failures; ALL INDEPENDENT CHECKS PASSED (exit 0).
+  Elapsed 1.00 s, peak RSS 12572 KB (logs/independent_verify_time.log).
+
+7. Manifest:
+$ cd /home/alexis/Documentos/git/General/erdos/788 && \
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256 && \
+  sha256sum -c manifest.sha256

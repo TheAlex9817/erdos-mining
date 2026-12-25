@@ -1,0 +1,9 @@
+source: live https://mathmining.xyz fetched 2026-12-25, saved in /tmp/opencode/788/mathmining.html
+sha256 of live HTML: c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+RAW rows: 1712
+788 rows in RAW: 1
+788 row: zsq9qp|788|2026-12-15|Colby J|SOLVED|EXPOSITION
+any RAW row with problem 788 and thealex9817: False
+788 in NOORIG: False
+788 RAW slug(s) in NOORIG: [False]
+total thealex9817 rows: 91

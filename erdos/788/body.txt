@@ -1,0 +1,57 @@
+## The claim
+
+For Erdős Problem #788 / OEIS A401830 (offset 1):
+a(n) = min_{B subset of {2n+1,...,4n-1}} ( |B| + max{ |C| :
+C subset of {n+1,...,2n-1}, c1+c2 not in B for all distinct c1,c2 in C} ),
+with a(1)=0 and published 40-term frontier n=1..40 (A401830).
+Our claim is only a partial computational extension/verification:
+(i) exact exhaustive values n=1..17 agree with the OEIS prefix;
+(ii) exact auxiliary beta(N,k) table for N=4..26,k=1..5 (115 entries)
+agrees with published a(n) for n=5..27;
+(iii) explicit rigorous bound 18 <= a(41) <= 19 (from published monotonicity
+and a rechecked T witness with |T|+|C|=19), and no new exact term beyond n=40.
+
+## What we checked
+
+- Live sources on 2026-12-25: erdosproblems.com/788, oeis.org/A401830 and its
+  40-line synthesized b-file, erdosproblemaday.com/problem/788, and
+  mathmining.xyz RAW/NOORIG. Problem 788 appears in MathMining RAW only as
+  zsq9qp|788|2026-12-15|Colby J|SOLVED|EXPOSITION; it is not in NOORIG and no
+  row signed thealex9817 exists (no our ruby).
+- Direct original-definition brute force in Python for n=1..8 matches A401830.
+- Exact exhaustive C++ search for N=n-1=0..16 (n=1..17), checking all B/T
+  subsets up to reflection symmetry with an exact maximum-independent-set
+  solver, matches A401830; all witness T/C pairs were independently rechecked
+  in Python (pair-sum avoidance, interval membership, |B|+|C|=a(n), and
+  independent Python MIS confirms maximal |C|; alpha values up to N=32/40
+  rechecked).
+- Exact beta(N,k)=min_{|T|=k} alpha(G_T) exhaustive table N=4..26,k=1..5
+  (115 entries, reflection symmetry) with witnesses independently checked.
+- Stochastic local-search upper bounds with exactly rechecked alpha:
+  N=32 witness value 16 (matches published a(33)=16); N=39 witness value 19;
+  N=40 witness T={22,34,38,42,44,56}, k=6, alpha=13, value 19 -> a(41)<=19.
+  Together with published monotonicity a(40)=18<=a(41): 18<=a(41)<=19.
+- Independent verifier logs 155 PASS, 0 FAIL (exit 0).
+
+## Not checked
+
+- No exact value was newly certified beyond the published frontier n=40:
+  in particular the requested exact range n=500-1000 was infeasible in the
+  ~45-minute budget. The exact bi-level optimization (min over B of
+  |B|+alpha(G_B)) requires excluding all B with value <=18 to settle a(41);
+  our exhaustive search already did not finish N=17 within an 80 s cutoff,
+  and we have no certificate ruling out 18 at n=41.
+- No new lower bound for n>=41 was proved; heuristic/stochastic results are
+  upper bounds only. No exact values for large n (including 500-1000) are
+  claimed. No asymptotic proof of Problem 788 is attempted.
+
+## Context
+
+Erdős Problem 788 asks whether f(n) <= n^{1/2+o(1)}; known bounds on the live
+page are f(n) >> n^{1/2}, f(n) << (n log n)^{2/3}, and (via Alon-Pham)
+f(n) <= n^{3/5+o(1)}. OEIS A401830 publishes 40 exact terms from Seiichi
+Manyama (Dec 2026); no later b-file terms were found. This package records
+reproducible finite evidence, independent witness verification, and honest
+limits rather than a new exact extension.
+
+claim=partial
