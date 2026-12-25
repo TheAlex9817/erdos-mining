@@ -1,0 +1,4 @@
+range=146700000..146800640 primes=1974 solutions=1
+range=146700000..146800640 solutions:
+146800640
+expected main solution(s): 146800640

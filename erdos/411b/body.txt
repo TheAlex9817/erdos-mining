@@ -1,0 +1,13 @@
+Partial computational extension of Erdős #411 / OEIS A383044 (solutions m to phi(m)+phi(m+phi(m))=m).
+
+Documented frontier: OEIS A383044 b-file has 123 terms ending at a(123)=16777216=2^24; previous exact package in this repository covers all 141 solutions in 1..2^27 (18 new terms beyond 2^24). Sources: https://oeis.org/A383044 , https://www.erdosproblems.com/411 .
+
+New exact range: 1 <= m <= 2^28 = 268,435,456. Found 147 solutions total; prefix 1..141 matches the 2^27 list with 0 mismatches.
+
+New solutions beyond 2^27 (6): 146800640, 167772160, 197132288, 201326592, 234881024, 268435456.
+
+Method: exact C phi sieve up to 2*limit, then scan m=1..limit testing phi(m)+phi(m+phi(m))=m. Runtime 30.159 s, max RSS 2,098,764 KB, one thread, nice 10.
+
+Independent verification: PARI/GP direct factorization verifies all 6 new terms (OK=1 for each); independent trial-division subrange [146700000,146800640] finds only the matching solution 146800640.
+
+Limitations: finite range only; no proof beyond 2^28.
