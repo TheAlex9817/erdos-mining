@@ -1,0 +1,26 @@
+Commands used for the delivered claim
+
+Frontier snapshot (2026-12-25 UTC):
+  bash logs/fetch_frontier.sh > logs/frontier_fetch.txt 2>&1
+  python3 code/active_filter.py 108 109 110 112 114 115 117 119 120 >
+      logs/active_sets.txt
+
+Witness construction:
+  Python exact-Fraction swap on results/witness_N105.json:
+  delete -60; insert -69, -92, +115 (identity -1/60 = -1/69 -1/92 +1/115);
+  write results/witness_N115.json (58 terms, max denominator 115).
+
+Verification:
+  python3 verify.py | tee logs/verify_output.txt
+
+Partial upper-bound attempts (not certificates):
+  g++ -O3 -march=native -flto -funroll-loops -fomit-frame-pointer \
+      -fopenmp -pthread -o /tmp/opencode/319/bloques_force_fast \
+      /tmp/opencode/319/bloques_force.cpp
+  FORCE_N=108 nice -n 10 /tmp/opencode/319/bloques_force_fast \
+      2520 57 2 3600 $(cat results/active108.txt)
+  (stopped during long search tail; partial logs in logs/)
+
+Manifest (after all package files are final):
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256

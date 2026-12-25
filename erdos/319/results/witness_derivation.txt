@@ -1,0 +1,23 @@
+Witness derivation for results/witness_N115.json
+
+Start from the prior verified 56-term witness results/witness_N105.json
+(gnhgrk's N_105.json, max denominator 105, size 56).
+
+Exact replacement identity:
+  -1/60 = -1/69 - 1/92 + 1/115
+since, over denominator 1380 = lcm(69,92,115,60):
+  -20/1380 - 15/1380 + 12/1380 = -23/1380 = -1/60.
+
+Operation: delete the signed term -60 (value -1/60) from the base witness and
+insert the signed terms -69, -92, +115.  Distinct denominators remain (none of
+69,92,115 is among the base denominators), signs are ±1, total signed
+reciprocal sum is exactly 0, and the resulting set has 56 - 1 + 3 = 58 terms
+with maximum denominator 115.
+
+The independence/exact construction search was a direct exhaustive check over
+3- and 4-element signed combinations of the unused active denominators up to
+N=120; this replacement at N=115 was the first combination whose union with
+the remaining base terms had exactly two zero-sum subsets.  The packaged
+verifier confirms the result independently:
+  python3 verify.py
+  -> VERIFIED LOWER BOUND N=115 >= 58 ... size=58 zero-sum-subsets=2 ...

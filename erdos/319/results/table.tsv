@@ -1,0 +1,7 @@
+N	certified_lower_bound	witness	witness_size	status
+115	58	witness_N115.json	58	witness verified as valid and primitive
+116	58	witness_N115.json	58	same witness; denominators <=115<=116
+117	58	witness_N115.json	58	same witness; denominators <=115<=117
+118	58	witness_N115.json	58	same witness; denominators <=115<=118
+119	58	witness_N115.json	58	same witness; denominators <=115<=119
+120	58	witness_N115.json	58	same witness; denominators <=115<=120

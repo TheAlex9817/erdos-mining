@@ -1,0 +1,95 @@
+The claim
+
+For Erdős problem 319 (OEIS A402839), let F(N) be the largest |A| over
+A ⊆ {1,...,N} for which signs δ_n ∈ {-1,+1} satisfy
+  Σ_{n∈A} δ_n/n = 0
+and no nonempty proper subset A' ⊊ A satisfies Σ_{n∈A'} δ_n/n = 0.
+Assuming the previously verified frontier through N=107 (gnhgrk, see
+Context), this package certifies a new explicit lower bound:
+  F(N) ≥ 58 for every N = 115, 116, 117, 118, 119, 120 (and hence all N ≥ 115).
+The witness is a 58-term primitive signed reciprocal set with maximum
+denominator 115, obtained from the prior verified 56-term witness for N=105 by
+the exact identity
+  -1/60 = -1/69 - 1/92 + 1/115
+(i.e. replacing the term -60 by the three terms -69, -92, +115).
+No exact value F(N) for N ≥ 108 is claimed, and no new upper bound is
+claimed.  This is a partial result: it strictly strengthens the known lower
+bound at N=115..120 from the monotone value 56 to 58, while exact values
+beyond N=107 remain open.
+
+What we checked
+
+- Frontier snapshot (2026-12-25 UTC; logs/frontier_fetch.txt,
+  logs/frontier_summary.txt, logs/frontier_notes.txt): erdosproblemaday.com/
+  problem/319, submissions gnhgrk and 6prmya, OEIS A402839 and its b-file
+  (terms through a(71)=39), mathmining.xyz, and the public
+  jcorrochanoj/erdos-problems erdos-319 repository were fetched and hashed.
+  MathMining RAW has gnhgrk for problem 319 marked VERIFIED and 6prmya marked
+  PARTIAL; it has no thealex9817 rows for problem 319.  gnhgrk reports exact
+  values a(72..107), ending at a(105)=a(106)=a(107)=56, with explicit
+  witnesses.
+- Construction of the new witness (results/witness_N115.json,
+  results/witness_derivation.txt): the prior verified 56-term witness
+  (results/witness_N105.json, copied from gnhgrk's N_105.json) is modified by
+  deleting denominator 60 and inserting the three terms -69, -92, +115.  The
+  replacement identity -1/69 -1/92 +1/115 = -1/60 (equivalently
+  1/60 = 1/69 +1/92 -1/115 by 20+15-12=23 over 1380) is exact in rational
+  arithmetic, so the total sum remains 0.
+- Exact verification (verify.py, logged in logs/verify_output.txt):
+  * the 58-term witness has distinct denominators in 1..N for every
+    N=115..120, signs ±1, exact rational signed sum 0, integer-scaled sum 0,
+    and exactly two zero-sum subsets (empty and full), counted by an exact
+    integer subset-sum DP with gcd pruning;
+  * the verifier passes one positive control [1,-2,-3,-6] and rejects five
+    negative controls (wrong sign, nonprimitive union, duplicate denominator,
+    denominator above N, invalid sign);
+  * all six rows N=115..120 pass with certified lower bound 58.
+- Active sets and attempted upper-bound work: code/active_filter.py reproduced
+  the p-adic active sets for the range (logs/active_sets.txt,
+  logs/active_equality_check.txt).  An adapted bloques solver
+  (code/upper_bound_solver.cpp) was run on the N=108 active set for K=57, but
+  the exhaustive run was stopped during a long search tail before completing
+  (partial logs/attempt_N108_forced_partial.txt and
+  logs/attempt_full_active108_K57.txt).  It produced neither a FOUND witness
+  nor an INFEASIBLE verdict, so it is not used as evidence and no upper bound
+  is claimed.
+
+Not checked
+
+- Exact values F(108),...,F(120) are NOT determined: no upper bound is
+  certified for any N ≥ 108.  The exhaustive upper-bound searches at N=108
+  did not complete within the available time, and searches at larger N were
+  not completed.  No value for F(108..114) is claimed either; the new
+  witness has maximum denominator 115 and is not valid below N=115.
+- Independently reproduced upper bounds: none; the upper-bound search is only
+  partially logged and not claimed as a certificate.
+- Whether F(115) is exactly 58 (or larger) is open; this package proves only
+  F(115..120) ≥ 58.
+- The structural block-lemma reductions of the adapted solver are not
+  formalized here; verify.py checks witnesses/minimality only.
+- No asymptotic statement about Erdős problem 319 is claimed.
+
+Context (URLs, prior frontier, novelty)
+
+- Problem and definitions: https://erdosproblems.com/319 ,
+  https://erdosproblemaday.com/problem/319 , and
+  https://oeis.org/A402839 (b-file: https://oeis.org/A402839/b402839.txt).
+- Prior verified frontier: submission
+  https://erdosproblemaday.com/submission/gnhgrk (Javier Corrochano,
+  2026-12-24, VERIFIED on erdosproblemaday; 12 witnesses and exact values
+  a(72..107), with a(105)=a(106)=a(107)=56), public repository
+  https://github.com/jcorrochanoj/erdos-problems/tree/main/erdos-319
+  (erdos-319/src/bloques.cpp, rev_opt.cpp, probador3.cpp, core.py, and
+  results/witnesses/N_105.json).  Partial submission 6prmya (Nicolas Fernando
+  Martini, https://erdosproblemaday.com/submission/6prmya) proves infinite
+  local plateaus F(10q)=F(10q-1) for certain q, not values in this range.
+  OEIS A402839 lists a(1..71), ending at a(71)=39.
+- Novelty: the new fact is the explicit primitive 58-term witness, giving
+  F(N) ≥ 58 for N=115..120, which strictly raises the known lower bound 56
+  obtainable from monotonicity beyond the prior exact frontier ending at
+  N=107.  The base 56-term witness is reused and attributed to the prior
+  frontier, not presented as new.  Novelty was checked on 2026-12-25 against
+  the frontier URLs above and MathMining RAW; no wider literature search was
+  performed.
+
+claim=partial

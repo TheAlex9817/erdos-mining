@@ -1,0 +1,20 @@
+Solver build and control log (real commands):
+
+Fast build actually used for the last partial upper-bound attempt:
+$ g++ -O3 -march=native -flto -funroll-loops -fomit-frame-pointer \
+    -fopenmp -pthread -o /tmp/opencode/319/bloques_force_fast \
+    /tmp/opencode/319/bloques_force.cpp
+(exit 0; lto-wrapper printed a serial LTRANS note only)
+
+Small forced-search control:
+$ nice -n 10 env FORCE_N=6 /tmp/opencode/319/bloques_force_fast 2520 4 1 10 1 2 3 6
+L0=2520 k=4 items=4 peso max=4 S=5040 words=158 ultimo=-
+FORCE +6 item=3
+prefijos 1 (prof 0) 0.0s
+FOUND 4 : 1 -2 -3 -6
+nodos=6 candidatos=1 prefijos=0/1 t=0.0s
+
+The packaged file code/upper_bound_solver.cpp is the adapted solver source
+(memory-safe primitivity DP, optional FORCE_N) with a provenance header.
+The N=108 K=57 upper-bound attempts did not complete; partial logs are in
+logs/attempt_full_active108_K57.txt and logs/attempt_N108_forced_partial.txt.

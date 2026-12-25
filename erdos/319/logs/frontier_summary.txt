@@ -1,0 +1,27 @@
+Frontier fetched 2026-12-25 (UTC).
+Problem: https://erdosproblemaday.com/problem/319
+Definition: largest |A|, A subset {1,...,N}, signs delta_n in {-1,+1},
+  sum_{n in A} delta_n/n = 0, and no nonempty proper subset A' subsetneq A
+  has sum_{n in A'} delta_n/n = 0. Empty set allowed, so a(N)=0 for N<=5.
+
+OEIS A402839:
+  listed terms a(1)..a(71); a(70)=a(71)=39; b-file has 71 terms.
+  plateau formulas: a(p^k)=a(p^k-1), a(2p)=a(2p-1) for p>=5 prime.
+
+gnhgrk (Javier Corrochano, 2026-12-24, VERIFIED 2026-12-25):
+  12 explicit witnesses at N=72,75,76,80,85,88,90,91,96,99,102,105;
+  exact values a(72..74)=39, a(75)=42, a(76..79)=45, a(80..84)=46,
+  a(85..87)=48, a(88..89)=49, a(90)=50, a(91..95)=51, a(96..98)=53,
+  a(99..101)=54, a(102..104)=55, a(105..107)=56.
+  Upper bounds from bloques.cpp/probador3.cpp/rev_opt.cpp.
+  N=105 witness: 56 terms, max denominator 105.
+
+6prmya (Nicolas Fernando Martini, 2026-12-20, PARTIAL):
+  infinite local plateaus F(10q)=F(10q-1) for q=p^(a+1),
+  p in {4729,4889,5449}; not exact values in the N=108..120 range.
+
+MathMining RAW parse:
+  rows for problem 319:
+    6prmya|319|2026-12-20|Nicolas Fernando Martini|PARTIAL|PARTIAL
+    gnhgrk|319|2026-12-24|Javier Corrochano|PARTIAL|VERIFIED
+  thealex9817 rows total 91; thealex9817 rows for problem 319: 0.

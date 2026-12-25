@@ -1,0 +1,16 @@
+bloque e=19 {19 38 57 76 95 } opciones 14 -> 6
+bloque e=4 {16 32 48 80 96 } opciones 54 -> 42
+bloque e=11 {11 22 33 44 55 66 77 88 99 } opciones 1612 -> 1088
+bloque e=5 {25 50 75 100 } opciones 16 -> 10
+bloque e=17 {17 34 51 68 85 102 } opciones 38 -> 8
+bloque e=13 {13 26 39 52 65 78 91 104 } opciones 452 -> 190
+bloque e=3 {27 54 108 } opciones 6 -> 2
+L0=2520 k=57 items=39 peso max=71 S=11294 words=353 ultimo=B11
+FORCE +108 item=38
+prefijos 1831 (prof 8) 0.0s
+  10% 3.3s
+  20% 12.8s
+  30% 34.6s
+  40% 76.0s
+  50% 101.7s
+  60% 355.6s

@@ -1,0 +1,11 @@
+MathMining RAW rows total: 1712
+Rows for problem 319:
+  6prmya|319|2026-12-20|Nicolas Fernando Martini|PARTIAL|PARTIAL
+  gnhgrk|319|2026-12-24|Javier Corrochano|PARTIAL|VERIFIED
+thealex9817 rows total: 91
+thealex9817 rows for problem 319: 0
+
+OEIS A402839 b-file first/last lines:
+  ['# A402839 (b-file synthesized from sequence entry)', '1 0', '2 0']
+  ['69 38', '70 39', '71 39']
+  data terms: 71

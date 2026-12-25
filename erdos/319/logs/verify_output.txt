@@ -1,0 +1,13 @@
+POSITIVE CONTROL ACCEPTED: [1,2,3,6] -> size=4 zero-sum-subsets=2 (empty and full only)
+NEGATIVE CONTROL REJECTED: wrong sign -> rational sum is -2, not 0
+NEGATIVE CONTROL REJECTED: nonprimitive union -> zero-sum subset count 4 != 2 (not primitive)
+NEGATIVE CONTROL REJECTED: duplicate denominator -> duplicate denominators
+NEGATIVE CONTROL REJECTED: denominator above N -> denominator 7 outside 1..6
+NEGATIVE CONTROL REJECTED: bad sign -> sign 2 not +/-1
+VERIFIED LOWER BOUND N=115 >= 58 witness=witness_N115.json: size=58 zero-sum-subsets=2 (empty and full only)
+VERIFIED LOWER BOUND N=116 >= 58 witness=witness_N115.json: size=58 zero-sum-subsets=2 (empty and full only)
+VERIFIED LOWER BOUND N=117 >= 58 witness=witness_N115.json: size=58 zero-sum-subsets=2 (empty and full only)
+VERIFIED LOWER BOUND N=118 >= 58 witness=witness_N115.json: size=58 zero-sum-subsets=2 (empty and full only)
+VERIFIED LOWER BOUND N=119 >= 58 witness=witness_N115.json: size=58 zero-sum-subsets=2 (empty and full only)
+VERIFIED LOWER BOUND N=120 >= 58 witness=witness_N115.json: size=58 zero-sum-subsets=2 (empty and full only)
+VERDICT: ALL_CHECKS_PASSED (6 lower-bound rows, N=115..120)

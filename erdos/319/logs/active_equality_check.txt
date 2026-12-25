@@ -1,0 +1,5 @@
+active(108)==active(109): True
+active(109)<=active(110): True
+active(108) size: 72 max denominator: 108
+active(109) size: 72 max denominator: 108
+active(110)-active(108): [110]

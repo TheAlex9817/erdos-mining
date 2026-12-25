@@ -1,0 +1,19 @@
+Fetch date (UTC): 2026-12-25T18:52:51Z
+URL: https://erdosproblemaday.com/problem/319
+  HTTP: 200  bytes: 56173  sha256: 63d764ed3432a5d80db8dc351d300ace8ea29a360f3e0188f4fe3a4b72f99dd9
+URL: https://erdosproblemaday.com/submission/gnhgrk
+  HTTP: 200  bytes: 55111  sha256: bdfefa3d517ebf3e14c1b89588ef4c749863e5f8012b30b49edabecd2973942c
+URL: https://erdosproblemaday.com/submission/6prmya
+  HTTP: 200  bytes: 53512  sha256: 7e62a10d69783b4d4dd4c80d65b1d1e5dd957e70b399a3334a436d1c35139126
+URL: https://oeis.org/A402839
+  HTTP: 200  bytes: 15948  sha256: a45ce0f438b9d20e2ae0fd552eb85f300da258fb2eb0c14451ea103ffadc05c4
+URL: https://oeis.org/A402839/b402839.txt
+  HTTP: 200  bytes: 451  sha256: 1a7a005ec8938b52596f5b065eff6febb6505c551da4937dfabcaf5807c0714d
+URL: https://mathmining.xyz
+  HTTP: 200  bytes: 484856  sha256: c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+URL: https://raw.githubusercontent.com/jcorrochanoj/erdos-problems/main/erdos-319/README.md
+  HTTP: 200  bytes: 10876  sha256: 65ecb17b659a36933f6f97f3cb1ff4696b1dbdf450532191dc3cd6945a43214e
+URL: https://raw.githubusercontent.com/jcorrochanoj/erdos-problems/main/erdos-319/results/a_72_107.csv
+  HTTP: 200  bytes: 2369  sha256: 72a1b3cca062b1fb91a0a9c25cb8ddbf534d75958a5f6139dae4ce4ff8d82e50
+URL: https://raw.githubusercontent.com/jcorrochanoj/erdos-problems/main/erdos-319/results/witnesses/N_105.json
+  HTTP: 200  bytes: 587  sha256: f0eee909cb5632dc163f47b9cda511e4dd0f7c1acdbb06949b40b1bcc1a18978

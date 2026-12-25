@@ -1,0 +1,39 @@
+bloque e=19 {19 38 57 76 95 } opciones 14 -> 6
+bloque e=4 {16 32 48 80 96 } opciones 54 -> 42
+bloque e=11 {11 22 33 44 55 66 77 88 99 } opciones 1612 -> 1088
+bloque e=5 {25 50 75 100 } opciones 16 -> 10
+bloque e=17 {17 34 51 68 85 102 } opciones 38 -> 8
+bloque e=13 {13 26 39 52 65 78 91 104 } opciones 452 -> 190
+bloque e=3 {27 54 108 } opciones 8 -> 4
+L0=2520 k=57 items=39 peso max=71 S=11364 words=356 ultimo=B11
+prefijos 1847 (prof 8) 0.0s
+  10% 6.7s
+  20% 22.1s
+  30% 62.1s
+  40% 142.3s
+  50% 194.2s
+Command terminated by signal 15
+	Command being timed: "nice -n 10 /tmp/opencode/319/bloques_safe 2520 57 2 1200 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 24 25 26 27 28 30 32 33 34 35 36 38 39 40 42 44 45 48 50 51 52 54 55 56 57 60 63 65 66 68 70 72 75 76 77 78 80 84 85 88 90 91 95 96 99 100 102 104 105 108"
+	User time (seconds): 1231.51
+	System time (seconds): 0.35
+	Percent of CPU this job got: 199%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:17.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 966
+	Voluntary context switches: 185
+	Involuntary context switches: 19888
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT:143
