@@ -1,0 +1,4 @@
+N=20000000
+max_f=461
+mean_f=61.501325
+total_records=41

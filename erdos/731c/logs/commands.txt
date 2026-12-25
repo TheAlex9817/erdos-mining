@@ -1,0 +1,2 @@
+$ g++ -O2 -std=c++17 code/compute.cpp -o code/compute
+$ nice -n 10 ./code/compute 20000000 results/f_20000000.txt 2000 2000

@@ -1,0 +1,15 @@
+Erdos #731 / OEIS A006197 - extension to n=20,000,000 (follow-up on erdos/731b).
+
+The claim
+Extended f(n)=least m with m not dividing C(2n,n) (OEIS A006197) from our package erdos/731b (n<=10,000,000) to n<=20,000,000: 10,000,000 new exact terms; 41 record maxima up to 2e7, with new records (11032965,439), (12348978,449), (19791727,461); max 461 at n=19,791,727; mean over 1..2e7 is 61.501325.
+
+What we checked
+C++ Kummer carry-count code, 50.34 s single thread. Independent Python verifier: full prefix n=1..10,000 matches freshly fetched OEIS b006197.txt (0 mismatches); full prefix n=1..10,000,000 matches erdos/731b table exactly (0 mismatches over 10,000,001 lines); all 41 records checked directly by Legendre's formula (0 mismatches); 300 random n in (1e7,2e7] and 200 random n in [1,1e7] match direct computation (0 mismatches); max/mean recomputed from table.
+
+Not checked
+No proof of the asymptotic; independent verification is prefix + records + sampling, not every n>1e7; single-threaded.
+
+Context
+OEIS A006197 b-file (T. D. Noe) ends at n=10,000 (https://oeis.org/A006197/b006197.txt). Problem https://www.erdosproblems.com/731. Prior package erdos/731b reaches n=10,000,000. New exact data for n=10,000,001..20,000,000 and new record maxima.
+
+claim=partial
