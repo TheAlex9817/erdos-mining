@@ -1,0 +1,47 @@
+LIVE SOURCE CHECK — Erdos #30 / Sidon h(N) / Golomb rulers
+Date (UTC): vie 25 dic 2026 21:09:13 UTC
+
+1) mathmining.xyz
+Command: curl -sL -A 'Mozilla/5.0' https://mathmining.xyz/ -o /tmp/opencode/30/mathmining.html
+Source: https://mathmining.xyz/ (page embeds JSON: const RAW=`...`; const NOORIG={...})
+RAW rows total: 1712
+RAW rows for problem 30: 0  -> none
+NOORIG entries total: 160
+NOORIG entries among problem-30 row ids: []  (none because zero problem-30 rows)
+thealex9817 RAW rows total: 91
+thealex9817 RAW rows for problem 30: 0  -> no existing ruby by thealex9817 on #30
+Conclusion: problem 30 is absent from RAW; no NOORIG note applies; no 'our' (thealex9817) ruby exists on #30.
+
+2) erdosproblems.com/30
+... Lists Definitions Links Forum Menu Inbox Favourites Tags FAQ Prizes Problem Lists Definitions Links Go Go Random $1000 Let $h(N)$ be the maximum size of a Sidon set in $\{1,\ldots,N\}$. Is it true that, for every $\epsilon>0$,\[h(N) = N^{1/2}+O_\epsilon(N^\epsilon)?\] #30 : [Er61] [Er69] [Er70b] [Er70c] [Er72] [Er73] [Er77c] [Er80,p.99] [Er80e] [Er81] [Er81h,p.174] [Er91] [Er92c] [Er94b] [Er95] [Er97c] [Va99,1.18] number theory | sidon ...
+... and Roy [BFR21] improved the bound in the error term to $0.998N^{1/4}$. This was further optimised by O'Bryant [OB22] . The current record is\[h(N)\leq N^{1/2}+0.98183N^{1/4}+O(1),\]due to Carter, Hunter, and O'Bryant [CHO25] . Singer [Si38] was the first to show that $h(N)\geq (1-o(1))N^{1/2}$ for all $N$. For a detailed survey of the literature we refer to [OB04] . See also [241] and [840] . This problem is Problem 31 on Green's open ...
+... [email protected] No proof expositions yet. More information Additional thanks to : Zach Hunter and Desmond Weisenberg This page was last edited 20 December 2026. ( View history ) ( View the LaTeX source ) When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is: T. F. Bloom, Erdős Problem #30, https://www.erdosproblems.com/30, accessed 2026-12 ...
+Found OEIS links: ['A003022', 'A143824', 'A227590']
+
+3) erdosproblemaday.com/problem/30
+... e records, not our verdict. erdosproblems.com no longer shows statuses ( why ). Let \(h(N)\) be the maximum size of a Sidon set in \(\{1, \dots, N\}\). Is it true that, for every \(\varepsilon > 0\), \(h(N) = \sqrt N + O_{\varepsilon}(N^\varepsilon)\) Statement as formalized in Formal Conjectures (Google DeepMind, Apache-2.0) · their labe ...
+... e-line summary. The formal statement is below. OPEN database updated 2025-08-31 No proof or disproof is known, and it isn't known whether a finite computation could settle it. What the community database records, not our verdict. erdosproblems.com no longer shows statuses ( why ). Let \(h(N)\) be the maximum size of a Sidon set in \(\{1, ...
+Submission links on page: []
+
+4) OEIS A003022
+URL: https://oeis.org/A003022 ; b-file: https://oeis.org/A003022/b003022.txt
+Title: Length of shortest (or optimal) Golomb ruler with n marks. Offset 2,2.
+b-file: 28 lines; first term n=2: 2 1; last n=28: 28 585
+Exact values published through 28 marks (length 585); next value OGR(29) unknown.
+
+5) OEIS A143824 (actual h(N) sequence; identified by problem page and A003022 comment)
+URL: https://oeis.org/A143824 ; b-file: https://oeis.org/A143824/b143824.txt
+Title: Size of the largest subset of {1,...,n} with all differences distinct. Offset 0,3.
+b-file: 587 data lines? first=0 0 last=586 28
+Live b-file frontier: n=0..586 (last term a(586)=28).
+A143824 comment (Tyler Satchel Orden, Aug 04 2026): exact for n<=586 from A003022 through 28 marks; no term at n=587.
+
+6) Additional lower-bound/context sources for OGR(29)
+few-shots.ai/problems/p014 (fetched 2026-12-25): record upper bound 623 (Singer q=29), proven lower bound 587; baseline marks saved in results/beyond_587_witness_29_623.txt.
+beatarxiv.org/problems/golomb-ruler-k29/ (fetched 2026-12-25): best verified upper bound 623; published lower bound 586 (elementary monotonicity G(29)>=G(28)+1).
+Our endpoint-gap lemma strengthens the elementary argument to G(29)>=G(28)+2=587, hence h(587)=28 exactly one step beyond the live A143824 b-file.
+
+7) Problem statement / convention cross-check
+Erdos #30 asks: h(N) maximum Sidon set in {1,...,N}; is h(N)=N^{1/2}+O_eps(N^eps)?
+Sidon here = distinct pairwise differences (Golomb ruler) = all unordered sums a+b (a<=b) distinct.
+A subset of {1,...,N} of size k corresponds to a k-mark Golomb ruler of length <=N-1; hence h(N)=max{k: A003022(k)<=N-1} (with G(1)=0).

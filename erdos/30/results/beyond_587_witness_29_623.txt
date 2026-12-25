@@ -1,0 +1,5 @@
+# 29-mark Golomb ruler of length 623 (Singer/projective-plane construction q=29).
+# Source: https://few-shots.ai/problems/p014 (baseline certificate), checked 2026-12-25;
+# also consistent with Rokicki-Dogon live table (https://cube20.org/golomb/).
+# Marks are 0-based; adding 1 gives a 29-element Sidon subset of {1,...,624}.
+29 623 : 0 3 28 33 41 95 156 158 193 207 233 252 267 338 339 355 394 403 421 473 479 502 523 570 580 592 612 616 623

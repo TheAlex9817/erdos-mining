@@ -1,0 +1,83 @@
+CMD: nice -n 10 python3 verify.py
+vie 25 dic 2026 21:18:47 UTC
+ok   A143824 b-file has consecutive n=0..586 (587 terms)
+ok   A003022 b-file has consecutive n=2..28 (27 terms)
+ok   A003022 b-file matches embedded published OGR values k=2..28
+ok   A106683 b-file has 406 flattened entries
+ok   A106683 row 1: 1-mark Golomb ruler of length 0
+ok   A106683 row 1: shifted witness is Sidon by sums too
+ok   A106683 row 2: 2-mark Golomb ruler of length 1
+ok   A106683 row 2: shifted witness is Sidon by sums too
+ok   A106683 row 3: 3-mark Golomb ruler of length 3
+ok   A106683 row 3: shifted witness is Sidon by sums too
+ok   A106683 row 4: 4-mark Golomb ruler of length 6
+ok   A106683 row 4: shifted witness is Sidon by sums too
+ok   A106683 row 5: 5-mark Golomb ruler of length 11
+ok   A106683 row 5: shifted witness is Sidon by sums too
+ok   A106683 row 6: 6-mark Golomb ruler of length 17
+ok   A106683 row 6: shifted witness is Sidon by sums too
+ok   A106683 row 7: 7-mark Golomb ruler of length 25
+ok   A106683 row 8: 8-mark Golomb ruler of length 34
+ok   A106683 row 9: 9-mark Golomb ruler of length 44
+ok   A106683 row 10: 10-mark Golomb ruler of length 55
+ok   A106683 row 11: 11-mark Golomb ruler of length 72
+ok   A106683 row 12: 12-mark Golomb ruler of length 85
+ok   A106683 row 13: 13-mark Golomb ruler of length 106
+ok   A106683 row 14: 14-mark Golomb ruler of length 127
+ok   A106683 row 15: 15-mark Golomb ruler of length 151
+ok   A106683 row 16: 16-mark Golomb ruler of length 177
+ok   A106683 row 17: 17-mark Golomb ruler of length 199
+ok   A106683 row 18: 18-mark Golomb ruler of length 216
+ok   A106683 row 19: 19-mark Golomb ruler of length 246
+ok   A106683 row 20: 20-mark Golomb ruler of length 283
+ok   A106683 row 21: 21-mark Golomb ruler of length 333
+ok   A106683 row 22: 22-mark Golomb ruler of length 356
+ok   A106683 row 23: 23-mark Golomb ruler of length 372
+ok   A106683 row 24: 24-mark Golomb ruler of length 425
+ok   A106683 row 25: 25-mark Golomb ruler of length 480
+ok   A106683 row 26: 26-mark Golomb ruler of length 492
+ok   A106683 row 27: 27-mark Golomb ruler of length 553
+ok   A106683 row 28: 28-mark Golomb ruler of length 585
+ok   h(N)=max{k: A003022(k)<=N-1} reproduces all A143824 b-file terms n=0..586 (0 mismatches)
+ok   endpoint-gap lemma: no 29-mark ruler of length <=586 (so h(587)<=28)
+ok   h(587)=28 is beyond the A143824 b-file (which ends at 586)
+ok   witness for h(587)=28 exists: 28-mark ruler of length 585 fits in {1,...,587}
+ok   extremal_sidon_sets_0_587.txt has one row for every N=0..587
+ok   all 588 extremal rows: k matches expected h(N), marks in [1,N], differences distinct
+ok   all 588 extremal rows: unordered sums a+b (a<=b) distinct (independent sum check)
+ok   independent Python exhaustive search confirms OGR(k)=A003022(k) for k=2..9 (1.73s)
+ok   stored C++ search has witnesses for every k=2..13
+ok   stored C++ search has completed UNSAT records for every k=2..13
+ok   stored C++ witnesses and UNSAT runs prove locality of OGR(k)=A003022(k) for k=2..13
+ok   29-mark Golomb ruler length 623 is valid (gives lower bound h(N)>=29 for N>=624)
+ok   shifted 29-mark witness is Sidon by unordered sums (subset of {1,...,624})
+
+Exact frontier established here: h(N) for N=0..587 (new value h(587)=28 beyond b-file n<=586).
+Independent local exhaustive OGR proof: k<=13 (N<=106); k=14..28 rely on published OGR optima.
+Beyond N=587: lower bound h(624)>=29 from the length-623 ruler; exact h(588..623) NOT claimed.
+VERIFY: OK
+	Command being timed: "nice -n 10 python3 verify.py"
+	User time (seconds): 1.70
+	System time (seconds): 0.01
+	Percent of CPU this job got: 92%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1385
+	Voluntary context switches: 4
+	Involuntary context switches: 218
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+RC=0
+vie 25 dic 2026 21:18:48 UTC

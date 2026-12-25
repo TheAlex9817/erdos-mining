@@ -1,0 +1,39 @@
+COMMANDS AND OUTPUT FILES (2026-12-25; working dir /home/alexis/Documentos/git/General/erdos/30)
+
+# 1. Live source snapshot (output: logs/live_sources_2026-12-25.txt)
+curl -sL -A "Mozilla/5.0" https://mathmining.xyz/ -o /tmp/opencode/30/mathmining.html
+curl -sL -A "Mozilla/5.0" https://www.erdosproblems.com/30 -o /tmp/opencode/30/erdos30.html
+curl -sL -A "Mozilla/5.0" https://erdosproblemaday.com/problem/30 -o /tmp/opencode/30/epad30.html
+curl -sL -A "Mozilla/5.0" https://oeis.org/A003022/b003022.txt -o /tmp/opencode/30/b003022.txt
+curl -sL -A "Mozilla/5.0" https://oeis.org/A143824/b143824.txt -o /tmp/opencode/30/b143824.txt
+curl -sL -A "Mozilla/5.0" https://oeis.org/A106683/b106683.txt -o /tmp/opencode/30/b106683.txt
+curl -sL -A "Mozilla/5.0" https://few-shots.ai/problems/p014 -o /tmp/opencode/30/fewshots29.html
+curl -sL -A "Mozilla/5.0" https://beatarxiv.org/problems/golomb-ruler-k29/ -o /tmp/opencode/30/beatarxiv29.html
+# Parsed excerpts and conclusions recorded in logs/live_sources_2026-12-25.txt
+# Reference copies saved:
+cp /tmp/opencode/30/b143824.txt results/ref_oeis_A143824_b.txt
+cp /tmp/opencode/30/b003022.txt results/ref_oeis_A003022_b.txt
+cp /tmp/opencode/30/b106683.txt results/ref_oeis_A106683_marks.txt
+
+# 2. Generate explicit extremal Sidon sets N=0..587 (output: results/extremal_sidon_sets_0_587.txt)
+python3 code/make_extremal_sets.py
+# -> wrote .../results/extremal_sidon_sets_0_587.txt: 588 rows
+
+# 3. Compile and run independent exhaustive OGR search k=2..13
+#    (single thread, nice -n 10; output: logs/independent_ogr_search.log)
+g++ -O3 -march=native -o /tmp/opencode/30/exhaustive_ogr code/exhaustive_ogr.cpp
+# The recorded run was wrapped with /usr/bin/time -v:
+#   (date -u; echo "CMD: nice -n 10 /tmp/opencode/30/exhaustive_ogr 13"; \
+#    /usr/bin/time -v nice -n 10 /tmp/opencode/30/exhaustive_ogr 13; echo "RC=$?"; date -u) \
+#     > logs/independent_ogr_search.log 2>&1
+# Summary observed: k=2..13 exact; k=13 UNSAT 1,246,687,297 nodes (313.490 s wall),
+# k=13 witness 251,333,224 nodes (61.771 s); total wall 6m34.22s; max RSS 4208 KB;
+# exit status 0. Concise lines extracted:
+grep -E '^(#|UNSAT|WITNESS|SUMMARY)' logs/independent_ogr_search.log > results/independent_ogr_exact.txt
+
+# 4. Independent verification (output: logs/verify.log)
+#   nice -n 10 python3 verify.py   (ended VERIFY: OK, exit 0, ~1.85s wall, max RSS 11636 KB)
+
+# 5. Manifest (exact required command; run from erdos/30)
+find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+sha256sum -c manifest.sha256

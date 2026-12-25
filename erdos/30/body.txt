@@ -1,0 +1,92 @@
+The claim
+=========
+
+For Erdos problem #30, h(N) is the maximum size of a Sidon subset of {1,...,N}
+(all pairwise differences distinct; equivalently all unordered sums a+b with
+a<=b distinct). The live OEIS sequence is A143824, not A003022: A003022 lists
+G(k)=optimal Golomb-ruler lengths, and h(N)=max{k: G(k)<=N-1}. The live A143824
+b-file (checked 2026-12-25) has n=0..586 (last a(586)=28).
+
+We extend the exact range by one term: h(587)=28. This follows rigorously from
+the published G(28)=585 by the endpoint-gap lemma: if a 29-mark ruler had length
+L<=586 with endpoint gaps a,b>0, deleting an endpoint gives 28-mark rulers of
+length L-a and L-b, both >=585, hence a,b<=1; then a=b=1 contradicts distinct
+differences. Thus G(29)>=587, no 29-element Sidon set fits in {1,...,587}, and
+an explicit 28-element set gives h(587)=28.
+
+We also give explicit extremal Sidon subsets of {1,...,N} for every N=0..587
+(588 rows), verify all of them from the definition, and independently re-prove
+by exhaustive search that G(k)=A003022(k) for k=2..13 (N<=106). For N>587 we
+verify a known 29-mark Golomb ruler of length 623 (Singer q=29), which gives
+only the lower bound h(N)>=29 for N>=624; no exact h(N)>587 is claimed.
+
+What we checked
+===============
+
+- Live sources (2026-12-25): mathmining.xyz RAW has 1712 rows and 0 rows for
+  problem 30; NOORIG has 160 entries and none applies to #30; thealex9817 has
+  0 rows on #30 (no our ruby). erdosproblems.com/30 is open, $1000, last
+  edited 2026-12-20; erdosproblemaday.com/problem/30 is OPEN (updated
+  2025-08-31); OEIS A003022 (offset 2,2) has b-file n=2..28 ending G(28)=585;
+  OEIS A143824 (offset 0,3) has b-file n=0..586 ending a(586)=28, with a comment
+  saying exact through n=586. See logs/live_sources_2026-12-25.txt.
+- References: A106683 rows 1..28 are valid Golomb rulers of lengths A003022(k);
+  h(N)=max{k: G(k)<=N-1} reproduces all 587 A143824 terms n=0..586 (0 mismatches).
+- All 588 extremal sets in results/extremal_sidon_sets_0_587.txt were checked
+  directly: marks in {1,...,N}, correct size, pairwise differences distinct,
+  and unordered sums a+b (a<=b) distinct. The N=587 row has size 28, matching the
+  proved upper bound.
+- Independent Python exhaustive search (verify.py) confirms G(k)=A003022(k) for
+  k=2..9 by UNSAT at G(k)-1 and explicit witness at G(k).
+- Independent C++ exhaustive search (code/exhaustive_ogr.cpp, single thread,
+  nice -n 10) confirms G(k)=A003022(k) for k=2..13. For each k it records a
+  complete UNSAT run at max length G(k)-1 and a valid witness at G(k); the k=13
+  UNSAT run explored 1,246,687,297 nodes (313.5 s wall in the recorded run; total
+  run 6m34s, max RSS 4208 KB). Logs: logs/independent_ogr_search.log, concise
+  summary results/independent_ogr_exact.txt.
+- Beyond 587: the 29-mark length-623 witness has 406 distinct differences, hence
+  h(624)>=29 (lower bound only; known Singer construction).
+- verify.py checks all of the above using only Python standard library and ends
+  with VERIFY: OK (logs/verify.log).
+
+Not checked
+===========
+
+- No exact value for N>=588 is claimed. h(588) is not settled by the endpoint
+  lemma: a 29-mark ruler of length 587 is not excluded (known bounds
+  587 <= G(29) <= 623; OGR-29 is open).
+- The published optimality of G(k) for k=14..28 was not re-proved here (those
+  were massive distributed/exhaustive searches, e.g. OGR-28 in 2022); our local
+  exhaustive certification stops at k=13. Thus exact h(N) for N where A143824
+  depends on those k uses A003022 as a published theorem.
+- h(587)=28 is conditional only on the published G(28)=585, plus the elementary
+  lemma; no new large computation is involved for that term.
+- The 29-mark length-623 ruler is a known construction and gives only a lower
+  bound; it is not a new record and does not settle any exact h(N) past 587.
+- No asymptotic result on the problem's open question, no formal Lean proof, no
+  exhaustive priority/literature search beyond the dated URLs listed here.
+
+Context
+=======
+
+- Problem statement and links: https://www.erdosproblems.com/30 (last edited
+  2026-12-20; cites current record upper bound h(N)<=N^(1/2)+0.98183N^(1/4)+O(1),
+  Carter-Hunter-O'Bryant). Tracker: https://erdosproblemaday.com/problem/30
+  (OPEN, updated 2025-08-31). MathMining: https://mathmining.xyz (fetched
+  2026-12-25; RAW/NOORIG check above; problem 30 absent, no thealex9817 ruby).
+- OEIS references (fetched 2026-12-25): A003022 https://oeis.org/A003022 and
+  b-file https://oeis.org/A003022/b003022.txt (lengths G(k), n=2..28, last 585);
+  A143824 https://oeis.org/A143824 and b-file
+  https://oeis.org/A143824/b143824.txt (h(N), n=0..586, last 28; comment says
+  exact for n<=586); A106683 https://oeis.org/A106683 and
+  https://oeis.org/A106683/b106683.txt (optimal ruler marks, rows 1..28);
+  A227590 = A003022(n)+1 (context).
+- OGR(29) status checked 2026-12-25: best known upper bound G(29)<=623 from
+  Singer q=29 (witness in results/beyond_587_witness_29_623.txt), matching
+  https://few-shots.ai/problems/p014 and https://beatarxiv.org/problems/golomb-ruler-k29/;
+  lower bound G(29)>=587 (elementary endpoint-gap argument used here), so exact
+  29-mark optimum is open. This package's new exact contribution is the live
+  b-file term h(587)=28, plus explicit extremal witnesses for all N=0..587 and
+  independent exhaustive verification through k=13 (N<=106).
+
+claim=partial
