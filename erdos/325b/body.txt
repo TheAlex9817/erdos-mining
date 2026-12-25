@@ -1,0 +1,23 @@
+The claim
+Exact cumulative counts f_{k,3}(X) for k=3,4,5 extended to X=10^9 by exhaustive
+enumeration of distinct sums of three nonnegative kth powers (0 <= a <= b <= c).
+f_{3,3}(10^9)=100735176, f_{4,3}(10^9)=771754, f_{5,3}(10^9)=38945.
+Checkpoints: f_{3,3}(2*10^8)=20268438, f_{3,3}(5*10^8)=50481523; corresponding
+k=4,5 checkpoints in results/.
+
+What we checked
+- Prefix X<=10^8 matches the prior 10^8 package exactly (0 mismatches) for k=3,4,5.
+- Independent Python set implementation matches C++ counts at X=10^8 (0 mismatches).
+- OEIS A004825 first 20 k=3 terms match exactly (0 mismatches).
+- Sample representations verified by exact integer power sums (0 failures).
+- Max gap for k=3 up to 10^9 is 159; new record gap 179851113..179851272.
+
+Not checked
+- X beyond 10^9; representation multiplicity at 10^9; proof of density conjecture;
+  Hypothesis K* resolution.
+
+Context
+Problem: https://www.erdosproblems.com/325. OEIS A004825 (https://oeis.org/A004825),
+A003325 (https://oeis.org/A003325), A051343 (https://oeis.org/A051343). The problem
+page cites A003325 but that is sum of 2 cubes; f_{k,3} corresponds to A004825.
+New values beyond published b-files (last 85401).
