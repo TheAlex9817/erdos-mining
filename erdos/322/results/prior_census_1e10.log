@@ -1,0 +1,38 @@
+N=10000000000 amax=316 quadruples=284502727 chunks=36
+record unordered 1 at n=4 ordered=1
+record ordered 1 at n=4 unordered=1
+record ordered 4 at n=19 unordered=1
+record ordered 6 at n=34 unordered=1
+record ordered 12 at n=99 unordered=1
+record unordered 2 at n=259 ordered=8
+record ordered 24 at n=354 unordered=1
+record ordered 36 at n=2674 unordered=2
+record ordered 48 at n=6834 unordered=2
+record unordered 3 at n=16578 ordered=72
+record ordered 72 at n=16578 unordered=3
+record unordered 4 at n=236674 ordered=84
+record ordered 84 at n=236674 unordered=4
+record ordered 96 at n=300834 unordered=4
+record unordered 5 at n=2147874 ordered=120
+record ordered 120 at n=2147874 unordered=5
+record unordered 6 at n=3847554 ordered=144
+record ordered 144 at n=3847554 unordered=6
+record unordered 7 at n=6576339 ordered=156
+record ordered 156 at n=6576339 unordered=7
+record unordered 8 at n=13155858 ordered=192
+record ordered 192 at n=13155858 unordered=8
+record unordered 9 at n=328118259 ordered=204
+record ordered 204 at n=328118259 unordered=9
+record ordered 216 at n=489597858 unordered=9
+record unordered 10 at n=592417938 ordered=228
+record ordered 228 at n=592417938 unordered=10
+record unordered 11 at n=677125218 ordered=252
+record ordered 252 at n=677125218 unordered=11
+record ordered 264 at n=780595299 unordered=11
+record unordered 13 at n=803898018 ordered=312
+record ordered 312 at n=803898018 unordered=13
+record unordered 15 at n=5645172978 ordered=348
+record ordered 348 at n=5645172978 unordered=15
+record ordered 360 at n=9237977154 unordered=15
+distinct_n=245812188 best_unordered=15 best_ordered=360
+histogram unordered: 1:212835609 2:28263436 3:3912080 4:649073 5:116709 6:26428 7:6266 8:1848 9:529 10:150 11:39 12:12 13:7 15:2

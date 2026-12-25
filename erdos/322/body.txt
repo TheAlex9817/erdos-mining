@@ -1,0 +1,50 @@
+The claim
+This is a partial finite result for Erdos problem #322 (growth of the number of representations of n as a sum of k kth powers). It does not solve the problem and makes no asymptotic claim.
+
+We extend the exact exhaustive census of unordered representations n = a^4+b^4+c^4+d^4 (1 <= a <= b <= c <= d) for k=4 fourth powers from the previously verified frontier n <= 10^10 to n <= 10^11.
+
+For all n <= 10^11:
+- total unordered quadruples with sum <= 10^11: 2,830,709,150 (amax = 562);
+- distinct n represented: 2,445,622,285;
+- total ordered representations (sum over n of r_4(n)): 67,210,007,619;
+- maximum unordered count: 18, attained uniquely at n = 75,916,436,274 (all 18 pairs of bases distinct; ordered count 432);
+- maximum ordered count: 432, attained uniquely at the same n = 75,916,436,274;
+- all unordered counts m=1..18 occur; the last new first occurrences are:
+  m=16 at 11,726,851,059 (ordered 384), m=14 at 12,135,621,603 (ordered 336),
+  m=18 at 75,916,436,274 (ordered 432), m=17 at 86,353,064,658 (ordered 408);
+- 34,673 values n <= 10^11 have unordered count at least 8.
+
+The exact histogram over n <= 10^11 is:
+1:2117254333 2:281445569 3:39110436 4:6333968 5:1119672 6:260750
+7:62884 8:23778 9:7401 10:2433 11:682 12:225 13:103 14:30 15:12 16:7 17:1 18:1.
+
+New record counts beyond the 10^10 frontier: unordered count 16 at n = 11,726,851,059 (ordered 384), and unordered count 18 at n = 75,916,436,274 (ordered 432). (No separate unordered record of 17 occurs, because 18 first appears earlier than the first 17.)
+
+What we checked
+1. Exact census up to 10^11. code/census4.c enumerated every unordered quadruple 1 <= a <= b <= c <= d with sum <= 10^11 (2,830,709,150 entries), packed (sum<<6)|permutation_weight, radix-sorted 96 MB chunks, and code/merge_census.c redistributed the 236 sorted chunks into 187 buckets and radix-sorted each bucket to obtain exact u(n) and ordered o(n) for every represented n. Outputs: results/census_1e11_records.txt, results/census_1e11_histogram.txt, results/census_1e11_candidates_u_ge_8.txt; run log and time: logs/census_1e11.log, logs/census_1e11.time (merge wall 3:59.44, peak RSS 243,824 KB, exit 0). The internal identities are checked: sum(hist) = distinct = 2,445,622,285 and sum(u*hist[u]) = entries = 2,830,709,150 = quadruples.
+
+2. Prior frontier reproduced exactly. At the 10^10 checkpoint our run gives histogram identical to the verified 10^10 submission (n <= 10^10): 1:212835609 2:28263436 3:3912080 4:649073 5:116709 6:26428 7:6266 8:1848 9:529 10:150 11:39 12:12 13:7 15:2 (no 14), distinct 245,812,188, entries 284,502,727, best unordered 15, best ordered 360. Our results/census_1e11_candidates_1e10.txt is line-by-line identical to the prior published candidates_u_ge_8.txt (2,587 rows; sha256 76594c8105d6dda5ecb325792be0e2760bca51017ddb29ae226d91fd6b8e8fe9), and all 35 record events agree with the prior log (sha256 d3aa9250705ee0d9d526e7cf22fbc2b82783661a437d1db92b216f05e6fd0fb3). We also independently ran census4.c end-to-end at 10^9 and 10^10 (logs/validation_1e9.log, logs/validation_1e10.log), matching the prior totals and candidates.
+
+3. Independent total counts. verify.py recomputes the total number of unordered quadruples by an independent pair-splitting + Fenwick algorithm: 14,409,058 at 5e8, 284,502,727 at 10^10, and 2,830,709,150 at 10^11, all matching.
+
+4. Independent dense-array census at 5e8. code/dense_check.c uses a different algorithm (precomputed unordered pairs, canonical pair splits b<=c, direct dense byte counts, no sorting) and verifies the checkpoint n <= 5*10^8: distinct 12,489,985, entries/quadruples 14,409,058, ordered 332,144,493, best unordered 9, and the exact histogram (results/dense_5e8_hist.txt, logs/dense_5e8.log, 1.58 s, peak RSS 490,000 KB).
+
+5. Direct representation listing. verify.py independently enumerated all representations for 48 distinct n values by pair-sum lookup and checked exact unordered, distinct-base and ordered counts: every record event, every first occurrence, the maxima, the anchors 803,898,018 (13/13/312), 5,645,172,978 (15/14/348), 9,237,977,154 (15/15/360) matching OEIS A374696 a(13),a(14), and deterministic samples of the new candidate rows. Negative control: n = 75,916,436,274 +/- 1 each has 0 representations.
+
+6. Frontier sources checked alive on 2026-12-25 (results/frontier_2026-12-25.txt): mathmining.xyz embedded RAW/NOORIG (only qb4529 and zbiwts for problem 322; neither in NOORIG; no NOORIG entry for 322; local submissions.jsonl has no problem 322 entry, i.e. no our ruby), erdosproblemaday.com/problem/322, both submission pages, erdosproblems.com/322, and OEIS A025418, A025456, A374696, A344921. OEIS A025418/A025456 are the k=3 cube sequences linked from #322; the k=4 distinct-base anchor matches A374696.
+
+Not checked
+- No asymptotic or infinitude statement is proved or addressed; the growth order in #322 remains open. Finite maxima over n <= 10^11 imply nothing about r_4(n) > n^c infinitely often.
+- The full 10^11 histogram comes from one exact C enumeration/sort pipeline (chunks from census4.c + merge_census.c); no second full-range independent algorithm was run at 10^11. Independent verification covers the total quadruple counts at 10^11, an independent dense-array census to 5e8, exact reproduction of the prior 10^10 frontier, internal sum identities, and direct representation enumeration for all records/first occurrences/samples. A full second-algorithm histogram at 10^11 was not computed.
+- No formal Lean proof; these are computer-assisted exact integer computations, not formally certified proofs.
+- No values beyond n = 10^11 are claimed. We did not determine whether any n > 10^11 has more than 18 unordered or 432 ordered representations.
+- K=3 and general k>4 were not computed; only the k=4 fourth-power census in the stated range is claimed.
+
+Context
+- Authoritative problem: https://www.erdosproblems.com/322 (fetched 2026-12-25). Tracker: https://erdosproblemaday.com/problem/322 (OPEN, database updated 2025-08-31) with two listed attempts: qb4529 (Frank Luis Villarreal Villón, 2026-12-22, PARTIAL; k=3 conditional/quintic results) and zbiwts (David Balsa, 2026-12-24, VERIFIED; exact four-fourth-power census to 10^10, repository https://github.com/davidbp87-droid/erdos-322-r4-census-1e10 commit 3c8f1faa72c982acfc1222ffc617d658f59b94ed).
+- The verified prior frontier claimed: 284,502,727 quadruples and 245,812,188 distinct sums to 10^10, max unordered 15 at 5,645,172,978 and 9,237,977,154, max ordered 360 at 9,237,977,154, no exactly-14 value, 2,587 candidate rows with u >= 8. We reproduce all of this exactly as a checkpoint and extend the exhaustive bound tenfold to 10^11.
+- OEIS: A025418 (least sum of 3 positive cubes in exactly n ways; 34 terms) and A025456 (partitions into 3 positive cubes; b-file to n=10000) are linked from #322 and concern k=3; A374696 (least sum of 4 distinct nonzero fourth powers in exactly n ways, 14 terms) overlaps the k=4 distinct-base counts (a(13)=803,898,018, a(14)=5,645,172,978).
+- mathmining.xyz raw data inspected 2026-12-25: problem 322 has only the two submissions above, neither marked NOORIG, and no existing ruby of ours in local submissions.jsonl (results/frontier_2026-12-25.txt).
+- Resource compliance: single-threaded, nice -n 10, < 1 GB RAM (largest observed 490 MB in the dense check; 244 MB in the 10^11 merge), scratch only under erdos/322/.scratch and /tmp/opencode/322, all scratch chunks removed, no package file > 100 MB.
+
+claim=partial

@@ -1,0 +1,19 @@
+verify.py: start
+parsed records: header N=100000000000 amax=562 quadruples=2830709150 chunks=236
+histogram identities ok: distinct=2445622285 entries=2830709150 ordered=67210007619 max_u=18 best_ordered=432
+independent pair-Fenwick total counts...
+  N=500000000 total=14409058 ok (0.02s)
+  N=10000000000 total=284502727 ok (0.12s)
+  N=100000000000 total=2830709150 ok (0.44s)
+dense 5e8 check ok: distinct=12489985 entries=14409058 ordered=332144493 best_unordered=9
+prior 1e10 frontier reproduced exactly: hist, distinct, entries, 2587 rows, firsts, 35 record events
+new frontier summary: max_unordered=18 attained at [75916436274]
+  max_ordered=432 attained at [75916436274]
+first exact counts present for m=1..18; missing m=[]
+building independent pair-sum index for direct checks...
+  pairs=146553 distinct_pair_sums=146545 (0.17s)
+directly verified 48 distinct n values (all records, firsts, maxima, samples)
+negative control: n0-1=75916436273 u=0 o=0 ; n0+1=75916436275 u=0 o=0 (n0 u=18 o=432)
+frontier snapshot sanity ok
+verify.py: all checks passed in 2.04s
+VERIFY: OK

@@ -1,0 +1,94 @@
+Commands and outputs for Erdos #322 package
+Host: Linux, GCC 16.2.1, Python 3.15.3. All compute commands single-threaded,
+nice -n 10, memory < 1 GB. Scratch confined to erdos/322/.scratch and
+/tmp/opencode/322. Frontier pages fetched 2026-12-25.
+
+1. Frontier snapshot (manual webfetch/curl, no saved tool in package):
+   URLs fetched: https://mathmining.xyz (embedded const RAW + NOORIG parsed
+   for problem 322), https://erdosproblemaday.com/problem/322,
+   https://erdosproblemaday.com/submission/zbiwts,
+   https://erdosproblemaday.com/submission/qb4529,
+   https://www.erdosproblems.com/322, https://oeis.org/A025418,
+   https://oeis.org/A025456, https://oeis.org/A374696,
+   https://oeis.org/A344921.
+   Summary saved in results/frontier_2026-12-25.txt.
+   Raw GitHub files of the prior verified 10^10 submission downloaded from
+   davidbp87-droid/erdos-322-r4-census-1e10 commit
+   3c8f1faa72c982acfc1222ffc617d658f59b94ed:
+     candidates_u_ge_8.txt -> results/prior_candidates_u_ge_8_1e10.txt
+       sha256 76594c8105d6dda5ecb325792be0e2760bca51017ddb29ae226d91fd6b8e8fe9
+     census322-1e10.log -> results/prior_census_1e10.log
+       sha256 d3aa9250705ee0d9d526e7cf22fbc2b82783661a437d1db92b216f05e6fd0fb3
+
+2. Builds:
+   gcc -O3 -std=c11 -Wall -Wextra -o /tmp/opencode/322/census4 code/census4.c
+   gcc -O3 -std=c11 -Wall -Wextra -o /tmp/opencode/322/merge_census code/merge_census.c
+   gcc -O3 -std=c11 -Wall -Wextra -o /tmp/opencode/322/dense_check code/dense_check.c
+   (census4.c later gained an optional genonly fifth argument; the final
+   sources compile cleanly, checked with gcc -Wall -Wextra.)
+
+3. Validation runs of census4.c (full enumeration + heap merge):
+   /usr/bin/time -v nice -n 10 /tmp/opencode/322/census4 1000000000 \
+       /tmp/opencode/322/scratch /tmp/opencode/322/test/n1e9 \
+       > /tmp/opencode/322/test/n1e9.log 2>&1
+     -> logs/validation_1e9.log : 3.95 s wall, 189,520 KB RSS, exit 0,
+        max unordered 13, max ordered 312, 28,701,384 quadruples.
+   /usr/bin/time -v nice -n 10 /tmp/opencode/322/census4 10000000000 \
+       /home/alexis/Documentos/git/General/erdos/322/.scratch \
+       /tmp/opencode/322/test/n1e10 \
+       > /tmp/opencode/322/test/n1e10.log 2>&1
+     -> logs/validation_1e10.log : 45.20 s wall, 189,640 KB RSS, exit 0,
+        2,587 candidate rows; sha256/diff matched prior candidates exactly.
+   (The validation logs have concatenated HIST summary pairs due to a
+   cosmetic newline fix applied afterwards; data unchanged.)
+
+4. 10^11 census, generation + fast merge:
+   Generation (census4.c): wrote 236 sorted 96 MB chunks to .scratch and
+   began its 236-way heap merge. The heap merge was too slow under host
+   load; it was terminated after all chunks had been written (~10 min; n
+   had reached ~1.2e10). Partial stdout is preserved as
+   logs/attempt_1e11_heap_merge_partial.log. No final result was taken
+   from that heap merge.
+   Merge (merge_census.c) over the 236 chunks:
+   /usr/bin/time -v -o logs/census_1e11.time nice -n 10 \
+       /tmp/opencode/322/merge_census .scratch 236 100000000000 \
+       /home/alexis/Documentos/git/General/erdos/322/results/census_1e11 \
+       > logs/census_1e11.log 2> logs/merge_1e11.stderr
+   Result: exit 0 (logs/census_1e11.exit = 0); logs/census_1e11.time:
+     User 99.30 s, System 100.41 s, wall 3:59.44, max RSS 243,824 KB.
+   stderr: merge_census: chunks=236 total=2830709150 max_chunk=12000000
+           shift=35 buckets=187
+   Final line:
+     FINAL N=100000000000 quadruples=2830709150 entries=2830709150
+     distinct=2445622285 ordered=67210007619 best_unordered=18
+     best_ordered=432 max_u=18 hist_sum_distinct=2445622285
+     hist_weighted_entries=2830709150 checks_ok=1
+   Clean histogram extracted:
+     awk '/^HIST /{print $2, $3}' results/census_1e11_records.txt \
+       > results/census_1e11_histogram.txt
+
+5. Independent dense-array check at M=5e8:
+   /usr/bin/time -v -o logs/dense_5e8.time nice -n 10 \
+       /tmp/opencode/322/dense_check 500000000 \
+       /home/alexis/Documentos/git/General/erdos/322/results/dense_5e8 \
+       > logs/dense_5e8.log 2> logs/dense_5e8.stderr
+   Result: exit 0; wall 1.58 s; max RSS 490,000 KB.
+   Summary: quadruples=entries=14,409,058, distinct=12,489,985,
+            ordered=332,144,493, best_unordered=9 at 328,118,259.
+   Histogram matches main 5e8 checkpoint exactly.
+
+6. Independent verifier:
+   /usr/bin/time -v -o logs/verify_output.time nice -n 10 \
+       python3 verify.py > logs/verify_output.txt 2> logs/verify_output.stderr
+   Result: exit 0; wall 2.22 s; max RSS 74,168 KB; output ends "VERIFY: OK".
+   Checks passed: independent pair-Fenwick totals (5e8, 1e10, 1e11);
+   histogram identities; dense 5e8 histogram/summary; exact prior 1e10
+   histogram, distinct/entries, 2,587 candidate rows and 35 record events;
+   direct representation enumeration for 48 distinct n (all records,
+   first occurrences, maxima, anchors, samples); frontier snapshot lines.
+
+7. Package cleanup and checksums:
+   remove .scratch chunks/directory and __pycache__;
+   cd /home/alexis/Documentos/git/General/erdos/322 && \
+     find . -type f ! -name manifest.sha256 | LC_ALL=C sort | \
+     xargs sha256sum > manifest.sha256 && sha256sum -c manifest.sha256

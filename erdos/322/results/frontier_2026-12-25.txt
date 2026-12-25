@@ -1,0 +1,90 @@
+Frontier snapshot for Erdos #322, accessed 2026-12-25 (UTC)
+
+1. mathmining.xyz (page HTML fetched 2026-12-25)
+   - Embedded `const RAW` has 1712 submission lines.
+   - Problem-322 lines in RAW (exact text):
+     qb4529|322|2026-12-22|Frank Luis Villarreal Villón|PARTIAL|PARTIAL
+     zbiwts|322|2026-12-24|David Balsa|PARTIAL|VERIFIED
+   - `const NOORIG` map has 160 entries; neither qb4529 nor zbiwts is in
+     NOORIG, and no NOORIG entry refers to problem 322.
+   - Local workspace `erdos/submissions.jsonl` has no record with
+     "problem": 322; no local/site ruby for this problem is recorded
+     (no our ruby).
+
+2. erdosproblemaday.com/problem/322 (fetched 2026-12-25)
+   - Status line: OPEN, database updated 2025-08-31.
+   - One-line summary: growth order of the number of ways to write n as a
+     sum of k kth powers; whether it exceeds n^c for infinitely many n.
+   - OEIS links listed: A025456, A025418.
+   - Attempts listed:
+     * working report 2026-07-28: SKIPPED (site did not attempt).
+     * submission qb4529, 2026-12-22, Frank Luis Villarreal Villon,
+       claimed PARTIAL, verdict PARTIAL.
+     * submission zbiwts, 2026-12-24, David Balsa, claimed PARTIAL,
+       verdict VERIFIED.
+
+3. erdosproblemaday.com/submission/zbiwts (fetched 2026-12-25)
+   - Verdict VERIFIED, review dated 2026-12-25 (one Claude Sonnet 5.6
+     referee seat). Community database OPEN as of 2025-08-31.
+   - Claim: for sums of four positive fourth powers up to 10^10, at most
+     15 unordered representations (at 5,645,172,978 and 9,237,977,154),
+     at most 360 ordered ones, no number with exactly 14, plus histogram
+     and first occurrences.
+   - Checked: C++ program, 284,502,727 quadruples and 245,812,188
+     distinct sums; histogram 1..15 including zero at 14; first
+     occurrences for counts 8..15; maximum 360 ordered; 2,587 numbers
+     with count >= 8.
+   - Not checked by referee: candidates_u_ge_8.txt line by line, programs
+     not rerun, unrefereed upper-bound note not read.
+   - Repository: https://github.com/davidbp87-droid/erdos-322-r4-census-1e10
+     commit 3c8f1faa72c982acfc1222ffc617d658f59b94ed (2026-12-24);
+     files retrieved: census322.c, pair322.c, verify322.py, README.md,
+     SUBMISSION.md, ADVERSARIAL.md, census322-1e10.log,
+     candidates_u_ge_8.txt (sha256 76594c8105d6dda5ecb325792be0e2760bca51017ddb29ae226d91fd6b8e8fe9).
+   - Claimed histogram (unordered count: number of n):
+     1:212835609 2:28263436 3:3912080 4:649073 5:116709 6:26428 7:6266
+     8:1848 9:529 10:150 11:39 12:12 13:7 15:2 (14 absent).
+   - Claimed records: first m=8 13155858; m=9 328118259; m=10
+     592417938; m=11 677125218; m=12 1701067683; m=13 803898018;
+     m=14 none <=1e10; m=15 5645172978. Max ordered 360 at 9237977154.
+
+4. erdosproblemaday.com/submission/qb4529 (fetched 2026-12-25)
+   - Verdict PARTIAL, review dated 2026-12-23.
+   - Claim: rational quintic lemma (no nonconstant sum of three cubes of
+     degree-5 polynomial triple), unconditional fixed-locus count
+     O(n^{1/18}), conditional all-directions bound and
+     M_3(X)=6*3^(-1/6) X^(1/12)+O(X^(1/18)).
+   - This is k=3 (cubes), not a finite census; it is not superseded by
+     the k=4 census.
+
+5. erdosproblems.com/322 (fetched 2026-12-25)
+   - Authoritative statement: for k>=3, A the set of kth powers, what is
+     the order of growth of 1_A^(k)(n), the number of representations of
+     n as a sum of k many kth powers? Does there exist c>0 and infinitely
+     many n with 1_A^(k)(n) > n^c?
+   - Notes Mahler's 1936 disproof of Hypothesis K for k=3 (n^{1/12}
+     infinitely often), Erdős-Graham discussions; recent developments
+     mention 2026 claimed proofs for k=p-1 and Hypothesis K* (not relied
+     on here).
+
+6. OEIS (fetched 2026-12-25)
+   - A025418: least sum of 3 positive cubes in exactly n ways; 34 terms
+     listed, b-file n=1..34. (k=3 sequence linked from problem 322.)
+   - A025456: number of partitions of n into 3 positive cubes; b-file
+     n=0..10000 by Charles R Greathouse IV. (k=3 sequence linked from
+     problem 322.)
+   - A374696: smallest number representable as sum of 4 distinct nonzero
+     fourth powers in exactly n ways; 14 terms listed, b-file n=1..14;
+     a(13)=803898018, a(14)=5645172978. Matches the distinct-base counts
+     in the verified 10^10 census above (803898018 has 13 distinct-base
+     representations; 5645172978 has 14 distinct-base representations
+     among 15 unordered and 348 ordered).
+   - A344921 (example of four fourth powers in exactly six ways) was
+     also inspected; its example 3847554 agrees with this census.
+
+7. Novelty check relative to the inspected sources
+   - No exact census of sums of four positive fourth powers beyond 10^10
+     was found on the problem page, the two submissions, the linked
+     repositories, or the inspected OEIS pages as of 2026-12-25.
+   - This package extends the exact census from 10^10 to 10^11; the
+     older frontier is independently reproduced at the 10^10 checkpoint.
