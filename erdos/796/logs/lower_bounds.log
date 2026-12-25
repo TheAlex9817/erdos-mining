@@ -1,0 +1,24 @@
+Greedy hitting-set lower bounds for n=76..500 (single thread, 2026-12-25).
+Method: clauses are 6-sets = union of 3 factor pairs of same m; greedy pick variable
+covering most uncovered clauses, prune redundant choices, A=[n]\D; truncate checkpoint witnesses.
+Checkpoints (build+prune seconds): n=100 size=71 (0.03s); n=200 size=128 (0.37s);
+n=300 size=186 (3.19s); n=400 size=244 (5.95s); n=500 size=296 (29.38s).
+Direct greedy also computed for n=76..160 and merged with truncations.
+Every witness A_n is checked valid; these are LOWER BOUNDS a(n)>=size, not exact values.
+
+n  size(A_n)
+ 76         55
+ 77         56
+ 80         57
+ 90         65
+100         71
+120         82
+150        102
+160        107
+200        128
+250        138
+300        186
+350        196
+400        244
+450        250
+500        296

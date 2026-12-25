@@ -1,0 +1,11 @@
+Key commands executed (single thread, nice -n 10, scratch /tmp/opencode/796):
+  curl -sL https://mathmining.xyz -o /tmp/opencode/796/mathmining.html
+  # parsed RAW/NOORIG in python; see logs/frontier_check.log
+  python3.14 code/solve_exact.py 65   # etc via code/sweep_exact.py 65 75 15
+  nice -n 10 python3 code/greedy_lower_bounds.py 500 ...
+  python3 code/make_lower_bounds.py; python3 code/improve_lower_bounds.py
+  gcc -O3 -o /tmp/opencode/796/brute_force code/brute_force.c
+  /tmp/opencode/796/brute_force 1 22 > /tmp/opencode/796/brute_force.jsonl
+  nice -n 10 python3 verify.py | tee logs/verify.log
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256

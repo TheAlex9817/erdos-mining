@@ -1,0 +1,25 @@
+Live source checks, fetched 2026-12-25 (Europe/Madrid).
+
+1) https://oeis.org/A401834
+   Title: Maximum size of a subset S of {1,...,n} such that every integer m has at most two
+   representations m = x*y with x < y and x,y in S. Comment: g_3(n) in Erdos Problem 796.
+   Data (65 terms): 1,2,3,4,5,6,7,8,9,10,11,11,12,13,14,15,16,16,17,17,18,19,20,21,22,23,24,24,
+   25,25,26,26,27,28,29,29,30,31,32,32,33,34,35,35,35,36,37,38,39,39,40,40,41,42,43,43,44,45,
+   46,46,47,48,48,49,50.  Author Seiichi Manyama, Nov 07 2026; page last modified Dec 25 15:39 EST 2026.
+   b-file https://oeis.org/A401834/b401834.txt: 65 terms (synthesized from entry), ending 65 50.
+   Formulas: a(n-1)<=a(n)<=a(n-1)+1; if p prime, a(p)=a(p-1)+1.
+
+2) https://www.erdosproblems.com/796
+   Statement: k>=2, g_k(n) largest A subset {1..n} such that every m has <k solutions
+   m=a1*a2 with a1<a2 in A; asks g_3(n)= n log log n/log n + (c+o(1)) n/log n.
+   Page last edited 21 Dec 2026. Recent developments says: "This project claims a proof."
+
+3) https://erdosproblemaday.com/problem/796
+   OPEN LEAN; database updated 2026-11-29; says formal statement has Lean solution but not
+   human-digested; points to A401834. No relevant finite exact extension listed.
+
+4) https://mathmining.xyz (HTML fetched; parsed embedded const RAW and const NOORIG)
+   RAW: 1712 rows covering 531 distinct problem ids; zero rows for problem #796.
+   NOORIG: 160 entries; none maps to a problem-796 RAW row; no 796 mention.
+   Searched RAW for miner thealex9817: 91 rows, none on #796. No our ruby on #796.
+   Therefore this package is a first-ruby candidate (partial) for #796 on MathMining.

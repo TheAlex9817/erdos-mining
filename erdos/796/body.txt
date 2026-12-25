@@ -1,0 +1,72 @@
+The claim
+=========
+
+For Erdős Problem #796 (OEIS A401834), let g_3(n) = a(n) be the largest
+size of a subset A of {1,...,n} such that every integer m has at most two
+representations m = a1*a2 with a1 < a2 and a1,a2 in A.
+
+We extend the published 65-term OEIS b-file (ending a(65)=50) by ten exact
+values: a(66)=50, a(67)=51, a(68)=51, a(69)=52, a(70)=53, a(71)=54,
+a(72)=54, a(73)=55, a(74)=56, a(75)=57.  Explicit extremal sets A_n for
+n=65..75 are in results/exact_values.json.  Exact optimality is
+solver-trusted (PySAT RC2 + CaDiCaL 1.95 MaxSAT on the direct 6-set
+constraint encoding); it is not an independently proof-checked integer
+certificate.  The witnesses themselves are independently verified directly
+from the definition.
+
+For n=76..500 we provide explicit valid sets A_n (results/lower_bounds.json)
+certifying lower bounds only, e.g. a(76)>=55, a(100)>=71, a(200)>=128,
+a(300)>=186, a(400)>=244, a(500)>=296.  These are NOT exact values.
+
+What we checked
+===============
+
+- Verified the exact definition on OEIS A401834 and erdosproblems.com/796:
+  at most two representations with distinct factors a1<a2 in A; products m
+  range up to n(n-1), not restricted to m<=n.  OEIS b-file has 65 terms
+  ending 65 50.
+- Built all factor-pair triples for each product m; each triple gives a
+  6-set of forbidden elements.  Solved the minimum-exclusion problem by
+  MaxSAT for n=65..75; recorded excluded sets and witnesses.
+- Independently verified with verify.py (standard library): all exact
+  witnesses n=65..75 have valid direct pair counts, correct sizes, sorted
+  subsets; monotonicity steps 0/1 and prime steps hold; n=65 matches OEIS.
+- Independent exhaustive subset enumeration in C (code/brute_force.c) for
+  n=1..22 confirms all 22 values match OEIS and witnesses are valid.
+- Generated 425 explicit lower-bound witnesses n=76..500 by greedy hitting
+  set / truncation and verified every one by direct representation counting.
+- Negative controls in verify.py rejected: {1..12} (m=12 has 3 reps),
+  duplicate elements, out-of-range element, and adding an excluded element
+  to a valid exact witness.
+- Frontier (fetched 2026-12-25): OEIS A401834 (65 terms, a(65)=50, author
+  Seiichi Manyama Nov 07 2026); erdosproblems.com/796 (last edited 21 Dec
+  2026, recent developments says "This project claims a proof." about the
+  asymptotic claim); erdosproblemaday.com/problem/796 (OPEN LEAN, database
+  updated 2026-11-29, references A401834); mathmining.xyz parsed RAW 1712
+  rows and NOORIG 160 entries: zero rows for problem #796, no NOORIG entry,
+  no thealex9817 row for #796, hence no prior ruby on #796.
+
+Not checked
+===========
+
+- Exact values for n=76..500 are NOT established; only lower bounds.
+  Full solver attempts at n=76 (15 s) and n=100 (120 s) did not settle
+  optimality in the sweep budget.
+- Optimality for n=66..75 is solver-trusted, not verified by an independent
+  proof checker or alternate exhaustive search.
+- No upper-bound certificates for n=76..500; no claim about any asymptotic
+  or about the truth of the full Erdős #796 asymptotic statement.
+- Only the listed live sources were inspected; no wider literature search.
+
+Context
+=======
+
+OEIS A401834 is the finite sequence g_3(n) associated with Erdős Problem
+#796, which asks whether g_3(n) = n log log n / log n + (c+o(1)) n/log n.
+That asymptotic question is a separate theorem/proof claim; this package is
+a finite computational contribution only: 10 new exact terms beyond the
+OEIS b-file and explicit verified lower-bound witnesses up to n=500.
+All work was single-threaded, nice -n 10, with scratch under
+/tmp/opencode/796; no git commit/push was performed.
+
+claim=partial

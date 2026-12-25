@@ -1,0 +1,21 @@
+Command (2026-12-25): built full per-product factor-pair triples for each n;
+  WCNF hard clauses = union of 3 factor pairs (6 vars) for every m with >=3 pairs;
+  soft unit clauses [-i] weight 1 for i=1..n; solved with pysat 1.9.dev27 RC2 + CaDiCaL 1.95, 1 thread.
+Driver: python3.14 code/sweep_exact.py 65 75 15 /tmp/opencode/796/exact_orig.json
+n=76 timed out at 15 s, so exact extension stops at 75.
+
+n  a(n)  excluded_count  runtime_s  clauses  status
+ 65   50             15     3.7032      899  solver_trusted_optimal
+ 66   50             16     6.2667      985  solver_trusted_optimal
+ 67   51             16      4.881      985  solver_trusted_optimal
+ 68   51             17     5.7861     1017  solver_trusted_optimal
+ 69   52             17     4.0239     1028  solver_trusted_optimal
+ 70   53             17     7.4531     1151  solver_trusted_optimal
+ 71   54             17     7.0141     1151  solver_trusted_optimal
+ 72   54             18     8.5859     1343  solver_trusted_optimal
+ 73   55             18    10.5375     1343  solver_trusted_optimal
+ 74   56             18     6.2871     1343  solver_trusted_optimal
+ 75   57             18    11.0178     1422  solver_trusted_optimal
+
+Note: exact optimality is solver-trusted (RC2 MaxSAT), not independently proof-checked.
+All reported A_n sets are independently verified by verify.py direct pair counting.
