@@ -1,0 +1,14 @@
+$ ./code/verify_indep 100000000 /tmp/opencode/976d/records.csv
+records=3954182 mismatches_basic=0 finalF=9999993200001157
+checkpoint 10 F=101
+checkpoint 100 F=8837
+checkpoint 1000 F=972197
+checkpoint 10000 F=99800101
+checkpoint 100000 F=9999200017
+checkpoint 1000000 F=999920001601
+checkpoint 10000000 F=99999200001601
+checkpoint 100000000 F=9999993200001157
+sampled records factored=5006 mismatches=0
+sampled positions=10000 mismatches=0
+VERIFY_DONE basic_mismatches=0 sample_record_mismatches=0 sample_pos_mismatches=0
+elapsed=25.84 maxrss=69592
