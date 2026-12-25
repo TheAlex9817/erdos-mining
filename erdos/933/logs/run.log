@@ -1,0 +1,31 @@
+Commands and observed checks:
+
+1. Fetch OEIS A401022 page and b-file:
+   curl https://oeis.org/A401022 -> scratch/a401022.html
+   curl https://oeis.org/A401022/b401022.txt -> scratch/b401022.txt
+   Observed: 10000 lines; last lines 9998 18, 9999 144, 10000 16 (matches task statement).
+
+2. Fetch Erdos problem 933 page:
+   curl https://www.erdosproblems.com/933 -> scratch/erdos933.html
+   Observed problem statement: largest 3-smooth divisor of n(n+1); limsup question.
+
+3. Compile:
+   gcc -O3 -march=native -pthread -o code/compute_a code/compute_a.c -lpthread
+   Observed: compiled successfully.
+
+4. Verify prefix:
+   nice -n 10 ./code/compute_a 10000 scratch/a_10000.bin 2
+   Observed: N=10000 max=209952 at n=6560
+   Python compare to b-file: mismatches 0.
+
+5. Compute 10^7:
+   nice -n 10 ./code/compute_a 10000000 scratch/a_10000000.bin 2
+   Observed: N=10000000 max=136048896 at n=9034496; real time 0.228s.
+
+6. Gzip table:
+   gzip -kf scratch/a_10000000.bin -c > results/a_n_1_to_10000000.u64.gz
+   Observed: 2.5M compressed; 10000000 entries.
+
+7. Independent verification:
+   nice -n 10 python3 independent/verify.py
+   Observed: logs/verify.log: prefix mismatches 0; 22 records direct mismatches 0; 2099 samples mismatches 0; global max 136048896 at 9034496; VERIFICATION OK.

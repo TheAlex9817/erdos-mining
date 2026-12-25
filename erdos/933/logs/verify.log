@@ -1,0 +1,18 @@
+loaded entries: 10000000
+overflow check: all values < 2^64 OK
+prefix 1..10000 mismatches vs b-file: 0
+records count: 22 direct-valuation mismatches: 0
+sampled positions: 2099 mismatches: 0
+global max over 1..10000000: 136048896 at n=9034496
+first record: (1, 2) last record: (9034496, 136048896)
+checkpoint up to 1000000: running max 17915904 at 483327
+checkpoint up to 2000000: running max 17915904 at 483327
+checkpoint up to 3000000: running max 18874368 at 2097152
+checkpoint up to 4000000: running max 40310784 at 3995648
+checkpoint up to 5000000: running max 40310784 at 3995648
+checkpoint up to 6000000: running max 40310784 at 3995648
+checkpoint up to 7000000: running max 42467328 at 6815744
+checkpoint up to 8000000: running max 51018336 at 7971615
+checkpoint up to 9000000: running max 51018336 at 7971615
+checkpoint up to 10000000: running max 136048896 at 9034496
+VERIFICATION OK
