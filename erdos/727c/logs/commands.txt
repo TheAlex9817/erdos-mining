@@ -1,0 +1,2 @@
+$ g++ -O2 -std=c++17 code/search.cpp -o code/search
+$ /usr/bin/time -v nice -n 10 ./code/search 20000000 results/all_k.txt
