@@ -1,0 +1,2 @@
+$ gcc -O3 -march=native -funroll-loops -o code/census1055 code/census1055.c -lm
+$ /usr/bin/time -v nice -n 10 ./code/census1055 20000000000 19 13 > logs/census_2e10.out 2> logs/census_2e10.err

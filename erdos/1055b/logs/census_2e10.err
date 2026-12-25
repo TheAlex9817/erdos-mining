@@ -1,0 +1,99 @@
+[init] N=20000000000 qmax=141421 odd_small_primes=13131 (0.002 s)
+[block 256] lo=267386883 hi=268435457 elapsed=1.9 s
+[block 512] lo=535822339 hi=536870913 elapsed=3.8 s
+[block 768] lo=804257795 hi=805306369 elapsed=5.6 s
+[block 1024] lo=1072693251 hi=1073741825 elapsed=7.5 s
+[block 1280] lo=1341128707 hi=1342177281 elapsed=9.2 s
+[block 1536] lo=1609564163 hi=1610612737 elapsed=11.0 s
+[block 1792] lo=1877999619 hi=1879048193 elapsed=12.8 s
+[block 2048] lo=2146435075 hi=2147483649 elapsed=14.7 s
+[block 2304] lo=2414870531 hi=2415919105 elapsed=16.5 s
+[block 2560] lo=2683305987 hi=2684354561 elapsed=18.3 s
+[block 2816] lo=2951741443 hi=2952790017 elapsed=20.1 s
+[block 3072] lo=3220176899 hi=3221225473 elapsed=21.9 s
+[block 3328] lo=3488612355 hi=3489660929 elapsed=23.7 s
+[block 3584] lo=3757047811 hi=3758096385 elapsed=25.5 s
+[block 3840] lo=4025483267 hi=4026531841 elapsed=27.3 s
+[block 4096] lo=4293918723 hi=4294967297 elapsed=29.1 s
+[block 4352] lo=4562354179 hi=4563402753 elapsed=30.9 s
+[block 4608] lo=4830789635 hi=4831838209 elapsed=32.7 s
+[block 4864] lo=5099225091 hi=5100273665 elapsed=34.5 s
+[block 5120] lo=5367660547 hi=5368709121 elapsed=36.3 s
+[block 5376] lo=5636096003 hi=5637144577 elapsed=38.0 s
+[block 5632] lo=5904531459 hi=5905580033 elapsed=39.9 s
+[block 5888] lo=6172966915 hi=6174015489 elapsed=41.7 s
+[block 6144] lo=6441402371 hi=6442450945 elapsed=43.5 s
+[block 6400] lo=6709837827 hi=6710886401 elapsed=45.4 s
+[block 6656] lo=6978273283 hi=6979321857 elapsed=47.4 s
+[block 6912] lo=7246708739 hi=7247757313 elapsed=49.3 s
+[block 7168] lo=7515144195 hi=7516192769 elapsed=51.1 s
+[block 7424] lo=7783579651 hi=7784628225 elapsed=52.9 s
+[block 7680] lo=8052015107 hi=8053063681 elapsed=54.8 s
+[block 7936] lo=8320450563 hi=8321499137 elapsed=56.7 s
+[block 8192] lo=8588886019 hi=8589934593 elapsed=58.5 s
+[block 8448] lo=8857321475 hi=8858370049 elapsed=60.4 s
+[block 8704] lo=9125756931 hi=9126805505 elapsed=62.2 s
+[block 8960] lo=9394192387 hi=9395240961 elapsed=64.0 s
+[block 9216] lo=9662627843 hi=9663676417 elapsed=65.8 s
+[block 9472] lo=9931063299 hi=9932111873 elapsed=67.6 s
+[block 9728] lo=10199498755 hi=10200547329 elapsed=69.3 s
+[block 9984] lo=10467934211 hi=10468982785 elapsed=71.1 s
+[block 10240] lo=10736369667 hi=10737418241 elapsed=72.7 s
+[block 10496] lo=11004805123 hi=11005853697 elapsed=74.3 s
+[block 10752] lo=11273240579 hi=11274289153 elapsed=76.0 s
+[block 11008] lo=11541676035 hi=11542724609 elapsed=77.7 s
+[block 11264] lo=11810111491 hi=11811160065 elapsed=79.3 s
+[block 11520] lo=12078546947 hi=12079595521 elapsed=81.0 s
+[block 11776] lo=12346982403 hi=12348030977 elapsed=82.7 s
+[block 12032] lo=12615417859 hi=12616466433 elapsed=84.5 s
+[block 12288] lo=12883853315 hi=12884901889 elapsed=86.2 s
+[block 12544] lo=13152288771 hi=13153337345 elapsed=88.0 s
+[block 12800] lo=13420724227 hi=13421772801 elapsed=89.8 s
+[block 13056] lo=13689159683 hi=13690208257 elapsed=91.5 s
+[block 13312] lo=13957595139 hi=13958643713 elapsed=93.2 s
+[block 13568] lo=14226030595 hi=14227079169 elapsed=95.0 s
+[block 13824] lo=14494466051 hi=14495514625 elapsed=96.7 s
+[block 14080] lo=14762901507 hi=14763950081 elapsed=98.4 s
+[block 14336] lo=15031336963 hi=15032385537 elapsed=100.2 s
+[block 14592] lo=15299772419 hi=15300820993 elapsed=102.1 s
+[block 14848] lo=15568207875 hi=15569256449 elapsed=103.9 s
+[block 15104] lo=15836643331 hi=15837691905 elapsed=105.7 s
+[block 15360] lo=16105078787 hi=16106127361 elapsed=107.7 s
+[block 15616] lo=16373514243 hi=16374562817 elapsed=109.5 s
+[block 15872] lo=16641949699 hi=16642998273 elapsed=111.3 s
+[block 16128] lo=16910385155 hi=16911433729 elapsed=113.1 s
+[block 16384] lo=17178820611 hi=17179869185 elapsed=114.9 s
+[block 16640] lo=17447256067 hi=17448304641 elapsed=116.7 s
+[block 16896] lo=17715691523 hi=17716740097 elapsed=118.4 s
+[block 17152] lo=17984126979 hi=17985175553 elapsed=120.2 s
+[block 17408] lo=18252562435 hi=18253611009 elapsed=122.0 s
+[block 17664] lo=18520997891 hi=18522046465 elapsed=123.7 s
+[block 17920] lo=18789433347 hi=18790481921 elapsed=125.5 s
+[block 18176] lo=19057868803 hi=19058917377 elapsed=127.2 s
+[block 18432] lo=19326304259 hi=19327352833 elapsed=129.0 s
+[block 18688] lo=19594739715 hi=19595788289 elapsed=130.8 s
+[block 18944] lo=19863175171 hi=19864223745 elapsed=132.6 s
+[done] blocks=19074 primes=882206716 elapsed=133.513 s
+	Command being timed: "nice -n 10 ./code/census1055 20000000000 19 13"
+	User time (seconds): 131.40
+	System time (seconds): 2.39
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:13.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2448504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1222568
+	Voluntary context switches: 159
+	Involuntary context switches: 383
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

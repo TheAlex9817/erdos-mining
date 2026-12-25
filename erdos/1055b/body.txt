@@ -1,0 +1,15 @@
+Exact census of Erdos-Selfridge prime classes up to 2*10^10 (extension of erdos/1055).
+
+A prime p is in class 1 if the only prime divisors of p+1 are 2 and 3; otherwise class(p) = 1 + max{class(q) : q prime, q | p+1}.
+
+For all primes p <= 2*10^10 (total 882,206,716 = pi(2*10^10)): counts by class 1..14 are 68, 177259, 34671971, 247433553, 331702947, 185742132, 63448607, 15583268, 2953854, 437080, 50848, 4781, 333, 15; class 15 count 0. Largest class is 14; 348 primes of class >= 13 are listed in results/high_class_ge13.txt (333 class 13, 15 class 14; 11 new class-14 primes in (10^10, 2*10^10]). Prefix <= 10^10 matches erdos/1055 exactly (all class counts and 131 high-class primes).
+
+Method: single-threaded C segmented sieve over blocks of 524,288 odd positions, with a 4-bit class table for primes <= N/2 (2.5 GB). Elapsed 133.83 s, peak RSS 2.45 GB.
+
+What we checked: verify.py (stdlib only) checks checkpoints 10^6..10^9 against the published VERIFIED table tyywv7 (all classes), prime totals against pi(10^k), pi(2*10^10)=882206716; 10^10 checkpoint and high-list prefix against erdos/1055; least primes per class against OEIS A005113; independent brute-force factorization census to 1,100,000; all 348 high-class primes separately checked for primality (deterministic MR) and class by independent recursive factorization; negative controls rejected. Logs/verify.log ALL CHECKS PASSED.
+
+Not checked: no infinitude/unboundedness statement; class table limited to 0..15 (no class >= 15 observed up to 2*10^10); full range run by one C implementation with independent checks covering published prefix, brute force to 1.1e6, and all high-class primes.
+
+Context: https://erdosproblemaday.com/problem/1055, OEIS A005113; prior package erdos/1055 (census to 10^10: class 14 had 4 primes). New: exact counts to 2*10^10 and 11 new class-14 primes.
+
+claim=partial
