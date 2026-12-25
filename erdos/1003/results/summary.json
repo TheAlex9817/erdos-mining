@@ -1,0 +1,138 @@
+{
+  "problem": 1003,
+  "claim_level": "partial",
+  "extension_scope": "omega(O)=4, 5 !| O",
+  "previous_frontier_bound_O": "10^80",
+  "new_bound_O": "10^85",
+  "radicals": [
+    {
+      "rad": 3003,
+      "primes": [
+        3,
+        7,
+        11,
+        13
+      ],
+      "phi_T": 1440,
+      "strip_primes": [
+        2,
+        5
+      ],
+      "candidates_1e80": 3340763,
+      "candidates_1e85": 4280000,
+      "primary_candidates": 4280000,
+      "primary_hits": 7,
+      "indep_band_candidates": 939237,
+      "indep_band_hits": 0
+    },
+    {
+      "rad": 3927,
+      "primes": [
+        3,
+        7,
+        11,
+        17
+      ],
+      "phi_T": 1920,
+      "strip_primes": [
+        2,
+        5
+      ],
+      "candidates_1e80": 3015397,
+      "candidates_1e85": 3863831,
+      "primary_candidates": 3863831,
+      "primary_hits": 3,
+      "indep_band_candidates": 848434,
+      "indep_band_hits": 0
+    },
+    {
+      "rad": 4389,
+      "primes": [
+        3,
+        7,
+        11,
+        19
+      ],
+      "phi_T": 2160,
+      "strip_primes": [
+        2,
+        5
+      ],
+      "candidates_1e80": 2897863,
+      "candidates_1e85": 3713529,
+      "primary_candidates": 3713529,
+      "primary_hits": 5,
+      "indep_band_candidates": 815666,
+      "indep_band_hits": 0
+    },
+    {
+      "rad": 5313,
+      "primes": [
+        3,
+        7,
+        11,
+        23
+      ],
+      "phi_T": 2640,
+      "strip_primes": [
+        2,
+        5
+      ],
+      "candidates_1e80": 2715467,
+      "candidates_1e85": 3480248,
+      "primary_candidates": 3480248,
+      "primary_hits": 3,
+      "indep_band_candidates": 764781,
+      "indep_band_hits": 0
+    },
+    {
+      "rad": 4641,
+      "primes": [
+        3,
+        7,
+        13,
+        17
+      ],
+      "phi_T": 2304,
+      "strip_primes": [
+        2
+      ],
+      "candidates_1e80": 2813723,
+      "candidates_1e85": 3605849,
+      "primary_candidates": 3605849,
+      "primary_hits": 0,
+      "indep_band_candidates": 792126,
+      "indep_band_hits": 0
+    },
+    {
+      "rad": 5187,
+      "primes": [
+        3,
+        7,
+        13,
+        19
+      ],
+      "phi_T": 2592,
+      "strip_primes": [
+        2
+      ],
+      "candidates_1e80": 2704081,
+      "candidates_1e85": 3465564,
+      "primary_candidates": 3465564,
+      "primary_hits": 4,
+      "indep_band_candidates": 761483,
+      "indep_band_hits": 0
+    }
+  ],
+  "total_candidates_1e80": 17487294,
+  "total_candidates_1e85": 22409021,
+  "total_primary_hits": 22,
+  "total_indep_band_hits": 0,
+  "solutions_n": [
+    5186,
+    5187,
+    525986,
+    7378371
+  ],
+  "no_new_solutions_in": "(7378371, 10^85]"
+}

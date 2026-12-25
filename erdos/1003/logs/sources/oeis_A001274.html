@@ -1,0 +1,545 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A001274 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A001274"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()"><a href="https://oeis.org/cdn-cgi/content?id=bF_Qfyd2WzW7tIb7UdmSu1iAAKlCrvWWlBdNdIzeAxQ-1798232350.3248863-1.2.1.1-bViGIIG7FgV60QfHpt7a7R63IMG9d0obB9uRufyBzSgBwr4UYTaLQJ140asXxPH8" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA001274" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A001274 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A001274
+                    
+                </div>
+                <div class=seqname>
+                    Numbers k such that phi(k) = phi(k+1).
+                    
+                    <br><font size=-1>(Formerly M2999 N1215)</font>
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        58
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>1, 3, 15, 104, 164, 194, 255, 495, 584, 975, 2204, 2625, 2834, 3255, 3705, 5186, 5187, 10604, 11715, 13365, 18315, 22935, 25545, 32864, 38804, 39524, 46215, 48704, 49215, 49335, 56864, 57584, 57645, 64004, 65535, 73124, 105524, 107864, 123824, 131144, 164175, 184635</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A001274/list">list</a>;
+                
+                
+                
+                    <a href="/A001274/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A001274+-id:A001274">refs</a>;
+                <a href="/A001274/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A001274">history</a>;
+                
+                <a href="/search?q=id:A001274&fmt=text">text</a>;
+                <a href="/A001274/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,2</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Unlike totients, cototient(x + 1) = cototient(x) never holds (except 2 - phi(2) = 3 - phi(3) = 1) because cototient(x) is congruent to x modulo 2. - <a href="/wiki/User:Labos_Elemer">Labos Elemer</a>, Aug 08 2001</div>
+                             
+                                 <div class=sectline>Lal-Gillard and Firoozbakht ask whether there is another pair of consecutive integers in this sequence, apart from a(16) + 1 = a(17) = 5187, see link. - <a href="/wiki/User:M._F._Hasler">M. F. Hasler</a>, Jan 05 2011</div>
+                             
+                                 <div class=sectline>There are 5236 terms less than 10^12. - <a href="/wiki/User:Jud_McCranie">Jud McCranie</a>, Feb 13 2012</div>
+                             
+                                 <div class=sectline>Up to 10^13 there are 10755 terms, and no further consecutive pairs like (5186, 5187). - <a href="/wiki/User:Giovanni_Resta">Giovanni Resta</a>, Feb 27 2014</div>
+                             
+                                 <div class=sectline><a href="/A051179" title="a(n) = 2^(2^n) - 1.">A051179</a>(k) for k from 0 to 5 are in the sequence. No other members of <a href="/A051179" title="a(n) = 2^(2^n) - 1.">A051179</a> are in the sequence, because phi(2^(2^k)-1) = Product_{j=1..k-1} phi(2^(2^j)+1) and phi(2^(2^5)+1) &lt; 2^(2^5) so if k &gt; 5, phi(2^(2^k)-1) &lt; Product_{j=1..k-1} 2^(2^j) = 2^(2^k-1) = phi(2^(2^k)). - <a href="/wiki/User:Robert_Israel">Robert Israel</a>, Mar 31 2015</div>
+                             
+                                 <div class=sectline>Conjecture: Except for the first two terms, all terms are composite and congruent to either 2 or 3 (mod 6). - <a href="/wiki/User:Robert_G._Wilson_v">Robert G. Wilson v</a>, Apr 10 2019</div>
+                             
+                                 <div class=sectline>Paul Kinlaw has noticed that up to 10^13 the only counterexample to the above conjecture is a(7424) = 3044760173455. - <a href="/wiki/User:Giovanni_Resta">Giovanni Resta</a>, May 23 2019</div>
+                             
+                                 <div class=sectline>There are 42999 terms &lt; 10^15 and (5186,5187) is the only pair of consecutive terms. Also, a(22113) = 127872660090175 is another counterexample to the conjecture about terms being congruent to 2 or 3 mod 6. - <a href="/wiki/User:Jud_McCranie">Jud McCranie</a>, Jan 27 2026</div>
+                             
+                                 <div class=sectline>The number of terms not exceeding x for large enough x is at most x/exp(log(x)^(1/3)) (Erdős et al., 1987). Therefore, the asymptotic density of this sequence is 0. - <a href="/wiki/User:Amiram_Eldar">Amiram Eldar</a>, Aug 06 2026</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>REFERENCES</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Jean-Marie De Koninck, Ces nombres qui nous fascinent, Entry 15, p. 5, Ellipses, Paris, 2008.</div>
+                             
+                                 <div class=sectline>Richard K. Guy, Unsolved Problems in Number Theory, 3rd Edition, Springer, 2004, Section B36, pp. 138-142.</div>
+                             
+                                 <div class=sectline>N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).</div>
+                             
+                                 <div class=sectline>N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Jud McCranie, <a href="/A001274/b001274.txt">Table of n, a(n) for n = 1..42499</a> (terms 1..2567 from by T. D. Noe, 2568..5236 from Jud McCranie, 5237..10755 from Giovanni Resta).</div>
+                             
+                                 <div class=sectline>Robert Baillie, <a href="https://doi.org/10.1090/S0025-5718-76-99669-1">Table of phi(n) = phi(n+1)</a>, Math. Comp., 30 (1976), 189-190.</div>
+                             
+                                 <div class=sectline>Jonathan Bayless and Paul Kinlaw, <a href="https://doi.org/10.1142/S1793042116500639">Consecutive coincidences of Euler's function</a>, International Journal of Number Theory, Vol. 12, No. 4 (2016), pp. 1011-1026.</div>
+                             
+                                 <div class=sectline>Thomas Bloom, <a href="https://www.erdosproblems.com/1003">Problem 1003</a>, Erdős Problems.</div>
+                             
+                                 <div class=sectline>Paul Erdős, Carl Pomerance, and András Sárközy, <a href="https://doi.org/10.1007/bf01956329">On locally repeated values of certain arithmetic functions, II</a>, Acta Mathematica Hungarica, Vol. 49, No. 1-2 (1987), pp. 251-259; <a href="https://www.renyi.hu/~p_erdos/1987-14.pdf">alternative link</a>.</div>
+                             
+                                 <div class=sectline>Erdős problems database contributors, <a href="https://github.com/teorth/erdosproblems/blob/main/README.md#table">Erdős problem database</a>, see no. 1003.</div>
+                             
+                                 <div class=sectline>Kevin Ford, <a href="https://arxiv.org/abs/2002.12155">Solutions of phi(n)=phi(n+k) and sigma(n)=sigma(n+k)</a>, arXiv:2002.12155 [math.NT], 2020.</div>
+                             
+                                 <div class=sectline>Dov Jarden, <a href="/A001602/a001602.pdf">Recurring Sequences</a>, Riveon Lematematika, Jerusalem, 1966. [Annotated scanned copy] See p. 66.</div>
+                             
+                                 <div class=sectline>Paul Kinlaw, Mitsuo Kobayashi, and Carl Pomerance, <a href="https://doi.org/10.4064/aa190627-20-1">On the equation phi(n) = phi(n+1)</a>, Acta Arithmetica, Vol. 196 (2020), pp. 69-92, <a href="https://math.dartmouth.edu/~carlp/doiA-aa190627-20-1.pdf">alternative link</a>.</div>
+                             
+                                 <div class=sectline>Victor L. Klee, Jr., <a href="https://www.jstor.org/stable/2305207">Some remarks on Euler's totient function</a>, Amer. Math. Monthly, 54 (1947), 332.</div>
+                             
+                                 <div class=sectline>M. Lal and P. Gillard, <a href="https://doi.org/10.1090/S0025-5718-1972-0319391-6">On the equation phi(n) = phi(n+k)</a>, Math. Comp., 26 (1972), 579-583.</div>
+                             
+                                 <div class=sectline>Kathryn Miller, <a href="/A003275/a003275.pdf">Solutions of phi(n) = phi(n+1) for 1 &lt;= n &lt;= 500000</a>. Unpublished, 1972. [ Cf. <a href="https://www.jstor.org/stable/2005646">a description</a> in Math. Comp., Vol. 27, p. 447-448, 1973, and its <a href="/A003275/a003275_1.pdf">annotated scanned copy</a> ].</div>
+                             
+                                 <div class=sectline>Leo Moser, <a href="https://www.jstor.org/stable/2305815">Some equations involving Euler's totient function</a>, Amer. Math. Monthly, 56 (1949), 22-23.</div>
+                             
+                                 <div class=sectline>Carlos Rivera and Farideh Firoozbakht, <a href="https://www.primepuzzles.net/puzzles/puzz_466.htm">Puzzle 466. phi(n-1)=phi(n)=phi(n+1)</a>, The Prime Puzzles &amp; Problems Connection.</div>
+                             
+                                 <div class=sectline>Jeffrey Shallit, <a href="/A001274/a001274.pdf">Letter to N. J. A. Sloane, Jul 17 1975</a>.</div>
+                             
+                                 <div class=sectline>Eric Weisstein's World of Mathematics, <a href="https://mathworld.wolfram.com/TotientFunction.html">Totient Function</a>.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>FORMULA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Conjecture: a(n) ~ C*n^3*log(n), where C = 9/Pi^2 = 0.91189... - <a href="/wiki/User:Thomas_Ordowski">Thomas Ordowski</a>, Oct 21 2014</div>
+                             
+                                 <div class=sectline>Sum_{n&gt;=1} 1/a(n) is in the interval (1.4324884, 7.8358) (Kinlaw et al., 2020; an upper bound 441702 was given by Bayless and Kinlaw, 2016). - <a href="/wiki/User:Amiram_Eldar">Amiram Eldar</a>, Oct 15 2020</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>phi(3) = phi(4) = 2, so 3 is in the sequence.</div>
+                             
+                                 <div class=sectline>phi(15) = phi(16) = 8, so 15 is in the sequence.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MAPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>select(n -&gt; numtheory:-phi(n) = numtheory:-phi(n+1), [$1..10^5]); # <a href="/wiki/User:Robert_Israel">Robert Israel</a>, Mar 31 2015</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MATHEMATICA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Reap[For[n = 1; k = 2; f1 = 1, k &lt;= 10^9, k++, f2 = EulerPhi[k]; If[f1 == f2, Print[&quot;a(&quot;, n, &quot;) = &quot;, k - 1]; Sow[k - 1]; n++]; f1 = f2]][[2, 1]] (* <a href="/wiki/User:Jean-François_Alcover">Jean-François Alcover</a>, Mar 29 2011, revised Dec 26 2013 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>Flatten[Position[Partition[EulerPhi[Range[200000]], 2, 1], {x_, x_}]] (* <a href="/wiki/User:Harvey_P._Dale">Harvey P. Dale</a>, Dec 27 2015 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>Select[Range[1000], EulerPhi[#] == EulerPhi[# + 1] &amp;] (* <a href="/wiki/User:Alonso_del_Arte">Alonso del Arte</a>, Oct 03 2014 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>SequencePosition[EulerPhi[Range[200000]], {x_, x_}][[All, 1]] (* Requires Mathematica version 10 or later *) (* <a href="/wiki/User:Harvey_P._Dale">Harvey P. Dale</a>, May 01 2018 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>k = 8; lst = {1, 3}; While[k &lt; 200000, If[ !PrimeQ[k +1], ep = EulerPhi[k +1]; If[ EulerPhi[k] == ep, AppendTo[lst, k]]; If[ep == EulerPhi[k +2], AppendTo[lst, k +1]]]; k += 6]; lst (* <a href="/wiki/User:Robert_G._Wilson_v">Robert G. Wilson v</a>, Apr 10 2019 *)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>PROG</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(Haskell)</div>
+                             
+                                 <div class=sectline>import Data.List (elemIndices)</div>
+                             
+                                 <div class=sectline>a001274 n = a001274_list !! (n-1)</div>
+                             
+                                 <div class=sectline>a001274_list = map (+ 1) $ elemIndices 0 $</div>
+                             
+                                 <div class=sectline>                           zipWith (-) (tail a000010_list) a000010_list</div>
+                             
+                                 <div class=sectline>-- <a href="/wiki/User:Reinhard_Zumkeller">Reinhard Zumkeller</a>, May 20 2014, Mar 31 2011</div>
+                             
+                                 <div class=sectline>(PARI) is(n)=eulerphi(n)==eulerphi(n+1) \\ <a href="/wiki/User:Charles_R_Greathouse_IV">Charles R Greathouse IV</a>, Feb 27 2014</div>
+                             
+                                 <div class=sectline>(PARI) list(lim)=my(v=List(), old=1); forfactored(n=2, lim\1+1, my(new=eulerphi(n)); if(old==new, listput(v, n[1]-1)); old=new); Vec(v) \\ <a href="/wiki/User:Charles_R_Greathouse_IV">Charles R Greathouse IV</a>, Jul 17 2022</div>
+                             
+                                 <div class=sectline>(Magma) [n: n in [1..3*10^5] | EulerPhi(n) eq EulerPhi(n+1)]; // <a href="/wiki/User:Vincenzo_Librandi">Vincenzo Librandi</a>, Apr 14 2015</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Cf. <a href="/A000010" title="Euler totient function phi(n): count numbers &lt;= n and prime to n.">A000010</a>, <a href="/A001494" title="Numbers k such that phi(k) = phi(k+2).">A001494</a>, <a href="/A051953" title="Cototient(n) := n - phi(n).">A051953</a>, <a href="/A003276" title="Numbers k such that the multiplicative group of residues prime to k, M_k, is isomorphic to M_{k+1}.">A003276</a>, <a href="/A003275" title="Values of phi(k) when phi(k) = phi(k+1).">A003275</a>, <a href="/A007015" title="a(n) = smallest k such that phi(n+k) = phi(k).">A007015</a>, <a href="/A179186" title="Numbers k such that phi(k) = phi(k+4), with Euler's totient function phi = A000010.">A179186</a>, <a href="/A179187" title="Numbers n such that phi(n)=phi(n+5), with Euler's totient function phi=A000010.">A179187</a>, <a href="/A179188" title="Numbers n such that phi(n) = phi(n+6), with Euler's totient function phi=A000010.">A179188</a>, <a href="/A179189" title="Numbers n such that phi(n) = phi(n+7), with Euler's totient function phi = A000010.">A179189</a>, <a href="/A179202" title="Numbers n such that phi(n) = phi(n+8), with Euler's totient function phi=A000010.">A179202</a>, <a href="/A217139" title="Numbers n such that phi(n) = phi(n+12), with Euler's totient function phi = A000010.">A217139</a>, <a href="/A300285" title="The number of solutions to phi(x) = phi(x+1) below 10^n, where phi(x) is the Euler totient function.">A300285</a> (number of terms &lt; 10^k).</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A343884" title="Expansion of e.g.f. exp( x/(1-x)^2 ) / (1-x)^2.">A343884</a> <a href="/A358738" title="Expansion of Sum_{k&gt;=0} k! * ( x/(1 - k*x) )^k.">A358738</a> <a href="/A331689" title="E.g.f.: exp(x/(1 - x)) / (1 - 2*x).">A331689</a> * <a href="/A139766" title="A number n is included in the sequence if and only if the n-th integer from among those positive integers which are coprime ...">A139766</a> <a href="/A003276" title="Numbers k such that the multiplicative group of residues prime to k, M_k, is isomorphic to M_{k+1}.">A003276</a> <a href="/A136092" title="Bisection of A138540.">A136092</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A001271" title="Irregular table read by rows: row n lists prime factors of 10^n + 1, with multiplicity.">A001271</a> <a href="/A001272" title="Numbers k such that k! - (k-1)! + (k-2)! - (k-3)! + ... - (-1)^k*1! is prime.">A001272</a> <a href="/A001273" title="Smallest number that takes n steps to reach 1 under iteration of sum-of-squares-of-digits map (= smallest &quot;happy number&quot; of ...">A001273</a> * <a href="/A001275" title="Smallest prime p such that the product of q/(q-1) over the primes from prime(n) to p is greater than 2.">A001275</a> <a href="/A001276" title="Smallest k such that the product of q/(q-1) over the primes from prime(n) to prime(n+k-1) is greater than 2.">A001276</a> <a href="/A001277" title="Number of permutations of length n by rises.">A001277</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span>,<span title="it is very easy to produce terms of sequence">easy</span>,<span title="an exceptionally nice sequence">nice</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXTENSIONS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>More terms from <a href="/wiki/User:David_W._Wilson">David W. Wilson</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 25 15:57 EST 2026.  Contains 403137 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fac49d8eb1a5f5',t:'MTc5ODIzMjM1MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fac49d8eb1a5f5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

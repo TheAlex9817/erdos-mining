@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdős Problem #1003: n and n+1 with equal totient — working report</title>
+<meta name="description" content="Exact radical-kernel bijection proved; all solutions with odd member &lt;= 2^64-1 and omega(odd) &lt;= 3 are exhaustively classified (15 total), but infinitude remains equivalent to constructing infinitely ">
+<meta name="theme-color" content="#1b2120">
+<link rel="canonical" href="https://erdosproblemaday.com/report/1003">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="Erdős Problem #1003: n and n+1 with equal totient — working report">
+<meta property="og:description" content="Exact radical-kernel bijection proved; all solutions with odd member &lt;= 2^64-1 and omega(odd) &lt;= 3 are exhaustively classified (15 total), but infinitude remains equivalent to constructing infinitely ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erdosproblemaday.com/report/1003">
+<meta property="og:image" content="https://erdosproblemaday.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erdosproblemaday.com/og-image.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DTKRWBYKMH"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DTKRWBYKMH');
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --slate: #1b2120; --slate-2: #222927; --slate-3: #2a3230; --slate-4: #333c39;
+  --rule: rgba(235,232,222,.13); --rule-2: rgba(235,232,222,.26);
+  --chalk: #ece9df; --chalk-2: #c3c6bc; --chalk-3: #8f968d;
+  --yellow: #f3d46c;
+  --c-open: #ece9df; --c-finite: #8fc6ea; --c-proved: #a2d69c; --c-disproved: #f2a3b3;
+  --c-solved: #e6bf7d; --c-axiom: #bba9e8;
+  --ink: #161b1a;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --display: 'Fraunces', 'Source Serif 4', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  /* legacy names still referenced by inline styles in older entries */
+  --gold: var(--yellow); --blue: var(--c-finite); --green: var(--c-proved); --red: var(--c-disproved);
+  --amber: var(--c-solved); --gray: var(--chalk-3); --text-main: var(--chalk-2); --text-muted: var(--chalk-3);
+  --text-bright: var(--chalk); --border-dim: var(--rule); --bg-panel: var(--slate-2); --bg-panel-hover: var(--slate-3);
+}
+* { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: hidden; }
+body {
+  margin: 0; background: var(--slate); color: var(--chalk-2);
+  font-family: var(--serif); font-size: 18px; line-height: 1.6;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(235,232,222,.045), transparent 55%),
+    radial-gradient(ellipse at 90% 30%, rgba(235,232,222,.03), transparent 50%);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(243,212,108,.3); }
+h1, h2, h3, .font-display { font-family: var(--display); color: var(--chalk); font-weight: 600; line-height: 1.12; letter-spacing: -.01em; }
+a { color: var(--yellow); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--chalk); }
+.mono { font-family: var(--mono); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 1.4rem 16px 5rem; }
+.narrow { max-width: 760px; }
+
+/* ---------- header / footer ---------- */
+header.site { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; padding-bottom: 1.1rem; border-bottom: 1px solid var(--rule); margin-bottom: 2.2rem; }
+header.site .mark { display: flex; align-items: baseline; gap: .6rem; text-decoration: none; color: var(--chalk); }
+header.site .mark b { font-family: var(--display); font-weight: 800; font-size: 1.45rem; letter-spacing: -.01em; }
+header.site .mark span { font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-3); }
+header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+header.site nav a { font-family: var(--mono); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--chalk-2); text-decoration: none; padding: .2rem 0; border-bottom: 1px solid transparent; }
+header.site nav a:hover, header.site nav a.on { color: var(--chalk); border-bottom-color: var(--yellow); }
+header.site .nav-toggle { display: none; background: none; border: 1px solid var(--rule-2); color: var(--chalk); font-size: 1.15rem; line-height: 1; padding: .35rem .6rem; border-radius: 4px; cursor: pointer; }
+footer.site { margin-top: 4.5rem; padding-top: 1.3rem; border-top: 1px solid var(--rule); font-size: .88rem; color: var(--chalk-3); line-height: 1.6; }
+footer.site p { margin: 0 0 .5rem; max-width: 78ch; }
+footer.site a { color: var(--chalk-2); }
+footer.site a:hover { color: var(--yellow); }
+
+/* ---------- type helpers ---------- */
+.kicker { display: block; font-family: var(--mono); font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: .8rem; }
+.hero { margin-bottom: 2.2rem; }
+h1.hero-h1 { font-size: clamp(2.1rem, 5.6vw, 3.6rem); margin: 0 0 1rem; max-width: 22ch; text-transform: none; }
+h1.hero-h1 .gold, .gold { color: var(--yellow); }
+.hero-sub { font-size: 1.12rem; color: var(--chalk-2); max-width: 64ch; margin: 0 0 1.3rem; }
+.hero-links { display: flex; gap: 1.3rem; flex-wrap: wrap; font-family: var(--mono); font-size: .82rem; letter-spacing: .04em; }
+.section-header { display: flex; align-items: baseline; gap: 1rem; margin: 3.2rem 0 1.1rem; }
+.section-header h2 { font-size: 1.7rem; margin: 0; white-space: nowrap; text-transform: none; }
+.section-header .line { flex: 1; height: 1px; background: var(--rule); align-self: center; }
+.section-header .more { font-family: var(--mono); font-size: .76rem; letter-spacing: .05em; white-space: nowrap; }
+.lede { font-size: 1.05rem; color: var(--chalk-2); max-width: 66ch; margin: -.3rem 0 1.4rem; }
+.meta, .problem-num { font-family: var(--mono); font-size: .76rem; letter-spacing: .05em; color: var(--chalk-3); }
+
+/* ---------- jump box ---------- */
+.jump { display: flex; gap: .5rem; align-items: stretch; margin: 1.4rem 0 0; max-width: 30rem; }
+.jump label { position: absolute; left: -9999px; }
+.jump .hash { display: flex; align-items: center; font-family: var(--display); font-size: 1.6rem; color: var(--chalk-3); padding: 0 .1rem 0 .2rem; }
+.jump input { flex: 1; min-width: 0; background: var(--slate-2); border: 1px solid var(--rule-2); border-radius: 6px; color: var(--chalk); font-family: var(--display); font-size: 1.4rem; padding: .45rem .8rem; }
+.jump input:focus { outline: 2px solid var(--yellow); outline-offset: 1px; }
+.jump button { background: var(--yellow); color: var(--ink); border: 0; border-radius: 6px; font-family: var(--mono); font-weight: 600; font-size: .85rem; letter-spacing: .05em; text-transform: uppercase; padding: 0 1.1rem; cursor: pointer; }
+.jump-note { font-family: var(--mono); font-size: .72rem; color: var(--chalk-3); margin: .5rem 0 0; letter-spacing: .03em; }
+
+/* ---------- big numbers ---------- */
+.bignums { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 2.4rem 0 0; }
+.bignums a, .bignums div { display: block; padding: 1rem .9rem 1.05rem; text-decoration: none; border-left: 1px solid var(--rule); }
+.bignums > :first-child { border-left: 0; padding-left: 0; }
+.bignums b { display: block; font-family: var(--display); font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1; color: var(--chalk); font-variant-numeric: tabular-nums; }
+.bignums span { display: block; font-family: var(--mono); font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-3); margin-top: .45rem; }
+.bignums .k-open b { color: var(--c-open); } .bignums .k-proved b { color: var(--c-proved); } .bignums .k-disproved b { color: var(--c-disproved); }
+.bignums .k-solved b { color: var(--c-solved); } .bignums .k-finite b { color: var(--c-finite); }
+.bignums a:hover { background: var(--slate-2); }
+.asof { font-family: var(--mono); font-size: .72rem; color: var(--chalk-3); margin: .55rem 0 0; letter-spacing: .03em; }
+
+/* ---------- status squares (shared by the map and the board) ---------- */
+.sq { display: inline-block; width: 10px; height: 10px; border-radius: 2px; border: 1.5px solid var(--c-open); opacity: .78; }
+a.sq:hover { opacity: 1; transform: scale(1.5); }
+.g-open .sq, .sq.g-open { border-color: var(--c-open); background: transparent; opacity: .5; }
+.g-openlean .sq, .sq.g-openlean { border-color: var(--yellow); background: transparent; box-shadow: 0 0 0 2px rgba(243,212,108,.25); opacity: 1; }
+.g-finite .sq, .sq.g-finite { border-color: var(--c-finite); background: transparent; opacity: 1; }
+.g-proved .sq, .sq.g-proved { border-color: var(--c-proved); background: var(--c-proved); }
+.g-disproved .sq, .sq.g-disproved { border-color: var(--c-disproved); background: var(--c-disproved); }
+.g-solved .sq, .sq.g-solved { border-color: var(--c-solved); background: var(--c-solved); }
+.g-onesided .sq, .sq.g-onesided { border-color: var(--c-axiom); background: transparent; opacity: 1; }
+.g-independent .sq, .sq.g-independent { border-color: var(--c-axiom); background: var(--c-axiom); }
+
+/* ---------- the status map (centrepiece) ---------- */
+.smap { border: 1px solid var(--rule); border-radius: 10px; background: var(--slate-2); overflow: hidden; }
+.smap-head, .smap-row { display: grid; grid-template-columns: minmax(13rem, 1.15fr) 1.6fr 1fr; }
+.smap-head > div { font-family: var(--mono); font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-3); padding: .8rem 1rem; border-bottom: 1px solid var(--rule); }
+.smap-head > div + div { border-left: 1px solid var(--rule); }
+.smap-head b { color: var(--chalk); font-weight: 500; }
+.smap-row + .smap-row { border-top: 1px solid var(--rule); }
+.smap-label { padding: .9rem 1rem 1rem; }
+.smap-label h3 { font-size: 1.12rem; margin: 0 0 .25rem; display: flex; align-items: center; gap: .5rem; }
+.smap-label h3 .sq { flex: none; }
+.smap-label p { margin: 0; font-size: .9rem; line-height: 1.45; color: var(--chalk-3); }
+.smap-label p a { white-space: nowrap; }
+.smap-cell { border-left: 1px solid var(--rule); padding: .9rem 1rem 1rem; }
+.smap-cell .n { display: flex; align-items: baseline; gap: .5rem; font-family: var(--display); font-size: 1.5rem; color: var(--chalk); line-height: 1; margin-bottom: .55rem; text-decoration: none; }
+.smap-cell .n small { font-family: var(--mono); font-size: .68rem; color: var(--chalk-3); letter-spacing: .05em; text-transform: uppercase; }
+.smap-cell a.n:hover small { color: var(--yellow); }
+.smap-cell .sqs { display: flex; flex-wrap: wrap; gap: 3px; }
+.smap-cell.zero .n { color: var(--chalk-3); }
+.smap-cell .colname { display: none; }
+.smap-row.callout { background: rgba(243,212,108,.06); }
+.smap-row.callout .smap-label h3 { color: var(--yellow); }
+.smap-foot { font-size: .88rem; color: var(--chalk-3); margin: .8rem 0 0; max-width: 78ch; }
+
+/* ---------- two-column home blocks ---------- */
+.cols { display: grid; grid-template-columns: 1.35fr 1fr; gap: 2.2rem; align-items: start; }
+.card { border: 1px solid var(--rule); border-radius: 10px; background: var(--slate-2); padding: 1.3rem 1.4rem 1.4rem; }
+.card h3 { font-size: 1.35rem; margin: .1rem 0 .6rem; }
+.card h3 a { color: var(--chalk); text-decoration: none; }
+.card h3 a:hover { color: var(--yellow); }
+
+/* problem of the day */
+.potd .potd-date { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-3); }
+.potd .statement { border-left-color: var(--rule-2); margin: .8rem 0 1rem; }
+.potd .row { display: flex; flex-wrap: wrap; gap: .5rem .8rem; align-items: center; }
+
+/* recent list */
+.rlist { list-style: none; margin: 0; padding: 0; }
+.rlist li { display: grid; grid-template-columns: 4.2rem 1fr auto; gap: .7rem; align-items: center; padding: .55rem 0; border-bottom: 1px solid var(--rule); }
+.rlist li:first-child { padding-top: 0; }
+.rlist .num { font-family: var(--display); font-size: 1.15rem; color: var(--chalk); text-decoration: none; }
+.rlist .num:hover { color: var(--yellow); }
+.rlist .d { font-family: var(--mono); font-size: .7rem; color: var(--chalk-3); white-space: nowrap; }
+.rlist .what { min-width: 0; font-size: .9rem; color: var(--chalk-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* prize cheques — Erdős paid his prizes by personal cheque */
+.cheques { display: grid; grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr)); gap: .8rem; }
+.cheque { position: relative; display: block; text-decoration: none; color: var(--ink); background: linear-gradient(180deg, #f1ecdc, #e6dfc9); border-radius: 6px; padding: .75rem .9rem .7rem; box-shadow: 0 1px 0 rgba(0,0,0,.4); border: 1px solid #cfc6aa; }
+.cheque:hover { transform: translateY(-2px); color: var(--ink); }
+.cheque .top { display: flex; justify-content: space-between; white-space: nowrap; gap: .5rem; font-family: var(--mono); font-size: .66rem; letter-spacing: .06em; text-transform: uppercase; color: #6b6553; }
+.cheque .amt { font-family: var(--display); font-weight: 800; font-size: 1.7rem; line-height: 1.1; margin: .25rem 0 .2rem; }
+.cheque .memo { font-size: .82rem; line-height: 1.35; color: #4a4639; border-top: 1px dashed #b7ad8d; padding-top: .35rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.2em; }
+.cheque .sig { position: absolute; right: .8rem; bottom: .25rem; font-family: var(--display); font-style: italic; font-size: .8rem; color: #8a8167; }
+.cheque.small { padding: .55rem .8rem .55rem; display: inline-block; }
+.cheque.small .amt { font-size: 1.35rem; margin: 0; }
+
+/* contribute band */
+.band { display: grid; grid-template-columns: 1fr auto; gap: 1rem 2rem; align-items: center; border: 1px solid var(--rule-2); border-radius: 10px; padding: 1.3rem 1.5rem; margin: 2rem 0; background: var(--slate-2); }
+.band .band-k { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-3); }
+.band .band-nums { font-family: var(--display); font-size: 1.4rem; color: var(--chalk); line-height: 1.2; margin: .2rem 0 .3rem; }
+.band .band-nums b { color: var(--yellow); font-weight: 600; }
+.band .band-note { font-size: .95rem; color: var(--chalk-3); max-width: 62ch; }
+.band .ctas { display: flex; flex-direction: column; gap: .5rem; }
+.cta, .band .cta { display: inline-block; text-align: center; border: 1px solid var(--yellow); color: var(--yellow); border-radius: 6px; padding: .55rem 1.1rem; font-family: var(--mono); font-weight: 600; font-size: .8rem; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.cta:hover { background: rgba(243,212,108,.1); color: var(--yellow); }
+.cta.solid { background: var(--yellow); color: var(--ink); }
+.cta.solid:hover { filter: brightness(1.06); color: var(--ink); }
+
+/* our-work panel on the home page */
+.ours-panel { border-top: 1px solid var(--rule); padding-top: .2rem; }
+.ourstats { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; font-family: var(--mono); font-size: .8rem; color: var(--chalk-3); margin: 0 0 1.2rem; }
+.ourstats b { font-family: var(--display); font-size: 1.25rem; color: var(--chalk); font-weight: 600; margin-right: .3rem; }
+
+/* ---------- chips & stamps ---------- */
+/* database status: a filled chip */
+.chip-st { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--mono); font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: .22rem .6rem; border-radius: 999px; color: var(--ink); background: var(--chalk-2); white-space: nowrap; }
+.chip-st.st-open { background: transparent; color: var(--chalk); box-shadow: inset 0 0 0 1.5px var(--chalk-2); }
+.chip-st.st-openlean { background: transparent; color: var(--yellow); box-shadow: inset 0 0 0 1.5px var(--yellow); }
+.chip-st.st-finite { background: transparent; color: var(--c-finite); box-shadow: inset 0 0 0 1.5px var(--c-finite); }
+.chip-st.st-proved { background: var(--c-proved); }
+.chip-st.st-disproved { background: var(--c-disproved); }
+.chip-st.st-solved { background: var(--c-solved); }
+.chip-st.st-onesided { background: transparent; color: var(--c-axiom); box-shadow: inset 0 0 0 1.5px var(--c-axiom); }
+.chip-st.st-independent { background: var(--c-axiom); }
+.chip-st .lean { font-size: .62rem; padding: .02rem .3rem; border-radius: 3px; background: rgba(0,0,0,.18); }
+.chip-st.st-open .lean, .chip-st.st-openlean .lean, .chip-st.st-finite .lean, .chip-st.st-onesided .lean { background: rgba(255,255,255,.1); }
+/* our verdicts: an outlined stamp, square corners */
+.badge { display: inline-flex; align-items: center; gap: .3rem; font-family: var(--mono); font-size: .7rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; padding: .2rem .55rem; border: 1.5px solid var(--chalk-3); color: var(--chalk-2); border-radius: 2px; background: transparent; white-space: nowrap; }
+.badge-closed { border-color: var(--c-proved); color: var(--c-proved); }
+.badge-confirmed { border-color: var(--c-solved); color: var(--c-solved); }
+.badge-partial { border-color: var(--c-solved); color: var(--c-solved); }
+.badge-refuted { border-color: var(--c-disproved); color: var(--c-disproved); }
+.badge-live, .badge-open { border-color: var(--c-finite); color: var(--c-finite); }
+.badge-noproof, .badge-wall { border-color: var(--chalk-3); color: var(--chalk-3); }
+.tag-writeup { display: inline-flex; font-family: var(--mono); font-size: .7rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; padding: .2rem .55rem; border: 1px dashed var(--chalk-3); color: var(--chalk-2); border-radius: 2px; margin-left: .4rem; }
+.pulse-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--c-finite); margin-right: .3rem; animation: pulse 1.6s infinite; }
+@keyframes pulse { 50% { opacity: .3; } }
+
+/* ---------- key / legend ---------- */
+.key { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; font-family: var(--mono); font-size: .72rem; letter-spacing: .04em; color: var(--chalk-3); margin: .6rem 0 1rem; align-items: center; }
+.key span { display: inline-flex; align-items: center; gap: .4rem; }
+.key a { color: var(--chalk-2); text-decoration: none; border-bottom: 1px dotted var(--chalk-3); }
+.key a:hover, .key a.on { color: var(--yellow); border-bottom-color: var(--yellow); }
+
+/* ---------- the board ---------- */
+.board-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.1rem, 1fr)); gap: 4px; margin: 1rem 0 2rem; }
+.board-grid a { position: relative; display: block; text-align: center; font-family: var(--mono); font-size: .74rem; padding: .4rem 0 .42rem; border-radius: 4px; text-decoration: none; color: var(--chalk-2); border: 1.5px solid var(--rule-2); }
+.board-grid a:hover { outline: 2px solid var(--yellow); outline-offset: 1px; color: var(--chalk); }
+.board-grid a.g-open { border-color: var(--rule-2); color: var(--chalk-3); }
+.board-grid a.g-openlean { border-color: var(--yellow); color: var(--yellow); }
+.board-grid a.g-finite { border-color: var(--c-finite); color: var(--c-finite); }
+.board-grid a.g-proved { background: var(--c-proved); border-color: var(--c-proved); color: var(--ink); }
+.board-grid a.g-disproved { background: var(--c-disproved); border-color: var(--c-disproved); color: var(--ink); }
+.board-grid a.g-solved { background: var(--c-solved); border-color: var(--c-solved); color: var(--ink); }
+.board-grid a.g-onesided { border-color: var(--c-axiom); color: var(--c-axiom); }
+.board-grid a.g-independent { background: var(--c-axiom); border-color: var(--c-axiom); color: var(--ink); }
+.board-grid a.lean::before { content: ''; position: absolute; top: 3px; right: 3px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: .75; }
+.board-grid a.ours::after { content: ''; position: absolute; left: 25%; right: 25%; bottom: 2px; height: 2px; border-radius: 1px; background: currentColor; opacity: .7; }
+.board-grid a.prize { font-weight: 600; }
+.board-tools { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; margin: 0 0 .4rem; }
+.board-tools select, .board-tools input { background: var(--slate-2); border: 1px solid var(--rule-2); color: var(--chalk); border-radius: 6px; font-family: var(--mono); font-size: .8rem; padding: .45rem .6rem; }
+.board-tools button { background: transparent; border: 1px solid var(--yellow); color: var(--yellow); border-radius: 6px; font-family: var(--mono); font-size: .78rem; padding: .45rem .9rem; cursor: pointer; text-transform: uppercase; letter-spacing: .05em; }
+.filter-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: .78rem; letter-spacing: .04em; color: var(--chalk); border: 1px solid var(--rule-2); border-radius: 8px; padding: .6rem .9rem; margin: .4rem 0 1rem; background: var(--slate-2); }
+.filter-bar[hidden] { display: none; }
+.filter-bar button { background: none; border: 1px solid var(--rule-2); color: var(--chalk-2); font: inherit; cursor: pointer; padding: .2rem .7rem; border-radius: 4px; }
+.filter-bar a { color: var(--chalk-2); }
+.plist { list-style: none; padding: 0; margin: 0; }
+.plist li { display: grid; grid-template-columns: 4.4rem 1fr; gap: .4rem 1rem; padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+.plist .num { font-family: var(--display); font-size: 1.35rem; color: var(--chalk); text-decoration: none; line-height: 1.2; }
+.plist .num:hover { color: var(--yellow); }
+.plist .txt { min-width: 0; font-size: .97rem; color: var(--chalk-2); }
+.plist .txt p { margin: .35rem 0 0; }
+.plist .tags { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; font-family: var(--mono); font-size: .7rem; color: var(--chalk-3); }
+.tagcloud { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 1.5rem; }
+.tagcloud a { font-family: var(--mono); font-size: .76rem; color: var(--chalk-2); text-decoration: none; border: 1px solid var(--rule); border-radius: 999px; padding: .25rem .7rem; }
+.tagcloud a:hover, .tagcloud a.on { border-color: var(--yellow); color: var(--yellow); }
+.tagcloud a i { font-style: normal; color: var(--chalk-3); margin-left: .3rem; }
+.tag-table { width: 100%; border-collapse: collapse; font-size: .95rem; margin: .5rem 0 1.5rem; }
+.tag-table td { padding: .45rem .4rem; border-bottom: 1px solid var(--rule); }
+.tag-table td.num { font-family: var(--mono); text-align: right; color: var(--chalk-3); white-space: nowrap; }
+.tag-table a { color: var(--chalk); text-decoration: none; }
+.tag-table a:hover { color: var(--yellow); }
+
+/* ---------- problem page ---------- */
+.crumbs { font-family: var(--mono); font-size: .74rem; letter-spacing: .04em; color: var(--chalk-3); margin-bottom: 1rem; }
+.crumbs a { color: var(--chalk-2); text-decoration: none; }
+.crumbs a:hover { color: var(--yellow); }
+article h1 { font-size: clamp(2rem, 5vw, 3rem); margin: .2rem 0 .9rem; text-transform: none; }
+article .meta-row { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin-bottom: 1.4rem; }
+article .meta-row .date { font-family: var(--mono); color: var(--chalk-3); font-size: .78rem; }
+.statusbox { display: grid; grid-template-columns: auto 1fr; gap: .2rem 1.1rem; align-items: start; border: 1px solid var(--rule-2); border-radius: 10px; padding: 1rem 1.2rem; margin: 0 0 1.4rem; background: var(--slate-2); }
+.statusbox .sbig { width: 2.2rem; height: 2.2rem; border-radius: 6px; border: 2.5px solid var(--c-open); grid-row: span 2; margin-top: .15rem; }
+.statusbox.g-open .sbig { border-color: var(--c-open); opacity: .6; }
+.statusbox.g-openlean .sbig { border-color: var(--yellow); }
+.statusbox.g-finite .sbig { border-color: var(--c-finite); }
+.statusbox.g-proved .sbig { background: var(--c-proved); border-color: var(--c-proved); }
+.statusbox.g-disproved .sbig { background: var(--c-disproved); border-color: var(--c-disproved); }
+.statusbox.g-solved .sbig { background: var(--c-solved); border-color: var(--c-solved); }
+.statusbox.g-onesided .sbig { border-color: var(--c-axiom); }
+.statusbox.g-independent .sbig { background: var(--c-axiom); border-color: var(--c-axiom); }
+.statusbox .sline { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center; }
+.statusbox .sline .date { font-family: var(--mono); font-size: .74rem; color: var(--chalk-3); }
+.statusbox p { margin: .45rem 0 0; font-size: 1rem; color: var(--chalk-2); line-height: 1.55; }
+.statusbox p.src { font-size: .82rem; color: var(--chalk-3); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 1.4rem 0; }
+.facts > div { padding: .8rem .9rem .85rem 0; }
+.facts .k { display: block; font-family: var(--mono); font-size: .68rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: .25rem; }
+.facts .v { font-size: .95rem; color: var(--chalk); }
+.facts .v a { color: var(--yellow); }
+.prob-nav { display: flex; justify-content: space-between; gap: 1rem; font-family: var(--mono); font-size: .82rem; margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.prob-nav a { text-decoration: none; }
+.statement { border-left: 3px solid var(--yellow); padding: .3rem 0 .3rem 1.2rem; margin: 1.3rem 0; font-size: 1.18rem; line-height: 1.7; color: var(--chalk); }
+.gloss { font-size: 1.08rem; line-height: 1.55; color: var(--chalk); margin: .2rem 0 1.1rem; max-width: 46rem; }
+.gloss .gloss-src { display: block; font-family: var(--mono); font-size: .7rem; letter-spacing: .03em; color: var(--chalk-3); margin-top: .35rem; }
+.statement .st-src { display: block; font-family: var(--mono); font-size: .7rem; letter-spacing: .03em; color: var(--chalk-3); margin-top: .7rem; line-height: 1.6; }
+.statement .st-def { font-size: .98rem; color: var(--chalk-3); margin: .5rem 0 0; }
+.katex { color: var(--chalk); font-size: 1.04em; }
+.tracker-strip { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; align-items: center; border: 1px solid var(--rule-2); border-radius: 8px; background: var(--slate-2); padding: .7rem .95rem; margin: 1rem 0 1.3rem; font-family: var(--mono); font-size: .74rem; letter-spacing: .03em; color: var(--chalk-3); }
+.tracker-strip .ts-k { color: var(--chalk-3); text-transform: uppercase; letter-spacing: .06em; margin-right: .3rem; }
+.tracker-strip .ts-v { color: var(--chalk); }
+.tracker-strip a { color: var(--yellow); text-decoration: none; }
+.tracker-strip a:hover { text-decoration: underline; }
+.notice { border: 1px solid rgba(230,191,125,.5); border-left: 3px solid var(--c-solved); color: var(--chalk-2); background: rgba(230,191,125,.06); border-radius: 6px; padding: .8rem 1rem; font-size: .95rem; margin: 1rem 0; line-height: 1.55; }
+.notice strong { color: var(--c-solved); }
+.notice.ok { border-color: rgba(162,214,156,.5); border-left-color: var(--c-proved); background: rgba(162,214,156,.06); }
+
+/* ---------- prose ---------- */
+.body-content { max-width: 46rem; margin: 1.4rem 0 0; font-size: 1.05rem; line-height: 1.7; color: var(--chalk-2); }
+.body-content h2, .body-content h3, .body-content h4 { color: var(--chalk); margin: 2rem 0 .6rem; text-transform: none; }
+.body-content h2 { font-size: 1.7rem; border-bottom: 1px solid var(--rule); padding-bottom: .3rem; }
+.body-content h3 { font-size: 1.35rem; }
+.body-content h4 { font-family: var(--mono); font-size: .82rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-2); }
+.body-content p { margin: 0 0 1.05rem; }
+.body-content ul, .body-content ol { margin: 0 0 1.1rem; padding-left: 1.4rem; }
+.body-content li { margin: .3rem 0; }
+.body-content a { color: var(--yellow); }
+.body-content strong { color: var(--chalk); }
+.body-content em { color: var(--chalk); }
+.body-content blockquote { margin: 1rem 0; padding: .2rem 0 .2rem 1rem; border-left: 2px solid var(--rule-2); color: var(--chalk-3); }
+.body-content code { font-family: var(--mono); font-size: .86em; background: rgba(255,255,255,.06); padding: .1em .35em; border-radius: 4px; }
+.body-content pre { background: rgba(0,0,0,.25); border: 1px solid var(--rule); border-radius: 8px; padding: .9rem 1rem; overflow-x: auto; margin: 0 0 1.3rem; }
+.body-content pre code { background: none; padding: 0; }
+.body-content .math-block, .body-content .katex-display { overflow-x: auto; overflow-y: hidden; }
+.body-content .table-wrap { width: 100%; overflow-x: auto; margin: 0 0 1.3rem; border: 1px solid var(--rule); border-radius: 6px; }
+.body-content table { width: 100%; border-collapse: collapse; min-width: max-content; font-size: .92rem; }
+.body-content th, .body-content td { padding: .5rem .75rem; border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule); text-align: left; white-space: nowrap; }
+.body-content th:last-child, .body-content td:last-child { border-right: 0; }
+.body-content th { font-family: var(--mono); font-size: .76rem; color: var(--chalk); background: rgba(255,255,255,.04); }
+.about-block { max-width: 46rem; font-size: 1.04rem; line-height: 1.7; }
+.about-block h2 { font-size: 1.5rem; margin: 2rem 0 .6rem; text-transform: none; }
+.status-def { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; align-items: baseline; margin-bottom: .9rem; font-size: .97rem; }
+.status-def > :first-child { justify-self: start; }
+
+/* ---------- record lists (our work, friends, submissions) ---------- */
+.record-list { display: flex; flex-direction: column; margin-bottom: 1rem; border-top: 1px solid var(--rule); }
+.record-item { padding: 1rem 0 1.05rem; border-bottom: 1px solid var(--rule); }
+.record-item .meta { margin-bottom: .3rem; }
+.record-item h3 { font-size: 1.2rem; margin: 0 0 .35rem; text-transform: none; }
+.record-item h3 a { color: var(--chalk); text-decoration: none; }
+.record-item h3 a:hover { color: var(--yellow); }
+.record-item .summary { color: var(--chalk-3); margin: 0 0 .6rem; font-size: .96rem; line-height: 1.55; }
+.sub-item { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.sub-item h3 { font-size: 1.2rem; margin: .2rem 0 .45rem; }
+.sub-item h3 a { color: var(--chalk); text-decoration: none; }
+.review-box { border: 1px solid var(--rule-2); border-radius: 8px; background: var(--slate-2); padding: 1rem 1.2rem; margin: 1.2rem 0; }
+.review-box .rb-k { font-family: var(--mono); font-size: .72rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: .4rem; }
+.links-list { font-size: .95rem; margin-top: 1.6rem; padding-top: 1.1rem; border-top: 1px solid var(--rule); }
+.links-list a { display: block; margin: .35rem 0; overflow-wrap: anywhere; }
+.links-heading { font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: .45rem; }
+.lh-receipt { color: var(--yellow); }
+.links-list + .links-list { border-top: 0; padding-top: 0; }
+
+/* our-work scoreboard (the /progress ledger) */
+.stats-strip { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 1.6rem 0 0; }
+.stat-box { padding: .9rem .8rem; border-left: 1px solid var(--rule); cursor: pointer; text-align: left; }
+.stat-box:first-child { border-left: 0; }
+.stat-box:hover { background: var(--slate-2); }
+.stat-box:focus-visible { outline: 2px solid var(--yellow); outline-offset: -2px; }
+.stat-box.active { background: var(--slate-3); box-shadow: inset 0 -3px 0 var(--yellow); }
+.stat-value { font-family: var(--display); font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 600; color: var(--chalk); line-height: 1; }
+.stat-label { font-family: var(--mono); font-size: .68rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-3); margin-top: .4rem; }
+.stat-closed .stat-value, .stat-closedbyus .stat-value { color: var(--c-proved); }
+.stat-confirmed .stat-value { color: var(--c-solved); }
+.stat-live .stat-value { color: var(--c-finite); }
+.stat-noproof .stat-value { color: var(--chalk-3); }
+.filter-hint { font-family: var(--mono); font-size: .7rem; color: var(--chalk-3); margin: .5rem 0 1.6rem; letter-spacing: .03em; }
+.headlines { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.headline-card { border: 1px solid var(--rule); border-radius: 10px; background: var(--slate-2); padding: 1.1rem 1.2rem 1.2rem; border-top: 3px solid var(--rule-2) !important; border-left: 1px solid var(--rule) !important; }
+.headline-card .hl-tag { display: inline-block; font-family: var(--mono); font-size: .66rem; letter-spacing: .07em; text-transform: uppercase; border: 1px solid; border-radius: 2px; padding: .15rem .45rem; margin-bottom: .6rem; }
+.headline-card .hl-meta { font-family: var(--mono); font-size: .72rem; color: var(--chalk-3); margin-bottom: .2rem; }
+.headline-card h3 { font-size: 1.12rem; margin: 0 0 .45rem; text-transform: none; line-height: 1.3; }
+.headline-card h3 a { color: var(--chalk); text-decoration: none; }
+.headline-card h3 a:hover { color: var(--yellow); }
+.headline-card .summary { font-size: .92rem; color: var(--chalk-3); margin: 0 0 .8rem; line-height: 1.5; }
+.headline-card .cta { font-size: .72rem; padding: .4rem .8rem; }
+.target-card { border: 1px solid var(--rule); border-radius: 10px; background: var(--slate-2); padding: 1.2rem 1.3rem; margin-bottom: 1rem; }
+.seat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; margin-bottom: 1.2rem; }
+.seat-card { border: 1px solid var(--rule); border-radius: 8px; padding: .9rem 1rem; }
+.seat-card h4 { font-family: var(--mono); font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; margin: 0 0 .4rem; color: var(--chalk); }
+.seat-card p { font-size: .88rem; color: var(--chalk-3); margin: 0; }
+.chip { font-family: var(--mono); font-size: .62rem; letter-spacing: .06em; padding: .1rem .45rem; border: 1px solid var(--rule-2); color: var(--chalk-3); border-radius: 2px; }
+
+/* ---------- forms ---------- */
+.form { max-width: 44rem; margin: 1rem 0; }
+.form label { display: block; font-family: var(--mono); font-size: .72rem; letter-spacing: .07em; text-transform: uppercase; color: var(--chalk-3); margin: 1.2rem 0 .35rem; }
+.form input[type=text], .form input[type=email], .form input[type=number], .form select, .form textarea { width: 100%; background: var(--slate-2); border: 1px solid var(--rule-2); color: var(--chalk); font-family: var(--serif); font-size: 1rem; padding: .6rem .7rem; border-radius: 6px; }
+.form textarea { min-height: 9rem; font-family: var(--mono); font-size: .88rem; line-height: 1.5; }
+.form input:focus, .form textarea:focus, .form select:focus { outline: 2px solid var(--yellow); outline-offset: 0; }
+.form .hint { font-size: .9rem; color: var(--chalk-3); margin: .3rem 0 0; }
+.form .consent { display: flex; gap: .6rem; align-items: flex-start; text-transform: none; letter-spacing: 0; font-family: var(--serif); font-size: .98rem; color: var(--chalk-2); margin-top: 1.3rem; }
+.form button { margin-top: 1.4rem; background: var(--yellow); color: var(--ink); border: 0; border-radius: 6px; font-family: var(--mono); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .88rem; padding: .75rem 1.5rem; cursor: pointer; }
+.form .hp { position: absolute; left: -9999px; top: -9999px; height: 0; width: 0; opacity: 0; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 860px) {
+  .cols { grid-template-columns: 1fr; }
+  .bignums { grid-template-columns: repeat(3, 1fr); }
+  .bignums > :nth-child(4) { border-left: 0; padding-left: 0; }
+  .bignums > :nth-child(n+4) { border-top: 1px solid var(--rule); }
+  .stats-strip { grid-template-columns: repeat(3, 1fr); }
+  .stat-box:nth-child(4) { border-left: 0; }
+  .stat-box:nth-child(n+4) { border-top: 1px solid var(--rule); }
+  .headlines { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  .smap-head { display: none; }
+  .smap-row { grid-template-columns: 1fr 1fr; }
+  .smap-label { grid-column: 1 / -1; padding-bottom: .3rem; }
+  .smap-cell { border-left: 0; padding-top: .5rem; }
+  .smap-cell + .smap-cell { border-left: 1px solid var(--rule); }
+  .smap-cell .colname { display: block; font-family: var(--mono); font-size: .62rem; letter-spacing: .06em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: .35rem; }
+  .smap-cell .sqs { gap: 2px; }
+  .band { grid-template-columns: 1fr; }
+  .band .ctas { flex-direction: row; flex-wrap: wrap; }
+  .status-def { grid-template-columns: 1fr; gap: .3rem; }
+  header.site .nav-toggle { display: block; }
+  header.site .mark span { display: none; }
+  header.site .mark b { font-size: 1.3rem; }
+  .section-header { flex-wrap: wrap; gap: .3rem .8rem; }
+  .section-header .line { display: none; }
+  .section-header h2 { white-space: normal; }
+  .smap-cell .sq { width: 7px; height: 7px; border-width: 1.2px; }
+  header.site nav { display: none; width: 100%; flex-direction: column; gap: 0; border-top: 1px solid var(--rule); margin-top: .4rem; }
+  header.site.nav-open nav { display: flex; }
+  header.site nav a { padding: .8rem 0; border-bottom: 1px solid var(--rule); font-size: .85rem; }
+  .rlist li { grid-template-columns: 3.6rem 1fr auto; }
+  .plist li { grid-template-columns: 3.6rem 1fr; }
+  .board-grid { grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 3px; }
+  .board-grid a { font-size: .68rem; }
+}
+@media (max-width: 420px) {
+  .bignums { grid-template-columns: repeat(2, 1fr); }
+  .bignums > :nth-child(n) { border-left: 1px solid var(--rule); padding-left: .9rem; border-top: 1px solid var(--rule); }
+  .bignums > :nth-child(odd) { border-left: 0; padding-left: 0; }
+  .bignums > :nth-child(-n+2) { border-top: 0; }
+  .stats-strip { grid-template-columns: repeat(2, 1fr); }
+  .stat-box:nth-child(n) { border-left: 1px solid var(--rule); border-top: 1px solid var(--rule); }
+  .stat-box:nth-child(odd) { border-left: 0; }
+  .stat-box:nth-child(-n+2) { border-top: 0; }
+}
+
+/* The weekly letter + follow-a-problem (2026-12-08). One box, three states set by a class on the box:
+   default (new reader), su-known (confirmed address remembered in this browser), su-following / su-subscribed. */
+.signup-box { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 1rem 2.2rem; align-items: center; border: 1px solid var(--rule-2); border-radius: 10px; background: var(--slate-2); padding: 1.4rem 1.5rem; margin: 2.6rem 0; }
+.signup-box.su-compact { margin: 2rem 0 0; }
+.signup-box.su-follow { margin: 1.8rem 0 .4rem; border-left: 3px solid var(--yellow); }
+.su-k { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-3); }
+.su-h { font-family: var(--display); font-size: 1.45rem; font-weight: 600; color: var(--chalk); line-height: 1.18; margin: .2rem 0 .4rem; }
+.su-note { font-size: .96rem; color: var(--chalk-3); margin: 0; max-width: 46ch; }
+.signup { min-width: 0; }
+.su-row { display: flex; gap: .5rem; align-items: stretch; }
+.su-lab { position: absolute; left: -9999px; }
+.signup input[type=email] { flex: 1; min-width: 0; background: var(--slate); border: 1px solid var(--rule-2); border-radius: 6px; color: var(--chalk); font-family: var(--serif); font-size: 1.05rem; padding: .7rem .85rem; }
+.signup input[type=email]::placeholder { color: var(--chalk-3); }
+.signup input[type=email]:focus { outline: 2px solid var(--yellow); outline-offset: 1px; }
+.signup button, .mg-form button, .form#cf button { background: var(--yellow); color: var(--ink); border: 0; border-radius: 6px; font-family: var(--mono); font-weight: 600; font-size: .84rem; letter-spacing: .05em; text-transform: uppercase; padding: .75rem 1.1rem; cursor: pointer; white-space: nowrap; }
+.signup button:hover, .mg-form button:hover { filter: brightness(1.06); }
+.su-check { display: flex; gap: .55rem; align-items: flex-start; font-size: .93rem; color: var(--chalk-2); margin: .8rem 0 0; line-height: 1.4; cursor: pointer; }
+.su-check input { margin-top: .22rem; accent-color: var(--yellow); width: 1rem; height: 1rem; flex: none; }
+.su-fine { font-family: var(--mono); font-size: .7rem; letter-spacing: .02em; color: var(--chalk-3); margin: .7rem 0 0; }
+.su-fine a { color: var(--chalk-2); }
+.signup .hp { position: absolute; left: -9999px; top: -9999px; height: 0; width: 0; opacity: 0; }
+.su-is, .su-one { display: none; }
+.su-known .su-row input[type=email] { display: none; }
+.su-known .su-row button { flex: 1; }
+.su-known .su-fine.su-new { display: none; }
+.su-known .su-one { display: block; }
+.su-following .signup, .su-subscribed .signup, .su-following .su-new, .su-subscribed .su-new { display: none; }
+.su-following .su-is, .su-subscribed .su-is { display: block; color: var(--chalk-2); }
+.su-following, .su-subscribed { grid-template-columns: 1fr; }
+.su-following .su-h { display: none; }
+.su-bare { grid-template-columns: 1fr; max-width: 34rem; }
+.su-bare .su-copy { display: none; }
+.mg-form.offer { margin: 0 0 1.4rem; max-width: 34rem; border: 1px solid var(--rule-2); border-radius: 10px; background: var(--slate-2); padding: 1.1rem 1.2rem; }
+html { background: var(--slate); }
+body { min-height: 100vh; }
+/* /manage */
+.mg { max-width: 44rem; border-top: 1px solid var(--rule); }
+.mg-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .95rem 0; border-bottom: 1px solid var(--rule); }
+.mg-row > div { min-width: 0; }
+.mg-h { font-family: var(--display); font-size: 1.12rem; color: var(--chalk); line-height: 1.25; }
+.mg-h a { text-decoration: none; }
+.mg-n { font-size: .93rem; color: var(--chalk-3); margin-top: .2rem; }
+.mg-sec { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-3); padding: 1.8rem 0 .5rem; border-bottom: 1px solid var(--rule); }
+.mg-form { margin: 0; flex: none; }
+.mg-form button.ghost { background: transparent; color: var(--chalk-2); border: 1px solid var(--rule-2); }
+.mg-form button.ghost:hover { color: var(--yellow); border-color: var(--yellow); filter: none; }
+.mg-add { display: flex; gap: .5rem; flex: 1; max-width: 24rem; }
+.mg-add input { flex: 1; min-width: 0; background: var(--slate-2); border: 1px solid var(--rule-2); border-radius: 6px; color: var(--chalk); font-family: var(--serif); font-size: 1rem; padding: .6rem .8rem; }
+/* /letter/<date> and /letters */
+.letter h1 { max-width: 24ch; }
+.lt-item { padding: 1.15rem 0 1.1rem; border-top: 1px solid var(--rule); max-width: 46rem; }
+.lt-item h3 { font-size: 1.3rem; margin: .45rem 0 .35rem; }
+.lt-item.lt-lead { border-top: 0; padding-top: .2rem; }
+.lt-item.lt-lead h3 { font-size: 1.75rem; }
+.lt-item p { margin: 0 0 .5rem; color: var(--chalk-2); }
+.lt-q { font-style: italic; color: var(--chalk-3) !important; }
+.lt-meta { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; }
+.lt-num { font-family: var(--mono); font-size: .8rem; font-weight: 600; letter-spacing: .05em; text-decoration: none; }
+.lt-more { font-size: .95rem; }
+.lt-list li { grid-template-columns: 5.2rem 1fr auto; }
+.lt-rows { max-width: 46rem; }
+.lt-rows li { grid-template-columns: 4.2rem 1fr; align-items: start; }
+.lt-rows .what { white-space: normal; }
+.lt-rh { color: var(--chalk); font-weight: 600; }
+.lt-line { max-width: 46rem; margin: .7rem 0 0; line-height: 1.9; }
+.lt-line a { font-family: var(--mono); font-size: .88rem; text-decoration: none; }
+.lt-list .num { font-size: 1rem; }
+@media (max-width: 720px) {
+  .signup-box { grid-template-columns: 1fr; padding: 1.2rem 1.1rem; }
+  .su-row { flex-direction: column; }
+  .signup button { padding: .85rem 1rem; }
+  .mg-row { align-items: flex-start; }
+  .lt-list li { grid-template-columns: 4.4rem 1fr; }
+  .lt-list .d { display: none; }
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer>
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof renderMathInElement === 'function') {
+    var B = String.fromCharCode(92);
+    renderMathInElement(document.body, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: B + '[', right: B + ']', display: true },
+        { left: B + '(', right: B + ')', display: false }
+      ],
+      throwOnError: false
+    });
+  }
+});
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="mark" href="/"><b>Erdős Problem a Day</b><span>the open tracker</span></a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav><a href="/board">Board</a><a href="/guide">Guide</a><a href="/submit">Submit</a><a href="/submissions">Submissions</a><a href="/progress" class="on">Our attempts</a><a href="/about">About</a></nav>
+</header>
+
+<div class="crumbs"><a href="/progress">Our attempts</a> / <a href="/problem/1003">#1003</a> / working report</div>
+<div class="meta">ERD&#337;S #1003 &middot; <span class="badge badge-confirmed">PARTIAL</span></div>
+<div class="tracker-strip"><span><span class="ts-k">Community database</span> <span class="chip-st st-open" title="No proof or disproof is known, and it isn&#39;t known whether a finite computation could settle it.">OPEN</span></span><span><span class="ts-k">as of</span> <span class="ts-v">2025-09-08</span></span><span><span class="ts-k">tags</span> <a href="/board?tag=number%20theory">number theory</a></span><span><a href="/problem/1003">problem page</a> &middot; <a href="https://www.erdosproblems.com/1003" target="_blank" rel="noopener">erdosproblems.com/1003</a></span></div>
+
+<article class="body-content" style="margin-top:1rem"><h2>Erdős problem 1003 — wave7z report</h2>
+<p>Date: 2026-07-28 UTC</p>
+<p>Claim labels used throughout:</p>
+<ul><li><strong>(a) elementary-rigorous:</strong> proved here from elementary facts.</li><li><strong>(b) rigorous-modulo-named-theorem:</strong> depends on the cited theorem, paper, or deterministic primality theorem.</li><li><strong>(c) plausible/structural-unverified:</strong> heuristic, a forum claim not checked in full, or a proposed direction.</li><li><strong>(d) computational-only:</strong> an exhaustive result only in the explicitly stated finite range.</li></ul>
+<h3>0. Status check</h3>
+<p>Before any mathematics, this run (July 2026) checked the problem's status against <a href="https://www.erdosproblems.com/1003">erdosproblems.com/1003</a>, where the problem statement lives, and found nothing that stopped it. Our record of the problem, with the statement as formalised by Formal Conjectures where one exists, is at <a href="/problem/1003">/problem/1003</a>.</p>
+<h3>1. Primary-source literature audit</h3>
+<p>I searched the exact equation, its title variants, and the cited papers. The following primary sources were opened and checked; I did not find a later primary source claiming to settle the unit-shift problem.</p>
+<ol><li>P. Erdős, <a href="https://users.renyi.hu/~p_erdos/1985-32.pdf"><em>Some problems and results in number theory</em></a>, in <em>Number Theory and Combinatorics, Japan 1984</em> (1985), 65–87. Page 67 states the consecutive-totient conjecture and says even \(k=1\) seems unattackable. <strong>(b)</strong></li><li>P. Erdős, C. Pomerance, A. Sárközy, <a href="https://users.renyi.hu/~p_erdos/1987-14.pdf"><em>On locally repeated values of certain arithmetic functions, II</em></a>, <em>Acta Math. Hungar.</em> 49 (1987), 251–259. Theorem 2 gives the displayed \(x/\exp((\log x)^{1/3})\) upper bound, and the authors conjecture \(S(x)\geq x^{1-\varepsilon}\) eventually while saying infinitude itself is unknown. <strong>(b)</strong></li><li>T. Yamada, <a href="https://arxiv.org/abs/1001.2511"><em>On equations \(\sigma(n)=\sigma(n+k)\) and \(\phi(n)=\phi(n+k)\)</em></a>, arXiv:1001.2511v2; <em>J. Combin. Number Theory</em> 9 (2017), 15–21. Corollary 1.3 gives, for odd fixed \(k\),</li></ol>
+<p>   \[
+   \#\{n\leq x:\phi(n)=\phi(n+k)\}
+   \ll x\exp\!\left(-(2^{-1/2}+o(1))
+       \sqrt{\log x\,\log\log\log x}\right).
+   \]    Thus the live page does not display the strongest verified published asymptotic upper bound I found. <strong>(b)</strong></p>
+<ol><li>P. Kinlaw, M. Kobayashi, C. Pomerance, <a href="https://math.dartmouth.edu/~carlp/eulerproject011920.pdf"><em>On the equation \(\phi(n)=\phi(n+1)\)</em></a>, <em>Acta Arith.</em> 196 (2020), 69–92. It still calls infinitude unknown, uses an exhaustive list of 10,755 solutions through \(10^{13}\), and proves</li></ol>
+<p>   \[
+   \sum_{\phi(n)=\phi(n+1)}\frac1n&lt;7.8358.
+   \]    <strong>(b)</strong></p>
+<ol><li>K. Ford, <a href="https://arxiv.org/abs/2002.12155"><em>Solutions of \(\phi(n)=\phi(n+k)\) and \(\sigma(n)=\sigma(n+k)\)</em></a>, arXiv:2002.12155v5; <em>IMRN</em> 2022, 3561–3570. Ford proves infinitude for some even \(k\leq3570\) and for every multiple of \(442720643463713815200\). His Lemma 1 construction starts with \(j,j+k\) having the same prime support, and the paper explicitly notes that no such \(j\) exists when \(k\) is odd. It therefore does not reach \(k=1\). <strong>(b)</strong></li><li>W. D. Banks, J. B. Friedlander, C. Pomerance, I. E. Shparlinski, <a href="https://arxiv.org/abs/1809.01214"><em>Counting integers with a smooth totient</em></a>, arXiv:1809.01214. Theorem 1.1 is the smooth-totient estimate invoked in the newest live-page comment. <strong>(b)</strong></li></ol>
+<p>The searches also recovered earlier computational papers and OEIS data, but I did not use secondary tables as proof of any finite result below. <strong>(a)</strong></p>
+<h3>2. Exact radical-kernel reduction</h3>
+<p>Write \(\operatorname{rad}(m)\) for the product of the distinct primes dividing \(m\), with \(\operatorname{rad}(1)=1\).</p>
+<h4>Theorem 1 (exact bijection)</h4>
+<p>Let</p>
+<div class="math-block">\[
+R=\operatorname{rad}(n),\qquad S=\operatorname{rad}(n+1),
+\]</div>
+<p>and put</p>
+<div class="math-block">\[
+g=(\phi(R),\phi(S)),\qquad
+u=\frac{\phi(R)}g,\qquad v=\frac{\phi(S)}g.
+\]</div>
+<p>Then \(\phi(n)=\phi(n+1)\) if and only if</p>
+<div class="math-block">\[
+n=Rv,\qquad n+1=Su,\qquad Su-Rv=1,
+\tag{2.1}
+\]</div>
+<p>and every prime factor of \(v\) divides \(R\), while every prime factor of \(u\) divides \(S\). Equivalently, solutions are in bijection with coprime squarefree \(R,S\) satisfying those cross-support conditions and the last equation in (2.1). <strong>(a)</strong></p>
+<h5>Proof</h5>
+<p>Write \(n=Ra\) and \(n+1=Sb\). Since \(R,S\) are the respective radicals,</p>
+<div class="math-block">\[
+\phi(n)=a\phi(R),\qquad \phi(n+1)=b\phi(S).
+\]</div>
+<p>Equality gives \(au=bv\). As \((u,v)=1\), there is an integer \(c\geq1\) with</p>
+<div class="math-block">\[
+a=cv,\qquad b=cu.
+\]</div>
+<p>But consecutiveness now gives</p>
+<div class="math-block">\[
+1=Sb-Ra=c(Su-Rv).
+\]</div>
+<p>Both factors on the right are integers, so \(c=1\) and (2.1) follows. The support conditions follow from the definitions of \(a,b\).</p>
+<p>Conversely, suppose squarefree coprime \(R,S\) obey the stated conditions. The support conditions make</p>
+<div class="math-block">\[
+\operatorname{rad}(Rv)=R,\quad
+\operatorname{rad}(Su)=S,\quad
+\phi(Rv)=v\phi(R)=guv=u\phi(S)=\phi(Su).
+\]</div>
+<p>The Bézout equation says \(Su=Rv+1\), completing the converse. \(\square\)</p>
+<p>This reduction is exact, not heuristic. It shows that the exponents in a solution are forced by the two radicals; there is no remaining free scaling parameter. <strong>(a)</strong></p>
+<p>For example, \(n=104\) has</p>
+<div class="math-block">\[
+(R,S,g,u,v)=(26,105,12,1,4),
+\]</div>
+<p>so \(104=26\cdot4\), \(105=105\cdot1\), and \(105-104=1\). <strong>(a)</strong></p>
+<h3>3. A sharp elementary classification at odd complexity three</h3>
+<p>Let \(O\) be the odd member and \(E\) the even member of \(\{n,n+1\}\). Since \(2\mid E\),</p>
+<div class="math-block">\[
+\frac{\phi(E)}E\leq\frac12.
+\]</div>
+<p>If \(E=O-1\), equality of the two totients gives</p>
+<div class="math-block">\[
+\frac{\phi(O)}O&lt;\frac12.
+\]</div>
+<p>If \(E=O+1\), it gives</p>
+<div class="math-block">\[
+\frac{\phi(O)}O\leq\frac12\left(1+\frac1O\right).
+\]</div>
+<p>Thus, with \(T=\operatorname{rad}(O)\),</p>
+<div class="math-block">\[
+2\phi(T)\leq T+1.
+\tag{3.1}
+\]</div>
+<p>Indeed \(\phi(O)/O=\phi(T)/T\) and \(O\geq T\). <strong>(a)</strong></p>
+<h4>Theorem 2 (all possible odd radicals for \(\omega(O)\leq3\))</h4>
+<p>If \(\phi(n)=\phi(n+1)\) and the odd member \(O\) has at most three distinct prime factors, then either</p>
+<div class="math-block">\[
+(n,O)=(1,1),(3,3),(15,15),
+\]</div>
+<p>or \(\omega(O)=3\) and</p>
+<div class="math-block">\[
+\operatorname{rad}(O)\in\{105,165,195,255\}
+ =\{3\cdot5\cdot7,\;3\cdot5\cdot11,\;3\cdot5\cdot13,\;3\cdot5\cdot17\}.
+\tag{3.2}
+\]</div>
+<p><strong>(a)</strong></p>
+<h5>Proof</h5>
+<p>For one odd prime \(p\), (3.1) says \(2(p-1)\leq p+1\), hence \(p=3\). Applying the sharper inequality with \(O\) gives \(O\leq3\), hence \(O=3\). For two odd primes,</p>
+<div class="math-block">\[
+\frac{\phi(T)}T\geq\frac23\frac45=\frac8{15}.
+\]</div>
+<p>Together with (3.1), this forces \(T\leq15\), hence \(T=15\), and the inequality with \(O\) forces \(O=15\). The radical \(1\) gives \(O=1\). Direct substitution gives \(n=1,3,15\).</p>
+<p>Now take \(T=pqr\) with odd primes \(p&lt;q&lt;r\). If \(p\geq5\), then</p>
+<div class="math-block">\[
+\frac{\phi(T)}T\geq\frac45\frac67\frac{10}{11}=\frac{48}{77},
+\]</div>
+<p>which contradicts (3.1). Therefore \(p=3\). Expanding (3.1) gives</p>
+<div class="math-block">\[
+4(q-1)(r-1)\leq3qr+1,
+\]</div>
+<p>or</p>
+<div class="math-block">\[
+(q-4)(r-4)\leq13.
+\]</div>
+<p>If \(q\geq7\), the left side is at least \(3\cdot7=21\). Hence \(q=5\), and then \(r\leq17\). The four primes \(r=7,11,13,17\) give exactly (3.2). \(\square\)</p>
+<p>The radical list (3.2) is unconditional and finite. For each listed radical, every possible odd member is</p>
+<div class="math-block">\[
+O=p^a q^b r^c,\qquad a,b,c\geq1,
+\]</div>
+<p>which makes exhaustive bounded checking straightforward. <strong>(a)</strong></p>
+<h3>4. Exhaustive unsigned-64-bit computation in that regime</h3>
+<p>The standalone checker is <a href="/home/exedev/MathDyad/runs/erdos1003_wave7z_reverify.py">erdos1003_wave7z_reverify.py</a>. It uses only the Python standard library. For every \(O\leq2^{64}-1\) with one of the four radicals in (3.2), it generates the exponent triples without omission, computes</p>
+<div class="math-block">\[
+\phi(O)=\frac{O}{T}\phi(T),
+\]</div>
+<p>factors \(O-1\) and \(O+1\), and tests their totients. Factorisation is Pollard–Brent rho; terminal primality tests use the seven deterministic Miller–Rabin witnesses proven sufficient below \(2^{64}\). <strong>(b)</strong> for deterministic primality, <strong>(d)</strong> for the exhaustive output.</p>
+<p>The candidate counts are:</p>
+<div class="table-wrap"><table><thead><tr><th>\(\operatorname{rad}(O)\)</th><th>candidates \(O\leq2^{64}-1\)</th></tr></thead><tbody><tr><td>105</td><td>3,595</td></tr><tr><td>165</td><td>2,867</td></tr><tr><td>195</td><td>2,663</td></tr><tr><td>255</td><td>2,389</td></tr><tr><td><strong>total</strong></td><td><strong>11,514</strong></td></tr></tbody></table></div>
+<p><strong>(d)</strong></p>
+<p>Exactly twelve candidates work. Combining them with the elementary \(\omega(O)\leq2\) cases gives the following complete result in the stated regime:</p>
+<blockquote><p>For \(O\leq2^{64}-1\), all solutions whose odd member has at most three distinct prime factors are \[
+&gt; \boxed{1,3,15,104,164,194,255,495,584,975,2204,2625,2834,13365,73124.}
+&gt; \]</p></blockquote>
+<p><strong>(d)</strong> (complete only for the displayed bound; Theorem 2 makes the candidate space rigorous).</p>
+<p>Here is the full arithmetic table:</p>
+<div class="table-wrap"><table><thead><tr><th>\(n\)</th><th>odd \(O\)</th><th>factorisation of \(O\)</th><th>even \(E\)</th><th>factorisation of \(E\)</th><th>common \(\phi\)</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>\(1\)</td><td>2</td><td>\(2\)</td><td>1</td></tr><tr><td>3</td><td>3</td><td>\(3\)</td><td>4</td><td>\(2^2\)</td><td>2</td></tr><tr><td>15</td><td>15</td><td>\(3\cdot5\)</td><td>16</td><td>\(2^4\)</td><td>8</td></tr><tr><td>104</td><td>105</td><td>\(3\cdot5\cdot7\)</td><td>104</td><td>\(2^3\cdot13\)</td><td>48</td></tr><tr><td>164</td><td>165</td><td>\(3\cdot5\cdot11\)</td><td>164</td><td>\(2^2\cdot41\)</td><td>80</td></tr><tr><td>194</td><td>195</td><td>\(3\cdot5\cdot13\)</td><td>194</td><td>\(2\cdot97\)</td><td>96</td></tr><tr><td>255</td><td>255</td><td>\(3\cdot5\cdot17\)</td><td>256</td><td>\(2^8\)</td><td>128</td></tr><tr><td>495</td><td>495</td><td>\(3^2\cdot5\cdot11\)</td><td>496</td><td>\(2^4\cdot31\)</td><td>240</td></tr><tr><td>584</td><td>585</td><td>\(3^2\cdot5\cdot13\)</td><td>584</td><td>\(2^3\cdot73\)</td><td>288</td></tr><tr><td>975</td><td>975</td><td>\(3\cdot5^2\cdot13\)</td><td>976</td><td>\(2^4\cdot61\)</td><td>480</td></tr><tr><td>2204</td><td>2205</td><td>\(3^2\cdot5\cdot7^2\)</td><td>2204</td><td>\(2^2\cdot19\cdot29\)</td><td>1008</td></tr><tr><td>2625</td><td>2625</td><td>\(3\cdot5^3\cdot7\)</td><td>2626</td><td>\(2\cdot13\cdot101\)</td><td>1200</td></tr><tr><td>2834</td><td>2835</td><td>\(3^4\cdot5\cdot7\)</td><td>2834</td><td>\(2\cdot13\cdot109\)</td><td>1296</td></tr><tr><td>13365</td><td>13365</td><td>\(3^5\cdot5\cdot11\)</td><td>13366</td><td>\(2\cdot41\cdot163\)</td><td>6480</td></tr><tr><td>73124</td><td>73125</td><td>\(3^2\cdot5^4\cdot13\)</td><td>73124</td><td>\(2^2\cdot101\cdot181\)</td><td>36000</td></tr></tbody></table></div>
+<p><strong>(d)</strong></p>
+<p>Every row is also checked against the independent radical-kernel certificate (2.1). The full run printed:</p>
+<p><pre><code>odd-member limit: 18446744073709551615
+candidate counts: 105:3595 165:2867 195:2663 255:2389
+total candidates: 11514
+three-prime solutions (12):
+  n=104 odd=105 rad(odd)=105 phi(n)=phi(n+1)=48
+  n=164 odd=165 rad(odd)=165 phi(n)=phi(n+1)=80
+  n=194 odd=195 rad(odd)=195 phi(n)=phi(n+1)=96
+  n=255 odd=255 rad(odd)=255 phi(n)=phi(n+1)=128
+  n=495 odd=495 rad(odd)=165 phi(n)=phi(n+1)=240
+  n=584 odd=585 rad(odd)=195 phi(n)=phi(n+1)=288
+  n=975 odd=975 rad(odd)=195 phi(n)=phi(n+1)=480
+  n=2204 odd=2205 rad(odd)=105 phi(n)=phi(n+1)=1008
+  n=2625 odd=2625 rad(odd)=105 phi(n)=phi(n+1)=1200
+  n=2834 odd=2835 rad(odd)=105 phi(n)=phi(n+1)=1296
+  n=13365 odd=13365 rad(odd)=165 phi(n)=phi(n+1)=6480
+  n=73124 odd=73125 rad(odd)=195 phi(n)=phi(n+1)=36000
+omega(odd)&lt;=3 solutions (15): (1, 3, 15, 104, 164, 194, 255, 495,
+584, 975, 2204, 2625, 2834, 13365, 73124)
+independent phi sieve through 1000000: 68 total solutions
+  omega(odd)&lt;=3 subset: (1, 3, 15, 104, 164, 194, 255, 495, 584,
+  975, 2204, 2625, 2834, 13365, 73124)
+PASS (12.301 seconds)
+</code></pre></p>
+<p>Peak resident memory was 63,272 KiB; measured wall time was 12.35 seconds on this VM. <strong>(d)</strong></p>
+<p>As an independent implementation check, I separately enumerated the same 11,514 candidates using SymPy 1.14.0’s <code>factorint</code>; it returned the same twelve three-prime solutions. The checker’s unrelated full totient sieve through \(10^6\) found 68 solutions in total and exactly the same 15-element low-complexity subset. <strong>(d)</strong></p>
+<p>Reproduction:</p>
+<p><pre><code>cd /home/exedev/MathDyad
+python runs/erdos1003_wave7z_reverify.py
+</code></pre></p>
+<p>No downloaded table or precomputed factorisation is read by the checker.</p>
+<h3>5. Complete power-of-two-neighbour classification</h3>
+<h4>Theorem 3</h4>
+<p>The solutions for which the upper member is a power of two, \(n+1=2^k\), are exactly</p>
+<div class="math-block">\[
+n\in\{1,3,15,255,65535,4294967295\}.
+\tag{5.1}
+\]</div>
+<p>There is no solution with the lower member \(n\) a positive power of two. <strong>(b)</strong> (the structural proof is elementary; the finite Fermat primality facts are directly checkable).</p>
+<h5>Proof</h5>
+<p>If \(n=2^k-1\), then equality requires</p>
+<div class="math-block">\[
+\phi(n)=2^{k-1}.
+\]</div>
+<p>An odd integer with power-of-two totient is a squarefree product of Fermat primes</p>
+<div class="math-block">\[
+F_j=2^{2^j}+1.
+\]</div>
+<p>Indeed, a repeated odd prime would divide the totient, and an odd prime \(p\) with \(p-1\) a power of two must be a Fermat prime.</p>
+<p>For a finite index set \(A\),</p>
+<div class="math-block">\[
+\prod_{j\in A}F_j
+=\sum_{B\subseteq A}2^{\sum_{j\in B}2^j}.
+\]</div>
+<p>All displayed binary exponents are distinct. Equality with</p>
+<div class="math-block">\[
+2^k-1=\sum_{i=0}^{k-1}2^i
+\]</div>
+<p>therefore forces \(A=\{0,1,\ldots,r-1\}\) and \(k=2^r\). Now</p>
+<div class="math-block">\[
+F_0,F_1,F_2,F_3,F_4=3,5,17,257,65537
+\]</div>
+<p>are prime, while</p>
+<div class="math-block">\[
+F_5=4294967297=641\cdot6700417
+\]</div>
+<p>is composite. Hence \(0\leq r\leq5\), which gives (5.1); the standard identity</p>
+<div class="math-block">\[
+\prod_{j&lt;r}F_j=2^{2^r}-1
+\]</div>
+<p>proves the converse.</p>
+<p>If instead \(n=2^k\), then the same power-of-two-totient characterization makes \(n+1\) a product of distinct Fermat primes. Its binary expansion has \(2^{|A|}\) nonzero terms, whereas \(2^k+1\) has two. Thus \(|A|=1\), so \(n+1=F_j\) and \(k=2^j\). But then \(\phi(n+1)=2^k\neq2^{k-1}=\phi(n)\). \(\square\)</p>
+<p>The checker recomputes all six equalities in (5.1), verifies \(F_0,\ldots,F_4\) with deterministic primality tests, and checks the displayed factorisation of \(F_5\). <strong>(b)</strong></p>
+<h3>6. Why fixed-factor ansätze cannot prove infinitude</h3>
+<h4>Theorem 4</h4>
+<p>For every fixed \(K\), there are only finitely many solutions \(n\) with</p>
+<div class="math-block">\[
+\max(\omega(n),\omega(n+1))\leq K.
+\tag{6.1}
+\]</div>
+<p>Consequently, along any hypothetical infinite sequence of solutions, the number of distinct prime factors of at least one member tends beyond every fixed bound. <strong>(a)</strong></p>
+<h5>Proof</h5>
+<p>First, the map from finite prime sets</p>
+<div class="math-block">\[
+A\longmapsto\prod_{p\in A}\left(1-\frac1p\right)
+\tag{6.2}
+\]</div>
+<p>is injective. If two different sets gave the same value, cancel their intersection and let \(r\) be the largest remaining prime, say on the left. After cross multiplication the right side is divisible by \(r\), while every factor on the left is a positive integer smaller than \(r\), a contradiction.</p>
+<p>Assume infinitely many solutions satisfy (6.1), and take a subsequence on which the same member is even. Order each member’s prime factors and pad the lists with \(\infty\). A diagonal subsequence makes each of the finitely many coordinates either eventually constant or tend to infinity. In (6.2), primes tending to infinity contribute factors tending to \(1\), so each side has a limiting product over its eventually constant primes.</p>
+<p>For a solution with common totient \(t\),</p>
+<div class="math-block">\[
+\left|\frac{\phi(n)}n-\frac{\phi(n+1)}{n+1}\right|
+=\frac{t}{n(n+1)}\longrightarrow0.
+\]</div>
+<p>The two limiting products are therefore equal. Their finite prime sets are disjoint because \((n,n+1)=1\), while one contains \(2\); this contradicts injectivity. \(\square\)</p>
+<p>This proves the substance of the live-page comment about increasing factor complexity, but it is qualitative and ineffective: it gives no usable bound for a specified \(K\). <strong>(a)</strong></p>
+<h3>7. Exact remaining wall</h3>
+<p>Theorems 1–4 do <strong>not</strong> prove infinitude. The exact remaining construction problem is:</p>
+<blockquote><p>Produce infinitely many coprime squarefree pairs \(R,S\) such that, for \[
+&gt; g=(\phi(R),\phi(S)),\quad u=\phi(R)/g,\quad v=\phi(S)/g,
+&gt; \] every prime of \(v\) lies in \(R\), every prime of \(u\) lies in \(S\), and \[
+&gt; Su-Rv=1.
+&gt; \tag{7.1}
+&gt; \]</p></blockquote>
+<p>By Theorem 1, this is not merely sufficient; it is equivalent to the original problem. <strong>(a)</strong></p>
+<p>The missing lemma is an infinitude theorem for these cross-supported radical pairs. Standard fixed-pattern prime-tuples machinery does not supply it: Ford’s same-prime-support construction requires an even shift and explicitly has no seed \(j\) for odd \(k\). <strong>(b)</strong> Equation (7.1) also forces the exponent vector rather than leaving a scalable parameter, while Theorem 4 says no bounded-prime-factor template can work indefinitely. <strong>(a)</strong></p>
+<p>More finite sieving cannot bridge this uniformity gap. A naive unsegmented totient array through \(2^{64}\) would require about \(2^{67}\) bytes (roughly 148 exabytes) for 64-bit entries and on the order of \(10^{19}\) elementary updates; even an idealized \(10^8\) updates/second is thousands of core-years. <strong>(d)</strong> Segmentation removes the memory obstruction but not the work or, more importantly, the missing infinitude step. <strong>(a)</strong></p>
+<p>The verified advance here is therefore a clean exact reduction, a sharp elementary classification of the first nontrivial odd-factor regime, a complete \(2^{64}\)-scale computation in that regime, and a proof that any infinite construction must have unbounded factor complexity. It does not close Erdős problem 1003. <strong>(a)/(d)</strong></p>
+<p>PARTIAL: Exact radical-kernel bijection proved; all solutions with odd member &lt;= 2^64-1 and omega(odd) &lt;= 3 are exhaustively classified (15 total), but infinitude remains equivalent to constructing infinitely many cross-supported radical pairs satisfying Su-Rv=1.</p></article>
+<p class="meta" style="margin-top:2rem">This is the AI working report, labelled by outcome &mdash; not an
+independently verified claim unless marked PROVED. <a href="/progress">&larr; our attempt log</a> &middot; <a href="/problem/1003">problem #1003</a></p>
+
+<footer class="site">
+  <p>The problems are Paul Erdős's, collected by Thomas Bloom at <a href="https://www.erdosproblems.com" target="_blank" rel="noopener">erdosproblems.com</a> — the authoritative wording lives there.
+  Statuses come from the community database <a href="https://github.com/teorth/erdosproblems" target="_blank" rel="noopener">teorth/erdosproblems</a> and statements from
+  Google DeepMind's <a href="https://github.com/google-deepmind/formal-conjectures" target="_blank" rel="noopener">Formal Conjectures</a>, both Apache-2.0.</p>
+  <p>Built and kept by Patrick White with Claude (Anthropic). Our own attempts are labelled as ours, everywhere. <a href="/about">About</a> · <a href="/submit">Send an attempt</a> · <a href="/letters">The weekly letter</a> · <a href="/privacy">Privacy</a></p>
+</footer>
+</div>
+<script>
+(function() {
+  var btn = document.querySelector('.nav-toggle');
+  var header = document.querySelector('header.site');
+  if (!btn || !header) return;
+  btn.addEventListener('click', function() {
+    var open = header.classList.toggle('nav-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
+<script>
+(function(){
+  var list = document.getElementById('recordList');
+  if (!list) return;
+  var items = Array.prototype.slice.call(list.querySelectorAll('.record-item'));
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.stat-box[data-filter]'));
+  var bar = document.getElementById('filterBar');
+  var barText = document.getElementById('filterBarText');
+  var clearBtn = document.getElementById('filterClear');
+  var today = Array.prototype.slice.call(document.querySelectorAll('.js-today'));
+  var current = 'all';
+  function boxFor(k){ for (var i=0;i<boxes.length;i++){ if (boxes[i].getAttribute('data-filter')===k) return boxes[i]; } return null; }
+  function labelFor(k){ var b = boxFor(k); return b ? b.getAttribute('data-label') : k; }
+  function matches(it, k){ if (k==='all') return !it.classList.contains('is-today') && !it.classList.contains('is-headline') && it.getAttribute('data-verdict')!=='SKIP'; if (k==='closedbyus') return it.getAttribute('data-cb')==='1'; return it.getAttribute('data-status')===k; }
+  function setView(k){
+    current = k;
+    var filtering = (k !== 'all');
+    document.body.classList.toggle('filtering', filtering);
+    today.forEach(function(el){ el.style.display = filtering ? 'none' : ''; });
+    if (bar) bar.hidden = !filtering;
+    var n = 0;
+    items.forEach(function(it){ var show = matches(it, k); if (show) n++; it.style.display = show ? '' : 'none'; });
+    if (barText) barText.textContent = filtering ? ('Showing ' + labelFor(k).toLowerCase() + '  ·  ' + n + (n===1?' entry':' entries')) : '';
+    boxes.forEach(function(b){ var on = b.getAttribute('data-filter')===k; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on?'true':'false'); });
+  }
+  function handler(b){ return function(ev){ if (ev.type==='keydown'){ if (ev.key!=='Enter' && ev.key!==' ' && ev.keyCode!==13 && ev.keyCode!==32) return; ev.preventDefault(); } var k = b.getAttribute('data-filter'); setView((current===k && k!=='all') ? 'all' : k); }; }
+  boxes.forEach(function(b){ b.addEventListener('click', handler(b)); b.addEventListener('keydown', handler(b)); });
+  if (clearBtn) clearBtn.addEventListener('click', function(){ setView('all'); });
+  setView('all');
+})();
+</script>
+</body>
+</html>

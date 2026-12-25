@@ -1,0 +1,55 @@
+{
+  "solver": "search_band_base3_reverse_forb6000_nf200",
+  "lo_exp": 80,
+  "hi_exp": 85,
+  "results": [
+    {
+      "rad": 5187,
+      "total_candidates": 3465564,
+      "tested_candidates": 761483,
+      "fermat_calls": 755125,
+      "elapsed_sec": 18.9671,
+      "hits": []
+    },
+    {
+      "rad": 4641,
+      "total_candidates": 3605849,
+      "tested_candidates": 792126,
+      "fermat_calls": 818362,
+      "elapsed_sec": 20.8877,
+      "hits": []
+    },
+    {
+      "rad": 5313,
+      "total_candidates": 3480248,
+      "tested_candidates": 764781,
+      "fermat_calls": 1006385,
+      "elapsed_sec": 24.4723,
+      "hits": []
+    },
+    {
+      "rad": 4389,
+      "total_candidates": 3713529,
+      "tested_candidates": 815666,
+      "fermat_calls": 1050585,
+      "elapsed_sec": 24.763,
+      "hits": []
+    },
+    {
+      "rad": 3927,
+      "total_candidates": 3863831,
+      "tested_candidates": 848434,
+      "fermat_calls": 1132837,
+      "elapsed_sec": 27.1435,
+      "hits": []
+    },
+    {
+      "rad": 3003,
+      "total_candidates": 4280000,
+      "tested_candidates": 939237,
+      "fermat_calls": 1275329,
+      "elapsed_sec": 30.3044,
+      "hits": []
+    }
+  ]
+}

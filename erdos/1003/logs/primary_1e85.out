@@ -1,0 +1,28 @@
+RAD=3003 limit=10^85 base=2 cands=4280000 fermat_calls=6108826 hits=7 time=166.56s
+  HIT rad=3003 O=39039 E=O+1
+  HIT rad=3003 O=4723719 E=O-1
+  HIT rad=3003 O=571569999 E=O+1
+  HIT rad=3003 O=99099 E=O+1
+  HIT rad=3003 O=7378371 E=O+1
+  HIT rad=3003 O=168567399 E=O+1
+  HIT rad=3003 O=16136497377 E=O-1
+RAD=3927 limit=10^85 base=2 cands=3863831 fermat_calls=5421481 hits=3 time=116.36s
+  HIT rad=3927 O=11781 E=O-1
+  HIT rad=3927 O=1802493 E=O-1
+  HIT rad=3927 O=138791961 E=O-1
+RAD=4389 limit=10^85 base=2 cands=3713529 fermat_calls=5040049 hits=5 time=85.10s
+  HIT rad=4389 O=92169 E=O-1
+  HIT rad=4389 O=5253633 E=O-1
+  HIT rad=4389 O=829521 E=O-1
+  HIT rad=4389 O=355509 E=O+1
+  HIT rad=4389 O=9598743 E=O+1
+RAD=5313 limit=10^85 base=2 cands=3480248 fermat_calls=4824575 hits=3 time=92.00s
+  HIT rad=5313 O=122199 E=O+1
+  HIT rad=5313 O=409101 E=O+1
+  HIT rad=5313 O=525987 E=O-1
+RAD=4641 limit=10^85 base=2 cands=3605849 fermat_calls=3935581 hits=0 time=64.27s
+RAD=5187 limit=10^85 base=2 cands=3465564 fermat_calls=3649501 hits=4 time=57.72s
+  HIT rad=5187 O=5187 E=O-1
+  HIT rad=5187 O=5187 E=O+1
+  HIT rad=5187 O=3304119 E=O+1
+  HIT rad=5187 O=26904969 E=O-1

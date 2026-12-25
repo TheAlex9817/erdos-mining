@@ -1,0 +1,6 @@
+RAD=5187 lo=10^80 hi=10^85 total=3465564 tested=761483 fermat_calls=755125 hits=0 time=18.97s
+RAD=4641 lo=10^80 hi=10^85 total=3605849 tested=792126 fermat_calls=818362 hits=0 time=20.89s
+RAD=5313 lo=10^80 hi=10^85 total=3480248 tested=764781 fermat_calls=1006385 hits=0 time=24.47s
+RAD=4389 lo=10^80 hi=10^85 total=3713529 tested=815666 fermat_calls=1050585 hits=0 time=24.76s
+RAD=3927 lo=10^80 hi=10^85 total=3863831 tested=848434 fermat_calls=1132837 hits=0 time=27.14s
+RAD=3003 lo=10^80 hi=10^85 total=4280000 tested=939237 fermat_calls=1275329 hits=0 time=30.30s

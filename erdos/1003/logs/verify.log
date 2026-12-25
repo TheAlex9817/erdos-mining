@@ -1,0 +1,7 @@
+classification: PASS
+counts: 10^80 total=17,487,294 (matches out_a/out_b), 10^85 total=22,409,021
+primary hits (base 2): 22
+independent band hits (base 3, new band): 0
+solutions with omega(O)=4, 5!|O, O<=10^85: [5186, 5187, 525986, 7378371]
+OEIS b-file terms checked: 42499
+RESULT: ALL CHECKS PASSED (elapsed=1.56s)

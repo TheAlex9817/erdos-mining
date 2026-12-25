@@ -1,0 +1,56 @@
+Erdos #1003 package build/run record
+Date (UTC): 2026-12-25
+Compiler: g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+Python: Python 3.15.3
+Threads used: 1 (single-threaded solvers; run with nice -n 10)
+Scratch: /tmp/opencode/1003
+
+Frontier fetches (saved under logs/ and logs/sources/; hashes in logs/sources.txt):
+  curl -sS -L https://mathmining.xyz/                         -o logs/mm_index.html
+  curl -sS -L https://www.erdosproblems.com/1003              -o logs/sources/ep1003.html
+  curl -sS -L https://erdosproblemaday.com/problem/1003       -o logs/sources/epad1003.html
+  curl -sS -L https://erdosproblemaday.com/report/1003        -o logs/sources/report1003.html
+  curl -sS -L https://erdosproblemaday.com/submission/gudrtb  -o logs/sources/sub_gudrtb.html
+  curl -sS -L https://oeis.org/A001274                        -o logs/sources/oeis_A001274.html
+  curl -sS -L https://oeis.org/A001274/b001274.txt            -o results/oeis_b001274.txt
+  curl -sS -L https://raw.githubusercontent.com/rolottr/erdos-1003-totient-radical-frontier/main/{README.md,out_a.json,out_b.json,verify.py,solve1003_a.cpp}
+
+Build (GMP from /home/linuxbrew/.linuxbrew):
+  g++ -O3 -march=native -funroll-loops -I/home/linuxbrew/.linuxbrew/include \
+      -L/home/linuxbrew/.linuxbrew/lib -Wl,-rpath,/home/linuxbrew/.linuxbrew/lib \
+      -o code/search1003 code/search1003.cpp -lgmp
+  g++ -O3 -march=native -funroll-loops -I/home/linuxbrew/.linuxbrew/include \
+      -L/home/linuxbrew/.linuxbrew/lib -Wl,-rpath,/home/linuxbrew/.linuxbrew/lib \
+      -o independent_verification/search_band independent_verification/search_band.cpp -lgmp
+
+Run primary exhaustive base-2 search (all 6 radicals, O <= 10^85):
+  /usr/bin/time -v nice -n 10 ./code/search1003 85 results/primary_1e85.json 2 4000 128 \
+      > logs/primary_1e85.out 2> logs/primary_1e85.err
+Observed resource lines (logs/primary_1e85.err):
+  User time (seconds): 552.97
+  System time (seconds): 0.57
+  Elapsed (wall clock) time: 9:42.01
+  Maximum resident set size (kbytes): 4392
+  Exit status: 0
+
+Run independent base-3 search over new band (10^80, 10^85]:
+  /usr/bin/time -v nice -n 10 ./independent_verification/search_band 80 85 \
+      results/independent_band_80_85.json \
+      > logs/independent_band_80_85.out 2> logs/independent_band_80_85.err
+Observed resource lines (logs/independent_band_80_85.err):
+  User time (seconds): 146.46
+  Elapsed (wall clock) time: 2:26.55
+  Maximum resident set size (kbytes): 4924
+  Exit status: 0
+
+Build result tables and machine summary:
+  python3 code/make_results.py > logs/make_results.out 2>&1
+
+Independent verification:
+  nice -n 10 python3 independent_verification/verify.py > logs/verify.log 2>&1
+  (exit 0; logs/verify.log ends "RESULT: ALL CHECKS PASSED (elapsed=1.56s)")
+
+Manifest:
+  cd /home/alexis/Documentos/git/General/erdos/1003 && \
+    find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256 && \
+    sha256sum -c manifest.sha256
