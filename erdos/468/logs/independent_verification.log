@@ -1,0 +1,34 @@
+== 1. OEIS A387502/A387503 literal check (n<=10000) ==
+ok: literal a(1..10000) matches OEIS A387502
+ok: literal partial sums match OEIS A387503
+== 2. Self-test extend468 at T=200000, W=20000, X=400000 ==
+ok: stored selftest a-values match literal definition byte for byte
+ok: selftest summary sum=16338 zeros=10636 max=22 at 214200
+ok: selftest summary file consistent
+== 3. Main interval result file ==
+ok: a_values.bin length is 1000000 == 1000000
+ok: a_values.bin sha256=141188e8a4c2f3fa29facfb32eb80db2e679d141aac87d10f525881fada15324 matches summary
+ok: sum_a=769530 matches summary
+ok: zeros=560362 matches summary
+ok: max_a=45 matches summary
+ok: max_n=4000399200 matches summary
+ok: histogram matches a_values.bin
+ok: no value exceeds frontier max 81 (no new global record claimed)
+ok: pi in interval=45166 matches summary
+ok: zero-debut primes in interval=24702 matches summary
+== 4. Published checkpoint matches in main log ==
+ok: checkpoint n=1000000 U=811945 R=676495 PASS recorded
+ok: checkpoint n=10000000 U=7969334 R=6696147 PASS recorded
+ok: checkpoint n=100000000 U=78543929 R=66416200 PASS recorded
+ok: checkpoint n=1000000000 U=776649757 R=660062620 PASS recorded
+ok: final CHECKPOINTS_PASS recorded
+== 5. Independent literal brute at T=10^8 ==
+ok: independent C brute log records exact MATCH
+ok: 1e8 verification interval file has 100000 bytes
+ok: 1e8 interval summary matches brute log
+== 6. Frontier ==
+ok: frontier bound is 4e9
+ok: new interval strictly beyond 4e9 frontier
+ok: problem 468 has RAW rows and is not in NOORIG
+
+ALL INDEPENDENT CHECKS PASSED

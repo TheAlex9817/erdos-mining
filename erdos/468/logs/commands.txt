@@ -1,0 +1,68 @@
+Commands, environment and versions for erdos/468
+Date (UTC): 2026-12-25 (work 20:59–22:45 UTC)
+Host/kernel: Linux 7.3.8-200.fc44.x86_64 x86_64
+Compiler: gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+Python: Python 3.15.3
+Limits obeyed: single thread, nice -n 10, <1 GB RAM, no file >100 MB,
+scratch confined to /tmp/opencode/468, writes only in erdos/468 and scratch.
+
+1. Live source fetch (all HTTP 200; bodies hashed in logs/source_checks.log):
+   curl -sS -m 30 -L https://www.erdosproblems.com/468 -o erdosproblems_468.html
+   curl -sS -m 30 -L https://erdosproblemaday.com/problem/468 -o erdosproblemaday.com_problem_468.html
+   curl -sS -m 30 -L https://erdosproblemaday.com/submission/twn379 -o sub_twn379.html
+   curl -sS -m 30 -L https://erdosproblemaday.com/submission/wggs4t -o sub_wggs4t.html
+   curl -sS -m 30 -L https://erdosproblemaday.com/submission/ty4w37 -o sub_ty4w37.html
+   curl -sS -m 30 -L https://mathmining.xyz/ -o mathmining.xyz_.html
+   curl -sS -m 30 -L https://oeis.org/A387502 -o oeis.org_A387502.html
+   curl -sS -m 30 -L https://oeis.org/A387502/b387502.txt -o b387502.txt
+   curl -sS -m 30 -L https://oeis.org/A387503 -o oeis.org_A387503.html
+   curl -sS -m 30 -L https://oeis.org/A387503/b387503.txt -o b387503.txt
+   curl -sS -m 30 -L https://oeis.org/A167485 -o oeis.org_A167485.html
+   curl -sS -m 30 -L https://oeis.org/A167485/b167485.txt -o b167485.txt
+   (Also fetched raw GitHub summaries of jartox11 and rolottr for frontier context.)
+
+2. Compile:
+   cd /tmp/opencode/468
+   gcc -O3 -march=native -std=c11 -o extend468 /home/alexis/Documentos/git/General/erdos/468/code/extend468.c -lm
+   gcc -O3 -march=native -std=c11 -o brute_interval /home/alexis/Documentos/git/General/erdos/468/code/brute_interval.c -lm
+
+3. Main computation (single thread, nice -n 10; rerun with fixed internal
+   SHA-256 finalization; identical bytes to the 11m13s first run):
+   cd /tmp/opencode/468
+   /usr/bin/time -v nice -n 10 ./extend468 4000000000 1000000 6000000000 \
+       /home/alexis/Documentos/git/General/erdos/468/results 0 \
+       > /home/alexis/Documentos/git/General/erdos/468/logs/main_run.log \
+       2> /home/alexis/Documentos/git/General/erdos/468/logs/main_run.err
+   Observed: exit 0; wall 10:00.03; user 598.46 s; max RSS 806,000 KB
+   (787.1 MiB); checkpoints 1e6/1e7/1e8/1e9 PASS; SHA256_A =
+   141188e8a4c2f3fa29facfb32eb80db2e679d141aac87d10f525881fada15324.
+
+4. Small and medium independent checks:
+   cd /tmp/opencode/468
+   ./extend468 200000 20000 400000 selftest_out 0 \
+       > /home/alexis/Documentos/git/General/erdos/468/results/selftest_summary.txt
+   # stored results/selftest_interval_a.bin from selftest_out/a_values.bin
+   ./extend468 6000000 50000 8500000 out6e6 0 \
+       > /home/alexis/Documentos/git/General/erdos/468/logs/verify_6e6_extend.log 2>&1
+   ./brute_interval 6000000 50000 out6e6/a_values.bin \
+       > /home/alexis/Documentos/git/General/erdos/468/logs/verify_6e6_brute.log 2>&1
+   ./extend468 100000000 100000 6000000000 out1e8 0 \
+       > .../logs/verify_1e8_extend.log 2> .../logs/verify_1e8_extend.err
+   ./brute_interval 100000000 100000 \
+       /home/alexis/Documentos/git/General/erdos/468/results/verify_1e8_interval_a.bin \
+       > .../logs/verify_1e8_brute.log 2>&1
+   # Both brute checks end in MATCH; 1e8 brute: 28.3 s, max RSS 442,884 KB.
+   (creates stored results/verify_1e8_interval_a.bin, SHA-256
+    632e8f975b771ec3eefa0b3d0875d5350bfb04d17d664eae922e21db902647b2)
+
+5. Offline independent verification:
+   cd /home/alexis/Documentos/git/General/erdos/468
+   /usr/bin/time -v nice -n 10 python3 verify.py \
+       > logs/independent_verification.log 2> logs/independent_verification.err
+   Observed: exit 0; 1.00 s; max RSS 32,484 KB; ends
+   "ALL INDEPENDENT CHECKS PASSED".
+
+6. Manifest:
+   cd /home/alexis/Documentos/git/General/erdos/468
+   find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+   sha256sum -c manifest.sha256

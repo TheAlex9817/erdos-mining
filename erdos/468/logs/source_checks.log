@@ -1,0 +1,61 @@
+Erdős #468 live frontier / source checks
+Accessed 2026-12-25 (UTC), from /tmp/opencode/468 scratch; curl -sS -m 30 -L.
+
+Fetches (HTTP 200 for all; SHA-256 of saved bodies):
+  https://www.erdosproblems.com/468 -> erdosproblems_468.html sha256=2bd3b4e76014ece2b125f288e5874af3f25c49f678afc249879e47643ebae304 bytes=28596
+  https://erdosproblemaday.com/problem/468 -> erdosproblemaday.com_problem_468.html sha256=3dd2c15ad3bd29605cb7590ec69837b78132d09236cf32ef9a49ffc10b1349c4 bytes=56783
+  https://erdosproblemaday.com/submission/twn379 -> sub_twn379.html sha256=5e56010a1d8510565424a891b03a7b7481dece7c722b7ebd5d64f181c1cf2427 bytes=54692
+  https://erdosproblemaday.com/submission/wggs4t -> sub_wggs4t.html sha256=525d37f15512ebf5e628545e5d586bce2c0e7a302b9c948e344ef4ba44d39048 bytes=55310
+  https://erdosproblemaday.com/submission/ty4w37 -> sub_ty4w37.html sha256=4d42eacb9edcaa2e331f5f8b28cbfbe8456b051bd95264bc93aae79f5bcda9e6 bytes=57017
+  https://mathmining.xyz/ -> mathmining.xyz_.html sha256=c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d bytes=484856
+  https://oeis.org/A387502 -> oeis.org_A387502.html sha256=10475b1338610ff5c6417fe06a635d3d65e20a005b48da99ed72706834498713 bytes=20674
+  https://oeis.org/A387502/b387502.txt -> b387502.txt sha256=9efc67f6bdc0da154c049e3e63b20dd8586cd07248fbeb4de0ed7d5ca625881f bytes=68908
+  https://oeis.org/A387503 -> oeis.org_A387503.html sha256=464ed4da8603b15d339512bab5049980cacafc899963514f8f2721bdcfdf51f9 bytes=19918
+  https://oeis.org/A387503/b387503.txt -> b387503.txt sha256=e122e5d977a41b1fcf97bccf7b5365c3ad1e1b6fbaed5e9c0c46069f6084b0ce bytes=97689
+  https://oeis.org/A167485 -> oeis.org_A167485.html sha256=38b69af73eb201d88786dbdc166dd5e49bc4b55e93a2afefb0378a60d9c2b953 bytes=20445
+  https://oeis.org/A167485/b167485.txt -> b167485.txt sha256=c2d71d097b93d7b940f2030da19c2a5f05de570941de61307d603c28c82f985e bytes=219475
+
+== erdosproblems.com/468 statement ==
+For any n let D_n be the set of sums of the shape d_1, d_1+d_2, d_1+d_2+d_3, ... where 1<d_1<d_2<... are the divisors of n. What is the size of D_n \ union_{m<n} D_m? If f(N) is the minimal n such that N in D_n then is it true that f(N)=o(N)? Perhaps just for almost all N?
+Page lists tags number theory/divisors, Formalised statement? Yes, OEIS A167485, A387502, A387503, 0 proof claims, 1 comment. [ErGr80].
+
+== erdosproblemaday.com/problem/468 ==
+Status OPEN; 'database updated 2025-08-31'; 'No proof or disproof is known, and it isn't known whether a finite computation could settle it.'
+Attempts listed (3):
+  WORKING REPORT by site 2026-07-28/PARTIAL: mean bound sum_{n<=x}|D'_n| <= (2*pi/sqrt(3)) x; certified all values through 1e6, records 25,29,32 at 240240,277200,942480.
+  twn379 | Erdős #468 | 2026-12-25 | Nicolas Fernando Martini | claimed PARTIAL | verdict PARTIAL
+  wggs4t | Erdős #468 | 2026-12-25 | Javi Lopez | claimed PARTIAL | verdict VERIFIED
+  ty4w37 | Erdős #468 | 2026-12-23 | jartox11 | claimed PARTIAL | verdict VERIFIED
+
+== erdosproblemaday.com submission twn379 (current census frontier claim) ==
+Claim: counts a(n) of new divisor prefix sums for every n <= 4*10^9; new records a(1,396,755,360)=73 and a(2,327,925,600)=81.
+U(4e9)=3,088,889,078; Z(4e9)=2,234,146,092; Zp(4e9)=104,049,805; pi(4e9)=189,961,812;
+max_{n<=4e9}(sigma(n)-1)=20,473,689,599; byte-stream SHA256 a(1..4e9)=c8a99bfc9ad4afa104e830426fc366655b5e87f87c69778c84495db6d42ca337.
+Checkpoints: 1e9 SHA ccd40bd439d7cb474907f6b5524534d12fd6b814f55c8bea36c25997a144f0c6 (matches ty4w37); 1e9 U=776,649,757, Z=555,640,762, max=68 at 563,603,040, maxsum=5,079,674,879.
+Site review verdict PARTIAL, 2026-12-25: 'committed results are consistent and match the verified data to 10^9; the new range up to 4*10^9 was not rerun.' Repository rolottr/erdos-468-divisor-prefix-census-4e9 at a9b19fc.
+
+== erdosproblemaday.com submission ty4w37 (verified baseline) ==
+VERIFIED 2026-12-23 jartox11: exact a(n) for every n<=10^9. SHA256 a(1..10^9)=ccd40bd4...4f0c6; U(1e9)=776,649,757; Z=555,640,762; max=68 at 563,603,040.
+Checkpoints from repository summary: U(1e6)=811945, U(1e7)=7969334, U(1e8)=78543929, U(1e9)=776649757; R(1e6)=676495, R(1e7)=6696147, R(1e8)=66416200, R(1e9)=660062620.
+Record list to 1e9 (from jartox11 WRITEUP): 2:1, 12:3, 36:4, 144:6, 336:7, 1320:8, 1980:10, 5040:12, 8400:16, 25200:22, 75600:24, 240240:25, 277200:29, 942480:32, 2827440:33, 3603600:36, 6224400:37, 7207200:39, 17907120:41, 18673200:42, 20420400:43, 32432400:44, 35380800:46, 56019600:53, 74692800:57, 216770400:61, 563603040:68.
+
+== erdosproblemaday.com submission wggs4t ==
+VERIFIED 2026-12-25 Javi Lopez: asymptotic lower bound for number of n in [t/2,t] with a(n) >= c sqrt(log t)/(log log t)^(e^gamma - 1/2), improving Zhang; first question only, no exact frontier beyond 4e9.
+
+== mathmining.xyz RAW / NOORIG ==
+RAW entries: 1712; NOORIG entries: 160.
+RAW entries for problem 468: 3
+  ty4w37|468|2026-12-23|jartox11|PARTIAL|VERIFIED
+  wggs4t|468|2026-12-25|Javi Lopez|PARTIAL|VERIFIED
+  twn379|468|2026-12-25|Nicolas Fernando Martini|PARTIAL|PARTIAL
+NOORIG keys for the three 468 submission ids: {'ty4w37': False, 'wggs4t': False, 'twn379': False}
+Problem 468 is not in NOORIG, and no RAW submission for 468 is attributed to this workspace/agent; the three rows above are by jartox11, Javi Lopez, and Nicolas Fernando Martini.
+
+== OEIS ==
+A387502 (OFFSET 1): a(n) = number of elements of D(n) not in any D(m), m<n; first terms 0,1,1,1,1,1,1,1,1,1,0,3,1,1,1,1,0,2,...
+Comments: Erdős and Graham 1980 p.93; record indices 2,12,36,144,336,1320,1980,5040,8400,25200,75600,etc.; average first 100000 terms =0.8349; smallest m is A167485 shifted by 1.
+A387503 (OFFSET 1): a(n)=|union_{m<=n}D(m)|, partial sums of A387502; b-file has 10000 terms.
+A167485 (OFFSET 0): smallest m with n expressible as initial divisor sum of m (divisors including 1); b-file 20002 lines. Comments: 2 and 5 only zeros (conj); 'Is a(n)=o(n)?' and 'a(n) is not o(n)... limsup a(n)/n = infinity even restricted to density-1 sets (Xu)'.
+
+== Frontier summary ==
+Verified exact census through 10^9 (jartox11, ty4w37); claimed unrerun census through 4*10^9 (Martini, twn379, PARTIAL); asymptotic lower bound (Javi Lopez, wggs4t, VERIFIED); no EXACT census beyond 4*10^9 found in the checked sources. The present package adds exact a(n) for 4*10^9 < n <= 4,001,000,000 (1,000,000 consecutive terms), beyond the 4*10^9 frontier, plus exact U/R checkpoints up to 10^9 as built-in validation.

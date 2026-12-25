@@ -1,0 +1,59 @@
+{
+  "problem": 468,
+  "checked": "2026-12-25",
+  "mathmining_raw_entries": 1712,
+  "mathmining_noorig_entries": 160,
+  "mathmining_468_raw": [
+    [
+      "ty4w37",
+      "468",
+      "2026-12-23",
+      "jartox11",
+      "PARTIAL",
+      "VERIFIED"
+    ],
+    [
+      "wggs4t",
+      "468",
+      "2026-12-25",
+      "Javi Lopez",
+      "PARTIAL",
+      "VERIFIED"
+    ],
+    [
+      "twn379",
+      "468",
+      "2026-12-25",
+      "Nicolas Fernando Martini",
+      "PARTIAL",
+      "PARTIAL"
+    ]
+  ],
+  "problem_468_in_noorig": false,
+  "verified_frontier": {
+    "bound": 1000000000,
+    "submitter": "jartox11",
+    "submission": "ty4w37",
+    "sha256": "ccd40bd439d7cb474907f6b5524534d12fd6b814f55c8bea36c25997a144f0c6",
+    "U": 776649757,
+    "Z": 555640762,
+    "max_a": 68,
+    "max_n": 563603040
+  },
+  "claimed_frontier": {
+    "bound": 4000000000,
+    "submitter": "Nicolas Fernando Martini",
+    "submission": "twn379",
+    "status": "PARTIAL (new range not rerun by site)",
+    "U": 3088889078,
+    "Z": 2234146092,
+    "max_a": 81,
+    "max_n": 2327925600,
+    "sha256": "c8a99bfc9ad4afa104e830426fc366655b5e87f87c69778c84495db6d42ca337"
+  },
+  "new_interval": {
+    "lo": 4000000001,
+    "hi": 4001000000,
+    "length": 1000000
+  }
+}
