@@ -1,0 +1,15 @@
+Erdos #325 — cumulative counts f_{k,3}(X) extended to X=2*10^9 (325c).
+
+The claim
+Exact cumulative counts f_{k,3}(X) = #{ n <= X : n = a^k+b^k+c^k, 0<=a,b,c } for k=3,4,5 at X=2*10^9, extending erdos/325b (X=10^9) and OEIS b-files. New values: f_{3,3}(2e9)=201,100,244; f_{4,3}(2e9)=1,294,479; f_{5,3}(2e9)=58,512. Prefix at 1e9 matches 325b exactly: 100,735,176; 771,754; 38,945. New in (1e9,2e9]: 100,365,068; 522,725; 19,567. Counts include n=0.
+
+What we checked
+Same C++ triple enumeration and bitset count as erdos/325b, single thread nice 10, 2 GB bitset. verify.py: all 12 prior checkpoints per k up to 10^9 match erdos/325b exactly; counts nondecreasing; X=2e9 present; for each k, 60 sampled new set values (first20/last20/reservoir20) checked by independent kth-power representation search (0 failures); independent small-prefix Python implementation reproduces k=3 X=100000 count=11663. Logs/verify.log ALL CHECKS PASSED.
+
+Not checked
+No proof of density/asymptotics; only checkpoints stored not full membership list; new range verified by prefix check + 60 sampled representations per k, not a second full 2e9 enumeration.
+
+Context
+OEIS A004825 (k=3) b-file ends 85401; prior erdos/325 (1e7), erdos/325b (1e9); problem https://www.erdosproblems.com/325. Results in results/counts_k{3,4,5}_2e9.txt.
+
+claim=partial

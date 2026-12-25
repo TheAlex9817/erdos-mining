@@ -1,0 +1,4 @@
+$ g++ -O2 -std=c++17 -o code/enumerate code/enumerate.cpp
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/enumerate 3 2000000000 "" results/samples_k3_2e9.txt
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/enumerate 4 2000000000 "" results/samples_k4_2e9.txt
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/enumerate 5 2000000000 "" results/samples_k5_2e9.txt

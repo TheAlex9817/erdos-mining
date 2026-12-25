@@ -1,0 +1,10 @@
+$ python3 verify.py
+k=3 samples=60 bad=0
+k=4 samples=60 bad=0
+k=5 samples=60 bad=0
+k 3 ref checkpoints 12 new checkpoints 13 last (2000000000, 201100244)
+independent small k=3 X=100000 count=11663
+k 4 ref checkpoints 12 new checkpoints 13 last (2000000000, 1294479)
+k 5 ref checkpoints 12 new checkpoints 13 last (2000000000, 58512)
+ALL CHECKS PASSED
+elapsed=2.81 maxrss=12956
