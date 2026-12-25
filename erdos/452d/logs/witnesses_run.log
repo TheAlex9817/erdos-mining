@@ -1,0 +1,47 @@
+new max 29 count 2536455 first [7463546, 7463547, 7463548, 7463549, 7463550] last 9999996
+[
+  {
+    "n": 7463546,
+    "a": 29,
+    "witness_start": 14927064,
+    "witness_end": 14927092
+  },
+  {
+    "n": 8731773,
+    "a": 29,
+    "witness_start": 14927064,
+    "witness_end": 14927092
+  },
+  {
+    "n": 10000000,
+    "a": 29,
+    "witness_start": 14927064,
+    "witness_end": 14927092
+  },
+  {
+    "n": 5000001,
+    "a": 25,
+    "witness_start": 7319800,
+    "witness_end": 7319824
+  },
+  {
+    "n": 10000000,
+    "a": 29,
+    "witness_start": 14927064,
+    "witness_end": 14927092
+  },
+  {
+    "n": 680,
+    "a": 29,
+    "witness_start": 1332,
+    "witness_end": 1360
+  },
+  {
+    "n": 1332,
+    "a": 29,
+    "witness_start": 1332,
+    "witness_end": 1360
+  }
+]
+done
+elapsed=54.77 maxrss=299424

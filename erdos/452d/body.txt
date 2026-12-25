@@ -1,0 +1,15 @@
+Partial computational contribution to Erdos problem #452 / OEIS A400378 (extension of erdos/452c).
+
+Definition: omega(k)=number of distinct prime divisors of k; good(k) iff omega(k) > ln(ln(k)); a(n)=maximum length of a run of consecutive good integers in [n,2n].
+
+New exact values for n=5,000,001..10,000,000 (5,000,000 new values), extending OEIS b-file (n=2..101), erdos/452 (102..5000), erdos/452b (5001..1e6) and erdos/452c (1,000,001..5,000,000). New-range distribution: a(n)=25 on [5,000,001,7,463,544] (2,463,544 values); a(7,463,545)=27; a(n)=29 on [7,463,546,10,000,000] (2,536,455 values). Global maximum over 2..10,000,000 remains 29, attained at 2,537,108 indices: [680,1332] (653) plus [7,463,546,10,000,000] (2,536,455). Length-29 witness run [14,927,064,14,927,092]; length-25 witness run [7,319,800,7,319,824]. No record value beyond 29.
+
+Method: linear omega sieve to 2N, run decomposition and heap scan (same code as erdos/452c); compute 97.31 s.
+
+What we checked: independent verify.py recomputes omega by prime sieve + multiples to 20,000,000 and compares: OEIS prefix 2..101 (0 mismatches), 452 range 102..5000 (0), 452b range 5001..1e6 (0), 452c range 1,000,001..5,000,000 (0), new CSV 5,000,001..10,000,000 (0); min boundary distance 1.4887e-5 at k=1618; factorization checks of witness runs [1332,1360], [1039430,1039452], [7319800,7319824], [14927064,14927092] OK; global max 29 count 2,537,108. Logs/verify.log DONE.
+
+Not checked: range limited to 1e7; no record beyond 29; no formal proof of floating boundary beyond exhaustive gap check.
+
+Context: OEIS A400378 (https://oeis.org/A400378), prior packages erdos/452, erdos/452b, erdos/452c; problem https://www.erdosproblems.com/452. New data: 5M exact values n=5,000,001..10,000,000.
+
+claim=partial

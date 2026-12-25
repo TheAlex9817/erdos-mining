@@ -1,0 +1,14 @@
+{
+  "oeis_mismatches": 0,
+  "vs_452_mismatches": 0,
+  "vs_452b_mismatches": 0,
+  "vs_452c_csv_mismatches": 0,
+  "vs_452d_csv_mismatches": 0,
+  "min_boundary_diff": 1.4887169558219782e-05,
+  "min_boundary_k": 1618,
+  "global_max": 29,
+  "global_max_count": 2537108,
+  "global_max_first": 680,
+  "global_max_last": 10000000,
+  "runtime_sec": 93.93
+}
