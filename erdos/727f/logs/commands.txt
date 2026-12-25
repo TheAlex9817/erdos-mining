@@ -1,0 +1,3 @@
+$ g++ -O2 -std=c++17 code/search.cpp -o code/search
+$ /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ./code/search 200000000 all_k_raw.txt
+$ gzip -6 -c all_k_raw.txt > results/all_k.txt.gz && rm -f all_k_raw.txt
