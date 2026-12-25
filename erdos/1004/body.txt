@@ -1,0 +1,6 @@
+Partial computational extension of OEIS A079008 (Erdos problem 1004): smallest k such that n successive Euler phi values phi(k),...,phi(k+n-1) are all distinct. OEIS b-file has 50 terms with a(50)=4097 (checked 2026-12-25); related A079007 and A079009 checked.
+
+New exact values a(51..100):
+51:4097, 52:4097, 53:6929, 54:6929, 55:6929, 56:8827, 57:8827, 58:11479, 59:11479, 60:14130, 61:14130, 62:14130, 63:14130, 64:14130, 65:14130, 66:14130, 67:14131, 68:14427, 69:14427, 70:14437, 71:14437, 72:18755, 73:25797, 74:25797, 75:32963, 76:32963, 77:32963, 78:32963, 79:32963, 80:32963, 81:32963, 82:32963, 83:32963, 84:32963, 85:32963, 86:32963, 87:32963, 88:50896, 89:50896, 90:50896, 91:50896, 92:50896, 93:60089, 94:60089, 95:64175, 96:64175, 97:64175, 98:64175, 99:64175, 100:64175.
+
+Method: exact Euler phi sieve up to 10,000,000 plus sliding-window distinctness scan; first k found by scanning from 1 upward, so minimal. Search bound N=10,000,000; max run length 321; a(321)=9491695 within bound. Verification: prefix n=1..50 has 0 mismatches vs OEIS b-file; n=51..100 windows checked by direct phi computation (all distinct, minimality and monotonicity verified). Limitations: unresolved beyond n=321 within bound; no proof beyond exhaustive scan.

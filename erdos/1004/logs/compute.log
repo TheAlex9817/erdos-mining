@@ -1,0 +1,6 @@
+Command: nice -n 10 python3 code/compute_a079008.py 10000000
+Observed stderr: sieve_done 11.608; scan_done 24.229
+Observed: max run length (distinct phi) within bound = 321
+Observed: a(50)=4097; a(100)=64175; a(321)=9491695
+Prefix n=1..50 mismatches vs OEIS b-file: 0
+Independent verification: new values n=51..100 checked by direct phi: 0 bad; minimality failures 0; monotonic violations 0.
