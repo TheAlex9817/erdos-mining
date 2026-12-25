@@ -1,0 +1,2 @@
+range=100000000..101000000 primes=1671 solutions=1
+cmp result: SUBRANGE3 MATCH

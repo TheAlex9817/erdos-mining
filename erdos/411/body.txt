@@ -1,0 +1,12 @@
+Claim: partial. Computed all exact solutions m to phi(m)+phi(m+phi(m))=m for 1 <= m <= 2^27 = 134,217,728.
+
+Documented frontier: OEIS A383044 b-file has 123 terms, last a(123)=16777216=2^24 (checked 2026-12-25); Erdős problem #411 asks the equivalent iterated-function condition. Sources: https://oeis.org/A383044, https://oeis.org/A383044/b383044.txt, https://www.erdosproblems.com/411.
+
+Method: exact C phi sieve to 2*limit, then scan all m. Runtime 18.483 s; max RSS 1,050,068 KB; one thread; nice 10. Found 141 solutions in range. Prefix 1..123 matches the OEIS b-file with 0 mismatches; 123rd solution is 16777216.
+
+New terms beyond 2^24 (18):
+18350080, 20971520, 24641536, 25165824, 29360128, 33554432, 36700160, 41943040, 49283072, 50331648, 58720256, 67108864, 73400320, 83886080, 98566144, 100663296, 117440512, 134217728.
+
+Independent verification: PARI/GP direct factorization gives phi(m)+phi(m+phi(m))=m for all 18 new terms. Independent trial-division checks of subranges [16777216,18777216], [100000000,101000000], and [133217728,134217728] match the sieve. All new terms fit the empirically observed families 2^k, 2^k*3, 2^k*5, 2^k*7, 2^k*5*7, 2^k*47; this is not proven.
+
+Limitations: finite range only; no proof of completeness beyond 2^27 or of the observed families.

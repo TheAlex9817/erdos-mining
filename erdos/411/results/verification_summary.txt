@@ -1,0 +1,5 @@
+OEIS A383044 b-file prefix 1..123: 0 mismatches; 123rd solution is 16777216.
+Computed solutions in [1,134217728]: 141.
+New solutions beyond 16777216: 18.
+Independent PARI/GP direct factorization: all 18 new terms OK=1.
+Independent trial-division subrange checks: [16777216,18777216], [100000000,101000000], [133217728,134217728] all match.
