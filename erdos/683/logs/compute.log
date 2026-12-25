@@ -1,0 +1,13 @@
+n=500 done, time=0.2
+n=1000 done, time=0.9
+n=1500 done, time=2.1
+n=2000 done, time=3.8
+n=2500 done, time=6.0
+n=3000 done, time=8.7
+n=3500 done, time=12.0
+n=4000 done, time=15.7
+n=4500 done, time=20.0
+n=5000 done, time=24.8
+DONE total_pairs 6250000 min_c 0.46497352071792686 pair (10, 3, 5)
+sylvester exc count (capped) 0
+time 24.853699445724487
