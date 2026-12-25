@@ -1,0 +1,6 @@
+$ g++ -O2 -std=c++17 code/compute.cpp -o code/compute
+$ g++ -O2 -std=c++17 code/verify_indep.cpp -o code/verify_indep
+$ (cd /tmp/opencode/976e && /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 .../976e/code/compute 200000000)
+N=200000000 primes=11078937 records=7605409 last F=39999988000000901
+elapsed=490.40 maxrss=3367536
+$ gzip -6 -c /tmp/opencode/976e/records.csv > results/records.csv.gz
