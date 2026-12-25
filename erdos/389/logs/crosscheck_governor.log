@@ -1,0 +1,62 @@
+# Governor-sieve cross-check (e389_sieve_reference.c, Leandre Jack; -t 1)
+### e389_sieve 2 7 100 -t 1
+RESULT n=2 N=15 k=14
+RESULT n=3 N=15 k=13
+TIME 0.0 s
+### e389_sieve 4 211 1000 -t 1
+RESULT n=4 N=460 k=457
+RESULT n=5 N=460 k=456
+TIME 0.0 s
+### e389_sieve 6 991 5000 -t 1
+RESULT n=6 N=2480 k=2475
+RESULT n=7 N=2480 k=2474
+TIME 0.0 s
+### e389_sieve 6 2481 5000 -t 1
+RESULT n=6 N=3478 k=3473
+RESULT n=7 N=3478 k=3472
+TIME 0.0 s
+### e389_sieve 8 8179 100000 -t 1
+RESULT n=8 N=40922 k=40915
+RESULT n=9 N=44255 k=44247
+TIME 0.1 s
+### e389_sieve 10 45154 200000000 -t 1
+RESULT n=10 N=185889 k=185880
+RESULT n=11 N=185889 k=185879
+TIME 0.8 s
+### e389_sieve 12 3648842 1000000000 -t 1
+n=12..13 h=6 primes<=200000: 17984 striders=6607 bigpows=3692 rules=1 threads=1 (0.0s setup)
+sieve done: chunks=1 candidates=131252 (1.0s)
+RESULT n=12 N=3953080 k=3953069
+RESULT n=13 N=3953080 k=3953068
+TIME 1.0 s
+### e389_sieve 14 7979091 1000000000 -t 1
+n=14..15 h=7 primes<=200000: 17984 striders=6607 bigpows=3692 rules=1 threads=1 (0.0s setup)
+sieve done: chunks=1 candidates=37549 (1.0s)
+RESULT n=14 N=9345089 k=9345076
+RESULT n=15 N=9345089 k=9345075
+TIME 1.0 s
+### e389_sieve 16 58068878 5000000000 -t 1
+n=16..17 h=8 primes<=200000: 17984 striders=6607 bigpows=7864 rules=1 threads=1 (0.0s setup)
+sieve done: chunks=1 candidates=7002 (1.0s)
+RESULT n=16 N=101130029 k=101130014
+RESULT n=17 N=101130029 k=101130013
+TIME 1.0 s
+### e389_sieve 18 255278313 5000000000 -t 1
+n=18..19 h=9 primes<=200000: 17984 striders=6607 bigpows=7864 rules=1 threads=1 (0.0s setup)
+sieve done: chunks=2 candidates=2143 (1.0s)
+RESULT n=18 N=339949252 k=339949235
+RESULT n=19 N=339949252 k=339949234
+TIME 1.0 s
+### e389_sieve 20 1019547845 30000000000 -t 1
+n=20..21 h=10 primes<=245224: 21649 striders=6607 bigpows=25553 rules=1 threads=1 (0.0s setup)
+sieve done: chunks=110 candidates=50290 (45.0s)
+RESULT n=20 N=8349439770 k=8349439751
+RESULT n=21 N=8349439770 k=8349439750
+TIME 45.0 s
+### e389_sieve 22 17609764995 40000000000 -t 1
+n=22..23 h=11 primes<=283081: 24687 striders=6607 bigpows=30028 rules=1 threads=1 (0.0s setup)
+progress: all N < 27139223683 covered (159 M/s, 1.0 min, chunks 142/334)
+sieve done: chunks=255 candidates=4127 (117.0s)
+RESULT n=22 N=34716149212 k=34716149191
+RESULT n=23 N=34716149212 k=34716149190
+TIME 117.0 s

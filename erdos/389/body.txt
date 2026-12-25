@@ -1,0 +1,80 @@
+The claim
+Exact second-smallest witnesses k_2(n) for Erdős problem #389 for 1<=n<=21,
+where a witness is a pair (n,k) with n(n+1)...(n+k-1) | (n+k)...(n+2k-1):
+n:   1    2  3    4    5     6    7     8     9      10      11
+k2:  2   14 13  457  456  3473 2474  40915 44247  185880  185879
+n:   12       13       14      15      16         17         18
+k2:  3953069  3953068  9345076 9345075 101130014  101130013  339949235
+n:   19         20          21
+k2:  339949234  8349439751  8349439750
+(Equivalently N_2 = n+k_2-1: 2,15,15,460,460,3478,2480,40922,44255,
+185889,185889,3953080,3953080,9345089,9345089,101130029,101130029,
+339949252,339949252,8349439770,8349439770.)
+The first-minimal values k_1(n) for n<=21 agree with OEIS A375071 and are
+not new. The second values for n=6..21 were not found in the checked live
+sources; n=2..5 match examples posted on the erdosproblems forum by
+old-bielefelder (2025-12-19), and n=1 is trivial. n=22,23 second values
+(34716149191, 34716149190; N=34716149212) are published by Leandre Jack
+(2026-09) and are independently reproduced here with the public governor
+sieve and exact arithmetic, but not re-scanned over their full 1.71e10
+interval by the independent exact scanner.
+
+What we checked
+- Live frontier fetched 2026-12-25: mathmining.xyz RAW has the single 389
+  row s4824x|389|2026-12-20|David Balsa|PARTIAL|VERIFIED; 389 is not in
+  NOORIG and there is no thealex9817 row. erdosproblemaday.com/problem/389
+  lists only submission s4824x, which recomputes k_min for n<=21 (already
+  in OEIS A375071). OEIS A375071 has 29 terms (n=1..29; exact minimality
+  known through n=29, N=18253129921842); A375077 has 16 terms, giving valid
+  #389 witnesses for n=30..35 (largest N=20021368432952099 for n=34,35;
+  forum correction: prior n=34,35 values fail at p=67). No witness is known
+  for n>=36. Minimality for n>=30 would require scans from 3.6e14 to 2.0e16.
+- Two independent exhaustive C engines: code/exact_scan.c (necessary
+  large-prime obstruction sieve: if p>a, p|N-r with 2r<a and p^2>2(N-r)
+  then D_p=-1; survivors checked exactly by factoring the h=ceil(a/2)
+  block and evaluating D_p=v_p(a!)+v_p((2N-a)!)-2v_p(N!) for every prime
+  divisor) and code/e389_sieve_reference.c (Leandre Jack's public governor
+  sieve). Both were run single-threaded, nice -n 10, <1 GB RAM.
+- exact_scan.c scanned the full interval (N_1,N_2] for every pair n=2..21
+  (n=1 checked directly: k=1,2). The n=20,21 scan covered 7,329,451,926
+  integers in 558 s single-thread and returned N_2=8349439770 for both n;
+  it agrees with the governor sieve, which also gives N_2=8349439770. All
+  smaller pairs agree across both engines; logs in logs/exact_scan.log,
+  logs/crosscheck_governor.log. Explicit failing primes at N_2-1 are in
+  results/failure_primes.tsv (e.g. p=23 for n=20,21; p=807352307 for n=22,23).
+- code/verify.py (stdlib only) independently verified: all first and second
+  witnesses for n=1..23 by Legendre valuations and Kummer carry counts;
+  explicit failing prime at N_2-1 for each n; OEIS A375071 first values for
+  n=1..21; full independent brute-force enumeration in (N_1,N_2] for n<=9;
+  scanner log entries; no file >100 MB. All checks pass (log:
+  logs/independent_verify.log).
+
+Not checked
+- No new minimal k beyond n=29; no n>=30 minimality scan was attempted.
+- No witness for n>=36 and no claim on general existence.
+- Full independent exact_scan re-scan of the 1.71e10 interval for n=22,23
+  was not run; those two rows rest on the governor sieve plus arithmetic
+  verification (they were already published).
+- k_1 minimality for n=20,21 was taken from OEIS A375071/literature, not
+  re-proved from N=1 by this package; the scans prove no witness lies
+  strictly between N_1 and N_2.
+- The recent formalisation linked from erdosproblems.com/389 claiming a
+  positive proof was not assessed; no human peer review; no Lean proof of
+  this finite computation.
+
+Context
+Erdős problem #389 (Erdős-Straus) asks whether for every n>=1 there is k>=1
+such that n(n+1)...(n+k-1) | (n+k)...(n+2k-1). With a=n-1 and N=n+k-1 the
+condition is C(2N,a)|C(2N,N). OEIS A375071 lists minimal k through n=29;
+the erdosproblems forum gives valid upper-bound witnesses through n=35.
+The forum explicitly asked for second-smallest k (old-bielefelder, 5 Feb
+2026); Leandre Jack supplied n=22,23 second values in a private scan whose
+log was not published. This package extends the exact second-witness table
+to all n<=21 with explicit witnesses, exhaustive interval scans, and
+independent arithmetic verification. URLs: https://www.erdosproblems.com/389 ;
+https://erdosproblems.com/forum/discuss/389 ;
+https://erdosproblemaday.com/problem/389 ;
+https://erdosproblemaday.com/submission/s4824x ;
+https://oeis.org/A375071 ; https://oeis.org/A375077 ;
+https://mathmining.xyz .
+claim=partial

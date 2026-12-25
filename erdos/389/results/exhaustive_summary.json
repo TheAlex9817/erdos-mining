@@ -1,0 +1,229 @@
+{
+  "method": "exact_scan.c exhaustive intervals (N1,N2], single-threaded nice -n 10",
+  "new_range": {
+    "n_first": 1,
+    "n_last": 21
+  },
+  "context_published_range": {
+    "n_first": 22,
+    "n_last": 23,
+    "source": "Leandre Jack 2026-09; reproduced with governor sieve"
+  },
+  "scan_engine_outputs": [
+    {
+      "n_line": 2,
+      "processed_integers": 9,
+      "candidates": 4,
+      "rejected": 3,
+      "seconds": 0
+    },
+    {
+      "n_line": 3,
+      "processed_integers": 9,
+      "candidates": 4,
+      "rejected": 3,
+      "seconds": 0
+    },
+    {
+      "n_line": 4,
+      "processed_integers": 250,
+      "candidates": 26,
+      "rejected": 25,
+      "seconds": 0
+    },
+    {
+      "n_line": 6,
+      "processed_integers": 1490,
+      "candidates": 44,
+      "rejected": 43,
+      "seconds": 0
+    },
+    {
+      "n_line": 6,
+      "processed_integers": 998,
+      "candidates": 18,
+      "rejected": 17,
+      "seconds": 0
+    },
+    {
+      "n_line": 8,
+      "processed_integers": 36077,
+      "candidates": 213,
+      "rejected": 211,
+      "seconds": 0
+    },
+    {
+      "n_line": 10,
+      "processed_integers": 140736,
+      "candidates": 230,
+      "rejected": 229,
+      "seconds": 0
+    },
+    {
+      "n_line": 12,
+      "processed_integers": 304239,
+      "candidates": 186,
+      "rejected": 185,
+      "seconds": 0
+    },
+    {
+      "n_line": 14,
+      "processed_integers": 1365999,
+      "candidates": 202,
+      "rejected": 201,
+      "seconds": 0
+    },
+    {
+      "n_line": 16,
+      "processed_integers": 43061152,
+      "candidates": 2085,
+      "rejected": 2084,
+      "seconds": 3
+    },
+    {
+      "n_line": 18,
+      "processed_integers": 84670940,
+      "candidates": 1272,
+      "rejected": 1271,
+      "seconds": 5
+    },
+    {
+      "n_line": 20,
+      "processed_integers": 7329891926,
+      "candidates": 34703,
+      "rejected": 34702,
+      "seconds": 558
+    }
+  ],
+  "witnesses_logged": [
+    {
+      "n": 2,
+      "N": 15,
+      "k": 14
+    },
+    {
+      "n": 3,
+      "N": 15,
+      "k": 13
+    },
+    {
+      "n": 4,
+      "N": 460,
+      "k": 457
+    },
+    {
+      "n": 5,
+      "N": 460,
+      "k": 456
+    },
+    {
+      "n": 6,
+      "N": 2480,
+      "k": 2475
+    },
+    {
+      "n": 7,
+      "N": 2480,
+      "k": 2474
+    },
+    {
+      "n": 6,
+      "N": 3478,
+      "k": 3473
+    },
+    {
+      "n": 8,
+      "N": 40922,
+      "k": 40915
+    },
+    {
+      "n": 9,
+      "N": 44255,
+      "k": 44247
+    },
+    {
+      "n": 10,
+      "N": 185889,
+      "k": 185880
+    },
+    {
+      "n": 11,
+      "N": 185889,
+      "k": 185879
+    },
+    {
+      "n": 12,
+      "N": 3953080,
+      "k": 3953069
+    },
+    {
+      "n": 13,
+      "N": 3953080,
+      "k": 3953068
+    },
+    {
+      "n": 14,
+      "N": 9345089,
+      "k": 9345076
+    },
+    {
+      "n": 15,
+      "N": 9345089,
+      "k": 9345075
+    },
+    {
+      "n": 16,
+      "N": 101130029,
+      "k": 101130014
+    },
+    {
+      "n": 17,
+      "N": 101130029,
+      "k": 101130013
+    },
+    {
+      "n": 18,
+      "N": 339949252,
+      "k": 339949235
+    },
+    {
+      "n": 19,
+      "N": 339949252,
+      "k": 339949234
+    },
+    {
+      "n": 20,
+      "N": 8349439770,
+      "k": 8349439751
+    },
+    {
+      "n": 21,
+      "N": 8349439770,
+      "k": 8349439750
+    }
+  ],
+  "largest_independent_scan": {
+    "n": "20 and 21",
+    "interval": [
+      1019547845,
+      8349439771
+    ],
+    "processed_integers": 7329891926,
+    "candidates_passing_obstruction": 34703,
+    "rejected_by_exact_check": 34702,
+    "seconds": 558,
+    "witness_N_both": 8349439770
+  },
+  "independent_python_verification": {
+    "log": "logs/independent_verify.log",
+    "result": "PASS",
+    "checks": [
+      "OEIS A375071 first values n=1..21",
+      "all first/second witnesses n=1..23 by Legendre + Kummer cross-check",
+      "explicit failing prime at N2-1",
+      "full brute force (N1,N2] for n<=9",
+      "scan log witnesses",
+      "file size <100MB"
+    ]
+  }
+}

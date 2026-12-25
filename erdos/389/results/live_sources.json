@@ -1,0 +1,39 @@
+{
+  "fetched_utc": "2026-12-25T21:12:48Z",
+  "mathmining": {
+    "url": "https://mathmining.xyz",
+    "http_status": 200,
+    "bytes": 484856,
+    "sha256": "c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d",
+    "raw_rows_total": 1712,
+    "raw_rows_389": [
+      "s4824x|389|2026-12-20|David Balsa|PARTIAL|VERIFIED"
+    ],
+    "noorig_key_count": 160,
+    "389_in_noorig": false,
+    "thealex9817_rows_389": []
+  },
+  "oeis_A375071": {
+    "url": "https://oeis.org/A375071",
+    "b_file_url": "https://oeis.org/A375071/b375071.txt",
+    "terms_n0_to_n28": "1,5,4,207,206,2475,984,8171,8170,45144,45143,3648830,3648829,7979077,7979076,58068862,58068861,255278295,255278294,1019547825,1019547824,17609764973,17609764972,1070858041562,1070858041561,5048891644621,5048891644620,18253129921815,18253129921814",
+    "extension_note": "a(0..28): n=1..29 exact minimal k; a(27)-a(28) entered Sep 27 2026 by Leandre Jack"
+  },
+  "erdosproblems_389": {
+    "url": "https://www.erdosproblems.com/389",
+    "statement": "Is it true that for every n>=1 there is k such that n(n+1)...(n+k-1) | (n+k)...(n+2k-1)?",
+    "frontier_comment": "Forum comments record exact minimality through n=29 (N=n+k-1=18253129921842) and valid upper-bound witnesses through n=35; corrected n=34,35 witnesses k=20021368432952066 and k=20021368432952065 (N=20021368432952099).",
+    "recent_note": "Page links a conjectures.io formalisation claiming a positive proof; community database/erdosproblemaday still labels the problem open. Not used in this package."
+  },
+  "erdosproblemaday_389": {
+    "url": "https://erdosproblemaday.com/problem/389",
+    "submission": "s4824x",
+    "submission_summary": "David Balsa, 2026-12-20, PARTIAL/VERIFIED: witness criterion, independent recomputation of k_min for n<=21, certificates n<=21; values agree with OEIS A375071 and are not new.",
+    "other_attempts": "none listed for problem 389 on the page as fetched 2026-12-25"
+  },
+  "oeis_A375077": {
+    "url": "https://oeis.org/A375077",
+    "terms_n1_to_n16": "2,2480,8178,45153,3648841,7979090,101130029,339949252,1019547844,17609764994,1070858041585,5048891644646,18253129921842,359503904702190,2394789405254721,20021368432952099",
+    "relevance": "A375077 sources give valid #389 witnesses for n=30..35; a(16)=20021368432952099 yields n=34,35."
+  }
+}

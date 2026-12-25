@@ -1,0 +1,48 @@
+Commands used for the Erdős #389 package (2026-12-25 UTC)
+Hard limits respected: nice -n 10, 1 thread, <1 GB RAM, scratch in /tmp/opencode/389.
+
+Source fetches:
+  curl -sS -L --max-time 60 https://mathmining.xyz -o /tmp/opencode/389/mathmining_final.html
+  # parsed const RAW (1712 rows; one |389| row) and const NOORIG (160 keys; 389 absent)
+  curl -sS -L --max-time 30 https://oeis.org/A375071/b375071.txt -o results/oeis_A375071_b.txt
+  # live pages read via webfetch: erdosproblems.com/389, forum/discuss/389,
+  # erdosproblemaday.com/problem/389, erdosproblemaday.com/submission/s4824x,
+  # oeis.org/A375071, oeis.org/A375077, github.com/leandrejack-afk/erdos-computations/e389
+
+Build:
+  cc -O3 -march=native -std=c11 -Wall -Wextra -o code/exact_scan code/exact_scan.c -lm
+  cc -O3 -march=native -std=c11 -pthread -o code/e389_sieve code/e389_sieve_reference.c -lm
+
+New exact scans (exact_scan.c; full interval (N1,N2] for each pair):
+  nice -n 10 ./code/exact_scan 2 7 100
+  nice -n 10 ./code/exact_scan 3 7 100
+  nice -n 10 ./code/exact_scan 4 211 1000 --pair
+  nice -n 10 ./code/exact_scan 6 991 5000 --pair
+  nice -n 10 ./code/exact_scan 6 2481 5000
+  nice -n 10 ./code/exact_scan 8 8179 100000 --pair
+  nice -n 10 ./code/exact_scan 10 45154 500000 --pair
+  nice -n 10 ./code/exact_scan 12 3648842 5000000 --pair
+  nice -n 10 ./code/exact_scan 14 7979091 10000000 --pair
+  nice -n 10 ./code/exact_scan 16 58068878 102000000 --pair
+  nice -n 10 ./code/exact_scan 18 255278313 340000000 --pair
+  nice -n 10 ./code/exact_scan 20 1019547845 8349439771 --pair
+
+Cross-check with public governor sieve (single thread):
+  nice -n 10 ./code/e389_sieve 2 7 100 -t 1
+  nice -n 10 ./code/e389_sieve 4 211 1000 -t 1
+  nice -n 10 ./code/e389_sieve 6 991 5000 -t 1
+  nice -n 10 ./code/e389_sieve 6 2481 5000 -t 1
+  nice -n 10 ./code/e389_sieve 8 8179 100000 -t 1
+  nice -n 10 ./code/e389_sieve 10 45154 200000000 -t 1
+  nice -n 10 ./code/e389_sieve 12 3648842 1000000000 -t 1
+  nice -n 10 ./code/e389_sieve 14 7979091 1000000000 -t 1
+  nice -n 10 ./code/e389_sieve 16 58068878 5000000000 -t 1
+  nice -n 10 ./code/e389_sieve 18 255278313 5000000000 -t 1
+  nice -n 10 ./code/e389_sieve 20 1019547845 30000000000 -t 1
+  nice -n 10 ./code/e389_sieve 22 17609764995 40000000000 -t 1
+  # (full outputs in logs/crosscheck_governor.log)
+
+Independent verification and packaging:
+  python3 code/verify.py 2>&1 | tee logs/independent_verify.log
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256

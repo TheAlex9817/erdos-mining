@@ -1,0 +1,13 @@
+Fetched live 2026-12-25 UTC.
+- https://mathmining.xyz : HTTP 200, 484856 bytes, sha256 c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+  const RAW rows total: 1712; rows containing |389|: 1
+    s4824x|389|2026-12-20|David Balsa|PARTIAL|VERIFIED
+  const NOORIG key count: 160; 389 present: False
+  thealex9817 rows for 389: none
+- https://www.erdosproblems.com/389 : statement confirmed; OEIS A375071; forum documents
+  minimal exact k through n=29 and valid upper-bound witnesses through n=35
+  (n=34,35 corrected witnesses k=20021368432952066,20021368432952065, N=20021368432952099).
+- https://erdosproblemaday.com/problem/389 : only attempt s4824x (David Balsa, 2026-12-20,
+  PARTIAL/VERIFIED); independent recomputation of k_min for n<=21, values already in OEIS.
+- https://oeis.org/A375071/b375071.txt : 29 terms a(0..28) (n=1..29), fetched 2026-12-25.
+- https://oeis.org/A375077/b375077.txt : 16 terms a(1..16), fetched 2026-12-25.

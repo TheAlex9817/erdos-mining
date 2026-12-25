@@ -1,0 +1,2 @@
+$ cc -O3 -march=native -std=c11 -Wall -Wextra -o code/exact_scan code/exact_scan.c -lm
+$ cc -O3 -march=native -std=c11 -pthread -o code/e389_sieve code/e389_sieve_reference.c -lm

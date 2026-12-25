@@ -1,0 +1,37 @@
+loaded 23 table rows; primes up to 186332: 16868
+OEIS A375071 first values n=1..21: checked 21
+n= 1 k1=1 k2=2 N2=2 witness_ok=True N2-1_fails_at_p=None
+n= 2 k1=5 k2=14 N2=15 witness_ok=True N2-1_fails_at_p=7
+n= 3 k1=4 k2=13 N2=15 witness_ok=True N2-1_fails_at_p=7
+n= 4 k1=207 k2=457 N2=460 witness_ok=True N2-1_fails_at_p=229
+n= 5 k1=206 k2=456 N2=460 witness_ok=True N2-1_fails_at_p=229
+n= 6 k1=2475 k2=3473 N2=3478 witness_ok=True N2-1_fails_at_p=139
+n= 7 k1=984 k2=2474 N2=2480 witness_ok=True N2-1_fails_at_p=2477
+n= 8 k1=8171 k2=40915 N2=40922 witness_ok=True N2-1_fails_at_p=499
+n= 9 k1=8170 k2=44247 N2=44255 witness_ok=True N2-1_fails_at_p=137
+n=10 k1=45144 k2=185880 N2=185889 witness_ok=True N2-1_fails_at_p=46471
+n=11 k1=45143 k2=185879 N2=185889 witness_ok=True N2-1_fails_at_p=46471
+n=12 k1=3648830 k2=3953069 N2=3953080 witness_ok=True N2-1_fails_at_p=1976537
+n=13 k1=3648829 k2=3953068 N2=3953080 witness_ok=True N2-1_fails_at_p=1976537
+n=14 k1=7979077 k2=9345076 N2=9345089 witness_ok=True N2-1_fails_at_p=7573
+n=15 k1=7979076 k2=9345075 N2=9345089 witness_ok=True N2-1_fails_at_p=7573
+n=16 k1=58068862 k2=101130014 N2=101130029 witness_ok=True N2-1_fails_at_p=11236669
+n=17 k1=58068861 k2=101130013 N2=101130029 witness_ok=True N2-1_fails_at_p=11236669
+n=18 k1=255278295 k2=339949235 N2=339949252 witness_ok=True N2-1_fails_at_p=339949243
+n=19 k1=255278294 k2=339949234 N2=339949252 witness_ok=True N2-1_fails_at_p=339949243
+n=20 k1=1019547825 k2=8349439751 N2=8349439770 witness_ok=True N2-1_fails_at_p=23
+n=21 k1=1019547824 k2=8349439750 N2=8349439770 witness_ok=True N2-1_fails_at_p=23
+n=22 k1=17609764973 k2=34716149191 N2=34716149212 witness_ok=True N2-1_fails_at_p=807352307
+n=23 k1=17609764972 k2=34716149190 N2=34716149212 witness_ok=True N2-1_fails_at_p=807352307
+scan log second WITNESS entries parsed: 20
+brute force n=2 (7..15): solutions=[15]
+brute force n=3 (7..15): solutions=[15]
+brute force n=4 (211..460): solutions=[460]
+brute force n=5 (211..460): solutions=[460]
+brute force n=6 (2481..3478): solutions=[3478]
+brute force n=7 (991..2480): solutions=[2480]
+brute force n=8 (8179..40922): solutions=[40922]
+brute force n=9 (8179..44255): solutions=[44255]
+n=1 direct product checks k=1,2 passed
+largest file checked: 69239 bytes (<100 MB: True)
+RESULT: PASS
