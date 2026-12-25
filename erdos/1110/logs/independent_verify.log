@@ -1,0 +1,23 @@
+Prefix checked 10000 terms, mismatches 0
+Witnesses checked 100000, bad 0
+minimality ok n=5000 a=648 (no repr with min>648)
+minimality ok n=10000 a=1296 (no repr with min>1296)
+minimality ok n=15000 a=1944 (no repr with min>1944)
+minimality ok n=20000 a=2592 (no repr with min>2592)
+minimality ok n=25000 a=1728 (no repr with min>1728)
+minimality ok n=30000 a=3888 (no repr with min>3888)
+minimality ok n=35000 a=2304 (no repr with min>2304)
+minimality ok n=40000 a=5184 (no repr with min>5184)
+minimality ok n=45000 a=5832 (no repr with min>5832)
+minimality ok n=50000 a=3456 (no repr with min>3456)
+minimality ok n=55000 a=4608 (no repr with min>4608)
+minimality ok n=60000 a=7776 (no repr with min>7776)
+minimality ok n=65000 a=8192 (no repr with min>8192)
+minimality ok n=70000 a=4608 (no repr with min>4608)
+minimality ok n=75000 a=5184 (no repr with min>5184)
+minimality ok n=80000 a=10368 (no repr with min>10368)
+minimality ok n=85000 a=6912 (no repr with min>6912)
+minimality ok n=90000 a=11664 (no repr with min>11664)
+minimality ok n=95000 a=8192 (no repr with min>8192)
+minimality ok n=100000 a=6912 (no repr with min>6912)
+Minimality checkpoint failures: 0
