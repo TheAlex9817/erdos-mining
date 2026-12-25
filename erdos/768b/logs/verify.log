@@ -1,0 +1,6 @@
+$ python3 verify.py
+N=10000 C++ 570 python 570
+N=100000000 C++ 609700
+new N=500000000 count=2088002 density=0.004176004000
+independent predicate sampled 100 n; new count 2088002 ALL CHECKS PASSED
+elapsed=68.45 maxrss=394608

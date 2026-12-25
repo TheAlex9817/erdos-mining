@@ -1,0 +1,2 @@
+$ g++ -O2 -std=c++17 -pthread code/count.cpp -o code/count
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/count 500000000 2
