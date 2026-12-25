@@ -1,0 +1,430 @@
+{
+  "checked_utc": "2026-12-25",
+  "source_files": {
+    "mathmining.html": {
+      "url": "https://mathmining.xyz",
+      "present": true,
+      "bytes": 484856,
+      "sha256": "c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d"
+    },
+    "erdosproblems.html": {
+      "url": "https://www.erdosproblems.com/859",
+      "present": true,
+      "bytes": 28926,
+      "sha256": "a0229fb08ccd901c71c464792d7a6783c20cb0baf4f71b8e25d5b30bd5aab16f"
+    },
+    "epday.html": {
+      "url": "https://erdosproblemaday.com/problem/859",
+      "present": true,
+      "bytes": 55454,
+      "sha256": "f4c3fac6d1aec57a83016b618f839f53fb4ea23a5ca3b5d2e65fc2b016033648"
+    },
+    "epday_report.html": {
+      "url": "https://erdosproblemaday.com/report/859",
+      "present": true,
+      "bytes": 67002,
+      "sha256": "7ffa52e5c73b457394a848ab279f115d4e8f7e6da0c61c6426367da8f473a9b2"
+    },
+    "history859.html": {
+      "url": "https://www.erdosproblems.com/history/859",
+      "present": true,
+      "bytes": 27238,
+      "sha256": "52345976f07433dec1a606a66bbcfbe055993ab2e7c60776954fa6e964c839d5"
+    },
+    "forum_proof_claims_859.html": {
+      "url": "https://www.erdosproblems.com/forum/thread/859/proof-claims",
+      "present": true,
+      "bytes": 37553,
+      "sha256": "f0ba635d7bc2c406a2817619da669b6be0cb82aac87c36ebbfa16f3f0c844c0b"
+    },
+    "formal_conjectures_859.lean": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/859.lean",
+      "present": true,
+      "bytes": 2670,
+      "sha256": "d138d9c5e92a0b0ada96c2aaac958eaf9fc06d9fa45210573caf39606bf9ef6d"
+    },
+    "oeis_search_sum_of_distinct_divisors.json": {
+      "url": "https://oeis.org/search?q=%22sum+of+distinct+divisors%22&fmt=json",
+      "present": true,
+      "bytes": 36000,
+      "sha256": "133c782c5ab67afdc23c3a0c51e85e05bd65520e02244696b0ddece81d9be59f"
+    },
+    "oeis_search_859_distinct_divisors.json": {
+      "url": "https://oeis.org/search?q=859+%22distinct+divisors%22&fmt=json",
+      "present": true,
+      "bytes": 6641,
+      "sha256": "c4061f8e7e6fe32ad789267b00d889c36e888e5d0003350f5f78b05ca60f0ef2"
+    },
+    "oeis_search_distinct_divisors_represent.json": {
+      "url": "https://oeis.org/search?q=distinct+divisors+sum+represent+t&fmt=json",
+      "present": true,
+      "bytes": 40048,
+      "sha256": "140385fd328e5c5ba6b8c3d7aa17f8ae39bd71ff72c9090427e522166666a722"
+    }
+  },
+  "mathmining": {
+    "raw_row_count": 1712,
+    "noorig_key_count": 160,
+    "rows_for_859": [],
+    "problem_859_in_noorig": false,
+    "any_noorig_key_mentions_859": [],
+    "thealex9817_rows_total": 91,
+    "thealex9817_rows_for_859": 0,
+    "has_thealex9817_ruby_for_859": false
+  },
+  "erdosproblems": {
+    "statement_present": true,
+    "asks_asymptotic": true,
+    "erdos_bounds_present": true,
+    "oeis_links": [],
+    "formal_conjectures_link": [
+      "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/859.lean"
+    ],
+    "recent_development_text": true,
+    "last_edited": "20 December 2026",
+    "proof_claims_count": 1
+  },
+  "erdosproblemaday": {
+    "title_present": true,
+    "status_open": true,
+    "database_updated": "2025-08-31",
+    "working_report_mentioned": true,
+    "report_url": "https://erdosproblemaday.com/report/859",
+    "summary_contains_partial": true
+  },
+  "erdosproblemaday_report": {
+    "parsed_entries": 50,
+    "table": {
+      "1": {
+        "M_t_size": 1,
+        "d_t": "1"
+      },
+      "2": {
+        "M_t_size": 1,
+        "d_t": "1/2"
+      },
+      "3": {
+        "M_t_size": 2,
+        "d_t": "2/3"
+      },
+      "4": {
+        "M_t_size": 2,
+        "d_t": "1/2"
+      },
+      "5": {
+        "M_t_size": 3,
+        "d_t": "7/15"
+      },
+      "6": {
+        "M_t_size": 3,
+        "d_t": "7/15"
+      },
+      "7": {
+        "M_t_size": 4,
+        "d_t": "16/35"
+      },
+      "8": {
+        "M_t_size": 5,
+        "d_t": "3/7"
+      },
+      "9": {
+        "M_t_size": 6,
+        "d_t": "17/45"
+      },
+      "10": {
+        "M_t_size": 6,
+        "d_t": "2/5"
+      },
+      "11": {
+        "M_t_size": 6,
+        "d_t": "13/33"
+      },
+      "12": {
+        "M_t_size": 7,
+        "d_t": "43/99"
+      },
+      "13": {
+        "M_t_size": 9,
+        "d_t": "6151/15015"
+      },
+      "14": {
+        "M_t_size": 10,
+        "d_t": "1087/3003"
+      },
+      "15": {
+        "M_t_size": 9,
+        "d_t": "1802/5005"
+      },
+      "16": {
+        "M_t_size": 12,
+        "d_t": "5197/15015"
+      },
+      "17": {
+        "M_t_size": 13,
+        "d_t": "555/1547"
+      },
+      "18": {
+        "M_t_size": 14,
+        "d_t": "89239/255255"
+      },
+      "19": {
+        "M_t_size": 18,
+        "d_t": "78121/230945"
+      },
+      "20": {
+        "M_t_size": 20,
+        "d_t": "552611/1616615"
+      },
+      "21": {
+        "M_t_size": 18,
+        "d_t": "1620859/4849845"
+      },
+      "22": {
+        "M_t_size": 17,
+        "d_t": "523443/1616615"
+      },
+      "23": {
+        "M_t_size": 20,
+        "d_t": "280229/780045"
+      },
+      "24": {
+        "M_t_size": 22,
+        "d_t": "3779353/10140585"
+      },
+      "25": {
+        "M_t_size": 26,
+        "d_t": "228311/676039"
+      },
+      "26": {
+        "M_t_size": 29,
+        "d_t": "5418551/16900975"
+      },
+      "27": {
+        "M_t_size": 33,
+        "d_t": "415249/1322685"
+      },
+      "28": {
+        "M_t_size": 31,
+        "d_t": "183314459/557732175"
+      },
+      "29": {
+        "M_t_size": 33,
+        "d_t": "150916721/462120945"
+      },
+      "30": {
+        "M_t_size": 40,
+        "d_t": "15890417/48474225"
+      },
+      "31": {
+        "M_t_size": 39,
+        "d_t": "11339754563/33426748355"
+      },
+      "32": {
+        "M_t_size": 44,
+        "d_t": "14555971/46881835"
+      },
+      "33": {
+        "M_t_size": 42,
+        "d_t": "152652759197/501401225325"
+      },
+      "34": {
+        "M_t_size": 39,
+        "d_t": "319916351/1055581527"
+      },
+      "35": {
+        "M_t_size": 42,
+        "d_t": "4250880551/14325749295"
+      },
+      "36": {
+        "M_t_size": 45,
+        "d_t": "31781797673/100280245065"
+      },
+      "37": {
+        "M_t_size": 53,
+        "d_t": "398932881967/1236789689135"
+      },
+      "38": {
+        "M_t_size": 54,
+        "d_t": "1850717401899/6183948445675"
+      },
+      "39": {
+        "M_t_size": 51,
+        "d_t": "74910018269/240933056325"
+      },
+      "40": {
+        "M_t_size": 53,
+        "d_t": "3356447249/10393190665"
+      },
+      "41": {
+        "M_t_size": 62,
+        "d_t": "48271207496597/152125131763605"
+      },
+      "42": {
+        "M_t_size": 61,
+        "d_t": "1337262602471/4346432336103"
+      },
+      "43": {
+        "M_t_size": 70,
+        "d_t": "93979988434347/311494317420715"
+      },
+      "44": {
+        "M_t_size": 77,
+        "d_t": "11191733479327/37987111880575"
+      },
+      "45": {
+        "M_t_size": 77,
+        "d_t": "121471016290297/436092044389001"
+      },
+      "46": {
+        "M_t_size": 78,
+        "d_t": "9806892672341/34980645271845"
+      },
+      "47": {
+        "M_t_size": 83,
+        "d_t": "1327729725833653/4455723062235445"
+      },
+      "48": {
+        "M_t_size": 86,
+        "d_t": "583986472831913/1909595598100905"
+      },
+      "49": {
+        "M_t_size": 95,
+        "d_t": "3098849400971709691/10760571195298599675"
+      },
+      "50": {
+        "M_t_size": 103,
+        "d_t": "993258048983311/3533849325221215"
+      }
+    }
+  },
+  "history": {
+    "present": true,
+    "current_revision_mentions_counterexample_claim": true
+  },
+  "forum_proof_claims": {
+    "present": true,
+    "one_proof_claim": true,
+    "poster": "conjectures.io",
+    "claims_main_asymptotic": true,
+    "submitted_by": "Thomas Bloom",
+    "submitted_date": "2026-09-27"
+  },
+  "formal_conjectures_lean": {
+    "defines_DivisorSumSet": true,
+    "main_theorem_category_research_open": true,
+    "known_bounds_theorem_sorry": true
+  },
+  "oeis": {
+    "links_from_erdosproblems_859": [],
+    "searches": {
+      "sum_of_distinct_divisors": {
+        "result_count": 10,
+        "top_results": [
+          {
+            "A": "A005153",
+            "name": "Practical numbers: positive integers m such that every k <= sigma(m) is a sum of distinct divisors of m. Also called panarithmic numbers."
+          },
+          {
+            "A": "A119347",
+            "name": "Number of distinct sums of distinct divisors of n. Here 0 (as the sum of an empty subset) is excluded from the count."
+          },
+          {
+            "A": "A030057",
+            "name": "Least number that is not a sum of distinct divisors of n."
+          },
+          {
+            "A": "A119348",
+            "name": "Triangle read by rows: row n contains, in increasing order, all the distinct sums of distinct divisors of n."
+          },
+          {
+            "A": "A237287",
+            "name": "Numbers that are not practical: positive integers n such that there exists at least one number k <= sigma(n) that is not a sum of distinct divisors of n."
+          },
+          {
+            "A": "A085491",
+            "name": "Number of ways to write n as sum of distinct divisors of n+1."
+          },
+          {
+            "A": "A085496",
+            "name": "Number of ways to write prime(n) as sum of distinct divisors of prime(n)+1."
+          },
+          {
+            "A": "A225561",
+            "name": "Largest number m such that 1, 2, ..., m can be represented as the sum of distinct divisors of n."
+          },
+          {
+            "A": "A085379",
+            "name": "Greatest prime as sum of distinct divisors of n."
+          },
+          {
+            "A": "A085380",
+            "name": "Numbers k such that (greatest prime as sum of distinct divisors of k) = (greatest prime not greater sum of divisors of k)."
+          }
+        ]
+      },
+      "859_distinct_divisors": {
+        "result_count": 3,
+        "top_results": [
+          {
+            "A": "A085499",
+            "name": "Primes p having exactly one partition into distinct divisors of p+1."
+          },
+          {
+            "A": "A085494",
+            "name": "Numbers k having exactly one partition into distinct divisors of k+1."
+          },
+          {
+            "A": "A210479",
+            "name": "Primes p with p-1 and p+1 both practical: \"Sandwich of the first kind\"."
+          }
+        ]
+      },
+      "distinct_divisors_represent_t": {
+        "result_count": 10,
+        "top_results": [
+          {
+            "A": "A225561",
+            "name": "Largest number m such that 1, 2, ..., m can be represented as the sum of distinct divisors of n."
+          },
+          {
+            "A": "A398564",
+            "name": "Triangle read by rows: T(n,k) is the greatest common divisor of the numbers of ways to form j simultaneous cross-team handshakes between teams of n and k distinct people, with each person participatin"
+          },
+          {
+            "A": "A353837",
+            "name": "Number of integer partitions of n with all distinct run-sums."
+          },
+          {
+            "A": "A353866",
+            "name": "Heinz numbers of rucksack partitions. Every prime-power divisor has a different sum of prime indices."
+          },
+          {
+            "A": "A276379",
+            "name": "Write a \"1\" for each distinct prime divisor p of n in the (pi(p) - 1)-th place, ignoring multiplicity."
+          },
+          {
+            "A": "A380518",
+            "name": "Irregular triangle read by rows: T(n,k) is the number of non-isomorphic formulas in conjunctive normal form (CNF) with n variables and k distinct clauses up to permutations of the variables and clause"
+          },
+          {
+            "A": "A380610",
+            "name": "Irregular triangle read by rows: T(n,k) is the number of non-isomorphic formulas in conjunctive normal form (CNF) with n variables and k distinct nonempty clauses up to permutations of the variables a"
+          },
+          {
+            "A": "A308437",
+            "name": "Triangle read by rows: T(n,k) = number of ways, summed over the free n-ominoes, that an n-omino with an assigned orientation can be maximally (partially) covered by k X 1 tiles."
+          },
+          {
+            "A": "A398628",
+            "name": "Square array T(n,k), n >= 0, k >= 1, read by antidiagonals: T(n,k) is the number of multiplicative perfect partitions of (p_1 * p_2 * ... * p_k)^n into parts > 1, for k distinct primes."
+          },
+          {
+            "A": "A402930",
+            "name": "Greatest common divisor of the counts of histories ending with each possible number of black balls after n moves from one white ball, where choosing one particular white ball turns it black and choosi"
+          }
+        ]
+      }
+    },
+    "specific_sequence_linked_or_found": null
+  }
+}

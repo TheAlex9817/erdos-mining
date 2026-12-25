@@ -1,0 +1,13 @@
+t=1 partitions=1 |M_t|=1 coeff_terms=1 d_t=1
+t=10 partitions=10 |M_t|=6 coeff_terms=20 d_t=2/5
+t=20 partitions=64 |M_t|=20 coeff_terms=565 d_t=552611/1616615
+t=30 partitions=296 |M_t|=40 coeff_terms=3047 d_t=15890417/48474225
+t=40 partitions=1113 |M_t|=53 coeff_terms=15656 d_t=3356447249/10393190665
+t=50 partitions=3658 |M_t|=103 coeff_terms=139700 d_t=993258048983311/3533849325221215
+inclusion-exclusion check PASS: checkpoints=8 x t=50, total_distinct_partitions=31582, max_coeff_terms=139700, seconds=29.59
+report table check PASS: all 50 exact d_t and |M_t| match
+min d_t over 1..50: t=45 value=121471016290297/436092044389001 minimizers=[45]
+wrote exact_densities.tsv and empirical_vs_exact.tsv
+counts_N100000.tsv / counts_N1000000.tsv consistency PASS
+direct boolean subset-sum check PASS: N=100000, all t=1..50, seconds=1.40
+status=PASS

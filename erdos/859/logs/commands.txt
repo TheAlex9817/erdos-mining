@@ -1,0 +1,83 @@
+Live fetch commands (HTTP 200; saved under /tmp/opencode/859/live; URLs, bytes and SHA-256 in results/live_sources.json):
+
+curl -sS -L --max-time 30 https://mathmining.xyz -o /tmp/opencode/859/live/mathmining.html
+curl -sS -L --max-time 30 https://www.erdosproblems.com/859 -o /tmp/opencode/859/live/erdosproblems.html
+curl -sS -L --max-time 30 https://erdosproblemaday.com/problem/859 -o /tmp/opencode/859/live/epday.html
+curl -sS -L --max-time 30 https://erdosproblemaday.com/report/859 -o /tmp/opencode/859/live/epday_report.html
+curl -sS -L --max-time 30 https://www.erdosproblems.com/history/859 -o /tmp/opencode/859/live/history859.html
+curl -sS -L --max-time 30 "https://www.erdosproblems.com/forum/thread/859/proof-claims" -o /tmp/opencode/859/live/forum_proof_claims_859.html
+curl -sS -L --max-time 30 https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/859.lean -o /tmp/opencode/859/live/formal_conjectures_859.lean
+curl -sS -L --max-time 30 "https://oeis.org/search?q=%22sum+of+distinct+divisors%22&fmt=json" -o /tmp/opencode/859/live/oeis_search_sum_of_distinct_divisors.json
+curl -sS -L --max-time 30 "https://oeis.org/search?q=859+%22distinct+divisors%22&fmt=json" -o /tmp/opencode/859/live/oeis_search_859_distinct_divisors.json
+curl -sS -L --max-time 30 "https://oeis.org/search?q=distinct+divisors+sum+represent+t&fmt=json" -o /tmp/opencode/859/live/oeis_search_distinct_divisors_represent.json
+
+Live parse command:
+cd /home/alexis/Documentos/git/General/erdos/859
+nice -n 10 python3 code/check_live_sources.py > logs/live_checks.log 2> logs/live_checks.err
+Exit status: 0.
+Output (logs/live_checks.log):
+mathmining RAW rows: 1712
+mathmining NOORIG keys: 160
+859 rows on mathmining: []
+859 in NOORIG keys: False
+any NOORIG value mentions 859: []
+thealex9817 rows total: 91
+thealex9817 rows for 859: 0
+has thealex9817 ruby for 859: False
+erdosproblems statement present: True
+erdosproblems OEIS links: []
+erdosproblems last edited: 20 December 2026
+epday status OPEN: True
+epday database updated: 2025-08-31
+epday report table entries parsed: 50
+forum proof claim by conjectures.io: {'present': True, 'one_proof_claim': True, 'poster': 'conjectures.io', 'claims_main_asymptotic': True, 'submitted_by': 'Thomas Bloom', 'submitted_date': '2026-09-27'}
+OEIS direct sequence link found: None
+OEIS search sum_of_distinct_divisors results: 10 top: [A005153, A119347, A030057, ...]
+OEIS search 859_distinct_divisors results: 3 top: [A085499, A085494, A210479]
+OEIS search distinct_divisors_represent_t results: 10 top: [A225561, A398564, A353837, ...]
+wrote /home/alexis/Documentos/git/General/erdos/859/results/live_sources.json
+
+Primary computation command:
+cd /home/alexis/Documentos/git/General/erdos/859
+nice -n 10 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 /usr/bin/time -v python3 code/compute_counts.py --nmax 1000000 --tmax 50 > logs/compute.log 2> logs/compute.time
+Exit status: 0; elapsed 0:12.41; maximum resident set size 41308 kbytes; user time 12.16 s.
+Output (logs/compute.log):
+sieve_done seconds=0.747 nmax=1000000 tmax=50
+checkpoint n=1000 t1=1000 t50=310
+checkpoint n=10000 t1=10000 t50=2739
+checkpoint n=20000 t1=20000 t50=5537
+checkpoint n=50000 t1=50000 t50=14040
+checkpoint n=100000 t1=100000 t50=28180
+checkpoint n=200000 t1=200000 t50=56349
+checkpoint n=500000 t1=500000 t50=140699
+checkpoint n=1000000 t1=1000000 t50=281160
+scan_done seconds=11.511 total=12.257
+wrote /home/alexis/Documentos/git/General/erdos/859/results/counts_checkpoints.tsv
+wrote results/counts_N100000.tsv
+wrote results/counts_N1000000.tsv
+wrote results/summary.json
+
+Independent verification command (different implementation):
+cd /home/alexis/Documentos/git/General/erdos/859
+nice -n 10 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 /usr/bin/time -v python3 independent_verification/verify_counts.py > logs/independent_verify.log 2> logs/independent_verify.time
+Exit status: 0; elapsed 0:31.14; maximum resident set size 59440 kbytes; user time 30.63 s.
+Output (logs/independent_verify.log, selected; full log retained):
+t=1 partitions=1 |M_t|=1 coeff_terms=1 d_t=1
+t=10 partitions=10 |M_t|=6 coeff_terms=20 d_t=2/5
+t=20 partitions=64 |M_t|=20 coeff_terms=565 d_t=552611/1616615
+t=30 partitions=296 |M_t|=40 coeff_terms=3047 d_t=15890417/48474225
+t=40 partitions=1113 |M_t|=53 coeff_terms=15656 d_t=3356447249/10393190665
+t=50 partitions=3658 |M_t|=103 coeff_terms=139700 d_t=993258048983311/3533849325221215
+inclusion-exclusion check PASS: checkpoints=8 x t=50, total_distinct_partitions=31582, max_coeff_terms=139700, seconds=29.59
+report table check PASS: all 50 exact d_t and |M_t| match
+min d_t over 1..50: t=45 value=121471016290297/436092044389001 minimizers=[45]
+wrote exact_densities.tsv and empirical_vs_exact.tsv
+counts_N100000.tsv / counts_N1000000.tsv consistency PASS
+direct boolean subset-sum check PASS: N=100000, all t=1..50, seconds=1.40
+status=PASS
+
+Manifest generation command (run from package root):
+cd /home/alexis/Documentos/git/General/erdos/859 && find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+Verification command (run after generation; output retained at /tmp/opencode/859/manifest_check.log):
+cd /home/alexis/Documentos/git/General/erdos/859 && sha256sum -c manifest.sha256
+Result: all listed files OK (exit status 0).

@@ -1,0 +1,14 @@
+sieve_done seconds=0.747 nmax=1000000 tmax=50
+checkpoint n=1000 t1=1000 t50=310
+checkpoint n=10000 t1=10000 t50=2739
+checkpoint n=20000 t1=20000 t50=5537
+checkpoint n=50000 t1=50000 t50=14040
+checkpoint n=100000 t1=100000 t50=28180
+checkpoint n=200000 t1=200000 t50=56349
+checkpoint n=500000 t1=500000 t50=140699
+checkpoint n=1000000 t1=1000000 t50=281160
+scan_done seconds=11.511 total=12.257
+wrote /home/alexis/Documentos/git/General/erdos/859/results/counts_checkpoints.tsv
+wrote results/counts_N100000.tsv
+wrote results/counts_N1000000.tsv
+wrote results/summary.json

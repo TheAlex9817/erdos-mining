@@ -1,0 +1,20 @@
+mathmining RAW rows: 1712
+mathmining NOORIG keys: 160
+859 rows on mathmining: []
+859 in NOORIG keys: False
+any NOORIG value mentions 859: []
+thealex9817 rows total: 91
+thealex9817 rows for 859: 0
+has thealex9817 ruby for 859: False
+erdosproblems statement present: True
+erdosproblems OEIS links: []
+erdosproblems last edited: 20 December 2026
+epday status OPEN: True
+epday database updated: 2025-08-31
+epday report table entries parsed: 50
+forum proof claim by conjectures.io: {'present': True, 'one_proof_claim': True, 'poster': 'conjectures.io', 'claims_main_asymptotic': True, 'submitted_by': 'Thomas Bloom', 'submitted_date': '2026-09-27'}
+OEIS direct sequence link found: None
+OEIS search sum_of_distinct_divisors results: 10 top: [{'A': 'A005153', 'name': 'Practical numbers: positive integers m such that every k <= sigma(m) is a sum of distinct divisors of m. Also called panarithmic numbers.'}, {'A': 'A119347', 'name': 'Number of distinct sums of distinct divisors of n. Here 0 (as the sum of an empty subset) is excluded from the count.'}, {'A': 'A030057', 'name': 'Least number that is not a sum of distinct divisors of n.'}]
+OEIS search 859_distinct_divisors results: 3 top: [{'A': 'A085499', 'name': 'Primes p having exactly one partition into distinct divisors of p+1.'}, {'A': 'A085494', 'name': 'Numbers k having exactly one partition into distinct divisors of k+1.'}, {'A': 'A210479', 'name': 'Primes p with p-1 and p+1 both practical: "Sandwich of the first kind".'}]
+OEIS search distinct_divisors_represent_t results: 10 top: [{'A': 'A225561', 'name': 'Largest number m such that 1, 2, ..., m can be represented as the sum of distinct divisors of n.'}, {'A': 'A398564', 'name': 'Triangle read by rows: T(n,k) is the greatest common divisor of the numbers of ways to form j simultaneous cross-team handshakes between teams of n and k distinct people, with each person participatin'}, {'A': 'A353837', 'name': 'Number of integer partitions of n with all distinct run-sums.'}]
+wrote /home/alexis/Documentos/git/General/erdos/859/results/live_sources.json
