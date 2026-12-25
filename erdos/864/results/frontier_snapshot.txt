@@ -1,0 +1,46 @@
+Frontier snapshot accessed 2026-12-25 (UTC); exact fetch times/hashes in logs/frontier_fetch.txt.
+
+1. https://oeis.org/A389182 and https://oeis.org/A389182/b389182.txt
+   - Live b-file has 158 terms, n=1..158, ending a(158)=20.
+   - a(69..80)=14; a(81..85)=15; a(86..106)=16; a(107..116)=17;
+     a(117..134)=18; a(135..152)=19; a(153..158)=20.
+   - Note: prompt text said the b-file ended at a(158)=14; this is stale:
+     the fetched live b-file has a(158)=20 and a(158)=14 is not a value in
+     the live file (14 is the block a(69)..a(80)).
+   - OEIS page last modified Dec 25 2026 15:05 EST.  Credits: terms 1..100
+     Alper Ferudun; 101..117 Kevin Russell; 118..153 Patrick White; b-file
+     table 1..158 Chimdindu Denalex Orakwue (terms 154..158 per xa63rk).
+
+2. https://www.erdosproblems.com/864 and /forum/discuss/864
+   - Statement of Erdos-Freud; comments cite teorth/erdosproblems issue 143
+     for extremizers through N=69 and Desmond Weisenberg's sqrt(2) bound.
+   - Asymptotic question remains open.
+
+3. https://erdosproblemaday.com/problem/864 and /report/864 (2026-08-12)
+   - Database status OPEN (updated 2025-08-31).
+   - Working report gives exact F(101..106)=16, F(107..116)=17,
+     F(117..134)=18, F(135..152)=19, F(153)=20, with reflected-core
+     exhaustive counts through diameter 151.
+   - Submissions:
+     * abdjt6 (Victor Gomez Estevez, 2026-12-20; VERIFIED 2026-12-21):
+       lower bounds F(169)>=21, F(192)>=22, F(217)>=23, F(232)>=24,
+       F(257)>=25, with explicit symmetric witnesses; symmetric-class least
+       N for sizes 4..25.
+     * xa63rk (Juan Beltran, 2026-12-25; VERIFIED 2026-12-25):
+       exact F(159)=...=F(168)=20 and F(169)=21; uniqueness at N=169.
+       Repository Mandrilsquad1441/erdos-resultados, erdos864/.
+     * 91imdj (David Balsa, 2026-12-25; VERIFIED 2026-12-25):
+       F(315)>=26; review notes classical construction already gives
+       F(308)>=26.  MathMining flags 91imdj NOORIG ("Una construccion
+       clasica ya lo mejora").
+     * earlier Reid Ryo Kawane partial/analytic submissions; expositions by
+       Victor Gomez.
+   - rolottr/erdos-864-near-sidon-records (2026-12-25): lower bounds
+     F(306)>=26 and F(355)>=27, ..., F(763)>=36; states exact values stop
+     at 158 (before xa63rk's exact 159..169).
+
+4. https://mathmining.xyz/
+   - Snapshot has 10 RAW rows for problem 864; the only NOORIG-flagged
+     submission id among them is 91imdj; no thealex9817 row for 864.
+   - Problem 864 block is listed as open; abdjt6 and xa63rk are VERIFIED and
+     not NOORIG-flagged.

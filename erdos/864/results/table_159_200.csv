@@ -1,0 +1,43 @@
+n,known_lower_bound,exact_value_or_blank,status,repeated_sum,reps
+159,20,20,exact (published, Beltran xa63rk 2026-12-25),166,10
+160,20,20,exact (published, Beltran xa63rk 2026-12-25),168,10
+161,20,20,exact (published, Beltran xa63rk 2026-12-25),170,10
+162,20,20,exact (published, Beltran xa63rk 2026-12-25),172,10
+163,20,20,exact (published, Beltran xa63rk 2026-12-25),174,10
+164,20,20,exact (published, Beltran xa63rk 2026-12-25),176,10
+165,20,20,exact (published, Beltran xa63rk 2026-12-25),178,10
+166,20,20,exact (published, Beltran xa63rk 2026-12-25),180,10
+167,20,20,exact (published, Beltran xa63rk 2026-12-25),182,10
+168,20,20,exact (published, Beltran xa63rk 2026-12-25),184,10
+169,21,21,exact (published, Beltran xa63rk 2026-12-25),170,11
+170,21,21,exact (this work, diameter exclusion L<=170; plus F(169)=21),172,11
+171,21,21,exact (this work, diameter exclusion L<=170; plus F(169)=21),174,11
+172,21,,lower_bound_only (upper bound open),176,11
+173,21,,lower_bound_only (upper bound open),178,11
+174,21,,lower_bound_only (upper bound open),180,11
+175,21,,lower_bound_only (upper bound open),182,11
+176,21,,lower_bound_only (upper bound open),184,11
+177,21,,lower_bound_only (upper bound open),186,11
+178,21,,lower_bound_only (upper bound open),188,11
+179,21,,lower_bound_only (upper bound open),190,11
+180,21,,lower_bound_only (upper bound open),192,11
+181,21,,lower_bound_only (upper bound open),194,11
+182,21,,lower_bound_only (upper bound open),196,11
+183,21,,lower_bound_only (upper bound open),198,11
+184,21,,lower_bound_only (upper bound open),200,11
+185,21,,lower_bound_only (upper bound open),202,11
+186,21,,lower_bound_only (upper bound open),204,11
+187,21,,lower_bound_only (upper bound open),206,11
+188,21,,lower_bound_only (upper bound open),208,11
+189,21,,lower_bound_only (upper bound open),210,11
+190,21,,lower_bound_only (upper bound open),212,11
+191,21,,lower_bound_only (upper bound open),214,11
+192,22,,lower_bound_only (upper bound open),193,11
+193,22,,lower_bound_only (upper bound open),195,11
+194,22,,lower_bound_only (upper bound open),197,11
+195,22,,lower_bound_only (upper bound open),199,11
+196,22,,lower_bound_only (upper bound open),201,11
+197,22,,lower_bound_only (upper bound open),203,11
+198,22,,lower_bound_only (upper bound open),205,11
+199,22,,lower_bound_only (upper bound open),207,11
+200,22,,lower_bound_only (upper bound open),209,11

@@ -1,0 +1,18 @@
+MathMining snapshot https://mathmining.xyz/ fetched 2026-12-25T20:37:13Z
+sha256 c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+Problem block #864 appears in the yacimiento as open (number theory, sidon sets, additive combinatorics).
+NOORIG dict size: 160
+Problem-864 submission ids present in NOORIG: [('91imdj', 'Una construcción clásica ya lo mejora')]
+thealex9817 rows for problem 864: []
+Number of RAW rows for 864: 10
+RAW rows for 864:
+2tnefv|864|2026-12-21|Víctor Gómez|QUESTION|EXPOSITION
+a2q8m7|864|2026-12-21|Víctor Gómez|PARTIAL|EXPOSITION
+abdjt6|864|2026-12-20|Victor Gomez Estevez|PARTIAL|VERIFIED
+k3ej2m|864|2026-12-18|Reid Ryo Kawane|PARTIAL|PARTIAL
+efvg5f|864|2026-12-15|Reid Ryo Kawane|PARTIAL|PARTIAL
+eve7w3|864|2026-12-10|Reid Ryo Kawane|PARTIAL|PARTIAL
+yb7zfv|864|2026-12-07|Reid Ryo Kawane|PARTIAL|PARTIAL
+h9zg7y|864|2026-12-04|Reid Ryo Kawane|PARTIAL|PARTIAL
+91imdj|864|2026-12-25|David Balsa|PARTIAL|VERIFIED
+xa63rk|864|2026-12-25|Juan Beltran|PARTIAL|VERIFIED

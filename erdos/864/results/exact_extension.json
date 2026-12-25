@@ -1,0 +1,51 @@
+{
+ "basis": "No admissible 22-element set of diameter <= 170; with published F(169)=21 this gives F(170)=...=F(171)=21.",
+ "completed": true,
+ "core_counts_by_r": {
+  "17": {
+   "D": 64,
+   "outliers": 5,
+   "solutions": 0,
+   "valid_cores": 12621027
+  },
+  "18": {
+   "D": 72,
+   "outliers": 4,
+   "solutions": 0,
+   "valid_cores": 10086974
+  },
+  "19": {
+   "D": 81,
+   "outliers": 3,
+   "solutions": 0,
+   "valid_cores": 96539
+  },
+  "20": {
+   "D": 90,
+   "outliers": 2,
+   "solutions": 0,
+   "valid_cores": 3336
+  },
+  "21": {
+   "D": 100,
+   "outliers": 1,
+   "solutions": 0,
+   "valid_cores": 2
+  },
+  "22": {
+   "D": 110,
+   "outliers": 0,
+   "solutions": 0,
+   "valid_cores": 0
+  }
+ },
+ "core_nodes": 5426372187,
+ "diameter_excluded": 170,
+ "elapsed_seconds": 854.23,
+ "exact_from": 170,
+ "exact_to": 171,
+ "m": 22,
+ "outlier_nodes": 6134196,
+ "source_log": "exact_22_170.log",
+ "total_solutions": 0
+}

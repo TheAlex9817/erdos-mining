@@ -1,0 +1,184 @@
+Small-case cross-check of code/exact_core (gcc -O3 -march=native, nice -n 10, 1 thread)
+Each case prints CASE/TOTAL lines; TOTAL solutions should equal definition-level counts: 65, 72, 211.
+== m=5 10 ==
+SOLUTION r=5 T=6 : 0 1 3 5 6
+r=5 T=6 cores=1 sols=1
+SOLUTION r=5 T=8 : 0 1 4 7 8
+SOLUTION r=5 T=8 : 0 3 4 5 8
+r=5 T=8 cores=2 sols=2
+SOLUTION r=5 T=10 : 0 1 5 9 10
+SOLUTION r=5 T=10 : 0 2 5 8 10
+SOLUTION r=5 T=10 : 0 3 5 7 10
+SOLUTION r=5 T=10 : 0 4 5 6 10
+r=5 T=10 cores=4 sols=4
+CASE r=5 outliers=0 D=4 : valid cores 7, solutions 7
+SOLUTION r=4 T=4 : 0 6 7 9 10
+SOLUTION r=4 T=4 : 0 5 6 8 9
+SOLUTION r=4 T=4 : 0 1 3 4 9
+SOLUTION r=4 T=4 : 0 1 3 4 10
+r=4 T=4 cores=1 sols=4
+SOLUTION r=4 T=5 : 0 4 6 7 9
+SOLUTION r=4 T=5 : 0 2 3 5 9
+r=4 T=5 cores=2 sols=2
+SOLUTION r=4 T=6 : 0 2 3 7 8
+SOLUTION r=4 T=6 : 0 1 5 6 8
+r=4 T=6 cores=1 sols=2
+SOLUTION r=4 T=7 : 0 3 4 9 10
+SOLUTION r=4 T=7 : 0 2 3 8 9
+SOLUTION r=4 T=7 : 0 1 6 7 9
+SOLUTION r=4 T=7 : 0 1 6 7 10
+SOLUTION r=4 T=7 : 0 2 5 6 9
+r=4 T=7 cores=3 sols=6
+r=4 T=8 cores=3 sols=8
+r=4 T=9 cores=3 sols=6
+r=4 T=10 cores=4 sols=12
+CASE r=4 outliers=1 D=2 : valid cores 17, solutions 40
+r=3 T=2 cores=1 sols=4
+r=3 T=4 cores=1 sols=2
+r=3 T=6 cores=1 sols=4
+r=3 T=8 cores=1 sols=4
+r=3 T=10 cores=1 sols=4
+CASE r=3 outliers=2 D=1 : valid cores 5, solutions 18
+r=2 T=1 cores=1 sols=0
+r=2 T=2 cores=1 sols=0
+r=2 T=3 cores=1 sols=0
+r=2 T=4 cores=1 sols=0
+r=2 T=5 cores=1 sols=0
+r=2 T=6 cores=1 sols=0
+r=2 T=7 cores=1 sols=0
+r=2 T=8 cores=1 sols=0
+r=2 T=9 cores=1 sols=0
+r=2 T=10 cores=1 sols=0
+CASE r=2 outliers=3 D=0 : valid cores 10, solutions 0
+TOTAL solutions 65  (nodes core 28, out 673)
+== m=6 14 ==
+SOLUTION r=6 T=10 : 0 1 3 7 9 10
+SOLUTION r=6 T=10 : 0 1 4 6 9 10
+SOLUTION r=6 T=10 : 0 2 3 7 8 10
+r=6 T=10 cores=3 sols=3
+SOLUTION r=6 T=11 : 0 1 3 8 10 11
+SOLUTION r=6 T=11 : 0 2 3 8 9 11
+SOLUTION r=6 T=11 : 0 2 5 6 9 11
+r=6 T=11 cores=3 sols=3
+SOLUTION r=6 T=12 : 0 1 3 9 11 12
+SOLUTION r=6 T=12 : 0 1 5 7 11 12
+SOLUTION r=6 T=12 : 0 2 3 9 10 12
+r=6 T=12 cores=3 sols=3
+SOLUTION r=6 T=13 : 0 1 3 10 12 13
+SOLUTION r=6 T=13 : 0 1 4 9 12 13
+SOLUTION r=6 T=13 : 0 1 5 8 12 13
+SOLUTION r=6 T=13 : 0 2 3 10 11 13
+SOLUTION r=6 T=13 : 0 2 6 7 11 13
+SOLUTION r=6 T=13 : 0 3 4 9 10 13
+SOLUTION r=6 T=13 : 0 4 6 7 9 13
+r=6 T=13 cores=7 sols=7
+SOLUTION r=6 T=14 : 0 1 3 11 13 14
+SOLUTION r=6 T=14 : 0 1 4 10 13 14
+SOLUTION r=6 T=14 : 0 1 6 8 13 14
+SOLUTION r=6 T=14 : 0 2 3 11 12 14
+r=6 T=14 cores=8 sols=8
+CASE r=6 outliers=0 D=6 : valid cores 24, solutions 24
+r=5 T=6 cores=1 sols=4
+r=5 T=8 cores=2 sols=2
+r=5 T=10 cores=4 sols=4
+r=5 T=12 cores=3 sols=6
+r=5 T=14 cores=6 sols=10
+CASE r=5 outliers=1 D=4 : valid cores 16, solutions 26
+r=4 T=4 cores=1 sols=0
+r=4 T=5 cores=2 sols=4
+r=4 T=6 cores=1 sols=0
+r=4 T=7 cores=3 sols=0
+r=4 T=8 cores=3 sols=2
+r=4 T=9 cores=3 sols=4
+r=4 T=10 cores=4 sols=2
+r=4 T=11 cores=5 sols=2
+r=4 T=12 cores=4 sols=2
+r=4 T=13 cores=6 sols=2
+r=4 T=14 cores=6 sols=4
+CASE r=4 outliers=2 D=2 : valid cores 38, solutions 22
+r=3 T=2 cores=1 sols=0
+r=3 T=4 cores=1 sols=0
+r=3 T=6 cores=1 sols=0
+r=3 T=8 cores=1 sols=0
+r=3 T=10 cores=1 sols=0
+r=3 T=12 cores=1 sols=0
+r=3 T=14 cores=1 sols=0
+CASE r=3 outliers=3 D=1 : valid cores 7, solutions 0
+TOTAL solutions 72  (nodes core 133, out 906)
+== m=7 20 ==
+SOLUTION r=7 T=14 : 0 1 3 7 11 13 14
+SOLUTION r=7 T=14 : 0 2 3 7 11 12 14
+r=7 T=14 cores=2 sols=2
+SOLUTION r=7 T=16 : 0 1 3 8 13 15 16
+SOLUTION r=7 T=16 : 0 1 5 8 11 15 16
+SOLUTION r=7 T=16 : 0 1 6 8 10 15 16
+SOLUTION r=7 T=16 : 0 2 3 8 13 14 16
+SOLUTION r=7 T=16 : 0 3 7 8 9 13 16
+r=7 T=16 cores=5 sols=5
+SOLUTION r=7 T=18 : 0 1 3 9 15 17 18
+SOLUTION r=7 T=18 : 0 1 4 9 14 17 18
+SOLUTION r=7 T=18 : 0 1 7 9 11 17 18
+SOLUTION r=7 T=18 : 0 2 3 9 15 16 18
+SOLUTION r=7 T=18 : 0 2 5 9 13 16 18
+SOLUTION r=7 T=18 : 0 3 4 9 14 15 18
+SOLUTION r=7 T=18 : 0 3 5 9 13 15 18
+SOLUTION r=7 T=18 : 0 3 8 9 10 15 18
+r=7 T=18 cores=8 sols=8
+SOLUTION r=7 T=20 : 0 1 3 10 17 19 20
+SOLUTION r=7 T=20 : 0 1 4 10 16 19 20
+SOLUTION r=7 T=20 : 0 1 6 10 14 19 20
+SOLUTION r=7 T=20 : 0 1 8 10 12 19 20
+SOLUTION r=7 T=20 : 0 2 3 10 17 18 20
+r=7 T=20 cores=12 sols=12
+CASE r=7 outliers=0 D=9 : valid cores 27, solutions 27
+r=6 T=10 cores=3 sols=2
+r=6 T=11 cores=3 sols=2
+r=6 T=12 cores=3 sols=4
+r=6 T=13 cores=7 sols=4
+r=6 T=14 cores=8 sols=10
+r=6 T=15 cores=9 sols=12
+r=6 T=16 cores=13 sols=16
+r=6 T=17 cores=17 sols=12
+r=6 T=18 cores=14 sols=22
+r=6 T=19 cores=24 sols=26
+r=6 T=20 cores=27 sols=52
+CASE r=6 outliers=1 D=6 : valid cores 128, solutions 162
+r=5 T=6 cores=1 sols=0
+r=5 T=8 cores=2 sols=4
+r=5 T=10 cores=4 sols=2
+r=5 T=12 cores=3 sols=0
+r=5 T=14 cores=6 sols=6
+r=5 T=16 cores=6 sols=4
+r=5 T=18 cores=7 sols=4
+r=5 T=20 cores=8 sols=2
+CASE r=5 outliers=2 D=4 : valid cores 37, solutions 22
+r=4 T=4 cores=1 sols=0
+r=4 T=5 cores=2 sols=0
+r=4 T=6 cores=1 sols=0
+r=4 T=7 cores=3 sols=0
+r=4 T=8 cores=3 sols=0
+r=4 T=9 cores=3 sols=0
+r=4 T=10 cores=4 sols=0
+r=4 T=11 cores=5 sols=0
+r=4 T=12 cores=4 sols=0
+r=4 T=13 cores=6 sols=0
+r=4 T=14 cores=6 sols=0
+r=4 T=15 cores=6 sols=0
+r=4 T=16 cores=7 sols=0
+r=4 T=17 cores=8 sols=0
+r=4 T=18 cores=7 sols=0
+r=4 T=19 cores=9 sols=0
+r=4 T=20 cores=9 sols=0
+CASE r=4 outliers=3 D=2 : valid cores 84, solutions 0
+r=3 T=2 cores=1 sols=0
+r=3 T=4 cores=1 sols=0
+r=3 T=6 cores=1 sols=0
+r=3 T=8 cores=1 sols=0
+r=3 T=10 cores=1 sols=0
+r=3 T=12 cores=1 sols=0
+r=3 T=14 cores=1 sols=0
+r=3 T=16 cores=1 sols=0
+r=3 T=18 cores=1 sols=0
+r=3 T=20 cores=1 sols=0
+CASE r=3 outliers=4 D=1 : valid cores 10, solutions 0
+TOTAL solutions 211  (nodes core 489, out 8239)

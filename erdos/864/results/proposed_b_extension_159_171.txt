@@ -1,0 +1,15 @@
+# Proposed exact continuation of OEIS A389182 (b-file currently ends at n=158, a(158)=20)
+# n=159..169: published VERIFIED (Beltran xa63rk 2026-12-25); n=170..171: this work via diameter exclusion
+159 20
+160 20
+161 20
+162 20
+163 20
+164 20
+165 20
+166 20
+167 20
+168 20
+169 21
+170 21
+171 21

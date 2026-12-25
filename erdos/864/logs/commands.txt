@@ -1,0 +1,39 @@
+Erdos #864 package build/run record
+Date (UTC): 2026-12-25
+Compiler: gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+Python: Python 3.15.3
+Threads used: 1 per program (all C/Python programs single-threaded; exact search run with nice -n 10)
+Scratch directory: /tmp/opencode/864
+Peak RSS of exact_core process: about 2 MB (observed; hard limit <1 GB)
+Exact-search elapsed wall time: 854.23 seconds (logs/exact_22_170.time)
+
+Live frontier fetches (saved/hashes in logs/frontier_fetch.txt):
+  curl -sS -L https://mathmining.xyz/ -o mm_index.html
+  curl -sS -L https://www.erdosproblems.com/864 -o erdosproblems_864.html
+  curl -sS -L https://www.erdosproblems.com/forum/discuss/864 -o forum_864.html
+  curl -sS -L https://oeis.org/A389182 -o oeis_389182.html
+  curl -sS -L https://oeis.org/A389182/b389182.txt -o b389182.txt
+  curl -sS -L https://erdosproblemaday.com/problem/864 -o epad_864.html
+  curl -sS -L https://erdosproblemaday.com/report/864 -o epad_report_864.html
+  curl -sS -L https://erdosproblemaday.com/submission/xa63rk -o sub_xa63rk.html
+  curl -sS -L https://erdosproblemaday.com/submission/abdjt6 -o sub_abdjt6.html
+  curl -sS -L https://erdosproblemaday.com/submission/91imdj -o sub_91imdj.html
+  python3 (extract MathMining #864 rows / NOORIG check) > logs/mm_864_extract.txt
+
+Production exact run (source in scratch was src/core1b.c, byte-identical to
+code/exact_core.c; sha256 0eb63f2fca13b95783c1b0d14f8bcc73535e8413a3e729b42af670c5b50329c9):
+  gcc -O3 -march=native -o bin/core1b_src src/core1b.c
+  /usr/bin/time -f 'ELAPSED_SEC %e' nice -n 10 ./bin/core1b_src 22 170 > exact_22_170.log 2> exact_22_170.time
+  # logs copied to logs/exact_22_170.log and logs/exact_22_170.time
+
+Package-side commands (from package root):
+  gcc -O3 -march=native -o code/exact_core code/exact_core.c
+  nice -n 10 ./code/exact_core 6 14  (small cross-check; totals 72)
+  nice -n 10 ./code/exact_core 7 20  (small cross-check; totals 211)
+  nice -n 10 ./code/exact_core 5 10  (small cross-check; totals 65)
+  python3 code/build_witnesses.py
+  python3 code/greedy_search.py --mode local-max > logs/greedy_local_max.log
+  python3 code/greedy_search.py --mode random --trials 200 --seed 864 --out results/greedy_search_summary.json > logs/greedy_random_search.log
+  python3 verify.py > logs/verify.log
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256

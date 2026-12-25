@@ -1,0 +1,12 @@
+Frontier fetch record — access date 2026-12-25 (UTC), single-thread curl, nice not needed (I/O only)
+
+https://mathmining.xyz/  2026-12-25T20:37:13Z  bytes=484856  sha256=c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+https://www.erdosproblems.com/864  2026-12-25T20:37:13Z  bytes=28764  sha256=c6a3ab27064debc9fa24e5f90acdafb8d9de1fb50631a3547ad1680b0364894b
+https://www.erdosproblems.com/forum/discuss/864  2026-12-25T20:37:13Z  bytes=34943  sha256=15f0eb507c9acc131298c26736adf7d1f28bfdfd4a46caeef1a0c642e19f5c18
+https://oeis.org/A389182  2026-12-25T20:37:13Z  bytes=20970  sha256=14a75f2be5bd2065a5d9ba1cce9a9de4b5d0b300dc822dc3e9f8589353cbccf6
+https://oeis.org/A389182/b389182.txt  2026-12-25T20:37:13Z  bytes=968  sha256=dc45711499fad436175e745a2d441a13f8e46276f19712383b32b906dc1ee9e3
+https://erdosproblemaday.com/problem/864  2026-12-25T20:37:13Z  bytes=59190  sha256=2944cf8d6197a56a18428b3563230e2ad33132b230e5118655f4f79f05d424bf
+https://erdosproblemaday.com/report/864  2026-12-25T20:37:13Z  bytes=71727  sha256=43e854d54bc02907fa696ae71233870914c104f97b871ba281512dd1f2d3f9cd
+https://erdosproblemaday.com/submission/xa63rk  2026-12-25T20:37:13Z  bytes=71096  sha256=c8851274914e157fd785f585e7798fbc8999df1d28c87db94d9968409f3ca6f4
+https://erdosproblemaday.com/submission/abdjt6  2026-12-25T20:37:13Z  bytes=54839  sha256=28315c716bc8a934bd6b613e28ab4a574c50354c0b1ec8f1b4ad9a1680020a32
+https://erdosproblemaday.com/submission/91imdj  2026-12-25T20:37:13Z  bytes=53014  sha256=09682621566d2df08cf791c7e41e86ae1227c120ceecf33c53f9f9afa78800f6
