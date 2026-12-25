@@ -1,0 +1,21 @@
+Commands and observed checks:
+
+1. Fetch OEIS A401022 b-file:
+   curl https://oeis.org/A401022/b401022.txt -> scratch/b401022.txt
+   Observed: 10000 lines; last lines 9998 18, 9999 144, 10000 16.
+
+2. Compile:
+   gcc -O3 -march=native -pthread -o code/compute_a code/compute_a.c -lpthread
+   Observed: compiled successfully.
+
+3. Compute 10^8:
+   nice -n 10 ./code/compute_a 100000000 scratch/a_n_1_to_100000000.u64 2
+   Observed: N=100000000 max=2754990144 at n=43046720; real time ~ seconds.
+
+4. Gzip table:
+   gzip -c scratch/a_n_1_to_100000000.u64 > results/a_n_1_to_100000000.u64.gz
+   Observed: 25M compressed; 100000000 entries.
+
+5. Independent verification:
+   nice -n 10 python3 independent/verify.py results/a_n_1_to_100000000.u64.gz results/oeis_A401022_bfile_n1_10000.txt ../933/results/a_n_1_to_10000000.u64.gz
+   Observed: logs/verify.log: prefix (b-file) mismatches 0; prefix (prior 1e7) mismatches 0; 26 records direct mismatches 0; 4119 samples mismatches 0; global max 2754990144 at 43046720; VERIFICATION OK.
