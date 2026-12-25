@@ -1,0 +1,469 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A387864 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A387864"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()"><a href="https://oeis.org/cdn-cgi/content?id=L1uyH6XWjMu.hFe_Sn4ZEioghtrc4lreop8x04__IU4-1798234027.1145627-1.2.1.1-aceZ9tdhRBbLKamopFWXux5VzOBhCYg5UpX4unPnpMGLabyPil6CcTI74QayQWb5" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA387864" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A387864 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A387864
+                    
+                </div>
+                <div class=seqname>
+                    Numbers r for which there are at least two integers strictly between prime(r) and prime(r+1), all of whose prime factors are less than prime(r+1) - prime(r).
+                    
+                    
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        2
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>4, 9, 11, 15, 24, 30, 34, 37, 46, 47, 53, 62, 66, 92, 99, 114, 137, 146, 150, 154, 168, 172, 180, 189, 205, 217, 242, 259, 263, 274, 278, 283, 293, 295, 326, 327, 357, 367, 375, 382, 409, 429, 434, 445, 446, 457, 462, 476, 480, 522, 548, 549, 550, 557, 566</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A387864/list">list</a>;
+                
+                
+                
+                    <a href="/A387864/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A387864+-id:A387864">refs</a>;
+                <a href="/A387864/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A387864">history</a>;
+                
+                <a href="/search?q=id:A387864&fmt=text">text</a>;
+                <a href="/A387864/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,1</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Erdős (1976) conjectured that there are infinitely many numbers with this property, but this remains unsolved.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Chai Wah Wu, <a href="/A387864/b387864.txt">Table of n, a(n) for n = 1..10000</a></div>
+                             
+                                 <div class=sectline>Thomas Bloom, <a href="https://www.erdosproblems.com/932">Erdős Problem #932</a>.</div>
+                             
+                                 <div class=sectline>P. Erdős, <a href="https://users.renyi.hu/~p_erdos/1976-39.pdf">Problems and results on number theoretic properties of consecutive integers and related questions</a>. Proceedings of the Fifth Manitoba Conference on Numerical Mathematics (Univ. Manitoba, Winnipeg, Man., 1975) (1976), 25-44. See page 29.</div>
+                             
+                                 <div class=sectline>Erdős problems database contributors, <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>. Maintained by Thomas Bloom and Terence Tao.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>FORMULA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(n) = PrimePi(<a href="/A387863" title="Primes p for which there are at least two integers p &lt; n &lt; q, all of whose prime factors are less than q - p, where q is the...">A387863</a>(n)) = <a href="/A000720" title="pi(n), the number of primes &lt;= n. Sometimes called PrimePi(n) to distinguish it from the number 3.14159...">A000720</a>(<a href="/A383863" title="The number of divisors d of n having the property that for every prime p dividing n the p-adic valuation of d is either 0 or...">A383863</a>(n)).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>4 is a term because 8 and 9 are two numbers between prime(4) = 7 and prime(5) = 11 whose prime factors are all less than prime(5) - prime(4) = 4.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>PROG</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(Python)</div>
+                             
+                                 <div class=sectline>from itertools import count, islice</div>
+                             
+                                 <div class=sectline>from sympy import primerange, nextprime</div>
+                             
+                                 <div class=sectline>def <a href="/A387864" title="Numbers r for which there are at least two integers strictly between prime(r) and prime(r+1), all of whose prime factors are...">A387864</a>_gen(): # generator of terms</div>
+                             
+                                 <div class=sectline>    p, q = 3, 5</div>
+                             
+                                 <div class=sectline>    for i in count(2):</div>
+                             
+                                 <div class=sectline>        plist, c = list(primerange(q-p)), 0</div>
+                             
+                                 <div class=sectline>        for n in range(p+1, q):</div>
+                             
+                                 <div class=sectline>            for r in plist:</div>
+                             
+                                 <div class=sectline>                while True:</div>
+                             
+                                 <div class=sectline>                    a, b = divmod(n, r)</div>
+                             
+                                 <div class=sectline>                    if not b:</div>
+                             
+                                 <div class=sectline>                        n = a</div>
+                             
+                                 <div class=sectline>                    else:</div>
+                             
+                                 <div class=sectline>                        break</div>
+                             
+                                 <div class=sectline>            if n==1:</div>
+                             
+                                 <div class=sectline>                c += 1</div>
+                             
+                                 <div class=sectline>            if c &gt; 1:</div>
+                             
+                                 <div class=sectline>                yield i</div>
+                             
+                                 <div class=sectline>                break</div>
+                             
+                                 <div class=sectline>        p, q = q, nextprime(q)</div>
+                             
+                                 <div class=sectline><a href="/A387864" title="Numbers r for which there are at least two integers strictly between prime(r) and prime(r+1), all of whose prime factors are...">A387864</a>_list = list(islice(<a href="/A387864" title="Numbers r for which there are at least two integers strictly between prime(r) and prime(r+1), all of whose prime factors are...">A387864</a>_gen(), 55)) # <a href="/wiki/User:Chai_Wah_Wu">Chai Wah Wu</a>, Sep 11 2025</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>See <a href="/A387863" title="Primes p for which there are at least two integers p &lt; n &lt; q, all of whose prime factors are less than q - p, where q is the...">A387863</a> for the corresponding primes.</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A312834" title="Coordination sequence Gal.6.11.4 where Gal.u.t.v denotes the coordination sequence for a vertex of type v in tiling number t...">A312834</a> <a href="/A312835" title="Coordination sequence Gal.5.20.3 where Gal.u.t.v denotes the coordination sequence for a vertex of type v in tiling number t...">A312835</a> <a href="/A396072" title="Numbers not of the form Sum_{k=1..m} floor(m/k^2).">A396072</a> * <a href="/A250176" title="Numbers n such that Phi_20(n) is prime, where Phi is the cyclotomic polynomial.">A250176</a> <a href="/A312836" title="Coordination sequence Gal.4.108.2 where Gal.u.t.v denotes the coordination sequence for a vertex of type v in tiling number ...">A312836</a> <a href="/A400074" title="Prime powers (A246655) congruent to 1 or 4 mod 5.">A400074</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A387861" title="Number of black-white-balanced permutations of [n].">A387861</a> <a href="/A387862" title="Irregular array, read by rows. Let S be the additive monoid generated by the square roots of positive integers, sorted in in...">A387862</a> <a href="/A387863" title="Primes p for which there are at least two integers p &lt; n &lt; q, all of whose prime factors are less than q - p, where q is the...">A387863</a> * <a href="/A387865" title="Number of ways to write 2*n as p + p' + q, where p is a prime, p' is the first prime after p, and q is a practical number.">A387865</a> <a href="/A387866" title="Numbers that can be split into two numbers whose products of digits are equal.">A387866</a> <a href="/A387867" title="a(n) is the number of n-digit terms in A387866.">A387867</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:David_Radcliffe">David Radcliffe</a>, Sep 10 2025</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 25 16:24 EST 2026.  Contains 403137 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6faed8d79140361',t:'MTc5ODIzNDAyNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6faed8d79140361',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

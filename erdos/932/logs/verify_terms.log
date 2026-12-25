@@ -1,0 +1,8 @@
+VERIFY_FILE results/prefix_terms_2e10.txt terms=58312
+VERIFY_FILE results/new_block_1010e9_terms.txt terms=386
+VERIFY_FILE results/win_5e10_terms.txt terms=435
+VERIFY_FILE results/win_2e11_terms.txt terms=144
+VERIFY_FILE results/win_5e11_terms.txt terms=55
+VERIFY_FILE results/win_999e9_terms.txt terms=69
+VERIFY_TERMS_TOTAL 59401 BAD 0
+VERIFY_MAX p=1009998079999 max_g=414 max_qual=10 at_p=31397

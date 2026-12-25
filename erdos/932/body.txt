@@ -1,0 +1,52 @@
+The claim
+=========
+
+Partial computational result for Erdős problem #932 / OEIS A387863 (good primes; indices A387864). A prime p is good if, with q the next prime and g = q - p, at least two integers n in (p, q) have all prime factors < g.
+
+We newly certify, by exhaustive single-threaded segmented sieve with exact confirmation of every candidate:
+
+(1) The complete census in [0, 2*10^10): exactly 58,312 good primes; π(2*10^10) = 882,206,716 in range. Checkpoints: below 10^8: 9,587; 10^9: 22,369; 10^10: 47,404; 2*10^10: 58,312; the two 10^10 blocks have 47,404 and 10,908 terms. This extends the independently reproduced complete range from 10^10 to 2*10^10 and reproduces the published prefix exactly.
+
+(2) A new complete block [10^12, 1.01*10^12): exactly 386 good primes beyond the 10^12 frontier, with π = 36,184,208 in the block. First new term p = 1,000,000,888,771 (g=178, k=2); last p = 1,009,998,079,999 (g=174, k=2); max qualifying n = 3 at p = 1,001,522,264,411; max gap met = 462 at p = 1,001,473,527,781. This extends the previously published frontier (166,597 good primes below 10^12, largest 999,954,656,971) by a full 10^10 block and certifies a new largest good prime 1,009,998,079,999. Given the prior claim below 10^12, the count below 1.01*10^12 is 166,983.
+
+(3) Independent exact recreations of the four previously reviewed 10^9 windows: 435 terms in [5*10^10, 5.1*10^10), 144 in [2*10^11, 2.01*10^11), 55 in [5*10^11, 5.01*10^11), 69 in [9.99*10^11, 10^12), with term lists equal to the published list slices.
+
+The infinitude question of Erdős #932 remains open; this is finite data only and claim=partial.
+
+What we checked
+===============
+
+- Live sources fetched 2026-12-25, saved under logs/live_sources, hashed in logs/source_checks.txt and results/live_sources.json:
+  - https://mathmining.xyz parsed via const RAW / const NOORIG: 1712 RAW rows, 160 NOORIG keys. Problem 932 has exactly two rows: 3xqnac (Antoine MENAUGES, 2026-11-30, PARTIAL/PARTIAL) and 5c96ef (backlands420, 2026-12-24, PARTIAL/PARTIAL). 932 is NOT in NOORIG and no NOORIG value mentions it. There are 91 thealex9817 rows globally and 0 for 932, so no our ruby exists (first-ruby condition holds).
+  - https://www.erdosproblems.com/932 last edited 20 December 2026: exact statement "Let p_k denote the kth prime. For infinitely many r there are at least two integers p_r < n < p_{r+1} all of whose prime factors are < p_{r+1} - p_r"; Erdős thought true, very few such r; he showed density 0 for at least one such n; formalised statement yes; OEIS links A387864 and A387863; 9 comments, 0 proof claims.
+  - FormalConjectures ErdosProblems/932.lean: theorem erdos_932 (infinite set, card ≥ 2, maxPrimeFac < gap) and variant one_le (HasDensity 0) match the statement.
+  - https://erdosproblemaday.com/problem/932: title "Smooth numbers in prime gaps", status OPEN, database updated 2025-08-31; attempts 3xqnac (PARTIAL) and 5c96ef (PARTIAL); site working report /report/932 (July 2026) SKIPPED because the page already showed other work.
+  - OEIS A387863 / A387864: both b-files have 10,000 terms, ending p=111,551,057 and index r=6,386,830; the first 10,000 values of our census equal the A387863 b-file; first 100 A387864 indices satisfy r = π(A387863(r)).
+  - Submission 5c96ef (backlands420, repo commit 52abe141646891ddc491206db0915152a165ef72) claims 166,597 good primes below 10^12 with public list/code; its review verdict is PARTIAL: complete below 10^10 and in four 10^9 windows at 5*10^10, 2*10^11, 5*10^11, 9.99*10^11 (435, 144, 55, 69), completeness elsewhere relying on the submitter's run. Submission 3xqnac (A. Menauges, code unpublished) reported counts to 10^11.
+- Primary code/census.c (single thread, nice -n 10, block 524288, peak RSS <4 MB): segmented sieve; 1024-smooth classification by scaled log-sums of prime powers; every candidate qualifier confirmed by exact division; program aborts if any gap >=1024 (max observed gaps <500). Runs and raw timings are in logs/commands.txt and logs/*_timing.txt.
+  - [0, 2*10^10): 58,312 terms, π=882,206,716, max gap met 382 at 10,726,904,659, max qualifying n = 10 at 31,397; checkpoints 10^8=9,587, 10^9=22,369, 10^10=47,404, 2*10^10=58,312 all match published values; block counts 47,404 + 10,908 match the prior list.
+  - [10^12, 1.01*10^12): 386 terms, π=36,184,208, max gap 462 at 1,001,473,527,781, max k=3 at 1,001,522,264,411; 1e9 counts 35, 76, 118, 148, 192, 231, 270, 303, 348, 386. Results in results/new_block_1010e9_terms.txt and results/checkpoints_newblock.tsv.
+  - Four prior windows: exact counts 435, 144, 55, 69 and term-for-term equality with the published prior list slices (results/win_*_terms.txt).
+- Independent verification:
+  - independent/verify.c (deterministic Miller-Rabin bases 2..17, valid <341,550,071,728,321, plus direct trial division by every integer 2..g-1; no sieve) rechecked all 59,401 terms produced here from the definition: 0 bad (logs/verify_terms.log). It also rechecked all 166,597 published prior terms: 0 bad (logs/verify_prior_terms.log).
+  - Independent enumerations with the same verifier: [0, 3,000,000) gives 2,064 terms / 216,816 primes; four 10^7 windows give exact term and prime count matches to the census: [10^10,1.001*10^10): 9/434,650; [1.999*10^10,2*10^10): 7/421,432; [10^12,1.00001*10^12): 1/361,726; [1.00999*10^12,1.01*10^12): 1/362,162 (logs/window_census_check.txt).
+  - independent/verify_results.py: 71 structural/cross-source checks all pass, including sorting/uniqueness/ranges, prior-list comparisons, checkpoints, OEIS consistency, live-source flags and verifier logs (logs/verify_results.log ends ALL CHECKS PASSED; results/verification_summary.json).
+
+Not checked
+===========
+
+- Infinitude of good primes (the Erdős #932 question), the density-0 refinement, asymptotics, and any Lean proof/formalization are not addressed; this is finite computation only.
+- The entire interval [2*10^10, 10^12) was NOT recomputed exhaustively: inside it only the four published 10^9 windows were recreated. Completeness of the 166,597-term list below 10^12 outside those windows still rests on the prior submitter's run (we did verify every individual listed term from the definition, 0 failures).
+- No search beyond 1.01*10^12 was done. The new block [10^12, 1.01*10^12) is complete there, but no statement is made about good primes beyond 1,010,000,000,000.
+- The new block prime count 36,184,208 was cross-checked on two 10^7 subwindows but not compared against an external π(1.01*10^12) table; π(10^8), π(10^9), π(10^10), π(2*10^10) match published values. π(10^12)=37,607,912,018 is quoted from the prior source.
+- No MathMining submission or OEIS edit was made; no files outside erdos/932 and /tmp/opencode/932 were written; no git add/commit/push; no human referee.
+
+Context
+=======
+
+- Problem page https://www.erdosproblems.com/932 (last edited 20 Dec 2026) records Erdős [Er76d], statement above, and his known density-0 result for at least one n; it links OEIS A387864/A387863 and FormalConjectures. erdosproblemaday.com/problem/932 marks it OPEN (database 2025-08-31); its July 2026 working report was skipped because the page already listed other work.
+- OEIS A387863 lists good primes (7, 23, 31, 47, 89, ...), A387864 their indices (4, 9, 11, 15, 24, ...); b-files have 10,000 terms to p=111,551,057 (index 6,386,830).
+- Prior frontier: 3xqnac (Menauges, 2026-11-30, PARTIAL, code unpublished) counted to 10^11; 5c96ef (backlands420, 2026-12-24, PARTIAL) published a code-backed list of 166,597 good primes below 10^12, reviewed as complete only below 10^10 and in four 10^9 windows (5*10^10, 2*10^11, 5*10^11, 9.99*10^11: 435, 144, 55, 69), largest term 999,954,656,971.
+- MathMining RAW/NOORIG: problem 932 is not in NOORIG, has two PARTIAL rows by other players, and no thealex9817 row, so this package is a first-ruby candidate (partial submission). All data, code, logs and independent verification are under erdos/932; scratch was /tmp/opencode/932.
+
+claim=partial

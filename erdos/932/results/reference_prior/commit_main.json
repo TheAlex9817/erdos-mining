@@ -1,0 +1,209 @@
+{
+  "sha": "52abe141646891ddc491206db0915152a165ef72",
+  "node_id": "C_kwDOWgdlVdoAKDUyYWJlMTQxNjQ2ODkxZGRjNDkxMjA2ZGIwOTE1MTUyYTE2NWVmNzI",
+  "commit": {
+    "author": {
+      "name": "Backlands420",
+      "email": "357562515+backlands420@users.noreply.github.com",
+      "date": "2026-12-24T17:32:58Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-12-24T17:32:58Z"
+    },
+    "message": "Add files via upload",
+    "tree": {
+      "sha": "9435982d79c80b5dd14fa0e3379af31218b07974",
+      "url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/git/trees/9435982d79c80b5dd14fa0e3379af31218b07974"
+    },
+    "url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/git/commits/52abe141646891ddc491206db0915152a165ef72",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrLVdNCRC1aQ7uu5UhlAAAHtUQAKue4JZkke90ikICk2L8rXFU\nZb/7wW6ZKSklqWKf7gk6em06QJf9BxtB+26ZnBNKCn0C2rT+aaZI2BDDsIjhtydk\nSbHEKf9UOC3rwE+TcANvDyHuWKbRAxDM2EO2Vprvufp8qJnmqb/+1NgluFUQRhIm\nmDhZglSDLmPQvUoh4VntOwk/c9g3XjYNcIhPmaGNDD/ZZsswkBwTd53TOB5HqShT\nazneNTZG8jGhRVAcbD+l68knasqoeRWZRrp616wvnlG8j81j/V6hwXTWVBQsBvDC\nx6Y+bU/5aTXX6duiGwu1QNKLt5ZHBj46ATY/mYbhEBSgZ0lUBcIzmLOpV5d85Yvq\nCMkhz0BMnZZvwbpggPC47ENvdIfYjWy7yYqIrSEhjsIan/tar4/RZEXaHLDoWXLB\ntzCG0IfnFklxAT9zDX4nxKSr9STvhftg+J4WVDvU0V6/Dswzyd2Ucq5fs8a+4afy\nr+C2VgbvCT3JB4ACYZULM3zbsf5i1utiUbAE7TG3/SUEyn5Cji+b2V/VBDepZlnU\nsdnLYKdwfatosqdu9XP+NQAjoHHGE3+igoBMBX/cruP0uOSXsiIIT3RF1lNMD5hE\nNe4l+9GGHLscAaivcip/EJIr9MAs8Ol7bqyGrs2Rr7EwwT6vf++CB9C1ZsMjBUgl\nZgDHPZHyJ8SQOwn6hg80\n=fsrM\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 9435982d79c80b5dd14fa0e3379af31218b07974\nparent abe8a5f92d1fbaf158370f5896768446d518568d\nauthor Backlands420 <357562515+backlands420@users.noreply.github.com> 1798133578 +0100\ncommitter GitHub <noreply@github.com> 1798133578 +0100\n\nAdd files via upload",
+      "verified_at": "2026-12-24T17:33:02Z"
+    }
+  },
+  "url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/commits/52abe141646891ddc491206db0915152a165ef72",
+  "html_url": "https://github.com/backlands420/erdos-932-census-1e12/commit/52abe141646891ddc491206db0915152a165ef72",
+  "comments_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/commits/52abe141646891ddc491206db0915152a165ef72/comments",
+  "author": {
+    "login": "backlands420",
+    "id": 357562515,
+    "node_id": "U_kgDOFU_4kw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/357562515?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/backlands420",
+    "html_url": "https://github.com/backlands420",
+    "followers_url": "https://api.github.com/users/backlands420/followers",
+    "following_url": "https://api.github.com/users/backlands420/following{/other_user}",
+    "gists_url": "https://api.github.com/users/backlands420/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/backlands420/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/backlands420/subscriptions",
+    "organizations_url": "https://api.github.com/users/backlands420/orgs",
+    "repos_url": "https://api.github.com/users/backlands420/repos",
+    "events_url": "https://api.github.com/users/backlands420/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/backlands420/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "abe8a5f92d1fbaf158370f5896768446d518568d",
+      "url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/commits/abe8a5f92d1fbaf158370f5896768446d518568d",
+      "html_url": "https://github.com/backlands420/erdos-932-census-1e12/commit/abe8a5f92d1fbaf158370f5896768446d518568d"
+    }
+  ],
+  "stats": {
+    "total": 110,
+    "additions": 110,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "59db1d009691accd1044f77bfb5d98096c092fe8",
+      "filename": "g932_blocks_0.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_0.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_0.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_0.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 2 10000000002 terms 47404 primes 455052511 cum_terms 47404 cum_primes 455052511\n+BLOCK 10000000002 20000000002 terms 10908 primes 427154205 cum_terms 58312 cum_primes 882206716\n+BLOCK 20000000002 30000000002 terms 7377 primes 417799211 cum_terms 65689 cum_primes 1300005927\n+BLOCK 30000000002 40000000002 terms 5588 primes 411949506 cum_terms 71277 cum_primes 1711955433\n+BLOCK 40000000002 50000000002 terms 4670 primes 407699145 cum_terms 75947 cum_primes 2119654578\n+BLOCK 50000000002 60000000002 terms 4022 primes 404383577 cum_terms 79969 cum_primes 2524038155\n+BLOCK 60000000002 70000000002 terms 3448 primes 401661384 cum_terms 83417 cum_primes 2925699539\n+BLOCK 70000000002 80000000002 terms 3157 primes 399359707 cum_terms 86574 cum_primes 3325059246\n+BLOCK 80000000002 90000000002 terms 2852 primes 397369745 cum_terms 89426 cum_primes 3722428991\n+BLOCK 90000000002 100000000002 terms 2533 primes 395625822 cum_terms 91959 cum_primes 4118054813\n+MAXGAP 464 after 42652618343"
+    },
+    {
+      "sha": "fa481693dd0d3db211eceb922856d80067da4a2d",
+      "filename": "g932_blocks_1.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_1.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_1.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_1.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 100000000000 110000000000 terms 2402 primes 394050419 cum_terms 2402 cum_primes 394050419\n+BLOCK 110000000000 120000000000 terms 2231 primes 392654167 cum_terms 4633 cum_primes 786704586\n+BLOCK 120000000000 130000000000 terms 2190 primes 391378851 cum_terms 6823 cum_primes 1178083437\n+BLOCK 130000000000 140000000000 terms 2014 primes 390187908 cum_terms 8837 cum_primes 1568271345\n+BLOCK 140000000000 150000000000 terms 1825 primes 389111798 cum_terms 10662 cum_primes 1957383143\n+BLOCK 150000000000 160000000000 terms 1772 primes 388095981 cum_terms 12434 cum_primes 2345479124\n+BLOCK 160000000000 170000000000 terms 1699 primes 387156696 cum_terms 14133 cum_primes 2732635820\n+BLOCK 170000000000 180000000000 terms 1611 primes 386287527 cum_terms 15744 cum_primes 3118923347\n+BLOCK 180000000000 190000000000 terms 1594 primes 385446999 cum_terms 17338 cum_primes 3504370346\n+BLOCK 190000000000 200000000000 terms 1481 primes 384679900 cum_terms 18819 cum_primes 3889050246\n+MAXGAP 474 after 182226896239"
+    },
+    {
+      "sha": "589f17e7f08036dd1e9158716491d1cfed58e059",
+      "filename": "g932_blocks_2.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_2.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_2.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_2.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 200000000000 210000000000 terms 1452 primes 383929532 cum_terms 1452 cum_primes 383929532\n+BLOCK 210000000000 220000000000 terms 1398 primes 383230773 cum_terms 2850 cum_primes 767160305\n+BLOCK 220000000000 230000000000 terms 1360 primes 382562467 cum_terms 4210 cum_primes 1149722772\n+BLOCK 230000000000 240000000000 terms 1252 primes 381941653 cum_terms 5462 cum_primes 1531664425\n+BLOCK 240000000000 250000000000 terms 1283 primes 381310120 cum_terms 6745 cum_primes 1912974545\n+BLOCK 250000000000 260000000000 terms 1245 primes 380744649 cum_terms 7990 cum_primes 2293719194\n+BLOCK 260000000000 270000000000 terms 1220 primes 380183897 cum_terms 9210 cum_primes 2673903091\n+BLOCK 270000000000 280000000000 terms 1165 primes 379650601 cum_terms 10375 cum_primes 3053553692\n+BLOCK 280000000000 290000000000 terms 1120 primes 379136193 cum_terms 11495 cum_primes 3432689885\n+BLOCK 290000000000 300000000000 terms 1049 primes 378644191 cum_terms 12544 cum_primes 3811334076\n+MAXGAP 490 after 297501075799"
+    },
+    {
+      "sha": "342d0b8635d4cf23675944366c5b58f6be9c784b",
+      "filename": "g932_blocks_3.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_3.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_3.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_3.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 300000000000 310000000000 terms 1057 primes 378164423 cum_terms 1057 cum_primes 378164423\n+BLOCK 310000000000 320000000000 terms 1017 primes 377704822 cum_terms 2074 cum_primes 755869245\n+BLOCK 320000000000 330000000000 terms 1015 primes 377267847 cum_terms 3089 cum_primes 1133137092\n+BLOCK 330000000000 340000000000 terms 1022 primes 376824587 cum_terms 4111 cum_primes 1509961679\n+BLOCK 340000000000 350000000000 terms 952 primes 376405496 cum_terms 5063 cum_primes 1886367175\n+BLOCK 350000000000 360000000000 terms 876 primes 376005890 cum_terms 5939 cum_primes 2262373065\n+BLOCK 360000000000 370000000000 terms 886 primes 375610118 cum_terms 6825 cum_primes 2637983183\n+BLOCK 370000000000 380000000000 terms 862 primes 375232730 cum_terms 7687 cum_primes 3013215913\n+BLOCK 380000000000 390000000000 terms 845 primes 374855825 cum_terms 8532 cum_primes 3388071738\n+BLOCK 390000000000 400000000000 terms 909 primes 374494784 cum_terms 9441 cum_primes 3762566522\n+MAXGAP 514 after 304599508537"
+    },
+    {
+      "sha": "377259ab263649f67338a993a12672f7968d0d91",
+      "filename": "g932_blocks_4.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_4.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_4.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_4.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 400000000000 410000000000 terms 874 primes 374157906 cum_terms 874 cum_primes 374157906\n+BLOCK 410000000000 420000000000 terms 818 primes 373808262 cum_terms 1692 cum_primes 747966168\n+BLOCK 420000000000 430000000000 terms 802 primes 373478588 cum_terms 2494 cum_primes 1121444756\n+BLOCK 430000000000 440000000000 terms 775 primes 373162833 cum_terms 3269 cum_primes 1494607589\n+BLOCK 440000000000 450000000000 terms 769 primes 372835080 cum_terms 4038 cum_primes 1867442669\n+BLOCK 450000000000 460000000000 terms 731 primes 372527860 cum_terms 4769 cum_primes 2239970529\n+BLOCK 460000000000 470000000000 terms 769 primes 372228587 cum_terms 5538 cum_primes 2612199116\n+BLOCK 470000000000 480000000000 terms 731 primes 371923088 cum_terms 6269 cum_primes 2984122204\n+BLOCK 480000000000 490000000000 terms 720 primes 371648081 cum_terms 6989 cum_primes 3355770285\n+BLOCK 490000000000 500000000000 terms 671 primes 371360200 cum_terms 7660 cum_primes 3727130485\n+MAXGAP 532 after 461690510011"
+    },
+    {
+      "sha": "d5fdda0009ecb45df76569f84c50ae39f6859004",
+      "filename": "g932_blocks_5.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_5.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_5.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_5.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 500000000000 510000000000 terms 695 primes 371094125 cum_terms 695 cum_primes 371094125\n+BLOCK 510000000000 520000000000 terms 640 primes 370817703 cum_terms 1335 cum_primes 741911828\n+BLOCK 520000000000 530000000000 terms 713 primes 370557302 cum_terms 2048 cum_primes 1112469130\n+BLOCK 530000000000 540000000000 terms 688 primes 370299189 cum_terms 2736 cum_primes 1482768319\n+BLOCK 540000000000 550000000000 terms 651 primes 370034538 cum_terms 3387 cum_primes 1852802857\n+BLOCK 550000000000 560000000000 terms 591 primes 369795956 cum_terms 3978 cum_primes 2222598813\n+BLOCK 560000000000 570000000000 terms 611 primes 369544749 cum_terms 4589 cum_primes 2592143562\n+BLOCK 570000000000 580000000000 terms 669 primes 369307709 cum_terms 5258 cum_primes 2961451271\n+BLOCK 580000000000 590000000000 terms 607 primes 369068558 cum_terms 5865 cum_primes 3330519829\n+BLOCK 590000000000 600000000000 terms 586 primes 368845815 cum_terms 6451 cum_primes 3699365644\n+MAXGAP 480 after 589097679491"
+    },
+    {
+      "sha": "2c6c0f34b184754a443d4392bc38b45105830011",
+      "filename": "g932_blocks_6.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_6.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_6.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_6.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 600000000000 610000000000 terms 588 primes 368611149 cum_terms 588 cum_primes 368611149\n+BLOCK 610000000000 620000000000 terms 627 primes 368392129 cum_terms 1215 cum_primes 737003278\n+BLOCK 620000000000 630000000000 terms 564 primes 368176446 cum_terms 1779 cum_primes 1105179724\n+BLOCK 630000000000 640000000000 terms 595 primes 367955242 cum_terms 2374 cum_primes 1473134966\n+BLOCK 640000000000 650000000000 terms 620 primes 367750648 cum_terms 2994 cum_primes 1840885614\n+BLOCK 650000000000 660000000000 terms 589 primes 367537149 cum_terms 3583 cum_primes 2208422763\n+BLOCK 660000000000 670000000000 terms 591 primes 367339844 cum_terms 4174 cum_primes 2575762607\n+BLOCK 670000000000 680000000000 terms 533 primes 367139298 cum_terms 4707 cum_primes 2942901905\n+BLOCK 680000000000 690000000000 terms 549 primes 366927865 cum_terms 5256 cum_primes 3309829770\n+BLOCK 690000000000 700000000000 terms 508 primes 366742754 cum_terms 5764 cum_primes 3676572524\n+MAXGAP 534 after 614487453523"
+    },
+    {
+      "sha": "7f2de9c84c4e18402b1c8617269fe8301831ecc9",
+      "filename": "g932_blocks_7.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_7.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_7.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_7.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 700000000000 710000000000 terms 511 primes 366552635 cum_terms 511 cum_primes 366552635\n+BLOCK 710000000000 720000000000 terms 526 primes 366347328 cum_terms 1037 cum_primes 732899963\n+BLOCK 720000000000 730000000000 terms 517 primes 366181873 cum_terms 1554 cum_primes 1099081836\n+BLOCK 730000000000 740000000000 terms 527 primes 365991636 cum_terms 2081 cum_primes 1465073472\n+BLOCK 740000000000 750000000000 terms 557 primes 365820592 cum_terms 2638 cum_primes 1830894064\n+BLOCK 750000000000 760000000000 terms 522 primes 365629688 cum_terms 3160 cum_primes 2196523752\n+BLOCK 760000000000 770000000000 terms 504 primes 365459032 cum_terms 3664 cum_primes 2561982784\n+BLOCK 770000000000 780000000000 terms 483 primes 365285107 cum_terms 4147 cum_primes 2927267891\n+BLOCK 780000000000 790000000000 terms 511 primes 365097387 cum_terms 4658 cum_primes 3292365278\n+BLOCK 790000000000 800000000000 terms 510 primes 364943939 cum_terms 5168 cum_primes 3657309217\n+MAXGAP 540 after 738832927927"
+    },
+    {
+      "sha": "8b4d7577c227119c3fcc4809329be788bb37599c",
+      "filename": "g932_blocks_8.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_8.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_8.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_8.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 800000000000 810000000000 terms 457 primes 364779115 cum_terms 457 cum_primes 364779115\n+BLOCK 810000000000 820000000000 terms 453 primes 364617365 cum_terms 910 cum_primes 729396480\n+BLOCK 820000000000 830000000000 terms 482 primes 364445911 cum_terms 1392 cum_primes 1093842391\n+BLOCK 830000000000 840000000000 terms 467 primes 364286197 cum_terms 1859 cum_primes 1458128588\n+BLOCK 840000000000 850000000000 terms 460 primes 364133062 cum_terms 2319 cum_primes 1822261650\n+BLOCK 850000000000 860000000000 terms 471 primes 363977008 cum_terms 2790 cum_primes 2186238658\n+BLOCK 860000000000 870000000000 terms 467 primes 363815350 cum_terms 3257 cum_primes 2550054008\n+BLOCK 870000000000 880000000000 terms 474 primes 363672350 cum_terms 3731 cum_primes 2913726358\n+BLOCK 880000000000 890000000000 terms 464 primes 363515097 cum_terms 4195 cum_primes 3277241455\n+BLOCK 890000000000 900000000000 terms 447 primes 363362604 cum_terms 4642 cum_primes 3640604059\n+MAXGAP 516 after 893531612273"
+    },
+    {
+      "sha": "80a61dda807023cbf0a3df17258e3b48a42310b3",
+      "filename": "g932_blocks_9.txt",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/backlands420/erdos-932-census-1e12/blob/52abe141646891ddc491206db0915152a165ef72/g932_blocks_9.txt",
+      "raw_url": "https://github.com/backlands420/erdos-932-census-1e12/raw/52abe141646891ddc491206db0915152a165ef72/g932_blocks_9.txt",
+      "contents_url": "https://api.github.com/repos/backlands420/erdos-932-census-1e12/contents/g932_blocks_9.txt?ref=52abe141646891ddc491206db0915152a165ef72",
+      "patch": "@@ -0,0 +1,11 @@\n+BLOCK 900000000000 910000000000 terms 451 primes 363228814 cum_terms 451 cum_primes 363228814\n+BLOCK 910000000000 920000000000 terms 397 primes 363083845 cum_terms 848 cum_primes 726312659\n+BLOCK 920000000000 930000000000 terms 413 primes 362928363 cum_terms 1261 cum_primes 1089241022\n+BLOCK 930000000000 940000000000 terms 429 primes 362797214 cum_terms 1690 cum_primes 1452038236\n+BLOCK 940000000000 950000000000 terms 404 primes 362663463 cum_terms 2094 cum_primes 1814701699\n+BLOCK 950000000000 960000000000 terms 400 primes 362516343 cum_terms 2494 cum_primes 2177218042\n+BLOCK 960000000000 970000000000 terms 402 primes 362372154 cum_terms 2896 cum_primes 2539590196\n+BLOCK 970000000000 980000000000 terms 420 primes 362243654 cum_terms 3316 cum_primes 2901833850\n+BLOCK 980000000000 990000000000 terms 394 primes 362113161 cum_terms 3710 cum_primes 3263947011\n+BLOCK 990000000000 1000000000000 terms 439 primes 361977421 cum_terms 4149 cum_primes 3625924432\n+MAXGAP 500 after 929156727137"
+    }
+  ]
+}

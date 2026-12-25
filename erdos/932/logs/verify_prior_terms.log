@@ -1,0 +1,3 @@
+VERIFY_FILE /tmp/opencode/932/prior/terms_below_1e12.txt terms=166597
+VERIFY_TERMS_TOTAL 166597 BAD 0
+VERIFY_MAX p=999954656971 max_g=534 max_qual=10 at_p=31397

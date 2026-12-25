@@ -1,0 +1,123 @@
+{
+  "problem": 932,
+  "definition": "prime p is good iff with q=nextprime(p), g=q-p, at least two n in (p,q) have all prime factors < g",
+  "claim_status": "partial",
+  "computed_exhaustive_ranges": [
+    {
+      "range": [
+        0,
+        20000000000
+      ],
+      "terms": 58312,
+      "primes": 882206716,
+      "max_gap": {
+        "value": 382,
+        "p": 10726904659
+      },
+      "max_qual": {
+        "value": 10,
+        "p": 31397
+      },
+      "file": "results/prefix_terms_2e10.txt"
+    },
+    {
+      "range": [
+        1000000000000,
+        1010000000000
+      ],
+      "terms": 386,
+      "primes": 361840208,
+      "max_gap": {
+        "value": 462,
+        "p": 1001473527781
+      },
+      "max_qual": {
+        "value": 3,
+        "p": 1001522264411
+      },
+      "file": "results/new_block_1010e9_terms.txt",
+      "first_term": [
+        1000000888771,
+        178,
+        2
+      ],
+      "last_term": [
+        1009998079999,
+        174,
+        2
+      ]
+    }
+  ],
+  "computed_windows": {
+    "win_5e10": {
+      "terms": 435,
+      "primes": 40575830,
+      "max_gap": {
+        "value": 414,
+        "p": 50308422523
+      },
+      "max_qual": {
+        "value": 4,
+        "p": 50298016217
+      }
+    },
+    "win_2e11": {
+      "terms": 144,
+      "primes": 38429389,
+      "max_gap": {
+        "value": 372,
+        "p": 200593198849
+      },
+      "max_qual": {
+        "value": 3,
+        "p": 200088774763
+      }
+    },
+    "win_5e11": {
+      "terms": 55,
+      "primes": 37123274,
+      "max_gap": {
+        "value": 422,
+        "p": 500681573177
+      },
+      "max_qual": {
+        "value": 3,
+        "p": 500836799039
+      }
+    },
+    "win_999e9": {
+      "terms": 69,
+      "primes": 36192139,
+      "max_gap": {
+        "value": 408,
+        "p": 999002551231
+      },
+      "max_qual": {
+        "value": 3,
+        "p": 999261559981
+      }
+    }
+  },
+  "prior_claim": {
+    "good_primes_below_1e12": 166597,
+    "verified_complete_below": 10000000000,
+    "four_windows": {
+      "5e10": 435,
+      "2e11": 144,
+      "5e11": 55,
+      "9.99e11": 69
+    },
+    "largest_good_below_1e12": 999954656971
+  },
+  "derived_with_prior_claim": {
+    "good_primes_below_1p01e12": 166983,
+    "new_largest_certified_good_prime": 1009998079999
+  },
+  "verification": {
+    "all_checks_passed": true,
+    "check_count": 71,
+    "all_listed_terms_rechecked_from_definition": 59401,
+    "all_prior_terms_rechecked_from_definition": 166597,
+    "bad_terms": 0
+  }
+}

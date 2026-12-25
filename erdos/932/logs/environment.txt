@@ -1,0 +1,12 @@
+date_utc: 2026-12-25T21:29:40Z
+date_local: vie 25 dic 2026 22:29:40 CET
+uname: Linux fedora 7.3.8-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026 x86_64 GNU/Linux
+cpu_model: 
+logical_cpus_host: 16
+gcc: gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+python: Python 3.15.3
+nice: runs launched with nice -n 10
+threads: all computation single-threaded (census.c and verify.c use no threads/OpenMP)
+scratch: /tmp/opencode/932
+memory_limit_check: peak RSS observed < 4 MB (logs/*_timing.txt)
+largest_file_check: see results/size_check.txt

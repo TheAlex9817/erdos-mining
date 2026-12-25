@@ -1,0 +1,2 @@
+ENUM_TOTAL_GOOD 1 PRIMES 362162
+endnew_10m elapsed=5.50 rss=1968

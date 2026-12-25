@@ -1,0 +1,384 @@
+{
+  "all_checks_passed": true,
+  "check_count": 71,
+  "failed": [],
+  "checks": [
+    {
+      "check": "prefix_sorted_unique",
+      "pass": true,
+      "detail": "58312 terms"
+    },
+    {
+      "check": "prefix_range",
+      "pass": true,
+      "detail": "all in [0,20000000000)"
+    },
+    {
+      "check": "prefix_valid_shape",
+      "pass": true,
+      "detail": "g>=2, k>=2"
+    },
+    {
+      "check": "new_block_sorted_unique",
+      "pass": true,
+      "detail": "386 terms"
+    },
+    {
+      "check": "new_block_range",
+      "pass": true,
+      "detail": "all in [1000000000000,1010000000000)"
+    },
+    {
+      "check": "new_block_valid_shape",
+      "pass": true,
+      "detail": "g>=2, k>=2"
+    },
+    {
+      "check": "win_5e10_sorted_unique",
+      "pass": true,
+      "detail": "435 terms"
+    },
+    {
+      "check": "win_5e10_range",
+      "pass": true,
+      "detail": "all in [50000000000,51000000000)"
+    },
+    {
+      "check": "win_5e10_valid_shape",
+      "pass": true,
+      "detail": "g>=2, k>=2"
+    },
+    {
+      "check": "win_2e11_sorted_unique",
+      "pass": true,
+      "detail": "144 terms"
+    },
+    {
+      "check": "win_2e11_range",
+      "pass": true,
+      "detail": "all in [200000000000,201000000000)"
+    },
+    {
+      "check": "win_2e11_valid_shape",
+      "pass": true,
+      "detail": "g>=2, k>=2"
+    },
+    {
+      "check": "win_5e11_sorted_unique",
+      "pass": true,
+      "detail": "55 terms"
+    },
+    {
+      "check": "win_5e11_range",
+      "pass": true,
+      "detail": "all in [500000000000,501000000000)"
+    },
+    {
+      "check": "win_5e11_valid_shape",
+      "pass": true,
+      "detail": "g>=2, k>=2"
+    },
+    {
+      "check": "win_999e9_sorted_unique",
+      "pass": true,
+      "detail": "69 terms"
+    },
+    {
+      "check": "win_999e9_range",
+      "pass": true,
+      "detail": "all in [999000000000,1000000000000)"
+    },
+    {
+      "check": "win_999e9_valid_shape",
+      "pass": true,
+      "detail": "g>=2, k>=2"
+    },
+    {
+      "check": "prior_count",
+      "pass": true,
+      "detail": "166597"
+    },
+    {
+      "check": "prefix_equals_prior_prefix",
+      "pass": true,
+      "detail": "58312 vs 58312"
+    },
+    {
+      "check": "prefix_count",
+      "pass": true,
+      "detail": "58312"
+    },
+    {
+      "check": "win_5e10_count",
+      "pass": true,
+      "detail": "435"
+    },
+    {
+      "check": "win_5e10_equals_prior",
+      "pass": true,
+      "detail": "match=True prior_n=435"
+    },
+    {
+      "check": "win_2e11_count",
+      "pass": true,
+      "detail": "144"
+    },
+    {
+      "check": "win_2e11_equals_prior",
+      "pass": true,
+      "detail": "match=True prior_n=144"
+    },
+    {
+      "check": "win_5e11_count",
+      "pass": true,
+      "detail": "55"
+    },
+    {
+      "check": "win_5e11_equals_prior",
+      "pass": true,
+      "detail": "match=True prior_n=55"
+    },
+    {
+      "check": "win_999e9_count",
+      "pass": true,
+      "detail": "69"
+    },
+    {
+      "check": "win_999e9_equals_prior",
+      "pass": true,
+      "detail": "match=True prior_n=69"
+    },
+    {
+      "check": "prefix_checkpoint_100000000",
+      "pass": true,
+      "detail": "got=(9587, 5761455) expected=(9587, 5761455)"
+    },
+    {
+      "check": "prefix_checkpoint_1000000000",
+      "pass": true,
+      "detail": "got=(22369, 50847534) expected=(22369, 50847534)"
+    },
+    {
+      "check": "prefix_checkpoint_10000000000",
+      "pass": true,
+      "detail": "got=(47404, 455052511) expected=(47404, 455052511)"
+    },
+    {
+      "check": "prefix_checkpoint_20000000000",
+      "pass": true,
+      "detail": "got=(58312, 882206716) expected=(58312, 882206716)"
+    },
+    {
+      "check": "prefix_checkpoints_monotonic",
+      "pass": true,
+      "detail": "200 checkpoints"
+    },
+    {
+      "check": "prefix_second_1e10_block_count",
+      "pass": true,
+      "detail": "10908"
+    },
+    {
+      "check": "prefix_total",
+      "pass": true,
+      "detail": "{'good': 58312, 'primes': 882206716, 'max_gap': (382, 10726904659), 'max_qual': (10, 31397)}"
+    },
+    {
+      "check": "prefix_max_qual_10_at_31397",
+      "pass": true,
+      "detail": "(10, 31397)"
+    },
+    {
+      "check": "prefix_max_gap_382",
+      "pass": true,
+      "detail": "(382, 10726904659)"
+    },
+    {
+      "check": "newblock_total",
+      "pass": true,
+      "detail": "{'good': 386, 'primes': 361840208, 'max_gap': (462, 1001473527781), 'max_qual': (3, 1001522264411)}"
+    },
+    {
+      "check": "newblock_1e9_checkpoints",
+      "pass": true,
+      "detail": "[35, 76, 118, 148, 192, 231, 270, 303, 348, 386]"
+    },
+    {
+      "check": "newblock_count",
+      "pass": true,
+      "detail": "386"
+    },
+    {
+      "check": "newblock_first",
+      "pass": true,
+      "detail": "(1000000888771, 178, 2)"
+    },
+    {
+      "check": "newblock_last",
+      "pass": true,
+      "detail": "(1009998079999, 174, 2)"
+    },
+    {
+      "check": "newblock_max_k",
+      "pass": true,
+      "detail": "max_k=3"
+    },
+    {
+      "check": "newblock_max_qual_record",
+      "pass": true,
+      "detail": "(3, 1001522264411)"
+    },
+    {
+      "check": "newblock_max_gap_record",
+      "pass": true,
+      "detail": "(462, 1001473527781)"
+    },
+    {
+      "check": "newblock_no_overlap_prior",
+      "pass": true,
+      "detail": "prior max below 1e12; new min >= 1e12"
+    },
+    {
+      "check": "enum_0_3e6_match",
+      "pass": true,
+      "detail": "n=2064 expected=2064"
+    },
+    {
+      "check": "enum_0_3e6_counts",
+      "pass": true,
+      "detail": "got=('2064', '216816') expected=(2064,216816)"
+    },
+    {
+      "check": "enum_1e10_10m_match",
+      "pass": true,
+      "detail": "n=9 expected=9"
+    },
+    {
+      "check": "enum_1e10_10m_counts",
+      "pass": true,
+      "detail": "got=('9', '434650') expected=(9,434650)"
+    },
+    {
+      "check": "enum_1999e8_10m_match",
+      "pass": true,
+      "detail": "n=7 expected=7"
+    },
+    {
+      "check": "enum_1999e8_10m_counts",
+      "pass": true,
+      "detail": "got=('7', '421432') expected=(7,421432)"
+    },
+    {
+      "check": "enum_1e12_10m_match",
+      "pass": true,
+      "detail": "n=1 expected=1"
+    },
+    {
+      "check": "enum_1e12_10m_counts",
+      "pass": true,
+      "detail": "got=('1', '361726') expected=(1,361726)"
+    },
+    {
+      "check": "enum_endnew_10m_match",
+      "pass": true,
+      "detail": "n=1 expected=1"
+    },
+    {
+      "check": "enum_endnew_10m_counts",
+      "pass": true,
+      "detail": "got=('1', '362162') expected=(1,362162)"
+    },
+    {
+      "check": "window_census_indep_1e10_10m",
+      "pass": true,
+      "detail": "census=(9,434650) indep=(9,434650)"
+    },
+    {
+      "check": "window_census_indep_1999e8_10m",
+      "pass": true,
+      "detail": "census=(7,421432) indep=(7,421432)"
+    },
+    {
+      "check": "window_census_indep_1e12_10m",
+      "pass": true,
+      "detail": "census=(1,361726) indep=(1,361726)"
+    },
+    {
+      "check": "window_census_indep_endnew_10m",
+      "pass": true,
+      "detail": "census=(1,362162) indep=(1,362162)"
+    },
+    {
+      "check": "oeis_b863_count",
+      "pass": true,
+      "detail": "10000"
+    },
+    {
+      "check": "oeis_b864_count",
+      "pass": true,
+      "detail": "10000"
+    },
+    {
+      "check": "oeis_b863_prefix_match",
+      "pass": true,
+      "detail": "first=7 last=111551057"
+    },
+    {
+      "check": "oeis_b864_first100_index_relation",
+      "pass": true,
+      "detail": "A387864(n)=PrimePi(A387863(n)) for n=1..100"
+    },
+    {
+      "check": "live_mathmining_first_ruby",
+      "pass": true,
+      "detail": "rows932=2"
+    },
+    {
+      "check": "live_statement_present",
+      "pass": true,
+      "detail": "erdosproblems + FormalConjectures"
+    },
+    {
+      "check": "live_submission_frontier",
+      "pass": true,
+      "detail": "backlands420 PARTIAL; complete only below 1e10 + four windows"
+    },
+    {
+      "check": "live_open_status",
+      "pass": true,
+      "detail": "erdosproblemaday OPEN; site report skipped"
+    },
+    {
+      "check": "independent_terms_log",
+      "pass": true,
+      "detail": "VERIFY_TERMS_TOTAL 59401 BAD 0"
+    },
+    {
+      "check": "independent_prior_terms_log",
+      "pass": true,
+      "detail": "VERIFY_TERMS_TOTAL 166597 BAD 0"
+    }
+  ],
+  "key_numbers": {
+    "prefix_terms_below_2e10": 58312,
+    "new_block_terms_1e12_to_1p01e12": 386,
+    "new_block_first": [
+      1000000888771,
+      178,
+      2
+    ],
+    "new_block_last": [
+      1009998079999,
+      174,
+      2
+    ],
+    "prior_terms_below_1e12": 166597,
+    "derived_terms_below_1p01e12_given_prior": 166983,
+    "windows": {
+      "win_5e10": 435,
+      "win_2e11": 144,
+      "win_5e11": 55,
+      "win_999e9": 69
+    }
+  }
+}

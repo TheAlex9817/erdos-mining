@@ -1,0 +1,63 @@
+# Commands and observed outputs for erdos/932 package (2026-12-25)
+# All under /home/alexis/Documentos/git/General/erdos/932; scratch /tmp/opencode/932.
+
+## Build primary census
+gcc -O3 -march=native -o code/census code/census.c -lm
+# exit 0
+
+## Primary exhaustive prefix [0, 2e10), block 524288, checkpoint step 1e8
+/usr/bin/time -v nice -n 10 ./code/census 0 20000000000 results/prefix_terms_2e10.txt 524288 100000000 > logs/prefix_stdout.txt 2> logs/prefix_timing.txt
+# exit 0; elapsed 4:35.41 wall, 251.47 s user, max RSS 3756 KB
+# 58312 terms; primes_in_range 882206716; max_gap 382 at 10726904659; max_qual 10 at 31397
+# checkpoints: 1e8:9587/5761455, 1e9:22369/50847534, 1e10:47404/455052511, 2e10:58312/882206716
+
+## New certified block [10^12, 1.01*10^12)
+/usr/bin/time -v nice -n 10 ./code/census 1000000000000 1010000000000 results/new_block_1010e9_terms.txt 524288 1000000000 > logs/newblock_stdout.txt 2> logs/newblock_timing.txt
+# exit 0; elapsed 1:35.68 wall, 95.18 s user, max RSS 3852 KB
+# 386 terms; primes_in_range 361840208; max_gap 462 at 1001473527781; max_qual 3 at 1001522264411
+# first term 1000000888771 178 2; last term 1009998079999 174 2
+
+## Prior-review 10^9 windows (independent recreation)
+/usr/bin/time -v nice -n 10 ./code/census 50000000000 51000000000 results/win_5e10_terms.txt 524288 0 > logs/win_5e10_stdout.txt 2> logs/win_5e10_timing.txt
+# 435 terms; elapsed 12.99 s; max RSS 3736 KB
+/usr/bin/time -v nice -n 10 ./code/census 200000000000 201000000000 results/win_2e11_terms.txt 524288 0 > logs/win_2e11_stdout.txt 2> logs/win_2e11_timing.txt
+# 144 terms; elapsed 14.52 s; max RSS 3980 KB
+/usr/bin/time -v nice -n 10 ./code/census 500000000000 501000000000 results/win_5e11_terms.txt 524288 0 > logs/win_5e11_stdout.txt 2> logs/win_5e11_timing.txt
+# 55 terms; elapsed 12.14 s; max RSS 3736 KB
+/usr/bin/time -v nice -n 10 ./code/census 999000000000 1000000000000 results/win_999e9_terms.txt 524288 0 > logs/win_999e9_stdout.txt 2> logs/win_999e9_timing.txt
+# 69 terms; elapsed 9.27 s; max RSS 3856 KB
+
+## Independent verifier build and all-listed-terms check
+gcc -O3 -march=native -o independent/verify independent/verify.c
+/usr/bin/time -v ./independent/verify terms results/prefix_terms_2e10.txt results/new_block_1010e9_terms.txt results/win_5e10_terms.txt results/win_2e11_terms.txt results/win_5e11_terms.txt results/win_999e9_terms.txt > logs/verify_terms.log 2> logs/verify_terms_timing.txt
+# VERIFY_TERMS_TOTAL 59401 BAD 0; elapsed 9.65 s; max RSS 1628 KB
+/usr/bin/time -v ./independent/verify terms /tmp/opencode/932/prior/terms_below_1e12.txt > logs/verify_prior_terms.log 2> logs/verify_prior_terms_timing.txt
+# VERIFY_TERMS_TOTAL 166597 BAD 0; elapsed 34.16 s; max RSS 1616 KB
+# (prior terms decompressed from results/reference_prior/terms_below_1e12.txt.gz)
+
+## Independent enumeration (Miller-Rabin + direct trial division, no sieve)
+./independent/verify enumerate 0 3000000 > results/indep_enum_0_3e6.txt 2> logs/indep_enum_0_3e6_stderr.txt
+# ENUM_TOTAL_GOOD 2064 PRIMES 216816; 1.33 s
+for each of: 10000000000..10010000000 ; 19990000000..20000000000 ; 1000000000000..1000010000000 ; 1009990000000..1010000000000
+/usr/bin/time -f "$tag elapsed=%e rss=%M" nice -n 10 ./independent/verify enumerate LO HI > results/indep_enum_${tag}.txt 2> logs/indep_enum_${tag}_stderr.txt
+# 1e10_10m: ENUM_TOTAL_GOOD 9 PRIMES 434650 (4.21 s)
+# 1999e8_10m: ENUM_TOTAL_GOOD 7 PRIMES 421432 (4.46 s)
+# 1e12_10m: ENUM_TOTAL_GOOD 1 PRIMES 361726 (5.51 s)
+# endnew_10m: ENUM_TOTAL_GOOD 1 PRIMES 362162 (5.50 s)
+# census on same windows matched both term lists and prime counts (logs/window_census_check.txt)
+
+## Source checks (saved live snapshots under logs/live_sources; reference prior under results/reference_prior)
+python3 code/check_sources.py > logs/source_checks.txt
+# wrote results/live_sources.json; 11 live source files hashed; RAW 1712 rows/NOORIG 160 keys
+# 932 rows 3xqnac & 5c96ef (both PARTIAL), 932 not NOORIG, 0 thealex9817 rows for 932
+
+## Structural/cross-source verification and summaries
+python3 independent/verify_results.py > logs/verify_results.log 2>&1
+# TOTAL CHECKS 71 PASSED 71 FAILED 0; ALL CHECKS PASSED
+python3 code/make_summary.py > logs/make_summary.log
+# wrote results/summary.json, results/checkpoints_prefix.tsv, results/checkpoints_newblock.tsv, results/windows_summary.tsv
+
+## Manifest
+cd /home/alexis/Documentos/git/General/erdos/932 && find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+sha256sum -c manifest.sha256
+# all OK

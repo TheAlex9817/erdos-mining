@@ -1,0 +1,74 @@
+PASS prefix_sorted_unique: 58312 terms
+PASS prefix_range: all in [0,20000000000)
+PASS prefix_valid_shape: g>=2, k>=2
+PASS new_block_sorted_unique: 386 terms
+PASS new_block_range: all in [1000000000000,1010000000000)
+PASS new_block_valid_shape: g>=2, k>=2
+PASS win_5e10_sorted_unique: 435 terms
+PASS win_5e10_range: all in [50000000000,51000000000)
+PASS win_5e10_valid_shape: g>=2, k>=2
+PASS win_2e11_sorted_unique: 144 terms
+PASS win_2e11_range: all in [200000000000,201000000000)
+PASS win_2e11_valid_shape: g>=2, k>=2
+PASS win_5e11_sorted_unique: 55 terms
+PASS win_5e11_range: all in [500000000000,501000000000)
+PASS win_5e11_valid_shape: g>=2, k>=2
+PASS win_999e9_sorted_unique: 69 terms
+PASS win_999e9_range: all in [999000000000,1000000000000)
+PASS win_999e9_valid_shape: g>=2, k>=2
+PASS prior_count: 166597
+PASS prefix_equals_prior_prefix: 58312 vs 58312
+PASS prefix_count: 58312
+PASS win_5e10_count: 435
+PASS win_5e10_equals_prior: match=True prior_n=435
+PASS win_2e11_count: 144
+PASS win_2e11_equals_prior: match=True prior_n=144
+PASS win_5e11_count: 55
+PASS win_5e11_equals_prior: match=True prior_n=55
+PASS win_999e9_count: 69
+PASS win_999e9_equals_prior: match=True prior_n=69
+PASS prefix_checkpoint_100000000: got=(9587, 5761455) expected=(9587, 5761455)
+PASS prefix_checkpoint_1000000000: got=(22369, 50847534) expected=(22369, 50847534)
+PASS prefix_checkpoint_10000000000: got=(47404, 455052511) expected=(47404, 455052511)
+PASS prefix_checkpoint_20000000000: got=(58312, 882206716) expected=(58312, 882206716)
+PASS prefix_checkpoints_monotonic: 200 checkpoints
+PASS prefix_second_1e10_block_count: 10908
+PASS prefix_total: {'good': 58312, 'primes': 882206716, 'max_gap': (382, 10726904659), 'max_qual': (10, 31397)}
+PASS prefix_max_qual_10_at_31397: (10, 31397)
+PASS prefix_max_gap_382: (382, 10726904659)
+PASS newblock_total: {'good': 386, 'primes': 361840208, 'max_gap': (462, 1001473527781), 'max_qual': (3, 1001522264411)}
+PASS newblock_1e9_checkpoints: [35, 76, 118, 148, 192, 231, 270, 303, 348, 386]
+PASS newblock_count: 386
+PASS newblock_first: (1000000888771, 178, 2)
+PASS newblock_last: (1009998079999, 174, 2)
+PASS newblock_max_k: max_k=3
+PASS newblock_max_qual_record: (3, 1001522264411)
+PASS newblock_max_gap_record: (462, 1001473527781)
+PASS newblock_no_overlap_prior: prior max below 1e12; new min >= 1e12
+PASS enum_0_3e6_match: n=2064 expected=2064
+PASS enum_0_3e6_counts: got=('2064', '216816') expected=(2064,216816)
+PASS enum_1e10_10m_match: n=9 expected=9
+PASS enum_1e10_10m_counts: got=('9', '434650') expected=(9,434650)
+PASS enum_1999e8_10m_match: n=7 expected=7
+PASS enum_1999e8_10m_counts: got=('7', '421432') expected=(7,421432)
+PASS enum_1e12_10m_match: n=1 expected=1
+PASS enum_1e12_10m_counts: got=('1', '361726') expected=(1,361726)
+PASS enum_endnew_10m_match: n=1 expected=1
+PASS enum_endnew_10m_counts: got=('1', '362162') expected=(1,362162)
+PASS window_census_indep_1e10_10m: census=(9,434650) indep=(9,434650)
+PASS window_census_indep_1999e8_10m: census=(7,421432) indep=(7,421432)
+PASS window_census_indep_1e12_10m: census=(1,361726) indep=(1,361726)
+PASS window_census_indep_endnew_10m: census=(1,362162) indep=(1,362162)
+PASS oeis_b863_count: 10000
+PASS oeis_b864_count: 10000
+PASS oeis_b863_prefix_match: first=7 last=111551057
+PASS oeis_b864_first100_index_relation: A387864(n)=PrimePi(A387863(n)) for n=1..100
+PASS live_mathmining_first_ruby: rows932=2
+PASS live_statement_present: erdosproblems + FormalConjectures
+PASS live_submission_frontier: backlands420 PARTIAL; complete only below 1e10 + four windows
+PASS live_open_status: erdosproblemaday OPEN; site report skipped
+PASS independent_terms_log: VERIFY_TERMS_TOTAL 59401 BAD 0
+PASS independent_prior_terms_log: VERIFY_TERMS_TOTAL 166597 BAD 0
+
+TOTAL CHECKS 71 PASSED 71 FAILED 0
+ALL CHECKS PASSED
