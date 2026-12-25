@@ -1,0 +1,10 @@
+# Commands used for the packaged run (all under nice -n 10; single-thread solver)
+$ bash code/build_bnr.sh
+$ nice -n 10 python3 code/test_reductions.py
+$ nice -n 10 python3 code/extend_A398582.py --start 1201 --end 1225
+  (the packaged driver recompiles/runs the same algorithm; the recorded
+   long run before packaging used equivalent scripts and saved
+   results/extension_records.json and witnesses_A398582_1201_1225.json)
+$ nice -n 10 python3 verify.py
+$ find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+$ sha256sum -c manifest.sha256

@@ -1,0 +1,26 @@
+n	a(n)	delta	isolated	witness_size	note
+1201	830	1	yes	830	isolated; a(n)=a(n-1)+1
+1202	831	1	yes	831	isolated; a(n)=a(n-1)+1
+1203	832	1	yes	832	isolated; a(n)=a(n-1)+1
+1204	832	0	no	832	exact solver upper bound = a(n-1)
+1205	833	1	yes	833	isolated; a(n)=a(n-1)+1
+1206	833	0	no	833	exact solver upper bound = a(n-1)
+1207	834	1	yes	834	isolated; a(n)=a(n-1)+1
+1208	835	1	yes	835	isolated; a(n)=a(n-1)+1
+1209	836	1	no	836	witness proves increment
+1210	836	0	no	836	exact solver upper bound = a(n-1)
+1211	837	1	yes	837	isolated; a(n)=a(n-1)+1
+1212	837	0	no	837	exact solver upper bound = a(n-1)
+1213	838	1	yes	838	isolated; a(n)=a(n-1)+1
+1214	839	1	yes	839	isolated; a(n)=a(n-1)+1
+1215	839	0	no	839	exact solver upper bound = a(n-1)
+1216	840	1	no	840	witness proves increment
+1217	841	1	yes	841	isolated; a(n)=a(n-1)+1
+1218	841	0	no	841	exact solver upper bound = a(n-1)
+1219	842	1	yes	842	isolated; a(n)=a(n-1)+1
+1220	842	0	no	842	exact solver upper bound = a(n-1)
+1221	842	0	no	842	exact solver upper bound = a(n-1)
+1222	842	0	no	842	exact solver upper bound = a(n-1)
+1223	843	1	yes	843	isolated; a(n)=a(n-1)+1
+1224	843	0	no	843	exact solver upper bound = a(n-1)
+1225	843	0	no	843	exact solver upper bound = a(n-1)

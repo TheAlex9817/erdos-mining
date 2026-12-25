@@ -1,0 +1,44 @@
+{
+  "sequence": "A398582",
+  "variant": 2,
+  "definition": "max |S| subset {1..n}: no distinct x,y in S with (x+y)|2xy",
+  "published_frontier": {
+    "n": 1200,
+    "a(n)": 829,
+    "source": "OEIS b-file b398582.txt fetched 2026-12-25"
+  },
+  "new_range": {
+    "first_n": 1201,
+    "last_n": 1225,
+    "count": 25
+  },
+  "new_terms": {
+    "1201": 830,
+    "1202": 831,
+    "1203": 832,
+    "1204": 832,
+    "1205": 833,
+    "1206": 833,
+    "1207": 834,
+    "1208": 835,
+    "1209": 836,
+    "1210": 836,
+    "1211": 837,
+    "1212": 837,
+    "1213": 838,
+    "1214": 839,
+    "1215": 839,
+    "1216": 840,
+    "1217": 841,
+    "1218": 841,
+    "1219": 842,
+    "1220": 842,
+    "1221": 842,
+    "1222": 842,
+    "1223": 843,
+    "1224": 843,
+    "1225": 843
+  },
+  "method": "exact sound reductions + PACE 2019 branch-and-reduce MIS kernel; witnesses lifted and directly verified",
+  "certification": "For increment positions an explicit witness of size a(n-1)+1 is given (and a(n)<=a(n-1)+1 by monotonicity); for plateau positions exact solver returns a(n)=a(n-1)."
+}

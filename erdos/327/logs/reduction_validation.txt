@@ -1,0 +1,2 @@
+$ nice -n 10 python3 code/test_reductions.py
+PASS: reduction alpha matches OEIS b-file terms for variant 1 and 2, n=1..60

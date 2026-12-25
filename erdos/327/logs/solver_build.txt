@@ -1,0 +1,2 @@
+$ bash code/build_bnr.sh
+built /home/alexis/Documentos/git/General/erdos/327/code/bin/bnr

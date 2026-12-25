@@ -1,0 +1,116 @@
+The claim
+
+For Erdős problem #327 variant 2 (OEIS A398582), let a(n) be the maximum
+size of a subset S of {1,...,n} such that no two distinct x,y in S satisfy
+(x+y) | 2*x*y.  The published OEIS b-file frontier is n=1200 with
+a(1200)=829.
+
+This package extends A398582 by 25 new exact terms:
+
+n:    1201 1202 1203 1204 1205 1206 1207 1208 1209 1210 1211 1212 1213
+a(n):  830  831  832  832  833  833  834  835  836  836  837  837  838
+
+n:    1214 1215 1216 1217 1218 1219 1220 1221 1222 1223 1224 1225
+a(n):  839  839  840  841  841  842  842  842  842  843  843  843
+
+Equivalently, for 1201 <= n <= 1225 the sequence values (with deltas) are:
+1201:+1 1202:+1 1203:+1 1204:0 1205:+1 1206:0 1207:+1 1208:+1
+1209:+1 1210:0 1211:+1 1212:0 1213:+1 1214:+1 1215:0 1216:+1
+1217:+1 1218:0 1219:+1 1220:0 1221:0 1222:0 1223:+1 1224:0 1225:0.
+
+These are exact values, not lower bounds.  No extension of A384927 beyond
+n=5000 and no extension of A398691 beyond n=1200 is claimed.  This is a
+partial computational result: the two Erdős #327 questions themselves
+and the asymptotic behavior of these sequences remain open (apart from
+the cited published work).
+
+What we checked
+
+- Live sources fetched on 2026-12-25 and recorded in logs/frontier_check.txt:
+  mathmining.xyz, erdosproblems.com/327, erdosproblems.com/forum/discuss/327,
+  oeis.org/A384927, A398582, A398691 and their b-files, and
+  erdosproblemaday.com/problem/327.
+  * A384927 b-file has n=1..5000, a(5000)=3528.
+  * A398582 b-file has n=1..1200, a(1200)=829.
+  * A398691 b-file has n=1..1200, a(1200)=829; its running maximum matches
+    A398582 on all 1200 published terms.
+  * MathMining RAW has only one problem-327 row:
+    pdhqsv|327|2026-12-15|Colby J|SOLVED|EXPOSITION.  Problem 327 is not
+    present in NOORIG, and there is no row for account thealex9817 on 327.
+- Exact definition and edge graph: a forbidden pair x<y satisfies
+  (x+y)|2xy.  Writing x=g*a, y=g*b with gcd(a,b)=1, a<b, this is equivalent
+  to a+b | 2g, so g=k*(a+b)/gcd(a+b,2).  code/graph.py generates edges from
+  this characterization.
+- Edge-generation and reduction validation:
+  * Direct O(n^2) pair-divisibility check of the edge formula passed for
+    n<=200 (variant 2; also variant 1); logs/reduction_validation.txt.
+  * code/test_reductions.py checks reduced alpha against the OEIS b-files
+    for both variants on n=1..60 by brute force; PASS.
+  * The independent verifier builds the n<=1225 graph directly from
+    (x+y)|2xy pair checks, not from the primitive-pair formula.
+- Baseline frontier reproduction: the packaged PACE-2019 exact
+  branch-and-reduce MIS kernel on the reduced n=1200 graph returns
+  a(1200)=829, matching the OEIS b-file.
+- Extension computation: code/extend_A398582.py runs exact sound
+  reductions (isolated, leaf, adjacent degree-2 triangle, and non-adjacent
+  degree-2 folding) and calls the exact branch-and-reduce kernel on the
+  residual graph (about 300 vertices, 1300 edges).  Every returned witness
+  is lifted back to {1,...,n} and checked directly against (x+y)|2xy.
+  Logged run: logs/extension_run.txt; data: results/extension_records.json,
+  results/A398582_extended_1201_1225.tsv, results/witnesses_A398582_1201_1225.json.
+- Exactness argument per term:
+  * Isolated n (no edge incident to n): a(n)=a(n-1)+1, witnessed by adding n.
+  * Increment term with a valid witness of size a(n-1)+1: exact because
+    monotonicity gives a(n) <= a(n-1)+1 and the witness gives a(n) >= a(n-1)+1.
+  * Plateau term (same value as a(n-1)): the exact branch-and-reduce solver
+    returns optimum a(n-1) on the reduced instance, certifying the upper bound.
+- Independent verification (verify.py, log logs/verify_output.txt): checks
+  every witness by direct divisibility, checks monotonicity deltas and
+  isolated flags, re-solves every plateau term and the n=1200 baseline from
+  an independently built graph, and reports PASS.
+
+Not checked
+
+- A384927 was not extended beyond n=5000, and A398691 was not extended beyond
+  n=1200 (apart from what follows automatically from A398582 for isolated
+  terms; this package does not claim A398691 terms).
+- No values for n>=1226 are claimed; the extension stops at n=1225 within
+  the run budget (the last plateau terms took ~20-23 s each).
+- No formal proof certificate (e.g. LRAT/DRAT or a checked branch tree) is
+  exported for the solver upper bounds; upper bounds rely on the exact
+  branch-and-reduce implementation in code/third_party/PACE2019 and the
+  independent solver rerun.  Witness lower bounds are directly checkable.
+- No claim about asymptotic density, the 1/2 limit conjecture for A384927,
+  or either open question in Erdős #327.  No claim about uniqueness or
+  structure of optimal sets.
+- Problem #327 proof claims on erdosproblems.com (e.g. positive-density
+  constructions) were read for context only and were not verified here.
+- No git add/commit/push was performed.
+
+Context
+
+- Problem: https://www.erdosproblems.com/327
+  Statement (verbatim from the page): Suppose A subseteq {1,...,N} is such
+  that if a,b in A and a != b then a+b does not divide ab. Can A be
+  "substantially more" than the odd numbers? What if a,b in A with a != b
+  implies a+b does not divide 2ab? Must |A| = o(N)?
+  The page notes Wouter van Doorn's elementary bound (|A| >= (25/28+o(1))N
+  forces a forbidden pair) and lists 2026 work on both variants.
+- OEIS:
+  https://oeis.org/A384927 (a(n)=max |S| subset {1..n}, distinct x,y:
+    x+y does not divide xy; b-file n=1..5000; a(5000)=3528)
+  https://oeis.org/A398582 (same with 2xy; b-file n=1..1200; a(1200)=829;
+    comment says n<=1200 computed with exact integer programming, zero MIP gap)
+  https://oeis.org/A398691 (same with n required in S; b-file n=1..1200;
+    A398582 is its running maximum)
+- Prior frontier notes: Sharvil Kesarwani's forum comment (2025-11-25)
+  reports MILP computations to n=5000 (A384927) and n=1000 (A398582);
+  the A398582 OEIS comment records independent exact computation to n=1200.
+- MathMining: https://mathmining.xyz (RAW/NOORIG checked as above).
+- Erdos Problem a Day: https://erdosproblemaday.com/problem/327 (status Open;
+  one EXPOSITION attempt by Colby J; our verdict SKIPPED).
+- Package layout: README.md; body.txt; code/ (graph/reduction/solver wrapper
+  and PACE-2019 exact MIS kernel snapshot); logs/; results/; verify.py;
+  manifest.sha256.  A384927/A398582/A398691 b-file snapshots used for
+  comparison are in results/.
+claim=partial

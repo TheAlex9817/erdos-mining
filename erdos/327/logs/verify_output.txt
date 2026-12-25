@@ -1,0 +1,28 @@
+direct graph n<=1225: 1900 forbidden edges
+n=1201: value=830 increment certified by witness (size 830) and monotonicity
+n=1202: value=831 increment certified by witness (size 831) and monotonicity
+n=1203: value=832 increment certified by witness (size 832) and monotonicity
+n=1204: value=832 plateau certified by exact solver (reduced 299 vtx/1330 edges, upper=832)
+n=1205: value=833 increment certified by witness (size 833) and monotonicity
+n=1206: value=833 plateau certified by exact solver (reduced 299 vtx/1330 edges, upper=833)
+n=1207: value=834 increment certified by witness (size 834) and monotonicity
+n=1208: value=835 increment certified by witness (size 835) and monotonicity
+n=1209: value=836 increment certified by witness (size 836) and monotonicity
+n=1210: value=836 plateau certified by exact solver (reduced 298 vtx/1317 edges, upper=836)
+n=1211: value=837 increment certified by witness (size 837) and monotonicity
+n=1212: value=837 plateau certified by exact solver (reduced 298 vtx/1317 edges, upper=837)
+n=1213: value=838 increment certified by witness (size 838) and monotonicity
+n=1214: value=839 increment certified by witness (size 839) and monotonicity
+n=1215: value=839 plateau certified by exact solver (reduced 299 vtx/1325 edges, upper=839)
+n=1216: value=840 increment certified by witness (size 840) and monotonicity
+n=1217: value=841 increment certified by witness (size 841) and monotonicity
+n=1218: value=841 plateau certified by exact solver (reduced 310 vtx/1348 edges, upper=841)
+n=1219: value=842 increment certified by witness (size 842) and monotonicity
+n=1220: value=842 plateau certified by exact solver (reduced 310 vtx/1348 edges, upper=842)
+n=1221: value=842 plateau certified by exact solver (reduced 311 vtx/1350 edges, upper=842)
+n=1222: value=842 plateau certified by exact solver (reduced 311 vtx/1350 edges, upper=842)
+n=1223: value=843 increment certified by witness (size 843) and monotonicity
+n=1224: value=843 plateau certified by exact solver (reduced 314 vtx/1360 edges, upper=843)
+n=1225: value=843 plateau certified by exact solver (reduced 315 vtx/1364 edges, upper=843)
+n=1200: value=829 baseline rechecked by exact solver (reduced 300 vtx/1330 edges)
+PASS: all 25 new terms verified; elapsed 150.48s

@@ -1,0 +1,34 @@
+Frontier snapshot and live-source check — 2026-12-25 (UTC)
+
+Fetched URLs (HTTP 200; sha256 of fetched body):
+c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d  https://mathmining.xyz
+26d818db06060ce998996f6f81af79f7b340e738ce182cf1fde642d829cb7d09  https://www.erdosproblems.com/327
+bdbde9a96df553b059ee8fcaa3e570716e58e5bbe48d69810f8c84112770c4ea  https://www.erdosproblems.com/forum/discuss/327
+86e8e37ded4a1eef127c54024fa0919f18361cb9492eb88a58dd13ea7f5f4fdf  https://oeis.org/A384927
+880d2b9181e5d81f989bfd738336f31b7673f87f04f6cf6396e80c702e11a887  https://oeis.org/A398582
+c5e24ffe6f4d18e6ab2a0bef6ac674d17e41aa167ef69ff045338406e4c24b79  https://oeis.org/A398691
+f6fb0512573f6678b53622aa7c546fb0f588f45197c87827901805c324d710eb  https://oeis.org/b384927.txt
+0b5b39f6529f50df3c531f3b95298baacc3faa7ec3e323a75d400323dd10dfee  https://oeis.org/b398582.txt
+d748c5ebbe15c8b4bb0a46cce5233272d4def9b79d2a8c93b707a7eac8231819  https://oeis.org/b398691.txt
+aeb18baa9f1dd1e841a57e17be87e738131ed5ecb887c27019c4d36ae65a7885  https://erdosproblemaday.com/problem/327
+
+Findings:
+- erdosproblems.com/327 definition:
+  A subset of {1,...,N} such that distinct a,b in A satisfy a+b does not
+  divide ab; second variant a+b does not divide 2ab.
+- OEIS A384927: max |S| subset {1,...,n} with (x+y) not dividing xy.
+  b-file checked: n=1..5000; a(5000)=3528.
+- OEIS A398582: max |S| subset {1,...,n} with (x+y) not dividing 2xy.
+  b-file checked: n=1..1200; a(1200)=829 (published frontier).
+  OEIS comment: n<=1000 first computed by Kesarwani; n<=1200 obtained
+  independently by exact integer programming with zero MIP gap.
+- OEIS A398691: same condition with n required in S.
+  b-file checked: n=1..1200; a(1200)=829; running maximum equals A398582.
+- erdosproblemaday.com/problem/327: status Open; 1 attempt tracked
+  (Colby J claimed SOLVED; our verdict SKIPPED; badge EXPOSITION).
+- mathmining.xyz RAW row for problem 327:
+  pdhqsv|327|2026-12-15|Colby J|SOLVED|EXPOSITION
+  NOORIG dictionary does not contain key "327". No RAW row for 327 under
+  account thealex9817 (so no existing our ruby/package for 327 there).
+- Problem 327 is not flagged in NOORIG; only the Colby J EXPOSITION entry
+  exists in RAW, unrelated to this computational package.
