@@ -1,0 +1,130 @@
+The claim
+We report 61 previously unsolved negative k from the reviewed Erdős #479
+frontier (215 values |k| <= 20000 with no strict solution n <= 8*10^10) and give
+for each an explicit verified witness n > 8*10^10 with n > |k| and
+2^n = k (mod n).  The witnesses came from a constructive semiprime search
+(n=p*q, p primes <=199 / all p<=100, q dividing 2^p+|k|; 58 k) and an exhaustive
+C odd-n scan over [8*10^10, 8.4*10^10] (3 additional k; 4 total direct hits,
+one confirming a semiprime witness).  All 61 k are in the frontier's 215-list,
+none is in its published <=8e10 table or its 23 Lean witnesses.  Complete data:
+results/new_witnesses.tsv, results/direct_scan_hits.tsv, results/scan_bounds.tsv.
+Smallest |k| newly solved: -1119; n range: 80,369,665,813 to 187,539,570,331,173,628,129,008,609,118,014,829,796,726,297,260,195,609,341,773 (60 digits).
+Full new witness list (k : n):
+-1119 : 369398779164379359210613768105307
+-1737 : 55549004007008238433347659
+-1925 : 140737488357253
+-3213 : 17223939478644459923989916630744339711
+-3339 : 80369665813
+-3381 : 173466793963
+-4995 : 68192391267373
+-5615 : 72589390630613822308655583371525786770589568338270089669
+-7134 : 83581044853
+-7337 : 928807058483
+-7629 : 1525180704478201
+-8411 : 73072748074551427
+-8423 : 11017666349639884446602355523
+-8471 : 209789841293
+-8712 : 635655200101
+-8775 : 432297354257
+-9227 : 187539570331173628129008609118014829796726297260195609341773
+-9345 : 192057749464172359
+-9363 : 1017048324979
+-9377 : 322970879807
+-9567 : 801384091085715752156441772108973228897
+-9945 : 1398431837873597
+-10023 : 494557921426018656459731649879011105397749381
+-10185 : 9688790379549522939428957263
+-10449 : 610363439584963
+-10539 : 89989301055710509283
+-10761 : 1199853244564571
+-11529 : 803591612782979681884919355241378396393
+-11955 : 2334280793980986839
+-12231 : 1122149703707
+-12459 : 48415347556394133024695635828993812223279
+-12558 : 1904460289859
+-12777 : 83134547821
+-13121 : 2426074170424057674240382797742022323
+-13179 : 737226537251
+-13481 : 82639737883
+-13635 : 172142102190649
+-13835 : 38257800209114513
+-13937 : 25872937366486999
+-14181 : 26369138111460523158079
+-14391 : 1021278977689754698994049829551149
+-14835 : 1104468517849
+-15189 : 5085241840457
+-15551 : 10723472090334655541852239
+-16035 : 1335518663132756144838372854041957
+-16377 : 5299824157352743
+-17501 : 324987967177
+-17529 : 15062392575565381243381573
+-17651 : 2978204730031
+-17669 : 2199023273221
+-17931 : 539038950798037
+-18089 : 3459809875428516054411487499203
+-18171 : 257323015555172923862436255761
+-18435 : 2663060010783384642619449721
+-18461 : 51251229952927
+-18671 : 8720111813523771915067226068723
+-19125 : 2373857976029
+-19323 : 1666220267779
+-19677 : 109145382293
+-19755 : 451069953029
+-19895 : 4971447464153652751815173
+
+What we checked
+- Fetched and read the dated frontier: erdosproblemaday.com/problem/479,
+  submission bqp3gp (Martini, PARTIAL 2026-12-22), repo
+  rolottr/erdos-479-graham-residues at c2028c7, MathMining RAW rows for #479,
+  OEIS A036236/A050259; recorded in logs/frontier_check.txt (23 Lean negative k
+  from -93 to -999; 19,785 negative k solved up to 8e10; 215 unsolved; positive
+  k table 19,545 solved, k=1 none).
+- Verified every new row independently in stdlib-only verify.py: membership in
+  the 215 unsolved list, absence from the published <=8e10 least-n table and
+  the 23 Lean list, n > 8e10, n > |k|, exact residue by built-in pow(2,n,n)
+  AND by a separate manual binary square-and-multiply loop; when p,q given,
+  p*q=n and residues separately modulo p and q.  Negative controls and
+  duplicate checks pass: logs/verify.log = ALL CHECKS PASSED (61 witnesses,
+  direct_scan_hits_ok=4).
+- Third independent program code/VerifyWitnesses.java (Java BigInteger.modPow)
+  checked all 61 rows: logs/verify_java.log = JAVA_VERIFICATION_OK checked=61.
+- Exhaustive C scan predicate for odd n in [80,000,000,001, 84,000,000,000],
+  2,000,000,000 odd n values, exact 128-bit modular exponentiation, target set
+  =215 unsolved k.  Four chunks, 1,080 s total; exact bounds/timestamps and hits
+  in results/scan_bounds.tsv.  Hits: -3339 at 80369665813, -7134 at 83581044853,
+  -12777 at 83134547821, -13481 at 82639737883 (last same as semiprime witness).
+- Semiprime derivation: for k=-m and n=p*q with q prime, q|2^p+m is necessary
+  mod q; direct predicate checked; timeouts counted as skipped.  Completed
+  prime p 37..199 (7,525 attempts, 1,332 timeout skips) and all p 2..100
+  (21,285 attempts, 150 timeout skips); logs saved.
+
+Not checked
+- Not Graham's conjecture/infinitude; only finite witnesses, no new infinite
+  family or proof is claimed.
+- Not least n: semiprime witnesses are not exhaustive and may be very large;
+  only the direct odd-n scan is exhaustive, and only on its stated interval.
+- Even n were not scanned beyond 8e10.  For the 207 odd frontier-unsolved k, an
+  odd k forces odd n, so the odd-n scan is an exhaustive exclusion on
+  [8e10, 8.4e10] except the three odd hits; for the 8 even k even n remain
+  unchecked (odd n found -7134).
+- Semiprime search skipped factorint timeouts (1,332 prime-p, 150 all-p) and
+  did not go beyond p=199 primes or p=100 all integers; no claim about skipped
+  cases.
+- No Lean formalization, no human peer review; AI-assisted computation.
+
+Context (URLs, prior frontier, novelty)
+URLs: https://erdosproblemaday.com/problem/479 ;
+https://erdosproblemaday.com/submission/bqp3gp ;
+https://github.com/rolottr/erdos-479-graham-residues (commit c2028c7) ;
+https://mathmining.xyz ; https://oeis.org/A036236 ; https://oeis.org/A050259 .
+Prior frontier: reviewed submission gives 23 Lean-kernel-checked negative k
+(-93..-999 list) and an exhaustive two-searcher table over n in [2, 8e10] for
+|k|<=20000: 19,785 negative k solved, 215 unsolved; no earlier negative-k table
+beyond -12 was found in its dated prior-work search.  MathMining #479 has only
+bqp3gp (PARTIAL/PARTIAL).  Novelty relative to checked dated sources: 61 of the
+215 previously unsolved k now have verified explicit strict witnesses with
+n > 8e10 (up to 60-digit n); no k already in the published <=8e10 table, 23 Lean
+list, or OEIS sequences is claimed as new.  We say "new verified witnesses",
+not "first known".
+
+claim=partial

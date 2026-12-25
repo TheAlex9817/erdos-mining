@@ -1,0 +1,30 @@
+Frontier check executed 2026-12-25 (UTC)
+Fetched:
+  https://erdosproblemaday.com/problem/479
+  https://erdosproblemaday.com/submission/bqp3gp (Nicolas Fernando Martini, PARTIAL 2026-12-22)
+  https://github.com/rolottr/erdos-479-graham-residues commit c2028c7 (downloaded via codeload tarball)
+  https://mathmining.xyz embedded DATA rows for problem 479
+  https://oeis.org/A036236 and https://oeis.org/A050259
+
+MathMining RAW rows for #479:
+  bqp3gp|479|2026-12-22|Nicolas Fernando Martini|PARTIAL|PARTIAL
+
+Reviewed submission claim (erdosproblemaday.com/submission/bqp3gp):
+  rolottr/erdos-479-graham-residues at c2028c7, release v0.1.0.
+  Exact negative-k strict witnesses 2^n = k (mod n), n > |k|, certified in Lean:
+  -93, -117, -141, -203, -251, -285, -321, -353, -369, -523, -623, -634, -669, -765, -779, -783, -831, -849, -863, -911, -941, -959, -999
+  Count: 23 negative k values from -93 to -999 (full table results/frontier_23_lean_witnesses.tsv).
+  Lean witness pairs (k, n): (-93,33554525), (-117,4168321), (-141,4754655373), (-203,192942653), (-251,433959361), (-285,11005927), (-321,18705367), (-353,12401123), (-369,10037107), (-523,38257605), (-623,20800652105), (-634,3013469), (-669,52227337), (-765,11008153), (-779,3483886603), (-783,416129605), (-831,25459823), (-849,518665709), (-863,349223107), (-911,3351786539), (-941,3025776593), (-959,59494301), (-999,43867243)
+
+Search frontier recorded by the reviewed submission / repository data:
+  Domain: every integer n in [2, 8*10^10], strict relation n > |k| and 2^n = k (mod n),
+  for all k in [-20000, 20000].  Two C searchers match byte-for-byte on 94,237 raw rows.
+  Negative k in [-20000,-1]: 19,785 values solved up to 8*10^10; 215 remain unsolved.
+  Ranges: base [2,3e6] 18496 solved; (3e6,4e10] 1261; (4e10,8e10] 28; unsolved after 8e10: 215.
+  Positive k in [0,20000]: 19,545 values solved; k=1 has none for n>=2.
+  The 215 unsolved k are listed in results/frontier_unsolved_k_8e10.txt (count 215).
+  OEIS A036236 (positive k least inverses) tabulates positive k; A050259 lists n with 2^n=3 mod n.
+  No earlier table for negative k <= -12 was found by the submission's prior-work search.
+  erdosproblemaday.com/problem/479 shows OPEN; working report 2026-07-28 PARTIAL; only submission bqp3gp.
+  MathMining rows for #479 show only bqp3gp (PARTIAL/PARTIAL); no other attempt.
+  Novelty boundary: do not claim any k already in results/frontier_least_n_8e10.tsv.gz or the 23 Lean list.

@@ -1,0 +1,52 @@
+Commands used for Erdős #479 package (2026-12-25 UTC)
+
+Frontier fetches:
+  curl -sL https://erdosproblemaday.com/problem/479
+  curl -sL https://erdosproblemaday.com/submission/bqp3gp
+  curl -sL https://mathmining.xyz   (embedded DATA rows parsed for |479|)
+  curl -sL https://oeis.org/A036236 ; curl -sL https://oeis.org/A050259
+  curl -sL https://codeload.github.com/rolottr/erdos-479-graham-residues/tar.gz/c2028c7
+
+Environment:
+  python3 -m venv /tmp/opencode/479/venv
+  /tmp/opencode/479/venv/bin/pip install sympy   # sympy 1.14.0
+  gcc -O3 -march=native -o /tmp/opencode/479/scan_odd code/scan_odd.c
+  javac -d /tmp/opencode/479/java_class code/VerifyWitnesses.java
+
+Semiprime number-theoretic searches (n=p*q, q | 2^p+|k|; timeout as shown):
+  nice -n 10 /tmp/opencode/479/venv/bin/python /tmp/opencode/479/semiprime.py 37 41 43 47 \
+    > /tmp/opencode/479/semiprime_37_47.log 2>&1
+  nice -n 10 /tmp/opencode/479/venv/bin/python -u /tmp/opencode/479/semiprime2.py 53 199 2 \
+    > /tmp/opencode/479/semiprime_53_199.log 2>&1
+    # (this run was stopped after completing p=137; p=139 was resumed below)
+  nohup nice -n 10 /tmp/opencode/479/venv/bin/python -u code/semiprime_search.py \
+    139 199 1 results/frontier_unsolved_k_8e10.txt > logs/semiprime_139_199.log 2>&1 &
+  nohup nice -n 10 /tmp/opencode/479/venv/bin/python -u code/semiprime_all_p.py \
+    2 60 1 results/frontier_unsolved_k_8e10.txt > logs/allp_2_60.log 2>&1 &
+  nohup nice -n 10 /tmp/opencode/479/venv/bin/python -u code/semiprime_all_p.py \
+    61 100 1 results/frontier_unsolved_k_8e10.txt > logs/allp_61_100.log 2>&1 &
+
+Exhaustive C odd-n scans (target = 215 frontier-unsolved negative k):
+  nice -n 10 /tmp/opencode/479/scan_odd 80000000001 80100000000 1 0 \
+    results/frontier_unsolved_k_8e10.txt > logs/scan_odd_8e10_8.1e10.out \
+    2> logs/scan_odd_8e10_8.1e10.err
+  nice -n 10 /tmp/opencode/479/scan_odd 80100000001 80999999999 1 0 \
+    results/frontier_unsolved_k_8e10.txt > logs/scan_odd_8.01e10_8.1e10.out \
+    2> logs/scan_odd_8.01e10_8.1e10.err
+  nice -n 10 /tmp/opencode/479/scan_odd 81000000001 83000000000 1 0 \
+    results/frontier_unsolved_k_8e10.txt > logs/scan_odd_8.1e10_8.3e10.out \
+    2> logs/scan_odd_8.1e10_8.3e10.err
+  nice -n 10 /tmp/opencode/479/scan_odd 83000000001 84000000000 1 0 \
+    results/frontier_unsolved_k_8e10.txt > logs/scan_odd_8.3e10_8.4e10.out \
+    2> logs/scan_odd_8.3e10_8.4e10.err
+  # each chunk also has .start/.end UTC timestamp files in logs/
+
+Collect and verify:
+  python3 code/collect_new_witnesses.py
+  python3 verify.py 2>&1 | tee logs/verify.log
+  java -cp /tmp/opencode/479/java_class VerifyWitnesses results/new_witnesses.tsv \
+    2>&1 | tee logs/verify_java.log
+
+Manifest:
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256
