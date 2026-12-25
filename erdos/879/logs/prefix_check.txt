@@ -1,0 +1,2 @@
+checked 2500 rows against OEIS b-file; mismatches 0
+checked 2500 rows against checked-in G_1_2500; mismatches 0

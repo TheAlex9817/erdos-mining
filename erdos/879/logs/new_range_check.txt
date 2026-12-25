@@ -1,0 +1,2 @@
+checked 7500 rows against results/G_2501_10000.txt; mismatches 0
+first ['2501', '455272'] last ['10000', '5972790']
