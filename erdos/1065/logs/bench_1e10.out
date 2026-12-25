@@ -1,0 +1,6 @@
+# N=10000000000 threads=2 base_primes=9592 blocks=9538 max_odd_block=524288
+# checkpoint pi(x) A1(x) A2(x)
+1000000000 50847534 3699082 7787021
+10000000000 455052511 29343529 61372660
+# total_time_s=34.149 sieve_setup_s=0.000 work_s=34.149
+# VmHWM:	    3028 kB

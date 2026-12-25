@@ -1,0 +1,7 @@
+gcc_cmd: gcc -O3 -march=native -funroll-loops -pthread -Wall -Wextra -o code/census1065 code/census1065.c
+bench_1e9_cmd: /usr/bin/time -v nice -n 10 ./code/census1065 1000000000 2 524288 100000000 1000000000 > logs/bench_1e9.out 2> logs/bench_1e9.err
+bench_1e10_cmd: /usr/bin/time -v nice -n 10 ./code/census1065 10000000000 2 524288 1000000000 10000000000 > logs/bench_1e10.out 2> logs/bench_1e10.err
+census_5e11_cmd: /usr/bin/time -v nice -n 10 ./code/census1065 500000000000 2 524288 10 100 1000 10000 100000 1000000 10000000 100000000 1000000000 10000000000 100000000000 200000000000 200001000000 300000000000 400000000000 400001000000 500000000000 > logs/census_5e11.out 2> logs/census_5e11.err
+verify_cmd: python3 verify.py
+verify_cmd: python3 verify.py > logs/verify.log 2>&1
+manifest_cmd: find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256

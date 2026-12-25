@@ -1,0 +1,26 @@
+PASS parsed 17 checkpoints from /home/alexis/Documentos/git/General/erdos/1065/results/checkpoints.txt (monotone, 0<A1<=A2<=pi)
+PASS checkpoint 10 matches erdosproblemaday report table: (4, 3, 3)
+PASS checkpoint 100 matches erdosproblemaday report table: (25, 15, 23)
+PASS checkpoint 1000 matches erdosproblemaday report table: (168, 59, 117)
+PASS checkpoint 10000 matches erdosproblemaday report table: (1229, 257, 580)
+PASS checkpoint 100000 matches erdosproblemaday report table: (9592, 1470, 3264)
+PASS checkpoint 1000000 matches erdosproblemaday report table: (78498, 9287, 20479)
+PASS checkpoint 10000000 matches erdosproblemaday report table: (664579, 65061, 140205)
+PASS checkpoint 100000000 matches erdosproblemaday report table: (5761455, 481051, 1021854)
+PASS checkpoint 1000000000 matches m7kqt7 claim (site-rechecked through 10^10; 10^11 independently reproduced): (50847534, 3699082, 7787021)
+PASS checkpoint 10000000000 matches m7kqt7 claim (site-rechecked through 10^10; 10^11 independently reproduced): (455052511, 29343529, 61372660)
+PASS checkpoint 100000000000 matches m7kqt7 claim (site-rechecked through 10^10; 10^11 independently reproduced): (4118054813, 238497904, 496298719)
+PASS checkpoint 100000000000 matches 2bsg8l VERIFIED 10^11: (4118054813, 238497904, 496298719)
+PASS small brute force checkpoint 10: pi=4 A1=3 A2=3
+PASS small brute force checkpoint 100: pi=25 A1=15 A2=23
+PASS small brute force checkpoint 1000: pi=168 A1=59 A2=117
+PASS small brute force checkpoint 10000: pi=1229 A1=257 A2=580
+PASS small brute force checkpoint 100000: pi=9592 A1=1470 A2=3264
+PASS small brute force checkpoint 1000000: pi=78498 A1=9287 A2=20479
+PASS convention controls: p=3 in A1/A2, p=2 nowhere, p=13 generated twice/counted once
+PASS independent window (200000000000, 200001000000]: pi=38357 A1=2038 A2=4274
+PASS independent window (400000000000, 400001000000]: pi=37628 A1=1986 A2=3991
+PASS primality negative controls (composites rejected, known primes accepted)
+PASS negative control: perturbed 10^11 count rejected
+PASS negative control: perturbed window difference rejected
+ALL CHECKS PASSED
