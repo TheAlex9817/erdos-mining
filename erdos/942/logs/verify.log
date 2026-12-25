@@ -1,0 +1,40 @@
+PASS: small main range/event metadata
+PASS: independent factorization DFS matches main histogram at N=200000 (max g=7)
+PASS: independent factorization DFS matches first occurrences at N=200000
+PASS: small weighted event count matches
+PASS: published witness n and n^2
+PASS: published list has 13 distinct sorted numbers
+PASS: all 13 published factorizations multiply, prime bases, exponent>=2, in window
+PASS: negative control: square endpoints excluded from strict-open witness list
+PASS: integer-only single-n scan count=13
+PASS: integer-only single-n scan lists exactly published 13 numbers
+PASS: all single-n HIT representations m=a^2*b^3 are powerful and in window
+PASS: single-n scan g(524827)=9
+PASS: single-n scan g(180469424)=10
+PASS: single-n scan g(472532614)=11
+PASS: single-n scan g(78102676912)=12
+PASS: single-n scan g(1001611387900)=11
+PASS: single-n scan g(1005503257715)=11
+PASS: single-n scan g(1006811656232)=11
+PASS: single-n scan g(1008748359127)=12
+PASS: single-n scan g(269215142454)=13
+PASS: full N=10^10 range length
+PASS: full N=10^10 histogram sums to N
+PASS: full N=10^10 weighted count
+PASS: full events=11725636648
+PASS: full histogram matches published 1e10 histogram
+PASS: first occurrences g=0..7 match A119242
+PASS: first occurrences g=8..11 match A119242
+PASS: max g for n<=1e10 is 11 (live h max=12)
+PASS: 12 locations with g=11 (live h=12) match published list
+PASS: published FNV1a64 digest of h(1..1e10)
+PASS: published SHA256 digest of h(1..1e10)
+PASS: extension range length 10^10
+PASS: extension histogram sums to range length
+PASS: extension weighted events
+PASS: extension max g <= 13 (no 14th strict-interval powerful in range) (max g=12)
+PASS: window [1000000000000,1000002000000) main vs integer-only exact
+PASS: window [1005000000000,1005002000000) main vs integer-only exact
+PASS: window [1008748000000,1008750000000) main vs integer-only exact
+PASS: window [1009998000000,1010000000000) main vs integer-only exact
+ALL CHECKS PASSED (39 checks)

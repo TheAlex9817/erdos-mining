@@ -1,0 +1,62 @@
+Erdos #942 package command log (2026-12-25, single thread, nice -n 10)
+====================================================================
+
+1. Live frontier / source audit
+   cd /home/alexis/Documentos/git/General/erdos/942
+   nice -n 10 python3 code/check_sources.py > logs/source_checks.txt 2>&1
+   -> logs/source_checks.txt (exit 0)
+
+2. Build main and independent integer-only checkers
+   g++ -O3 -march=native -funroll-loops -o code/h942 code/h942.cpp -lm
+   g++ -O3 -march=native -funroll-loops -o code/window_exact code/window_exact.cpp -lm
+   -> binaries code/h942, code/window_exact
+
+3. Full exhaustive census 1 <= n <= 10^10 (with FNV and SHA digests)
+   /usr/bin/time -v nice -n 10 ./code/h942 1 10000000001 100000000 10 --fnv --sha \
+     > logs/run_full_1e10.stdout.txt 2> logs/run_full_1e10.stderr.txt
+   -> exit 0; elapsed 399.86 s; max RSS 205,536 KB;
+      TOTAL_N 10000000000 EVENTS 11725636648 EXCEPTIONS 700429
+      FNV1A64 6b9151e18648cf5f
+      SHA256 ada4c2a88b29a797c4d0dbb332024cce21475a0cb7174848073ffeab9fd127ee
+      (matches published i7tzsg/report values; see logs/run_full_1e10.stdout.txt)
+
+4. Earlier-range validation runs (kept as logs)
+   ./code/h942 1 100000001 100000000 8            > logs/run_1e8.stdout.txt   (2.36 s)
+   ./code/h942 1 1000000001 100000000 11 --sha    > logs/run_1e9_sha.stdout.txt (23.89 s)
+   -> N=10^9 SHA256 d04a9b29d9b1d18d62aeae6a78be5c5d029039f1f2b12f0f52b935dc2fb9e865
+      matches report/942 and events 1,171,766,332.
+   Also checked block-size invariance: S=10^7 vs S=10^8 gave identical histogram/events
+   on [1,10^8) and [10^12,10^12+10^8) (exceptions count differs slightly by block).
+
+5. New exhaustive extension [10^12, 1.01*10^12)
+   /usr/bin/time -v nice -n 10 ./code/h942 1000000000000 1010000000000 100000000 10 \
+     > logs/run_extension_1e10.stdout.txt 2> logs/run_extension_1e10.stderr.txt
+   -> exit 0; elapsed 266.90 s; max RSS 201,508 KB;
+      TOTAL_N 10000000000 EVENTS 11731553048 EXCEPTIONS 70024350;
+      max g=12 (live h=13) at 1008748359127; 3 n with g=11;
+      exact histogram/records in logs/run_extension_1e10.stdout.txt
+
+6. Small-range output for independent pure-Python comparison
+   nice -n 10 ./code/h942 1 200001 200000 10 > results/small_200k_main.txt
+
+7. Independent integer-only single-n scans (all squarefree b up to cube root)
+   nice -n 10 ./code/window_exact --single N   for N in
+     524827 180469424 472532614 78102676912 1001611387900 1005503257715
+     1006811656232 1008748359127 269215142454
+   (elapsed 9.55 s, max RSS 102,392 KB for the first run; rerun after u128 print fix)
+     > logs/window_exact_single_records.txt (concatenated)
+   nice -n 10 ./code/window_exact --single 269215142454 \
+     > logs/window_exact_single_269215142454.txt
+
+8. Parse raw logs to results tables + summary
+   nice -n 10 python3 code/make_results.py
+
+9. Independent verification (also runs 3 integer-only window comparisons)
+   /usr/bin/time -v nice -n 10 python3 independent/verify.py > logs/verify.log 2>&1
+   -> ALL CHECKS PASSED (39 checks; elapsed 5.01 s; max RSS 104,572 KB;
+      see logs/verify.log)
+
+10. Manifest
+   cd /home/alexis/Documentos/git/General/erdos/942 && \
+     find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256 && \
+     sha256sum -c manifest.sha256

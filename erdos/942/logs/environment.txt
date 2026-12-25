@@ -1,0 +1,10 @@
+Erdos #942 package environment (recorded 2026-12-25)
+UTC: 2026-12-25T21:14:13Z
+Linux fedora 7.3.8-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026 x86_64 GNU/Linux
+CPU count visible: 16 (all heavy runs single-threaded, nice -n 10)
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       9,7Gi       292Mi       432Mi       5,8Gi       5,3Gi
+g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+Python 3.15.3
+Repo HEAD: 3a3a20a
+Working dir: /home/alexis/Documentos/git/General/erdos/942

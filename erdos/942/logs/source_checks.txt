@@ -1,0 +1,96 @@
+== Live source checks for Erdos #942 (2026-12-25) ==
+URL: https://mathmining.xyz
+  fetched_at_utc: 2026-12-25T21:05:23.369624+00:00
+  http_status: 200
+  content_length: 484856
+  sha256: c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+MathMining const RAW: total rows 1712
+MathMining rows for problem 942: ['zktpyu|942|2026-12-24|backlands420|PARTIAL|VERIFIED', 'i7tzsg|942|2026-12-25|David Balsa|PARTIAL|VERIFIED']
+MathMining zktpyu in NOORIG: False 
+MathMining i7tzsg in NOORIG: True 'Contenido en un cálculo mayor ya verificado'
+MathMining NOORIG entries: 160
+MathMining thealex9817 rows for 942: []
+
+URL: https://www.erdosproblems.com/942
+  fetched_at_utc: 2026-12-25T21:05:24.004854+00:00
+  http_status: 200
+  content_length: 30008
+  sha256: 364bdffb336b09d561cb77e96700d201eb735abd2bc10bd08efe623b7755883c
+erdosproblems/942 statement snippet: Let $h(n)$ count the number of powerful (if $p\mid m$ then $p^2\mid m$) integers in $[n^2,(n+1)^2)$. Estimate $h(n)$. In particular is there some constant $c&#62;0$ such that\[h(n) &lt; (\log n)^{c+o(1)}\]and, for infinitely many $n$,\[h(n) &gt;(\log n)^{c-o(1)}?\] 
+erdosproblems/942 last edited line: This page was last edited 15 June 2026. (
+erdosproblems/942 has More-information block: True
+
+URL: https://oeis.org/A119241
+  fetched_at_utc: 2026-12-25T21:05:24.193420+00:00
+  http_status: 200
+  content_length: 19562
+  sha256: ef8bc701773409a9b44d9afef161e0823832e51dcae0d59be5b2a5bb7b189e19
+OEIS A119241 title: A119241 - OEIS
+OEIS A119241 last modified: Last modified December 25 15:57 EST 2026. Contains 403137 sequences.
+OEIS A119241 name: 
+URL: https://oeis.org/A119241/b119241.txt
+  fetched_at_utc: 2026-12-25T21:05:24.782218+00:00
+  http_status: 200
+  content_length: 68894
+  sha256: 00e87d92406bdfd1afe2431b9cfc02343b4102946436653bd5d8ce7f6aba7fb2
+A119241 b-file terms: 10000 first: 1 0 last: 10000 1
+
+URL: https://oeis.org/A119242
+  fetched_at_utc: 2026-12-25T21:05:25.030887+00:00
+  http_status: 200
+  content_length: 18881
+  sha256: 1259bdcd88ec9a91cdb655285aec0916d5718106975aba57cd8634807fa6490f
+OEIS A119242 title: A119242 - OEIS
+OEIS A119242 last modified: Last modified December 25 15:57 EST 2026. Contains 403137 sequences.
+URL: https://oeis.org/A119242/b119242.txt
+  fetched_at_utc: 2026-12-25T21:05:25.207882+00:00
+  http_status: 200
+  content_length: 156
+  sha256: 33434c5892b9fadc4074d8318ad9964a8e493d80df88c47e08595a0d63fab200
+A119242 b-file terms: 13
+A119242 b-file first: 0 1 last: 12 78102676912
+A119242 a(13) comment: a(n) &gt; 10^11 for n &gt;= 13. - 
+
+URL: https://erdosproblemaday.com/problem/942
+  fetched_at_utc: 2026-12-25T21:05:25.522120+00:00
+  http_status: 200
+  content_length: 56638
+  sha256: cc36d4a47ec984dbe44dbb4340540f189c8a90dbddbc6e12c5c4ec73074143d3
+erdosproblemaday/942 match 'OPEN': OPEN
+erdosproblemaday/942 match 'database updated[^<]*': database updated 2025-08-31
+erdosproblemaday/942 match 'New, 24 December 2026[^<]*': New, 24 December 2026:
+erdosproblemaday/942 match 'first n with 13[^<]*': first n with 13 powerful numbers strictly between n² and (n+1)²: n = 269,215,142,454, a new term a(13) of OEIS A119242, and the only such n below 10^12. We reran every n below 10^12 with our own counter; the full distribution of counts agrees. Finite data only: the (log n)^c question is untouched. 
+erdosproblemaday/942 match 'only such n below 10\\^12[^<]*': only such n below 10^12. We reran every n below 10^12 with our own counter; the full distribution of counts agrees. Finite data only: the (log n)^c question is untouched. 
+erdosproblemaday/942 match 'PARTIAL': PARTIAL
+
+URL: https://erdosproblemaday.com/report/942
+  fetched_at_utc: 2026-12-25T21:05:25.617448+00:00
+  http_status: 200
+  content_length: 64741
+  sha256: 3e4fcd75f3f0fc7f7a8d71cd4b2d392f1a5d96da7260cf668f838023e41cf9ed
+erdosproblemaday report/942 match 'Access date:[^<]*': Access date: 2026-07-28 UTC. All mathematical assertions below carry one of the requested labels:
+erdosproblemaday report/942 match 'h\\(n\\)=g\\(n\\)\\+1[^<]*': h(n)=g(n)+1.} \]
+erdosproblemaday report/942 match 'max_\\{1\\\\le n\\\\le10\\^9\\}h\\(n\\)=12[^<]*': max_{1\le n\le10^9}h(n)=12,} \]
+erdosproblemaday report/942 match '472\\\\,532\\\\,614': 472\,532\,614
+erdosproblemaday report/942 match '1,171,766,332': 1,171,766,332
+erdosproblemaday report/942 match 'd04a9b29[0-9a-f]+': d04a9b29d9b1d18d62aeae6a78be5c5d029039f1f2b12f0f52b935dc2fb9e865
+
+URL: https://erdosproblemaday.com/submission/zktpyu
+  fetched_at_utc: 2026-12-25T21:05:25.876848+00:00
+  http_status: 200
+  content_length: 55127
+  sha256: 593906e14301b561a5037d1abb63bc233793efe02f21a970aae857401aefeefe
+submission/zktpyu match 'VERIFIED': VERIFIED
+submission/zktpyu match '269,215,142,454': 269,215,142,454
+submission/zktpyu match 'below 10\\^12': below 10^12
+submission/zktpyu match '2,173,105,517,385': 2,173,105,517,385
+
+URL: https://erdosproblemaday.com/submission/i7tzsg
+  fetched_at_utc: 2026-12-25T21:05:26.110283+00:00
+  http_status: 200
+  content_length: 52859
+  sha256: 5899aaf0d9396779520842d3e705e97f67143c936e21e6ef802c32b256cf0b39
+submission/i7tzsg match 'VERIFIED': VERIFIED
+submission/i7tzsg match '10\\^10': None
+submission/i7tzsg match '472,532,614': 472,532,614
+submission/i7tzsg match '12 times': 12 times
