@@ -1,0 +1,10 @@
+$ nice -n 10 python3 verify.py
+total terms: 6120275 last: 49999991
+prefix <=2e7 matches erdos/727c exactly: 2430002 terms
+first 10000 terms match OEIS b002503.txt
+new terms in (2e7, 5e7]: 3690273 first: 20000010 last: 49999991
+500 random new terms verified by direct Legendre: bad= 0
+2000 mixed samples mismatches: 0
+window 49900000 .. 49999960 checked: 12426 terms; mismatches=0
+ALL CHECKS PASSED
+elapsed=15.78 maxrss=664708

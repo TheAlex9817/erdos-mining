@@ -1,0 +1,2 @@
+$ g++ -O2 -std=c++17 code/search.cpp -o code/search
+$ /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ./code/search 50000000 results/all_k.txt
