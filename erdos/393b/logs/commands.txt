@@ -1,0 +1,6 @@
+$ g++ -O3 -march=native -I/home/linuxbrew/.linuxbrew/include code/search_exact.cpp -L/home/linuxbrew/.linuxbrew/lib -lgmp -Wl,-rpath,/home/linuxbrew/.linuxbrew/lib -o code/search_exact
+$ TMPDIR=/tmp/opencode/393b nice -n 10 ./code/search_exact 501 600 logs/exact_501_600.txt 10
+# initial run reached n=546 then aborted at n=547 (MAXP/MAXW too small); after raising MAXP=160, MAXW=1024 and using Legendre-floor E[p], rerun from 547:
+$ TMPDIR=/tmp/opencode/393b nice -n 10 ./code/search_exact 547 600 logs/exact_501_600.txt 10
+$ python3 code/make_results.py
+$ python3 verify.py
