@@ -1,0 +1,9 @@
+$ python3 independent_verification/verify.py
+loaded 577 values; max_n 577
+prefix_1_50_mismatches_vs_oeis 0
+prefix_1_573_mismatches_vs_1004c 0 compared 573
+monotonic_violations 0
+sample_checked 26 bad 0 first_last 1 577
+out_of_bound 0 sequential_1_to_max True
+ALL CHECKS PASSED
+elapsed=3.68 maxrss=11064

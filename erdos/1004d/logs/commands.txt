@@ -1,0 +1,7 @@
+$ nice -n 10 python3 code/compute_a079008.py 400000000
+sieve_done 944.367 N 400000000
+scan_done 1379.566 maxrun 577 at 371254067
+maxrun_exact 577 at 371254067 truncated_runs 100
+max_n_resolved 577
+elapsed=2324.30 maxrss=1574272
+$ python3 independent_verification/verify.py

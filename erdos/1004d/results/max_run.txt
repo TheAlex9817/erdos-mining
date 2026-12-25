@@ -1,0 +1,4 @@
+maxrun_truncated=577 at k=371254067
+maxrun_exact=577 at k=371254067
+truncated_runs=100
+max_n_resolved=577
