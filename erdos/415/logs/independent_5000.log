@@ -1,0 +1,47 @@
+{
+  "N": 5000,
+  "phi_mismatches": 0,
+  "first_phi_mismatch": [],
+  "first_reach_strict": {
+    "1": 2,
+    "2": 6,
+    "3": 315,
+    "4": null
+  },
+  "first_reach_weak": {
+    "1": 2,
+    "2": 6,
+    "3": null,
+    "4": null
+  },
+  "F_strict_final": 3,
+  "F_weak_final": 2,
+  "F_changes_strict": [
+    {
+      "n": 6,
+      "F": 2
+    },
+    {
+      "n": 315,
+      "F": 3
+    }
+  ],
+  "F_changes_weak": [
+    {
+      "n": 6,
+      "F": 2
+    }
+  ],
+  "seen_strict": {
+    "1": 1,
+    "2": 2,
+    "3": 6,
+    "4": 18
+  },
+  "seen_weak": {
+    "1": 1,
+    "2": 3,
+    "3": 12,
+    "4": 41
+  }
+}

@@ -1,0 +1,262 @@
+i=250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 44, 114, 342] seen_weak=[1, 3, 13, 43, 117, 273, 754] t=14.6
+i=500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 116, 358] seen_weak=[1, 3, 13, 43, 119, 284, 820] t=23.8
+i=750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 116, 368] seen_weak=[1, 3, 13, 43, 119, 286, 849] t=32.8
+i=1000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 116, 375] seen_weak=[1, 3, 13, 43, 119, 289, 872] t=42.0
+i=1250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 116, 377] seen_weak=[1, 3, 13, 43, 119, 289, 879] t=51.8
+i=1500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 116, 379] seen_weak=[1, 3, 13, 43, 119, 290, 886] t=61.6
+i=1750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 382] seen_weak=[1, 3, 13, 43, 119, 292, 899] t=71.5
+i=2000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 382] seen_weak=[1, 3, 13, 43, 119, 293, 908] t=81.4
+i=2250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 382] seen_weak=[1, 3, 13, 43, 119, 293, 913] t=91.2
+i=2500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 382] seen_weak=[1, 3, 13, 43, 119, 293, 917] t=101.1
+i=2750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 383] seen_weak=[1, 3, 13, 43, 119, 293, 925] t=111.5
+i=3000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 383] seen_weak=[1, 3, 13, 43, 119, 293, 925] t=122.1
+i=3250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 383] seen_weak=[1, 3, 13, 43, 119, 293, 926] t=132.3
+i=3500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 383] seen_weak=[1, 3, 13, 43, 120, 295, 932] t=143.6
+i=3750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 384] seen_weak=[1, 3, 13, 43, 120, 295, 934] t=154.7
+i=4000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 120, 295, 937] t=165.5
+i=4250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 121, 297, 941] t=176.4
+i=4500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 121, 297, 942] t=187.2
+i=4750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 121, 297, 943] t=198.1
+i=5000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 121, 297, 944] t=210.0
+i=5250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 121, 297, 948] t=221.5
+i=5500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 121, 297, 949] t=235.6
+i=5750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 122, 302, 957] t=251.2
+i=6000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 304, 961] t=265.8
+i=6250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 304, 964] t=280.6
+i=6500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 967] t=294.5
+i=6750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 969] t=308.4
+i=7000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 973] t=323.4
+i=7250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 974] t=337.2
+i=7500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 977] t=352.7
+i=7750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 977] t=368.2
+i=8000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 979] t=386.7
+i=8250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 981] t=399.9
+i=8500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 981] t=411.0
+i=8750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 981] t=422.1
+i=9000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 982] t=433.2
+i=9250000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 982] t=446.2
+i=9500000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 982] t=457.1
+i=9750000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 385] seen_weak=[1, 3, 13, 43, 123, 305, 982] t=468.3
+i=10000000 F_strict=3 F_weak=3 seen_strict=[1, 2, 6, 18, 45, 117, 386] seen_weak=[1, 3, 13, 43, 123, 305, 983] t=478.8
+WROTE results/compute_N10000000.json
+{
+  "N": 10000000,
+  "Kmax": 7,
+  "time_sieve_sec": 6.231319904327393,
+  "time_total_sec": 478.82946848869324,
+  "totals_strict": {
+    "1": 1,
+    "2": 2,
+    "3": 6,
+    "4": 24,
+    "5": 120,
+    "6": 720,
+    "7": 5040
+  },
+  "totals_weak": {
+    "1": 1,
+    "2": 3,
+    "3": 13,
+    "4": 75,
+    "5": 541,
+    "6": 4683,
+    "7": 47293
+  },
+  "final_seen_strict": {
+    "1": 1,
+    "2": 2,
+    "3": 6,
+    "4": 18,
+    "5": 45,
+    "6": 117,
+    "7": 386
+  },
+  "final_seen_weak": {
+    "1": 1,
+    "2": 3,
+    "3": 13,
+    "4": 43,
+    "5": 123,
+    "6": 305,
+    "7": 983
+  },
+  "F_strict_final": 3,
+  "F_weak_final": 3,
+  "first_reach_strict": {
+    "1": 2,
+    "2": 6,
+    "3": 315,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null
+  },
+  "first_reach_weak": {
+    "1": 2,
+    "2": 6,
+    "3": 5188,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null
+  },
+  "F_changes_strict": [
+    {
+      "n": 6,
+      "F": 2
+    },
+    {
+      "n": 315,
+      "F": 3
+    }
+  ],
+  "F_changes_weak": [
+    {
+      "n": 6,
+      "F": 2
+    },
+    {
+      "n": 5188,
+      "F": 3
+    }
+  ],
+  "strict_decreasing_first_occurrence": {
+    "1": 2,
+    "2": 6,
+    "3": 315,
+    "4": 826,
+    "5": null,
+    "6": null,
+    "7": null
+  },
+  "last_appearing_strict": {
+    "1": {
+      "pattern": [
+        0
+      ],
+      "n": 2
+    },
+    "2": {
+      "pattern": [
+        1,
+        0
+      ],
+      "n": 6
+    },
+    "3": {
+      "pattern": [
+        2,
+        1,
+        0
+      ],
+      "n": 315
+    },
+    "4": {
+      "pattern": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n": 1487
+    },
+    "5": {
+      "pattern": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "n": 254544
+    },
+    "6": {
+      "pattern": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "n": 1565569
+    },
+    "7": {
+      "pattern": [
+        6,
+        1,
+        5,
+        2,
+        3,
+        0,
+        4
+      ],
+      "n": 9851843
+    }
+  },
+  "last_appearing_weak": {
+    "1": {
+      "pattern": [
+        0
+      ],
+      "n": 2
+    },
+    "2": {
+      "pattern": [
+        1,
+        0
+      ],
+      "n": 6
+    },
+    "3": {
+      "pattern": [
+        0,
+        0,
+        0
+      ],
+      "n": 5188
+    },
+    "4": {
+      "pattern": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "n": 5189
+    },
+    "5": {
+      "pattern": [
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "n": 5972987
+    },
+    "6": {
+      "pattern": [
+        2,
+        2,
+        3,
+        1,
+        4,
+        0
+      ],
+      "n": 6444620
+    },
+    "7": {
+      "pattern": [
+        6,
+        1,
+        5,
+        2,
+        3,
+        0,
+        4
+      ],
+      "n": 9851843
+    }
+  }
+}
