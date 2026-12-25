@@ -1,0 +1,11 @@
+NEGATIVE CONTROL REJECTED: diagonal 2*9=18 not squarefree -> sum 9+9=18 not squarefree (sieve=True, trial_division=True)
+NEGATIVE CONTROL REJECTED: diagonal 2*25=50 not squarefree -> sum 25+25=50 not squarefree (sieve=True, trial_division=True)
+NEGATIVE CONTROL REJECTED: off-diagonal 7+11=18 not squarefree -> sum 7+11=18 not squarefree (sieve=True, trial_division=True)
+NEGATIVE CONTROL REJECTED: off-diagonal 1+17=18 not squarefree -> sum 1+17=18 not squarefree (sieve=True, trial_division=True)
+NEGATIVE CONTROL REJECTED: duplicate element -> not strictly increasing positive integers near 7
+NEGATIVE CONTROL REJECTED: wrong cardinality -> size 3 != expected k 2
+POSITIVE CONTROL ACCEPTED: [1, 5] (2*1=2, 2*5=10, 1+5=6 squarefree)
+VERIFIED: 161 sets (k=101..261), 2825711 unordered sums including diagonals, two exact methods.
+TABLE: max M = 143321, M(101)=7971, M(120)=11523, M(170)=31307, M(261)=143321
+ELAPSED_SECONDS: 8.996
+VERDICT: ALL_CHECKS_PASSED

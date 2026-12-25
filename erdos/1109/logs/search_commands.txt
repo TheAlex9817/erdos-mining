@@ -1,0 +1,37 @@
+Local-search commands actually used (single-threaded, nice -n 10)
+==================================================================
+Compiler:
+  g++ -O3 -march=native -std=c++17 search.cpp -o /tmp/opencode/1109/search
+
+Example successful run (output in logs/search_example_116.txt):
+  /usr/bin/time -v nice -n 10 /tmp/opencode/1109/search \
+    10086 116 3 10 39116 /tmp/opencode/1109/seeds2/seed116.txt \
+    /tmp/opencode/1109/example116.txt
+  Observed: FOUND conflict=0 iters=3277650
+            wall 5.99 s, user 5.27 s, max RSS 5,104 KB
+
+Batch pattern for a target k with prior/best bound M:
+  N=M-1
+  nice -n 10 /tmp/opencode/1109/search $N $k 3 <seconds> <seed> \
+    /tmp/opencode/1109/seeds2/seed$k.txt /tmp/opencode/1109/probe$k.txt
+
+Batches run (per-run wall caps):
+  k=101..115, cap 5 s, seeds 9000+k (plus preliminary k=101 run at
+    N=8006, cap 15 s, seed 777)
+  k=116..124, cap 7 s, seeds 39000+k
+  k=125..132, cap 7 s, seeds 49000+k
+  k=133..142, cap 5 s, seeds 59000+k
+  k=143..156, cap 5 s, seeds 69000+k
+  longer failed retries for k=104,106,110,111, cap 10 s, seeds 80000+k
+
+Representative failed probes (kept at prior M):
+  k=104 at N=8338: FAIL bestC=1 (6,034,000 iters, 10 s)
+  k=106 at N=8754: FAIL bestC=1 (5,550,000 iters, 10 s)
+  k=110 at N=9222: FAIL bestC=1 (4,972,000 iters, 10 s)
+  k=111 at N=9286: FAIL bestC=1 (4,726,000 iters, 10 s)
+  k=145 at N=20810: FAIL bestC=1
+  k=147..152,154..156: FAIL bestC=1 or 2 at cap 5 s
+  (k=157..169 and beyond were not locally searched; extension/prior values used.)
+
+All final sets were re-verified by verify.py; search logs only record how the
+candidate sets were found, not the proof of validity.

@@ -1,0 +1,139 @@
+The claim
+
+Let f(N) be the largest size of A ⊆ {1,...,N} such that every sum a+b with
+a,b ∈ A (including a=b, so every 2a) is squarefree, and let a(k)=min{N : f(N) ≥ k}.
+This package provides explicit sorted sets A_k with size k and maximum M(k) for
+every k = 101,...,261. Each set proves f(M(k)) ≥ k, equivalently a(k) ≤ M(k).
+No optimality or exactness is claimed; these are finite explicit bounds only.
+
+Relative to the public rolottr/erdos-1109-squarefree-records table for
+k = 101,...,255 (the table cited in the 2026-12-25 qtekna submission review),
+we obtain 55 strict improvements in M(k) and 6 new entries for k = 256,...,261.
+The remaining 100 entries in 101..255 have the same M(k) as the public table
+and reproduce prior witnesses/prefixes; they are not claimed as new.
+
+Strictly improved/new k:M(k):
+101:7971 102:8015 103:8243 105:8431 107:8807 108:9035 109:9043
+116:10079 117:10111 118:10979 119:11167 120:11523 121:11599 122:11911
+123:11991 124:12211 125:13971 126:14331 127:14371 128:14551 129:15051
+130:16559 131:17015 132:17179 133:17299 134:17483 135:17647 136:17931
+137:18147 138:18563 139:18743 140:18943 141:19263 142:19459 143:19731
+144:19911 146:21099 153:22415
+170:31307 171:31699 172:32167 173:32995 174:35515 175:36523 176:37819
+177:38107 178:40699 179:47923 180:48423 181:48947 182:49219 183:49899
+184:51559 185:51739 186:54739
+256:101165 257:109945 258:118221 259:125065 260:140969 261:143321
+
+Total reduction over the 55 strictly improved entries is 234,518 in M; the
+largest single reduction is 18,522 at k=171 (49645 -> 31307). Full M(k) values
+are in results/table.tsv and explicit sets in results/set_<k>.txt.
+
+What we checked
+
+1. Frontier/context reads performed 2026-12-25:
+   - https://erdosproblemaday.com/problem/1109
+   - https://erdosproblemaday.com/day/1109-squarefree-sumset
+   - submission pages qtekna, htpmhe, tiw6gy, a9nfdd, syz433, 2wvfme
+   - https://raw.githubusercontent.com/rolottr/erdos-1109-squarefree-records/main/data/witnesses.json
+   - https://raw.githubusercontent.com/rolottr/erdos-1109-squarefree-records/main/README.md
+   - https://oeis.org/A392164 and https://oeis.org/A392165
+   HTTP statuses, sizes and SHA-256 hashes are recorded in logs/frontier_fetch.txt.
+
+2. Definition/convention checks from those sources:
+   - A is a subset of {1,...,N}; 1 is allowed (we use the literal definition).
+   - Every a+b for a,b in A, including a=b, must be squarefree.
+   - For any valid set of size at least 2, all elements are odd squarefree and
+     lie in one residue class modulo 4 (because 2a and a+b must avoid 4).
+   - The problem page and submissions confirm the finite bounds are upper
+     bounds on a(k) / lower bounds on f(M), not exact values and not an
+     asymptotic solution.
+
+3. Independent exhaustive verification with verify.py:
+   - 161 explicit sets covering k=101..261 were read from results/.
+   - For each set, structure was checked: sorted, distinct, positive, size k,
+     maximum exactly M(k) from results/table.tsv.
+   - Every unordered pair a ≤ b (including all diagonals a=a) was checked:
+     2,825,711 sums in total.
+   - Every sum was checked by two independent exact methods:
+     (A) a precomputed table of multiples of prime squares up to 2*max(M);
+     (B) direct trial division by p^2 for primes p ≤ sqrt(a+b).
+   - Six negative controls were all rejected (diagonal 9+9=18, diagonal
+     25+25=50, off-diagonal 7+11=18, off-diagonal 1+17=18, duplicate element,
+     wrong cardinality); positive control [1,5] was accepted.
+   - Output logs/verify_output.txt ends with VERDICT: ALL_CHECKS_PASSED.
+
+4. Timing/resource check of verification (logged in logs/verify_timing.txt):
+   - single-thread, nice -n 10; wall time 9.02 s; user time 8.91 s;
+     maximum RSS 11,512 KB; exit code 0.
+   - Recorded local-search example: 10 s wall cap, found a valid 116-set at
+     N=10086 after 3,277,650 iterations in 5.99 s wall / 5.27 s user, max RSS
+     5,104 KB (logs/search_example_116_timing.txt).
+
+5. Method checks:
+   - Common-neighbor extension step (code/build_extensions.py) was run
+     deterministically; its output is in logs/build_extensions_output.txt.
+   - Local-search sets were produced by code/search_clique.cpp and merged by
+     taking the minimum maximum over all valid candidate sets and prefixes.
+   - All search runs were single-threaded (at most two processes in the one
+     parallel pair used), nice -n 10, and had per-run caps of 5-15 seconds.
+   - Logs contain real fetch hashes, build output, search/verify outputs and
+     timings; results/table.tsv records provenance and prior M values.
+
+Not checked
+
+- No proof of optimality or minimality of any M(k); no exhaustive search for
+  smaller sets. The local search and extension search are heuristic/partial.
+- No exact values of a(k) or f(N) beyond those already established publicly;
+  in particular no claim about a(k) for the improved k, only a(k) ≤ M(k).
+- No asymptotic statement about Erdős Problem #1109 (whether f(N) is
+  N^{o(1)} or (log N)^{O(1)}), and no analytic bound.
+- We did not rerun the exact searches or verifier repositories of qtekna,
+  htpmhe, tiw6gy, a9nfdd, syz433, 2wvfme or rolottr; prior M values are
+  taken from the fetched pages/repository as stated.
+- We did not search sources beyond those listed above (and the public
+  rolottr repository linked from the qtekna review); this is not a priority
+  proof and unposted work may exist.
+
+Context
+
+URLs:
+- https://erdosproblemaday.com/problem/1109
+- https://erdosproblemaday.com/day/1109-squarefree-sumset
+- https://erdosproblemaday.com/submission/qtekna
+- https://erdosproblemaday.com/submission/htpmhe
+- https://erdosproblemaday.com/submission/tiw6gy
+- https://erdosproblemaday.com/submission/a9nfdd
+- https://erdosproblemaday.com/submission/syz433
+- https://erdosproblemaday.com/submission/2wvfme
+- https://github.com/rolottr/erdos-1109-squarefree-records
+- https://raw.githubusercontent.com/rolottr/erdos-1109-squarefree-records/main/data/witnesses.json
+- https://oeis.org/A392164
+- https://oeis.org/A392165
+
+Prior frontier as read on 2026-12-25:
+- OEIS A392164/A392165 are linked from the problem page; the fetched A392165
+  page displayed terms through a(54)=1999, while submission pages/repositories
+  report b-file terms through a(66)=3065.
+- qtekna (Juan Beltran, 2026-12-25): verified finite exact claims
+  a(68)=3311, a(69)=3335, a(70)=3359, a(71)=3543, a(72)=3623, reproducing
+  a(67)=3173; no asymptotic result. Its review also cites rolottr as giving
+  explicit upper bounds a(k) ≤ M(k) for 101 ≤ k ≤ 255.
+- htpmhe (Bitmatico, 2026-12-23): verified explicit sets for k=69..100 with
+  M(69)=3335, M(80)=4271, M(100)=7367; not optimal.
+- tiw6gy (David Balsa, 2026-12-23): 68-element set max 3311.
+- a9nfdd (Nicolás Iglesias Garcia, 2026-12-21): 67-element set max 3173.
+- syz433 (Danzper): 67-element set max 3209; 2wvfme (Nguyen Trong Nhan):
+  67-element set max 3569.
+- rolottr repository (created 2026-12-25, cited by qtekna): 11 witnesses and
+  table of upper bounds a(k) ≤ M(k) for k=101..255, with M(101)=8007,
+  M(115)=9867, M(170)=49645, M(255)=99545.
+
+Novelty relative to that fetched frontier:
+- 55 entries in k=101..255 have strictly smaller M(k) than the public rolottr
+  table; 6 entries k=256..261 extend the continuous explicit table beyond its
+  prior endpoint 255. Total M reduction over the 55 improved entries is
+  234,518; maximum reduction 18,522 at k=171.
+- 100 entries in k=101..255 match the prior table and are explicitly marked
+  prior_reproduced in results/table.tsv.
+- This is a finite computational advance only; no claim of optimality,
+  exactness, asymptotic progress, or priority is made.

@@ -1,0 +1,41 @@
+Extension / new bounds: 40
+k=116 M= 10087 prior= 15415 source=W5
+k=117 M= 10147 prior= 15447 source=W5
+k=118 M= 10987 prior= 15715 source=W1
+k=119 M= 11379 prior= 15883 source=W1
+k=120 M= 11591 prior= 15899 source=W1
+k=121 M= 11811 prior= 16063 source=W1
+k=122 M= 11991 prior= 16131 source=W1
+k=123 M= 12031 prior= 16327 source=W1
+k=124 M= 12423 prior= 16383 source=W1
+k=125 M= 14151 prior= 16531 source=W2
+k=126 M= 14371 prior= 16615 source=W2
+k=127 M= 14395 prior= 16799 source=W2
+k=128 M= 14763 prior= 17015 source=W2
+k=129 M= 15195 prior= 17647 source=W2
+k=130 M= 16927 prior= 17827 source=W2
+k=131 M= 17351 prior= 17895 source=W2
+k=132 M= 17823 prior= 17931 source=W1
+k=170 M= 31307 prior= 49645 source=W10
+k=171 M= 31699 prior= 50221 source=W10
+k=172 M= 32167 prior= 50365 source=W10
+k=173 M= 32995 prior= 50473 source=W10
+k=174 M= 35515 prior= 51017 source=W10
+k=175 M= 36523 prior= 51441 source=W10
+k=176 M= 37819 prior= 51445 source=W10
+k=177 M= 38107 prior= 51697 source=W10
+k=178 M= 40699 prior= 51769 source=W10
+k=179 M= 47923 prior= 51845 source=W10
+k=180 M= 48423 prior= 52169 source=W10
+k=181 M= 48947 prior= 53141 source=W10
+k=182 M= 49219 prior= 53497 source=W10
+k=183 M= 49899 prior= 53993 source=W10
+k=184 M= 51559 prior= 54821 source=W10
+k=185 M= 51739 prior= 55193 source=W10
+k=186 M= 54739 prior= 55373 source=W10
+k=256 M=101165 prior=  None source=W11
+k=257 M=109945 prior=  None source=W11
+k=258 M=118221 prior=  None source=W11
+k=259 M=125065 prior=  None source=W11
+k=260 M=140969 prior=  None source=W11
+k=261 M=143321 prior=  None source=W11

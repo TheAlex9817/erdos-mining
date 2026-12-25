@@ -1,0 +1,162 @@
+k	M	status	prior_M	gain	source
+101	7971	improved	8007	36	local_search
+102	8015	improved	8195	180	local_search
+103	8243	improved	8331	88	local_search
+104	8339	prior_reproduced	8339	0	rolottr_W3 prefix
+105	8431	improved	8611	180	local_search
+106	8755	prior_reproduced	8755	0	rolottr_W4 prefix
+107	8807	improved	8831	24	local_search
+108	9035	improved	9043	8	local_search
+109	9043	improved	9067	24	local_search
+110	9223	prior_reproduced	9223	0	rolottr_W1 prefix
+111	9287	prior_reproduced	9287	0	rolottr_W1 prefix
+112	9503	prior_reproduced	9503	0	rolottr_W2 prefix
+113	9651	prior_reproduced	9651	0	rolottr_W2 prefix
+114	9679	prior_reproduced	9679	0	rolottr_W4 prefix
+115	9867	prior_reproduced	9867	0	rolottr_W5 prefix
+116	10079	improved	15415	5336	local_search
+117	10111	improved	15447	5336	local_search
+118	10979	improved	15715	4736	local_search
+119	11167	improved	15883	4716	local_search
+120	11523	improved	15899	4376	local_search
+121	11599	improved	16063	4464	local_search
+122	11911	improved	16131	4220	local_search
+123	11991	improved	16327	4336	local_search
+124	12211	improved	16383	4172	local_search
+125	13971	improved	16531	2560	local_search
+126	14331	improved	16615	2284	local_search
+127	14371	improved	16799	2428	local_search
+128	14551	improved	17015	2464	local_search
+129	15051	improved	17647	2596	local_search
+130	16559	improved	17827	1268	local_search
+131	17015	improved	17895	880	local_search
+132	17179	improved	17931	752	local_search
+133	17299	improved	18147	848	local_search
+134	17483	improved	18547	1064	local_search
+135	17647	improved	18563	916	local_search
+136	17931	improved	18743	812	local_search
+137	18147	improved	18811	664	local_search
+138	18563	improved	19047	484	local_search
+139	18743	improved	19227	484	local_search
+140	18943	improved	19263	320	local_search
+141	19263	improved	19659	396	local_search
+142	19459	improved	19911	452	local_search
+143	19731	improved	20543	812	local_search
+144	19911	improved	20615	704	local_search
+145	20811	prior_reproduced	20811	0	rolottr_W7 prefix
+146	21099	improved	21227	128	local_search
+147	21459	prior_reproduced	21459	0	rolottr_W7 prefix
+148	21895	prior_reproduced	21895	0	rolottr_W7 prefix
+149	21943	prior_reproduced	21943	0	rolottr_W7 prefix
+150	22183	prior_reproduced	22183	0	rolottr_W7 prefix
+151	22363	prior_reproduced	22363	0	rolottr_W7 prefix
+152	22379	prior_reproduced	22379	0	rolottr_W7 prefix
+153	22415	improved	22559	144	local_search
+154	22847	prior_reproduced	22847	0	rolottr_W7 prefix
+155	23947	prior_reproduced	23947	0	rolottr_W8 prefix
+156	24359	prior_reproduced	24359	0	rolottr_W8 prefix
+157	24415	prior_reproduced	24415	0	rolottr_W8 prefix
+158	24611	prior_reproduced	24611	0	rolottr_W8 prefix
+159	25095	prior_reproduced	25095	0	rolottr_W8 prefix
+160	25399	prior_reproduced	25399	0	rolottr_W8 prefix
+161	25563	prior_reproduced	25563	0	rolottr_W8 prefix
+162	26663	prior_reproduced	26663	0	rolottr_W8 prefix
+163	26843	prior_reproduced	26843	0	rolottr_W8 prefix
+164	27343	prior_reproduced	27343	0	rolottr_W8 prefix
+165	27631	prior_reproduced	27631	0	rolottr_W8 prefix
+166	27943	prior_reproduced	27943	0	rolottr_W8 prefix
+167	28911	prior_reproduced	28911	0	rolottr_W9 prefix
+168	29395	prior_reproduced	29395	0	rolottr_W10 prefix
+169	29467	prior_reproduced	29467	0	rolottr_W10 prefix
+170	31307	improved	49645	18338	ext_W10 + 1 common neighbors
+171	31699	improved	50221	18522	ext_W10 + 2 common neighbors
+172	32167	improved	50365	18198	ext_W10 + 3 common neighbors
+173	32995	improved	50473	17478	ext_W10 + 4 common neighbors
+174	35515	improved	51017	15502	ext_W10 + 5 common neighbors
+175	36523	improved	51441	14918	ext_W10 + 6 common neighbors
+176	37819	improved	51445	13626	ext_W10 + 7 common neighbors
+177	38107	improved	51697	13590	ext_W10 + 8 common neighbors
+178	40699	improved	51769	11070	ext_W10 + 9 common neighbors
+179	47923	improved	51845	3922	ext_W10 + 10 common neighbors
+180	48423	improved	52169	3746	ext_W10 + 11 common neighbors
+181	48947	improved	53141	4194	ext_W10 + 12 common neighbors
+182	49219	improved	53497	4278	ext_W10 + 13 common neighbors
+183	49899	improved	53993	4094	ext_W10 + 14 common neighbors
+184	51559	improved	54821	3262	ext_W10 + 15 common neighbors
+185	51739	improved	55193	3454	ext_W10 + 16 common neighbors
+186	54739	improved	55373	634	ext_W10 + 17 common neighbors
+187	55793	prior_reproduced	55793	0	rolottr_W11 prefix
+188	56021	prior_reproduced	56021	0	rolottr_W11 prefix
+189	56345	prior_reproduced	56345	0	rolottr_W11 prefix
+190	56989	prior_reproduced	56989	0	rolottr_W11 prefix
+191	57317	prior_reproduced	57317	0	rolottr_W11 prefix
+192	57741	prior_reproduced	57741	0	rolottr_W11 prefix
+193	58569	prior_reproduced	58569	0	rolottr_W11 prefix
+194	58637	prior_reproduced	58637	0	rolottr_W11 prefix
+195	58721	prior_reproduced	58721	0	rolottr_W11 prefix
+196	59797	prior_reproduced	59797	0	rolottr_W11 prefix
+197	60517	prior_reproduced	60517	0	rolottr_W11 prefix
+198	60945	prior_reproduced	60945	0	rolottr_W11 prefix
+199	61669	prior_reproduced	61669	0	rolottr_W11 prefix
+200	62389	prior_reproduced	62389	0	rolottr_W11 prefix
+201	62993	prior_reproduced	62993	0	rolottr_W11 prefix
+202	63717	prior_reproduced	63717	0	rolottr_W11 prefix
+203	64045	prior_reproduced	64045	0	rolottr_W11 prefix
+204	64437	prior_reproduced	64437	0	rolottr_W11 prefix
+205	66017	prior_reproduced	66017	0	rolottr_W11 prefix
+206	66701	prior_reproduced	66701	0	rolottr_W11 prefix
+207	66997	prior_reproduced	66997	0	rolottr_W11 prefix
+208	67245	prior_reproduced	67245	0	rolottr_W11 prefix
+209	68045	prior_reproduced	68045	0	rolottr_W11 prefix
+210	68069	prior_reproduced	68069	0	rolottr_W11 prefix
+211	68617	prior_reproduced	68617	0	rolottr_W11 prefix
+212	68945	prior_reproduced	68945	0	rolottr_W11 prefix
+213	69765	prior_reproduced	69765	0	rolottr_W11 prefix
+214	70089	prior_reproduced	70089	0	rolottr_W11 prefix
+215	70917	prior_reproduced	70917	0	rolottr_W11 prefix
+216	72245	prior_reproduced	72245	0	rolottr_W11 prefix
+217	72401	prior_reproduced	72401	0	rolottr_W11 prefix
+218	74121	prior_reproduced	74121	0	rolottr_W11 prefix
+219	74445	prior_reproduced	74445	0	rolottr_W11 prefix
+220	74665	prior_reproduced	74665	0	rolottr_W11 prefix
+221	74917	prior_reproduced	74917	0	rolottr_W11 prefix
+222	75165	prior_reproduced	75165	0	rolottr_W11 prefix
+223	75701	prior_reproduced	75701	0	rolottr_W11 prefix
+224	75773	prior_reproduced	75773	0	rolottr_W11 prefix
+225	76465	prior_reproduced	76465	0	rolottr_W11 prefix
+226	76537	prior_reproduced	76537	0	rolottr_W11 prefix
+227	76821	prior_reproduced	76821	0	rolottr_W11 prefix
+228	77693	prior_reproduced	77693	0	rolottr_W11 prefix
+229	78193	prior_reproduced	78193	0	rolottr_W11 prefix
+230	78297	prior_reproduced	78297	0	rolottr_W11 prefix
+231	79169	prior_reproduced	79169	0	rolottr_W11 prefix
+232	79921	prior_reproduced	79921	0	rolottr_W11 prefix
+233	79993	prior_reproduced	79993	0	rolottr_W11 prefix
+234	80601	prior_reproduced	80601	0	rolottr_W11 prefix
+235	81317	prior_reproduced	81317	0	rolottr_W11 prefix
+236	82117	prior_reproduced	82117	0	rolottr_W11 prefix
+237	82337	prior_reproduced	82337	0	rolottr_W11 prefix
+238	83089	prior_reproduced	83089	0	rolottr_W11 prefix
+239	83193	prior_reproduced	83193	0	rolottr_W11 prefix
+240	83737	prior_reproduced	83737	0	rolottr_W11 prefix
+241	84269	prior_reproduced	84269	0	rolottr_W11 prefix
+242	84965	prior_reproduced	84965	0	rolottr_W11 prefix
+243	85865	prior_reproduced	85865	0	rolottr_W11 prefix
+244	86369	prior_reproduced	86369	0	rolottr_W11 prefix
+245	87737	prior_reproduced	87737	0	rolottr_W11 prefix
+246	90937	prior_reproduced	90937	0	rolottr_W11 prefix
+247	91073	prior_reproduced	91073	0	rolottr_W11 prefix
+248	91365	prior_reproduced	91365	0	rolottr_W11 prefix
+249	92165	prior_reproduced	92165	0	rolottr_W11 prefix
+250	92993	prior_reproduced	92993	0	rolottr_W11 prefix
+251	93237	prior_reproduced	93237	0	rolottr_W11 prefix
+252	95541	prior_reproduced	95541	0	rolottr_W11 prefix
+253	96621	prior_reproduced	96621	0	rolottr_W11 prefix
+254	97593	prior_reproduced	97593	0	rolottr_W11 prefix
+255	99545	prior_reproduced	99545	0	rolottr_W11 prefix
+256	101165	new_k	NA	NA	ext_W11 + 1 common neighbors
+257	109945	new_k	NA	NA	ext_W11 + 2 common neighbors
+258	118221	new_k	NA	NA	ext_W11 + 3 common neighbors
+259	125065	new_k	NA	NA	ext_W11 + 4 common neighbors
+260	140969	new_k	NA	NA	ext_W11 + 5 common neighbors
+261	143321	new_k	NA	NA	ext_W11 + 6 common neighbors

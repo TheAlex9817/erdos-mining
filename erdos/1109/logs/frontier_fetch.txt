@@ -1,0 +1,25 @@
+Fetch date (UTC): 2026-12-25T18:29:12Z
+URL: https://erdosproblemaday.com/problem/1109
+  HTTP: 200  bytes: 57454  sha256: 0ad12888927387c26f58a17de42a61d66de616ef4fbc1451d20b1043dea3cb39
+URL: https://erdosproblemaday.com/day/1109-squarefree-sumset
+  HTTP: 200  bytes: 57325  sha256: 449b8660765da665b41728a5f29c465d36846e15a0da2b5ace83447b901a7da2
+URL: https://erdosproblemaday.com/submission/qtekna
+  HTTP: 200  bytes: 68882  sha256: 88267b4d8b863a818139b24b4cb29f53bf159682d6304665c93c932028950e58
+URL: https://erdosproblemaday.com/submission/htpmhe
+  HTTP: 200  bytes: 69624  sha256: c5c0c4cbcbd593531f24ad05155f88151f0238caf7d17891ce439bb3d044edbe
+URL: https://erdosproblemaday.com/submission/tiw6gy
+  HTTP: 200  bytes: 52964  sha256: b311954d97d26ca438c04c7e24e5935cd3a84c8050291f0b49ba7a41bc069aa7
+URL: https://erdosproblemaday.com/submission/a9nfdd
+  HTTP: 200  bytes: 53620  sha256: b67abf5a55956921c079e6b6b73b1ef4077b9dc7860fc8332c704d01ed286432
+URL: https://erdosproblemaday.com/submission/syz433
+  HTTP: 200  bytes: 52709  sha256: 04f0ca65dfcaa6e59e5ca73cde7559fadd6c442bf9807d1185abb992f5f28f54
+URL: https://erdosproblemaday.com/submission/2wvfme
+  HTTP: 200  bytes: 53422  sha256: 2d53df268cd94f9d0c621539c12fc900b43faf29dd93b278feacd55eb4812857
+URL: https://raw.githubusercontent.com/rolottr/erdos-1109-squarefree-records/main/data/witnesses.json
+  HTTP: 200  bytes: 16850  sha256: b0b13c25f66a10a7c830c322f5c94c78299c334893ddf92fe1489cdc1b2b79b8
+URL: https://raw.githubusercontent.com/rolottr/erdos-1109-squarefree-records/main/README.md
+  HTTP: 200  bytes: 6270  sha256: 2259bfb10bbc488b1e33bc6fd37736b8e1f80b3a783cd31410fbf143b6ad704d
+URL: https://oeis.org/A392164
+  HTTP: 200  bytes: 18863  sha256: c6c3ba5a2118b8bdbb1d3f5dd83a65dd350141b09c934a1cba3ebdb07a69cf59
+URL: https://oeis.org/A392165
+  HTTP: 200  bytes: 19786  sha256: 8454a21dbb2858d85b111b713e6eaf8f6cd91ed1419f1448459ffa719aed0516
