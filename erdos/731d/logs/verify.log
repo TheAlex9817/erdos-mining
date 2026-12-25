@@ -1,0 +1,9 @@
+$ python3 verify/verify_legendre.py results/f_30000000.txt.gz 10000 results/b006197.txt
+checked 10000 terms, mismatches=0
+bfile terms compared 10000, mismatches=0
+$ python3 verify/verify_legendre.py --records results/f_30000000.txt.gz results/records_up_to_30000000.txt
+records checked 44, mismatches=0, last=(22235772, 547)
+$ python3 verify/verify_legendre.py --random 300 20261228 20000001 30000000 results/f_30000000.txt.gz
+random checked 300 terms in [20000001,30000000], mismatches=0
+$ python3 verify/verify_legendre.py --random 200 20261229 1 10000000 results/f_30000000.txt.gz
+random checked 200 terms in [1,10000000], mismatches=0
