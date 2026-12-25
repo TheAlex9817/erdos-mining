@@ -1,0 +1,102 @@
+The claim
+=========
+
+Finite partial result for Erdos problem #820 (H(n) = 3 iff
+gcd(2^n - 1, 3^n - 1) = 1): the exact list of all n <= 200,000 with
+H(n) = 3 (78,001 values; largest 199,999), extending the
+public VERIFIED submission e45o98 (n <= 100,000, 39,355 values by
+David Balsa, 2026-12-24) over the new range 100,001 <= n <= 200,000.
+
+The prefix 1 <= n <= 100,000 of our list is byte-for-byte identical to
+e45o98's published good.txt (SHA-256
+b245866177d6fa447b51cf29915117d0eb0a66af68c3539534305819a35eea28),
+with 39,355 entries. The full new list is in
+results/hn3_list_1_200000.txt.
+
+Counts at round boundaries: 47 (n<=100), 430 (n<=1,000), 4,089
+(n<=10,000), 19,885 (n<=50,000), 39,355 (n<=100,000), 58,729
+(n<=150,000), 78,001 (n<=200,000). Largest gap in 1..200,000:
+18 (83,409 to 83,427). We make no claim about H(n)=3 for infinitely
+many n or about asymptotic size of H(n); the problem remains open.
+
+What we checked
+===============
+
+Definitions confirmed on erdosproblemaday.com/problem/820 and in the
+e45o98 and wbvbxg submission pages: k,l >= 2, H(n) is the least l with
+some k < l having gcd(k^n - 1, l^n - 1) = 1, and H(n)=3 exactly when
+gcd(2^n - 1, 3^n - 1) = 1.
+
+Method (exact, two independent routes):
+- Small-prime witness sieve: for every odd prime p <= 200,000 (p != 3),
+  compute ord_p(2), ord_p(3), L_p = lcm(ord_p(2), ord_p(3)); every
+  multiple n of L_p has p | 2^n - 1 and p | 3^n - 1, so gcd > 1. This
+  marks 60,061 n <= 100,000 and 59,093 n in 100,001..200,000 with an
+  explicit prime witness p (results/excluded_witnesses_1_200000.tsv).
+- For every unmarked n, compute gcd(2^n - 1, 3^n - 1) exactly with GMP
+  (called via ctypes; code/census820.py). Any remaining non-coprime n
+  is recorded as kind exact_gcd.
+
+Verification (verify.py, plus independent recomputation):
+- Count in 1..100,000 is exactly 39,355 and the list equals e45o98's
+  published good.txt (byte-identical, SHA-256 checked above).
+- The first 10,000 entries equal OEIS A263647's b-file values (b-file
+  has 10,000 terms, last 24,898, read 2026-12-25).
+- For 1 <= n <= 10,000 our H(n)=3 set (4,089 entries) matches
+  jartox11's newer wbvbxg H(n) table H820.txt exactly in the H(n)=3
+  column; we did not rederive its H(n) values for n with H(n) > 3.
+- Every excluded n is certified: 119,154 by an explicit prime witness
+  p <= 200,000 (checked pow(2,n,p)=pow(3,n,p)=1) and 2,845 by
+  an exact GMP gcd > 1.
+- Direct literal gcd(2^n - 1, 3^n - 1) recomputation in pure Python for
+  all n <= 3,000 and for a deterministic sample across 1..200,000
+  (both good and bad, including endpoints and large n) agrees.
+- An independent straight GMP pass without the small-prime sieve
+  (code/direct_gcd.py) recomputed every n in 1..200,000 and produced
+  the identical list (results/direct_hn3_1_200000.txt).
+- Negative controls in verify.py reject a duplicate, a reordering, a
+  dropped good n and an added bad n.
+
+Not checked
+===========
+
+- No proof or disproof of H(n)=3 infinitely often; no asymptotic or
+  growth result; no estimate of H(n) for H(n) > 3.
+- We only compute membership H(n)=3, not H(n) or the least k for other
+  n. The wbvbxg table comparison is only for its H(n)=3 column.
+- Good n have no short certificate; their status rests on exact gcd
+  computations (GMP in two separate programs) and pure-Python literal
+  gcd samples. The bad side beyond the 119,154 small-prime witnesses
+  rests on exact GMP gcd > 1 entries plus the direct pass.
+- Finite range only (n <= 200,000), no Lean formalization, no peer
+  review.
+
+Context (URLs, prior frontier, novelty)
+=======================================
+
+- Problem page: https://erdosproblemaday.com/problem/820 (OPEN, database
+  updated 2025-08-31).
+- Prior submission e45o98 (David Balsa, 2026-12-24, VERIFIED):
+  https://erdosproblemaday.com/submission/e45o98 — exact list of n with
+  H(n)=3 for n <= 100,000 (39,355 entries), plus H(n) for n <= 59;
+  repository https://github.com/davidbp87-droid/erdos-820-hn3-census.
+- Prior submission wbvbxg (jartox11, 2026-12-23, VERIFIED):
+  https://erdosproblemaday.com/submission/wbvbxg — certified table of
+  H(n), k(n) for n <= 10,000; repository
+  https://github.com/jartox11/erdos-mining/tree/main/problems/820.
+- OEIS A263647: https://oeis.org/A263647 ; b-file
+  https://oeis.org/A263647/b263647.txt (10,000 terms, last 24,898,
+  read 2026-12-25).
+- MathMining raw data (https://mathmining.xyz, fetched 2026-12-25)
+  lists exactly the two 820 submissions e45o98 and wbvbxg, both
+  VERIFIED, and zero submissions on #820 by thealex9817.
+- Novelty: extends the published exact list from 100,000 to 200,000
+  (new range 100,001..200,000, 38,646 new terms), adds 38,646 new
+  values beyond any submitted table found on the problem page or OEIS
+  b-file, and reproduces the verified 1..100,000 list exactly. Dated
+  frontier check 2026-12-25; this is a finite computational extension,
+  not a solution.
+
+Reproduce: python3 verify.py  (after results are present);
+code/census820.py, code/direct_gcd.py, code/summarize.py in code/;
+run logs in logs/.

@@ -1,0 +1,49 @@
+Commands run (2026-12-25, from /home/alexis/Documentos/git/General/erdos/820)
+==========================================================================
+
+Frontier check:
+  curl -sL https://mathmining.xyz        (RAW parsed; see frontier_check.log)
+  curl -sL https://erdosproblemaday.com/problem/820
+  curl -sL https://erdosproblemaday.com/submissions
+  curl -sL https://oeis.org/A263647/b263647.txt
+  curl -sL https://raw.githubusercontent.com/davidbp87-droid/erdos-820-hn3-census/main/good.txt
+  curl -sL https://raw.githubusercontent.com/jartox11/erdos-mining/main/problems/820/results/H820.txt
+  outputs: logs/frontier_check.log
+
+Main census (two workers launched together, nice -n 10):
+  nice -n 10 python3 code/census820.py --start 1 --end 100000 \
+    --witness-limit 200000 \
+    --good-out /tmp/opencode/820/good_1_100000.txt \
+    --excluded-out /tmp/opencode/820/excl_1_100000.tsv
+  nice -n 10 python3 code/census820.py --start 100001 --end 200000 \
+    --witness-limit 200000 \
+    --good-out /tmp/opencode/820/good_100001_200000.txt \
+    --excluded-out /tmp/opencode/820/excl_100001_200000.tsv
+  outputs: logs/worker1_1_100000.log, logs/worker2_100001_200000.log
+
+Independent direct GMP recomputation (nice -n 10):
+  nice -n 10 python3 code/direct_gcd.py --start 1 --end 100000 \
+    --out /tmp/opencode/820/direct_1_100000.txt
+  nice -n 10 python3 code/direct_gcd.py --start 100001 --end 200000 \
+    --out /tmp/opencode/820/direct_100001_200000.txt
+  outputs: logs/direct_gcd_1_100000.log, logs/direct_gcd_100001_200000.log
+
+Merge and summary:
+  cat /tmp/opencode/820/good_1_100000.txt \
+      /tmp/opencode/820/good_100001_200000.txt \
+      > results/hn3_list_1_200000.txt
+  cat /tmp/opencode/820/excl_1_100000.tsv \
+      /tmp/opencode/820/excl_100001_200000.tsv \
+      > results/excluded_witnesses_1_200000.tsv
+  cat /tmp/opencode/820/direct_1_100000.txt \
+      /tmp/opencode/820/direct_100001_200000.txt \
+      > results/direct_hn3_1_200000.txt
+  python3 code/summarize.py
+  outputs: logs/merge_summarize.log
+
+Verification:
+  nice -n 10 python3 verify.py
+  output: logs/verify.log
+
+Manifest:
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256

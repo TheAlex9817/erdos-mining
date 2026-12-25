@@ -1,0 +1,11 @@
+direct [1,100000] 10000/100000 good=4089 elapsed=0.8s
+direct [1,100000] 20000/100000 good=8075 elapsed=3.6s
+direct [1,100000] 30000/100000 good=12007 elapsed=9.6s
+direct [1,100000] 40000/100000 good=15923 elapsed=19.7s
+direct [1,100000] 50000/100000 good=19885 elapsed=34.2s
+direct [1,100000] 60000/100000 good=23794 elapsed=53.0s
+direct [1,100000] 70000/100000 good=27689 elapsed=78.1s
+direct [1,100000] 80000/100000 good=31589 elapsed=107.6s
+direct [1,100000] 90000/100000 good=35489 elapsed=142.9s
+direct [1,100000] 100000/100000 good=39355 elapsed=184.4s
+direct [1,100000] DONE good=39355 elapsed=184.5s

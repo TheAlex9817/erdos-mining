@@ -1,0 +1,2 @@
+witness sieve [100001,200000] limit=200000: 59093 marked, 0.472 s
+range [100001,200000]: good=38646 excluded=61354 exact_gcd_checks=40907 witness_time=0.472s gcd_time=335.461s total=335.933s

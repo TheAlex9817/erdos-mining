@@ -1,0 +1,16 @@
+== merge direct + final verify vie 25 dic 2026 18:30:29 UTC ==
+78001 results/direct_hn3_1_200000.txt
+direct list byte-identical to main list
+da2977b0b5e2d7356292838cadb0a495fd08751f3dcb568e3b27b1543f7570dd  results/direct_hn3_1_200000.txt
+== verify.py ==
+format OK: 78001 good n in [1,200000], last=199999
+prefix n<=100000 OK: 39355 entries, exact match to published list
+OEIS A263647 b-file OK: first 10000 terms match
+jartox11 H(n) n<=10000 OK: H(n)=3 subset matches (4089 entries)
+excluded certificates OK: 119154 small-prime witnesses, 2845 exact-GCD entries; total excluded 121999
+direct literal gcd OK for all n<=3000
+direct literal gcd OK on 170 sampled/edge n (incl. >100000)
+full direct GMP recomputation OK: identical 200,000-range list
+negative controls OK: duplicate, reorder, dropped-good, added-bad rejected
+ALL CHECKS PASSED
+nice -n 10 python3 verify.py  10,21s user 0,06s system 99% cpu 10,289 total

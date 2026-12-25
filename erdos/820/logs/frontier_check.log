@@ -1,0 +1,19 @@
+== frontier check vie 25 dic 2026 18:11:13 UTC ==
+URL https://mathmining.xyz RAW entries mentioning problem 820 (submission|problem|...):
+e45o98|820|2026-12-24|David Balsa|PARTIAL|VERIFIED
+wbvbxg|820|2026-12-23|jartox11|PARTIAL|VERIFIED
+RAW lines containing |820| : 2
+RAW entries by thealex9817 total: 91
+RAW entries by thealex9817 on 820: 0
+URL https://erdosproblemaday.com/problem/820 submission links:
+/submission/e45o98
+/submission/wbvbxg
+URL https://erdosproblemaday.com/submissions (recent list) contains #820?
+0
+URL https://oeis.org/A263647/b263647.txt lines and last line:
+10000 refs/oeis_b263647.txt
+10000 24898
+Reference hashes:
+b245866177d6fa447b51cf29915117d0eb0a66af68c3539534305819a35eea28  refs/david/good.txt
+fd686a056ef6792a176c90922b241ed9026be579a462acde289114c4d67ee318  refs/jartox/H820.txt
+f43d8a7b3c037bb096f11c25ccc4b7995e2c16065ec068cee4e3e16f6e2eb1bf  refs/oeis_b263647.txt
