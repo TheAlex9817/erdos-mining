@@ -1,0 +1,14 @@
+Partial computational extension of Erdos problem #1110 / OEIS A401291.
+A401291(n) is the maximum possible smallest part in a partition of n into 3-smooth numbers with no part dividing another.
+
+New exact range: n = 1..200000 (100000 new terms beyond our previous package erdos/1110 covering n<=100000 and the OEIS b-file n<=10000). Checkpoints: a(100000)=6912, a(150000)=10368, a(200000)=13824; a(10000)=1296 matches the OEIS b-file.
+
+Method: for each n, try candidate minimums m (3-smooth, decreasing); for each m, depth-first search over 3-smooth parts p with m<p<=n, divisibility-incomparable with m and all chosen parts, checking subset sum n-m. First feasible m is a(n); chosen parts plus m form the witness. Minimality is by exhaustive failure of all larger candidate m. Compute time 7666.7 s, single thread, nice 10.
+
+Verification: prefix n=1..10000 vs OEIS b-file: 10000 terms, 0 mismatches. All 200000 witnesses validated (3-smooth parts, pairwise incomparable, sum=n, min=a(n)): 0 bad. Minimality rechecked independently at 44 checkpoints (every 5000 plus n=1,2,199999,200000): 0 failures (2 trivial).
+
+Sources: OEIS A401291 (b-file n=1..10000), A003586, A355915; Erdos problem #1110 (https://www.erdosproblems.com/1110); our erdos/1110 package.
+
+Limitations: data extension only; no new theorem; minimality computational; full minimality DFS re-run at checkpoints only.
+
+claim=partial

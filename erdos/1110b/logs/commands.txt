@@ -1,0 +1,2 @@
+$ nice -n 10 python3 code/compute_a401291.py 200000 results/a_values.tsv results/witnesses.jsonl
+$ python3 independent_verification/verify.py results/oeis_A401291_bfile_n1_10000.txt results/witnesses.jsonl
