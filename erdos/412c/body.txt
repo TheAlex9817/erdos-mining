@@ -1,0 +1,15 @@
+Partial computational contribution to Erdos problem #412 / OEIS A216200 (extension of erdos/412b).
+
+A216200(n) counts the disjoint trees appearing while iterating the sum of divisors function up to n.
+
+New exact values at N=300,000,000: a(250,000,000)=81,814,638 and a(300,000,000)=98,175,337, extending our prior package erdos/412b (to 2e8) and OEIS published values (only to 1e7). All prior checkpoints reproduced exactly: a(200000)=65447, a(1e6)=327165, a(1e7)=3272134, a(5e7)=16362003, a(1e8)=32725117, a(1.5e8)=49086952, a(2e8)=65451044.
+
+Method: C sieve of sigma(n) to N, indegree array of sigma values, single pass component count; single thread, nice 10, elapsed 121.93 s, peak RSS 2,345,556 KB. Overflow diagnostics: max_sigma=1,480,550,400 < 2^32, max_indeg=9,894.
+
+What we checked: code/verify.py confirms all 7 prior checkpoints match erdos/412b exactly (0 mismatches), OEIS checkpoints match, independent Python sigma sieve up to 200,000 matches published values and a(200000)=65447, new checkpoints present and increasing, diagnostics within limits. Logs/verify.log ends ALL CHECKS PASSED.
+
+Not checked: computational census only, no asymptotics; only milestone values stored, not full table; no checkpoints between 200M and 300M other than 250M.
+
+Context: OEIS A216200 (https://oeis.org/A216200) documents values only to 1e7 (Hasler 2019); erdosproblems.com/412. New exact data at 2.5e8 and 3e8.
+
+claim=partial

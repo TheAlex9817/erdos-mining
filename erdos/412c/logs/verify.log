@@ -1,0 +1,8 @@
+$ python3 code/verify.py
+loaded checkpoints: 9 prior: 7
+prefix checkpoints matched 412b: 7
+published OEIS checkpoints matched: 1e6, 1e7
+independent Python sieve up to 200000 matches all published checkpoints and milestone
+new checkpoints: a(250M)=81814638 a(300M)=98175337
+overflow diagnostics: max_sigma=1480550400 max_indeg=9894 elapsed=121.93 maxrss=2345556 KB
+ALL CHECKS PASSED

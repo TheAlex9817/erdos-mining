@@ -1,0 +1,2 @@
+$ gcc -O2 -o code/a216200 code/a216200.c
+$ /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ./code/a216200 300000000 results/a_3e8.txt
