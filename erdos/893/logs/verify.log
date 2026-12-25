@@ -1,0 +1,61 @@
+b-file structure and endpoints: PASS
+product checks n=1200..1500 (301 records): PASS
+small factors <2^64: 1902 certified by deterministic Miller-Rabin
+large-factor APRCL proofs: 0 cached, 1338 pending
+verify batch 001: 60 factors wall=0.1s progress=60/1338
+verify batch 002: 60 factors wall=0.2s progress=120/1338
+verify batch 003: 60 factors wall=0.1s progress=180/1338
+verify batch 004: 60 factors wall=0.2s progress=240/1338
+verify batch 005: 60 factors wall=0.2s progress=300/1338
+verify batch 006: 60 factors wall=0.2s progress=360/1338
+verify batch 007: 60 factors wall=0.2s progress=420/1338
+verify batch 008: 60 factors wall=0.3s progress=480/1338
+verify batch 009: 60 factors wall=0.3s progress=540/1338
+verify batch 010: 60 factors wall=0.3s progress=600/1338
+verify batch 011: 60 factors wall=1.1s progress=660/1338
+verify batch 012: 60 factors wall=0.8s progress=720/1338
+verify batch 013: 60 factors wall=1.0s progress=780/1338
+verify batch 014: 60 factors wall=2.7s progress=840/1338
+verify batch 015: 60 factors wall=7.5s progress=900/1338
+verify batch 016: 60 factors wall=2.8s progress=960/1338
+verify batch 017: 60 factors wall=2.1s progress=1020/1338
+verify batch 018: 60 factors wall=3.6s progress=1080/1338
+verify batch 019: 60 factors wall=10.8s progress=1140/1338
+verify batch 020: 60 factors wall=14.1s progress=1200/1338
+verify batch 021: 60 factors wall=43.3s progress=1260/1338
+verify batch 022: 60 factors wall=110.0s progress=1320/1338
+verify batch 023: 18 factors wall=46.0s progress=1338/1338
+independent primality: 3198 prime, 42 composite
+b-file tail n=1200..1212 recomputed from certified factors: PASS
+extension table n=1213..1500 (246 exact, 42 gaps): PASS
+contiguous extension 1213..1228 (16 terms): PASS
+direct PARI factor() recomputation tau(2^n-1), n=1..80 matches b-file: PASS
+A401468 b-file 1..1000, extension 1001..1228, and f(2n)/f(n)>2 for n<=614: PASS (min ratio 3.000000)
+extension_summary.json consistency: PASS
+MathMining first-ruby check (RAW=1712, NOORIG=160, 893 rows=0, thealex9817 rows=0): PASS
+negative controls (perturbed tau, gap tau, corrupted product, composite 9*7, MR traps): PASS
+ALL CHECKS PASSED
+verify wall_seconds=248.0 child_max_rss_kb=51236
+	Command being timed: "nice -n 10 python3 code/verify.py"
+	User time (seconds): 247.54
+	System time (seconds): 0.52
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:08.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 51236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 99141
+	Voluntary context switches: 1541
+	Involuntary context switches: 1238
+	Swaps: 0
+	File system inputs: 640
+	File system outputs: 4560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

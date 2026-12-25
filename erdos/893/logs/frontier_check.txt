@@ -1,0 +1,17 @@
+checked_utc: 2026-12-25
+mathmining RAW rows: 1712
+mathmining NOORIG keys: 160
+893 rows on mathmining: []
+893 in NOORIG: False
+thealex9817 rows total: 91
+thealex9817 rows for 893: 0
+has_thealex9817_ruby_for_893: False
+first_ruby_condition_holds: True
+erdosproblems: {'statement_present': True, 'kovac_luca_mentioned': True, 'limsup_infinity_mentioned': True, 'formalised_statement': True, 'proof_claims_count_0': True, 'expositions_count_0': True, 'oeis_links': ['https://oeis.org/A046801', 'https://oeis.org/A401468'], 'accessed_date': '2026-12-25'}
+erdosproblems_history: {'revision_dates': ['2025-10-20 00:00:00'], 'latest_revision_date': '2025-10-20 00:00:00'}
+erdosproblemaday: {'title_present': True, 'status_open': True, 'database_updated': '2025-08-31', 'working_report_mentioned': True, 'report_url': 'https://erdosproblemaday.com/report/893', 'working_report_summary_mentions_bound': True, 'working_report_summary_mentions_cert_138': True, 'only_site_working_report_attempt': True}
+erdosproblemaday_report: {'date_checked': '2026-07-28', 'status_partial': True, 'uniform_bound_f2n_over_fn_gt_2': True, 'mentions_bang_zsigmondy': True, 'exact_all_ratios_through_138': True, 'exact_computation_to_n276': True, 'mentions_kovac_luca_db_assisted_through_603': True, 'explicitly_not_a_range_extension': True, 'pari_version_used': 'PARI/GP 2.15.4'}
+oeis_A046801: {'name_present': True, 'offset_present': True, 'links_table_1_1212': True, 'links_mentions_erdos_893': True, 'links_mentions_A401468': False, 'last_modified': 'December 25 15:57 EST 2026', 'b_file': {'term_count': 1212, 'first': (1, 1), 'last': (1212, 25165824), 'contiguous_from_1': True}}
+oeis_A401468: {'name_present': True, 'comment_present': True, 'offset_present': True, 'b_file': {'term_count': 1000, 'first': (1, 1), 'last': (1000, 532247658549923), 'contiguous_from_1': True}}
+lean: {'defines_f_sum_sigma0': True, 'main_open_question': True, 'unbounded_variant': True}
+wrote /home/alexis/Documentos/git/General/erdos/893/results/live_sources.json

@@ -1,0 +1,18 @@
+Erdos #893 / OEIS A046801 package environment and resource record
+Date (UTC): 2026-12-25
+Platform: Linux 7.3.8-200.fc44.x86_64 x86_64 (16 logical CPUs present)
+Python: Python 3.15.3
+PARI/GP: GP/PARI CALCULATOR Version 2.19.1 (released), amd64 linux x86-64,
+          GMP-6.3.0 kernel 64-bit version, compiled Nov 14 2026 gcc 13.3.0
+Network: used only for read-only live-source fetches and FactorDB queries
+Limits observed:
+  - nice -n 10 for all computations
+  - single computational thread: PARI/GP scripts set default(nbthreads,1);
+    observed main run 98% CPU (no parallel threads)
+  - peak RSS: main 46,536 KB (~45 MB); independent verification 51,236 KB (~50 MB)
+  - CPU: main 98%, independent verification 100% (single-threaded)
+  - no file > 100 MB (largest package file < 1 MB)
+  - scratch directory: /tmp/opencode/893
+  - writes only under /home/alexis/Documentos/git/General/erdos/893 and
+    /tmp/opencode/893
+  - no git add/commit/push, no progress_* tools

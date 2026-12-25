@@ -1,0 +1,61 @@
+Erdos #893 / OEIS A046801 package build/run record
+Date (UTC): 2026-12-25
+Tools: Python 3.15.3; GP/PARI 2.19.1 (GMP-6.3.0); curl (live fetches).
+Threads: 1 (PARI/GP scripts set default(nbthreads,1); runs used nice -n 10).
+
+Commands run from package root /home/alexis/Documentos/git/General/erdos/893:
+
+1) Live source snapshots (2026-12-25, read-only HTTP GETs; scratch copies in
+   /tmp/opencode/893/live, package copies in results/live):
+   curl -sS -m 30 -o .../mathmining.html https://mathmining.xyz
+   curl -sS -m 30 -o .../erdosproblems.html https://www.erdosproblems.com/893
+   curl -sS -m 30 -o .../erdos_history.html https://www.erdosproblems.com/history/893
+   curl -sS -m 30 -o .../epday.html https://erdosproblemaday.com/problem/893
+   curl -sS -m 30 -o .../epday_report.html https://erdosproblemaday.com/report/893
+   curl -sS -m 30 -o .../oeis.html https://oeis.org/A046801
+   curl -sS -m 30 -o .../oeis_b.txt https://oeis.org/A046801/b046801.txt
+   curl -sS -m 30 -o .../oeis_A401468.html https://oeis.org/A401468
+   curl -sS -m 30 -o .../oeis_A401468_b.txt https://oeis.org/A401468/b401468.txt
+   curl -sS -m 30 -o .../formal_conjectures_893.lean \
+     https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/893.lean
+
+2) Parse live sources / frontier / first-ruby condition:
+   nice -n 10 python3 code/check_sources.py > logs/frontier_check.txt
+
+3) FactorDB factorizations of 2^n-1 for n=1200..1500 (301 records),
+   with exact product checks (raw cache /tmp/opencode/893/live/fdb):
+   nice -n 10 python3 code/fetch_factordb.py --lo 1200 --hi 1500 \
+     > logs/fetch_factordb.log
+
+4) Main primality certification and tau / f(n) computation (single-threaded
+   PARI/GP isprime flag 0, nbthreads=1, nice -n 10):
+   /usr/bin/time -v nice -n 10 python3 code/certify_and_tau.py \
+     > logs/certify.log 2>&1
+   Observed resource lines (from logs/certify.log):
+     certification finished: wall=195.4s child_max_rss_kb=46536
+     User time (seconds): 190.93
+     System time (seconds): 1.16
+     Percent of CPU this job got: 98%
+     Elapsed (wall clock) time (h:mm:ss or m:ss): 3:15.53
+     Maximum resident set size (kbytes): 46536
+     Exit status: 0
+
+5) Independent offline verification (pure-Python deterministic Miller-Rabin
+   for factors <2^64; PARI/GP isprime(p,2) APRCL proof for larger factors,
+   nbthreads=1, nice -n 10):
+   /usr/bin/time -v nice -n 10 python3 code/verify.py \
+     > logs/verify.log 2>&1
+   Observed resource lines (from logs/verify.log):
+     verify wall_seconds=248.0 child_max_rss_kb=51236
+     User time (seconds): 247.54
+     System time (seconds): 0.52
+     Percent of CPU this job got: 100%
+     Elapsed (wall clock) time (h:mm:ss or m:ss): 4:08.05
+     Maximum resident set size (kbytes): 51236
+     Exit status: 0
+
+6) Manifest checksums (after all files finalized):
+   cd /home/alexis/Documentos/git/General/erdos/893
+   find . -type f ! -name manifest.sha256 | LC_ALL=C sort \
+     | xargs sha256sum > manifest.sha256
+   sha256sum -c manifest.sha256

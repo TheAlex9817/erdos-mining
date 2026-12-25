@@ -1,0 +1,10 @@
+... 1249 collected
+... 1299 collected
+... 1349 collected
+... 1399 collected
+... 1449 collected
+... 1499 collected
+range 1200 1500 records 301
+status_counts {'FF': 258, 'CF': 42, 'P': 1}
+bad_products []
+wrote /home/alexis/Documentos/git/General/erdos/893/results/factorizations_source.json bytes 188093

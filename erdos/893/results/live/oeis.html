@@ -1,0 +1,457 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A046801 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A046801"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()"><a href="https://oeis.org/cdn-cgi/content?id=uXGd61bNrmh1g_wXJGolqpJZDtaCQpZOV_RKg_gBX5M-1798232361.3521142-1.2.1.1-.LnLfrJS27fPqXKGeYHdrdLWQOam2wfG3ftYHhdvYZEXpIdkaKWyQVKadPg7QWuk" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA046801" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A046801 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A046801
+                    
+                </div>
+                <div class=seqname>
+                    Number of divisors of 2^n-1.
+                    
+                    
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        31
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>1, 2, 2, 4, 2, 6, 2, 8, 4, 8, 4, 24, 2, 8, 8, 16, 2, 32, 2, 48, 12, 16, 4, 96, 8, 8, 8, 64, 8, 96, 2, 32, 16, 8, 16, 512, 4, 8, 16, 192, 4, 144, 8, 128, 64, 16, 8, 768, 4, 128, 32, 128, 8, 160, 64, 256, 16, 64, 4, 4608, 2, 8, 96, 128, 8, 384, 4, 128, 16, 512, 8, 8192, 8, 32, 128</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A046801/list">list</a>;
+                
+                
+                
+                    <a href="/A046801/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A046801+-id:A046801">refs</a>;
+                <a href="/A046801/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A046801">history</a>;
+                
+                <a href="/search?q=id:A046801&fmt=text">text</a>;
+                <a href="/A046801/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,2</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(0) cannot be defined because 0's divisors are an infinite set (every number is a divisor of 0.)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Max Alekseyev, <a href="/A046801/b046801.txt">Table of n, a(n) for n = 1..1212</a> (terms 1..500 from T. D. Noe, 501..1206 from Amiram Eldar)</div>
+                             
+                                 <div class=sectline>Thomas Bloom, <a href="https://www.erdosproblems.com/893">Problem 893</a>, Erdős Problems.</div>
+                             
+                                 <div class=sectline>Erdős problems database contributors, <a href="https://github.com/teorth/erdosproblems/blob/main/README.md#table">Erdős problem database</a>, see no. 893.</div>
+                             
+                                 <div class=sectline>Vjekoslav Kovač and Florian Luca, <a href="https://doi.org/10.1080/10586458.2026.2636060">On the number of divisors of Mersenne numbers</a>, Experimental Mathematics (2026), 1-24; <a href="https://arxiv.org/abs/2506.04883">arXiv preprint</a>, arXiv:2506.04883 [math.NT], 2025-2026.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(120) = 73728 since 2^120-1 has that many divisors.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MAPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a:= n-&gt; numtheory[tau](2^n-1):</div>
+                             
+                                 <div class=sectline>seq(a(n), n=1..80);  # <a href="/wiki/User:Alois_P._Heinz">Alois P. Heinz</a>, Aug 23 2021</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MATHEMATICA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Table[DivisorSigma[0, 2^n - 1], {n, 120}] (* <a href="/wiki/User:Michael_De_Vlieger">Michael De Vlieger</a>, Mar 26 2015 *)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>PROG</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(PARI) a(n) = numdiv(2^n-1); \\ <a href="/wiki/User:Michel_Marcus">Michel Marcus</a>, Dec 15 2013</div>
+                             
+                                 <div class=sectline>(Magma) [DivisorSigma(0, 2^n - 1): n in [1..100]]; // <a href="/wiki/User:Vincenzo_Librandi">Vincenzo Librandi</a>, Mar 27 2015</div>
+                             
+                                 <div class=sectline>(Python)</div>
+                             
+                                 <div class=sectline>from sympy import divisor_count</div>
+                             
+                                 <div class=sectline>def <a href="/A046801" title="Number of divisors of 2^n-1.">A046801</a>(n): return divisor_count((1&lt;&lt;n)-1) # <a href="/wiki/User:Chai_Wah_Wu">Chai Wah Wu</a>, Mar 13 2023</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Cf. <a href="/A000043" title="Mersenne exponents: primes p such that 2^p - 1 is prime. Then 2^p - 1 is called a Mersenne prime.">A000043</a> (n such that a(n) = 2), <a href="/A000225" title="a(n) = 2^n - 1. (Sometimes called Mersenne numbers, although that name is usually reserved for A001348.)">A000225</a> (2^n-1).</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A331580" title="Smallest number whose unsorted prime signature is the reversed unsorted prime signature of n.">A331580</a> <a href="/A320389" title="Product_i prime(i)^e(i), where e are the nonzero exponents in the prime factorization of n, sorted in increasing order.">A320389</a> <a href="/A378447" title="Difference between {the number of distinct sums of distinct divisors of n} and {the number of distinct sums of distinct prop...">A378447</a> * <a href="/A348717" title="a(n) is the least k such that A003961^i(k) = n for some i &gt;= 0 (where A003961^i denotes the i-th iterate of A003961).">A348717</a> <a href="/A316437" title="Take the integer partition with Heinz number n, divide all parts by the GCD of the parts, then take the Heinz number of the ...">A316437</a> <a href="/A137502" title="Reverse sequence of powers in prime decomposition of n.">A137502</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A046798" title="Number of divisors of 2^n + 1.">A046798</a> <a href="/A046799" title="Number of distinct prime factors of 2^n+1.">A046799</a> <a href="/A046800" title="Number of distinct prime factors of 2^n-1.">A046800</a> * <a href="/A046802" title="T(n, k) = Sum_{j=k..n} binomial(n, j)*E1(j, j-k), where E1 are the Eulerian numbers A173018. Triangle read by rows, T(n, k) ...">A046802</a> <a href="/A046803" title="Triangle of numbers related to Eulerian numbers.">A046803</a> <a href="/A046804" title="a(n) = p mod (p mod 10) where p = prime(n).">A046804</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:Labos_Elemer">Labos Elemer</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXTENSIONS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Typo in example fixed by <a href="/wiki/User:Reinhard_Zumkeller">Reinhard Zumkeller</a>, May 15 2010</div>
+                             
+                                 <div class=sectline>a(0) removed by <a href="/wiki/User:J._Lowell">J. Lowell</a>, Mar 26 2015</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 25 15:57 EST 2026.  Contains 403137 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fac4e27e22c900',t:'MTc5ODIzMjM2MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fac4e27e22c900',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,161 @@
+source records: 301 range [1200, 1500]
+distinct factor candidates: 3240
+already certified: 0, pending: 3240
+batch 001: +60 factors (60 prime, 0 composite) max_digits=3 wall=0.0s progress=60/3240
+batch 002: +60 factors (60 prime, 0 composite) max_digits=3 wall=0.0s progress=120/3240
+batch 003: +60 factors (60 prime, 0 composite) max_digits=4 wall=0.0s progress=180/3240
+batch 004: +60 factors (60 prime, 0 composite) max_digits=4 wall=0.1s progress=240/3240
+batch 005: +60 factors (60 prime, 0 composite) max_digits=4 wall=0.1s progress=300/3240
+batch 006: +60 factors (60 prime, 0 composite) max_digits=4 wall=0.0s progress=360/3240
+batch 007: +60 factors (60 prime, 0 composite) max_digits=5 wall=0.0s progress=420/3240
+batch 008: +60 factors (60 prime, 0 composite) max_digits=5 wall=0.1s progress=480/3240
+batch 009: +60 factors (60 prime, 0 composite) max_digits=5 wall=0.1s progress=540/3240
+batch 010: +60 factors (60 prime, 0 composite) max_digits=6 wall=0.0s progress=600/3240
+batch 011: +60 factors (60 prime, 0 composite) max_digits=6 wall=0.1s progress=660/3240
+batch 012: +60 factors (60 prime, 0 composite) max_digits=6 wall=0.1s progress=720/3240
+batch 013: +60 factors (60 prime, 0 composite) max_digits=7 wall=0.0s progress=780/3240
+batch 014: +60 factors (60 prime, 0 composite) max_digits=7 wall=0.1s progress=840/3240
+batch 015: +60 factors (60 prime, 0 composite) max_digits=7 wall=0.0s progress=900/3240
+batch 016: +60 factors (60 prime, 0 composite) max_digits=8 wall=0.0s progress=960/3240
+batch 017: +60 factors (60 prime, 0 composite) max_digits=8 wall=0.1s progress=1020/3240
+batch 018: +60 factors (60 prime, 0 composite) max_digits=9 wall=0.0s progress=1080/3240
+batch 019: +60 factors (60 prime, 0 composite) max_digits=9 wall=0.0s progress=1140/3240
+batch 020: +60 factors (60 prime, 0 composite) max_digits=10 wall=0.0s progress=1200/3240
+batch 021: +60 factors (60 prime, 0 composite) max_digits=10 wall=0.0s progress=1260/3240
+batch 022: +60 factors (60 prime, 0 composite) max_digits=11 wall=0.1s progress=1320/3240
+batch 023: +60 factors (60 prime, 0 composite) max_digits=11 wall=0.0s progress=1380/3240
+batch 024: +60 factors (60 prime, 0 composite) max_digits=12 wall=0.0s progress=1440/3240
+batch 025: +60 factors (60 prime, 0 composite) max_digits=13 wall=0.0s progress=1500/3240
+batch 026: +60 factors (60 prime, 0 composite) max_digits=14 wall=0.0s progress=1560/3240
+batch 027: +60 factors (60 prime, 0 composite) max_digits=15 wall=0.0s progress=1620/3240
+batch 028: +60 factors (60 prime, 0 composite) max_digits=15 wall=0.1s progress=1680/3240
+batch 029: +60 factors (60 prime, 0 composite) max_digits=17 wall=0.1s progress=1740/3240
+batch 030: +60 factors (60 prime, 0 composite) max_digits=18 wall=0.0s progress=1800/3240
+batch 031: +60 factors (60 prime, 0 composite) max_digits=19 wall=0.0s progress=1860/3240
+batch 032: +60 factors (60 prime, 0 composite) max_digits=20 wall=0.1s progress=1920/3240
+batch 033: +60 factors (60 prime, 0 composite) max_digits=22 wall=0.0s progress=1980/3240
+batch 034: +60 factors (60 prime, 0 composite) max_digits=23 wall=0.1s progress=2040/3240
+batch 035: +60 factors (60 prime, 0 composite) max_digits=24 wall=0.1s progress=2100/3240
+batch 036: +60 factors (60 prime, 0 composite) max_digits=26 wall=0.1s progress=2160/3240
+batch 037: +60 factors (60 prime, 0 composite) max_digits=28 wall=0.1s progress=2220/3240
+batch 038: +60 factors (60 prime, 0 composite) max_digits=30 wall=0.1s progress=2280/3240
+batch 039: +60 factors (60 prime, 0 composite) max_digits=33 wall=0.2s progress=2340/3240
+batch 040: +60 factors (60 prime, 0 composite) max_digits=36 wall=0.2s progress=2400/3240
+batch 041: +60 factors (60 prime, 0 composite) max_digits=38 wall=0.3s progress=2460/3240
+batch 042: +60 factors (60 prime, 0 composite) max_digits=42 wall=0.5s progress=2520/3240
+batch 043: +60 factors (60 prime, 0 composite) max_digits=46 wall=1.3s progress=2580/3240
+batch 044: +60 factors (60 prime, 0 composite) max_digits=50 wall=0.6s progress=2640/3240
+batch 045: +60 factors (60 prime, 0 composite) max_digits=55 wall=1.3s progress=2700/3240
+batch 046: +60 factors (60 prime, 0 composite) max_digits=60 wall=2.9s progress=2760/3240
+batch 047: +60 factors (60 prime, 0 composite) max_digits=67 wall=11.1s progress=2820/3240
+batch 048: +60 factors (60 prime, 0 composite) max_digits=77 wall=4.9s progress=2880/3240
+batch 049: +60 factors (60 prime, 0 composite) max_digits=90 wall=4.2s progress=2940/3240
+batch 050: +60 factors (60 prime, 0 composite) max_digits=106 wall=10.7s progress=3000/3240
+batch 051: +60 factors (60 prime, 0 composite) max_digits=126 wall=10.8s progress=3060/3240
+batch 052: +60 factors (60 prime, 0 composite) max_digits=169 wall=22.2s progress=3120/3240
+batch 053: +60 factors (50 prime, 10 composite) max_digits=290 wall=49.2s progress=3180/3240
+batch 054: +60 factors (28 prime, 32 composite) max_digits=431 wall=72.5s progress=3240/3240
+certification finished: wall=195.4s child_max_rss_kb=46536
+prefix check 1200..1212 against OEIS b-file: ALL MATCH (a(1212)=25165824)
+A401468 b-file prefix check 1..1000: ALL MATCH
+numeric f(2n)/f(n)>2 for n=1..614: ALL TRUE (min ratio 3.000000 at n=1)
+summary: {
+  "checked_utc": "2026-12-25",
+  "extension_range": [
+    1213,
+    1500
+  ],
+  "extension_total": 288,
+  "extension_exact": 246,
+  "extension_gaps": 42,
+  "gap_ns": [
+    1229,
+    1231,
+    1237,
+    1243,
+    1249,
+    1259,
+    1283,
+    1291,
+    1297,
+    1315,
+    1319,
+    1325,
+    1331,
+    1339,
+    1343,
+    1345,
+    1349,
+    1351,
+    1357,
+    1367,
+    1379,
+    1381,
+    1385,
+    1387,
+    1403,
+    1415,
+    1417,
+    1421,
+    1423,
+    1429,
+    1439,
+    1447,
+    1451,
+    1453,
+    1463,
+    1465,
+    1475,
+    1477,
+    1481,
+    1483,
+    1493,
+    1499
+  ],
+  "contiguous_extension": [
+    1213,
+    1228
+  ],
+  "contiguous_terms": 16,
+  "prefix_1200_1212_matches_oeis": true,
+  "a401468_prefix_1_1000_matches_oeis": true,
+  "a401468_extension_range": [
+    1001,
+    1228
+  ],
+  "ratio_bound_n_range": [
+    1,
+    614
+  ],
+  "ratio_min": 3.0,
+  "ratio_min_n": 1,
+  "unique_factor_candidates": 3240,
+  "unique_factors_prime": 3198,
+  "unique_factors_composite": 42,
+  "certification_wall_seconds": 195.4,
+  "gp_child_max_rss_kb": 46536,
+  "total_wall_seconds": 195.4
+}
+	Command being timed: "nice -n 10 python3 code/certify_and_tau.py"
+	User time (seconds): 190.93
+	System time (seconds): 1.16
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:15.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 35
+	Minor (reclaiming a frame) page faults: 144966
+	Voluntary context switches: 1832
+	Involuntary context switches: 8314
+	Swaps: 0
+	File system inputs: 23768
+	File system outputs: 21648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

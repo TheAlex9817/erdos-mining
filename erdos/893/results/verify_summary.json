@@ -1,0 +1,22 @@
+{
+  "checks_all_passed": true,
+  "records": 301,
+  "unique_factors": 3240,
+  "unique_factors_prime": 3198,
+  "unique_factors_composite": 42,
+  "small_mr64": 1902,
+  "large_aprcl": 1338,
+  "extension_exact": 246,
+  "extension_gaps": 42,
+  "contiguous_extension": [
+    1213,
+    1228
+  ],
+  "f_extension_range": [
+    1001,
+    1228
+  ],
+  "ratio_min_n1_614": 3.0,
+  "wall_seconds": 248.0,
+  "child_max_rss_kb": 51236
+}

@@ -1,0 +1,158 @@
+{
+  "checked_utc": "2026-12-25",
+  "source_files": {
+    "mathmining.html": {
+      "url": "https://mathmining.xyz",
+      "present": true,
+      "bytes": 484856,
+      "sha256": "c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d"
+    },
+    "erdosproblems.html": {
+      "url": "https://www.erdosproblems.com/893",
+      "present": true,
+      "bytes": 28869,
+      "sha256": "49db92d76743efcfafdddf775f3db246e5ebffb0ed21e7b26335a4e0319febd5"
+    },
+    "erdos_history.html": {
+      "url": "https://www.erdosproblems.com/history/893",
+      "present": true,
+      "bytes": 26059,
+      "sha256": "f3f56a3c971718a76469974e65ee5847b0867c7b66a160ef5446d28d4b41f328"
+    },
+    "epday.html": {
+      "url": "https://erdosproblemaday.com/problem/893",
+      "present": true,
+      "bytes": 55687,
+      "sha256": "3383b053572b0b7872e646c87b20bf864fdb3afc2629d3959f21f432abcb804e"
+    },
+    "epday_report.html": {
+      "url": "https://erdosproblemaday.com/report/893",
+      "present": true,
+      "bytes": 62595,
+      "sha256": "45695620658e811062385673a5e4bf664815021aae33b3fc994689d1adf3b25c"
+    },
+    "oeis.html": {
+      "url": "https://oeis.org/A046801",
+      "present": true,
+      "bytes": 19199,
+      "sha256": "b274482867274ca6f2ee882f5632c100d9799be4ba77056e006075fcc0e33d60"
+    },
+    "oeis_b.txt": {
+      "url": "https://oeis.org/A046801/b046801.txt",
+      "present": true,
+      "bytes": 11267,
+      "sha256": "fc3d46a25e46353b60e07bd9c00202f13afa278c0d8520a938eba992743fea58"
+    },
+    "oeis_A401468.html": {
+      "url": "https://oeis.org/A401468",
+      "present": true,
+      "bytes": 16190,
+      "sha256": "ad425a232f5cd9f82cf1043c43c95edfb08d9913ad0df0908edda8284e8781ec"
+    },
+    "oeis_A401468_b.txt": {
+      "url": "https://oeis.org/A401468/b401468.txt",
+      "present": true,
+      "bytes": 15308,
+      "sha256": "04ef54492eb40f24a7d073ebbb1400bbd8bf83cd97272229b614ac1289cbc9f1"
+    },
+    "formal_conjectures_893.lean": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/893.lean",
+      "present": true,
+      "bytes": 1937,
+      "sha256": "b28d394163a77eafb441403b64abf3f6ea626b1bdead26a4b6c108539c263749"
+    }
+  },
+  "mathmining": {
+    "raw_row_count": 1712,
+    "noorig_key_count": 160,
+    "rows_for_893": [],
+    "problem_893_in_noorig": false,
+    "noorig_keys_or_values_mentioning_893": [],
+    "thealex9817_rows_total": 91,
+    "thealex9817_rows_for_893": 0,
+    "has_thealex9817_ruby_for_893": false,
+    "first_ruby_condition_holds": true
+  },
+  "erdosproblems": {
+    "statement_present": true,
+    "kovac_luca_mentioned": true,
+    "limsup_infinity_mentioned": true,
+    "formalised_statement": true,
+    "proof_claims_count_0": true,
+    "expositions_count_0": true,
+    "oeis_links": [
+      "https://oeis.org/A046801",
+      "https://oeis.org/A401468"
+    ],
+    "accessed_date": "2026-12-25"
+  },
+  "erdosproblems_history": {
+    "revision_dates": [
+      "2025-10-20 00:00:00"
+    ],
+    "latest_revision_date": "2025-10-20 00:00:00"
+  },
+  "erdosproblemaday": {
+    "title_present": true,
+    "status_open": true,
+    "database_updated": "2025-08-31",
+    "working_report_mentioned": true,
+    "report_url": "https://erdosproblemaday.com/report/893",
+    "working_report_summary_mentions_bound": true,
+    "working_report_summary_mentions_cert_138": true,
+    "only_site_working_report_attempt": true
+  },
+  "erdosproblemaday_report": {
+    "date_checked": "2026-07-28",
+    "status_partial": true,
+    "uniform_bound_f2n_over_fn_gt_2": true,
+    "mentions_bang_zsigmondy": true,
+    "exact_all_ratios_through_138": true,
+    "exact_computation_to_n276": true,
+    "mentions_kovac_luca_db_assisted_through_603": true,
+    "explicitly_not_a_range_extension": true,
+    "pari_version_used": "PARI/GP 2.15.4"
+  },
+  "oeis_A046801": {
+    "name_present": true,
+    "offset_present": true,
+    "links_table_1_1212": true,
+    "links_mentions_erdos_893": true,
+    "links_mentions_A401468": false,
+    "last_modified": "December 25 15:57 EST 2026",
+    "b_file": {
+      "term_count": 1212,
+      "first": [
+        1,
+        1
+      ],
+      "last": [
+        1212,
+        25165824
+      ],
+      "contiguous_from_1": true
+    }
+  },
+  "oeis_A401468": {
+    "name_present": true,
+    "comment_present": true,
+    "offset_present": true,
+    "b_file": {
+      "term_count": 1000,
+      "first": [
+        1,
+        1
+      ],
+      "last": [
+        1000,
+        532247658549923
+      ],
+      "contiguous_from_1": true
+    }
+  },
+  "formal_conjectures_lean": {
+    "defines_f_sum_sigma0": true,
+    "main_open_question": true,
+    "unbounded_variant": true
+  }
+}
