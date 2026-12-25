@@ -1,0 +1,18 @@
+Command: nice -n 10 python3 code/verify_independent.py
+Date: vie 25 dic 2026 21:26:49 UTC
+
+Independent verification script (pure Python, stdlib only)
+Working root: /home/alexis/Documentos/git/General/erdos/155
+PASS small exact: Delta=2 L2_pair=3 L2_ord=3
+PASS small exact: Delta=3 L2_pair=8 L2_ord=8
+PASS small exact: Delta=4 L2_pair=14 L2_ord=14
+PASS small exact: Delta=5 L2_pair=23 L2_ord=24
+PASS OEIS A010895 small terms match L2_pair(Delta)-1
+PASS Shearer scope-94 example 1: 72 distinct differences, max mark 94
+PASS Shearer scope-94 example 2: 72 distinct differences, max mark 94
+PASS ordered Delta=9 witness at K=95 (values 0..94), b_i <= c_i
+PASS witness difference counts: |DB|=36 |DC|=36 |DB union DC|=72
+PASS ordered witness realizes K=95 = 1+max(max(B), max(C)); t_min=2
+PASS results/thresholds.json constants and witness consistent
+PASS negative controls (4 planted faults rejected)
+ALL VERIFICATION CHECKS PASSED

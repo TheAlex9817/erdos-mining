@@ -1,0 +1,42 @@
+{
+  "problem": 155,
+  "object": "difference-disjoint ordered/unordered pairs of Delta-element Sidon sets in {0,...,K-1}",
+  "definitions": {
+    "L2_pair(Delta)": "minimum K >= 1 such that there exist Sidon sets B,C subset {0,...,K-1}, |B|=|C|=Delta, with (B-B)^+ intersected (C-C)^+ empty",
+    "L2_ord(Delta)": "minimum K >= 1 such that additionally, after sorting, b_i <= c_i for all 0 <= i < Delta",
+    "consequence": "If k < L2_ord(Delta) then F(N+k) - F(N) <= Delta - 1 for every N >= k, where F(N)=A143824(N) is the largest Sidon subset size of {1,...,N}"
+  },
+  "thresholds": [
+    {"delta": 1, "L2_pair": 1, "L2_ord": 1, "status": "trivial / verified in Python"},
+    {"delta": 2, "L2_pair": 3, "L2_ord": 3, "status": "verified exhaustively in Python"},
+    {"delta": 3, "L2_pair": 8, "L2_ord": 8, "status": "verified exhaustively in Python"},
+    {"delta": 4, "L2_pair": 14, "L2_ord": 14, "status": "verified exhaustively in Python"},
+    {"delta": 5, "L2_pair": 23, "L2_ord": 24, "status": "verified exhaustively in Python"},
+    {"delta": 6, "L2_pair": 35, "L2_ord": 37, "status": "published/prior MathMining baseline (itsfinidi 2026-12-21)"},
+    {"delta": 7, "L2_pair": 52, "L2_ord": 53, "status": "published/prior MathMining baseline (itsfinidi 2026-12-21; pair = OEIS A010895(6)+1 = 51+1)"},
+    {"delta": 8, "L2_pair": 71, "L2_ord": 73, "status": "prior MathMining frontier (Martini 2026-12-25; pair = OEIS A010895(7)+1 = 70+1); pair UNSAT at M=69 independently reproduced in logs"},
+    {"delta": 9, "L2_pair": 95, "L2_ord": 95, "status": "NEW MathMining frontier: L2_pair = OEIS A010895(8)+1 = 94+1 (Shearer scope-94 optimal (2,8)-DTS); L2_ord <= 95 by new ordered witness and >= L2_pair = 95, hence exact equality"}
+  ],
+  "delta9": {
+    "pair_scope": 94,
+    "L2_pair": 95,
+    "L2_ord": 95,
+    "ordered_witness": {
+      "B": [0, 10, 15, 29, 45, 51, 77, 85, 94],
+      "C": [2, 13, 20, 33, 66, 70, 91, 93, 94]
+    },
+    "increment_consequence": "For every 1 <= k <= 94 and every N >= k, F(N+k) - F(N) <= 8; in particular F(N+94) - F(N) <= 8 for every N >= 94",
+    "independent_partial_exhaustive_bound": "No unordered pair of 9-element Sidon sets fits in {0,...,85}; hence F(N+k)-F(N) <= 8 for every 1 <= k <= 86, N >= k (verified by code/solve_pair.c, log logs/exhaustive_pair_checks.log)"
+  },
+  "sources": {
+    "erdosproblems": "https://www.erdosproblems.com/155",
+    "erdosproblemaday": "https://erdosproblemaday.com/problem/155",
+    "oeis_A143824": "https://oeis.org/A143824",
+    "oeis_A227590": "https://oeis.org/A227590",
+    "oeis_A003022": "https://oeis.org/A003022",
+    "oeis_A010895": "https://oeis.org/A010895 (minimal scope of a (2,n) difference triangle; term n=8 is 94)",
+    "oeis_A234943": "https://oeis.org/A234943 (T(2,8)=94)",
+    "shearer_dts_optimal": "https://web.archive.org/web/20180228224432/http://www.research.ibm.com/people/s/shearer/dtsopt.html",
+    "shearer_dts_lower": "https://web.archive.org/web/20171118235702/http://www.research.ibm.com/people/s/shearer/dtslb.html"
+  }
+}

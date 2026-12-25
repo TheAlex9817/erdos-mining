@@ -1,0 +1,25 @@
+Independent single-thread exhaustive checks (code/solve_pair.c, nice -n 10)
+
+1. Delta=8, M=69 (no pair in {0,...,69}):
+   result: UNSAT
+   canonical B sets tested: 11,603,347
+   internal C-search nodes: 2,363,112,176
+   wall time: 60.022 s
+   Note: matches the 11,603,347 reported by the prior MathMining Delta=8 submission.
+
+2. Delta=9, M=85 (no unordered pair in {0,...,85}):
+   result: UNSAT
+   canonical B sets tested: 99,395,896
+   internal C-search nodes: 21,747,020,928
+   wall time: 408.453 s
+   Consequence: no ordered or unordered 9-element difference-disjoint Sidon pair
+   fits in any interval of length <= 86, hence
+       F(N+k) - F(N) <= 8  for every 1 <= k <= 86 and N >= k
+   without any external lower-bound input.
+
+3. Small thresholds (logs/small_pair_checks.log):
+   D=2..7 UNSAT at M=L2_pair-1 matches (3,8,14,23,35,52), and
+   D=5 M=22 SAT yields B=[0,3,8,14,18], C=[0,1,13,20,22], L2_pair(5)=23.
+
+The full published optimum for Delta=9 (L2_pair=95) is not re-proved by this
+partial run; the step from M=86..93 uses Shearer's published M(2,8)=94.

@@ -1,0 +1,21 @@
+Command: nice -n 10 bash code/run_small_checks.sh /tmp/opencode/155/solve_pair
+
+Solver binary: /tmp/opencode/155/solve_pair
+
+UNSAT checks just below L2_pair(Delta)=1+A010895(Delta-1):
+--- D=2 M=1 (Delta=2 below Lpair=3) ---
+D=2 M=1 UNSAT testedB=1 cNodes=1 time=0.000s
+--- D=3 M=6 (Delta=3 below Lpair=8) ---
+D=3 M=6 UNSAT testedB=6 cNodes=14 time=0.000s
+--- D=4 M=12 (Delta=4 below Lpair=14) ---
+D=4 M=12 UNSAT testedB=57 cNodes=216 time=0.000s
+--- D=5 M=21 (Delta=5 below Lpair=23) ---
+D=5 M=21 UNSAT testedB=847 cNodes=6757 time=0.000s
+--- D=6 M=33 (Delta=6 below Lpair=35) ---
+D=6 M=33 UNSAT testedB=15177 cNodes=290439 time=0.010s
+--- D=7 M=50 (Delta=7 below Lpair=52) ---
+D=7 M=50 UNSAT testedB=461807 cNodes=32910595 time=0.547s
+
+SAT check at the Delta=5 threshold M=22 (expects L2_pair=23):
+--- D=5 M=22 ---
+D=5 M=22 SAT testedB=788 cNodes=8981 time=0.000s B=[0,3,8,14,18] C=[0,1,13,20,22]

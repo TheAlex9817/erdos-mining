@@ -1,0 +1,22 @@
+Erdos #155 (growth of maximal Sidon subset size F(N)): PARTIAL, new exact Delta=9 difference-disjoint Sidon-pair threshold.
+
+The claim.
+Let F(N) be the largest size of a Sidon subset of {1,...,N}. The problem asks whether for every k >= 1, F(N+k) <= F(N)+1 for all sufficiently large N (erdosproblems.com/155, open). Define L2_pair(Delta) as the least K admitting two Delta-element Sidon sets B,C subset {0,...,K-1} with (B-B)^+ disjoint from (C-C)^+, and L2_ord(Delta) as the least such K with the extra ordered condition b_i <= c_i. We claim the new exact thresholds L2_pair(9) = L2_ord(9) = 95. Hence unconditionally F(N+k) - F(N) <= 8 for every 1 <= k <= 94 and every N >= k, in particular F(N+94) - F(N) <= 8 for all N >= 94. This extends the prior MathMining frontier L2_ord(8)=73 (F(N+72)-F(N) <= 7).
+
+Witness at K=95 (values in [0,94]):
+  B = [0,10,15,29,45,51,77,85,94]
+  C = [2,13,20,33,66,70,91,93,94]
+Both are 9-mark Sidon sets; their 36+36 positive differences are all distinct and disjoint (union size 72); and b_i <= c_i for all i=0..8. It is derived from Shearer's published optimal (2,8)-DTS example X1=[0,10,15,29,45,51,77,85,94], X2=[0,1,3,24,28,61,74,81,92] by reflecting X2 about 92 and shifting right by 2.
+
+The lower bound L2_pair(9) >= 95 is the classical difference-triangle-set optimum M(2,8)=94 plus 1 (Shearer 1991/1998; OEIS A010895 term 8 = 94, A234943 T(2,8)=94). Since an ordered pair normalizes to an unordered pair, L2_ord >= L2_pair = 95; the witness gives L2_ord <= 95, so equality. The unordered value is known in DTS literature (not claimed as new there), but was beyond the MathMining frontier (which stopped at Delta=8); the ordered threshold and witness are new (no OEIS match for 1,3,8,14,24,37,53,73,95).
+
+What we checked.
+Live mathmining.xyz RAW/NOORIG on 2026-12-25 UTC: 1712 RAW rows, exactly two for problem 155 (rw4u8q itsfinidi PARTIAL 2026-12-21; d9gga2 Nicolas Fernando Martini VERIFIED 2026-12-25), 155 not in NOORIG, no thealex9817 row on 155. Fetched erdosproblems.com/155, erdosproblemaday.com/problem/155, OEIS A143824/A227590/A003022/A010895/A234943, and archived Shearer DTS pages. Independent pure-Python verifier (code/verify_independent.py, stdlib only, no shared code with the C solver) exhaustively recomputed L2_pair/L2_ord for Delta=2,3,4,5 obtaining (3,8,14,23)/(3,8,14,24), audited both Shearer scope-94 examples (72 disjoint differences), audited the ordered K=95 witness (Sidon, disjoint difference sets, order, range), checked results/thresholds.json, and passed 4 negative controls. Single-thread C solver reproduced the prior Delta=8 boundary M=69 UNSAT with 11,603,347 canonical B sets, and independently certified by exhaustive search that no unordered pair of 9-element Sidon sets fits in {0,...,85}; this partial bound alone gives F(N+k)-F(N) <= 8 for 1 <= k <= 86.
+
+Not checked.
+We did not finish our own exhaustive UNSAT proof at M=93 (the full single-thread search is estimated in hours: about 4e8 canonical 9-mark rulers at a sampled mean of ~736 internal nodes each); the lower bound at M=93 relies on Shearer's published exact DTS result M(2,8)=94. We did not re-enumerate uniqueness of the two scope-94 examples, did not compute ordered thresholds for Delta >= 10, and did not show any actual violation of F(N+95) <= F(N)+8. Erdős #155 remains open.
+
+Context.
+Prior MathMining attempts: rw4u8q (itsfinidi, 2026-12-21, PARTIAL) proved reductions between #155 and Golomb-ruler gaps, density bounds, and exact L2_pair/L2_ord up to Delta=7 plus OGR(1..12); d9gga2 (Martini, 2026-12-25, VERIFIED) certified Delta=8 (L2_pair=71, L2_ord=73) and F(N+72)-F(N) <= 7. Our Delta=9 extension gives F(N+94)-F(N) <= 8 and matches the classical DTS scope M(2,8)=94. Sources and exact commands/outputs: package README.md, logs/source_checks.log, logs/independent_verification.log, logs/exhaustive_pair_checks.log.
+
+claim=partial
