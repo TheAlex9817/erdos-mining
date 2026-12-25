@@ -1,0 +1,7 @@
+$ python3 verify/verify_legendre.py results/f_10000000.txt.gz 10000
+checked 10000 terms, mismatches=0
+$ python3 verify/verify_legendre.py --random 600 42 results/f_10000000.txt.gz
+random checked 650 terms, mismatches=0
+$ python3 - prefix check vs existing f_1000000 (1..1000000): mismatches=0
+$ python3 - OEIS b-file check (1..10000): mismatches=0
+$ python3 - records/summary compare to existing: identical (38 records, last 9738896 409)

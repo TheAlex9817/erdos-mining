@@ -1,0 +1,9 @@
+=== OEIS fetch (2026-12-25) ===
+URL: https://oeis.org/A002503
+URL: https://oeis.org/A002503/b002503.txt
+HTTP 200 both
+b-file lines: 10000
+last 3 lines:
+9998 90299
+9999 90306
+10000 90311

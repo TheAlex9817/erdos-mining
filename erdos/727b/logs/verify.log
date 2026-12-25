@@ -1,0 +1,12 @@
+prefix OK: terms <=1e6 match old all_k exactly: 116776
+prefix OK: first 10000 terms match OEIS b-file exactly
+new_vs_oeis count: 1194911 first: 90314 last: 9999994
+first/last new terms verified by Legendre
+random 500 new terms bad: 0
+random 2000 sample mismatches: 0
+window terms count: 12499
+window non/term mismatches: 0
+is_term(10000000): False
+max k in all_k: 9999994
+new beyond 1e6 count: 1088135 first: 1000004
+ALL CHECKS PASSED

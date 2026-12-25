@@ -1,0 +1,9 @@
+$ g++ -O2 -std=c++17 code/compute.cpp -o code/compute
+$ nice -n 10 ./code/compute 10000000 /tmp/scratchpad/f_10000000.txt 2000 2000
+done 50000
+...
+done 10000000
+20.02s user, 99% cpu
+$ gzip -c scratchpad/f_10000000.txt > results/f_10000000.txt.gz
+$ wc -l scratchpad/f_10000000.txt
+10000001

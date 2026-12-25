@@ -1,0 +1,7 @@
+The claim: Extend OEIS A006197 f(n)=least m with m∤C(2n,n) to a full exact table for n=1..10,000,000 (0 mismatches on all 10,000 documented terms and on prior table to 1,000,000), plus record maxima to n=10,000,000 (38 records, last 409 at n=9,738,896) and summary statistics (max 409, mean 55.363286).
+
+What we checked: C++ Kummer carry-count divisibility; independent Python verifier using Legendre's formula on 10,000 terms + 650 random n (including large n) + all 6 record n beyond 1e6 (0 mismatches). Records/summary identical to prior. All terms prime powers per OEIS.
+
+Not checked: Asymptotic proof; computations beyond 1e7; multi-thread validation.
+
+Context: OEIS A006197 b-file (T. D. Noe) documents n=1..10000. Erdos #731 (EGRS75) asks asymptotic f(n)~exp((log n)^{1/2+o(1)}) for almost all n. No exact computation beyond 10000 is documented. Our new values/records/statistics provide original data beyond the frontier.

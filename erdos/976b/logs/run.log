@@ -1,0 +1,24 @@
+Commands and observed outputs:
+
+$ mkdir -p /home/alexis/Documentos/git/General/erdos/976b/{code,results,logs,scratchpad}
+$ nice -n 10 g++ -O2 -std=c++17 -o code/compute code/compute.cpp
+compile exit 0
+
+$ cd results && nice -n 10 ../code/compute 10000000
+N=10000000 primes=664579 records=456363 last F=99999200001601
+
+$ cd results && nice -n 10 ../code/verify_indep 10000000 records.csv
+records=456363 mismatches_basic=0 finalF=99999200001601
+checkpoint 10 F=101
+checkpoint 100 F=8837
+checkpoint 1000 F=972197
+checkpoint 10000 F=99800101
+checkpoint 100000 F=9999200017
+checkpoint 1000000 F=999920001601
+checkpoint 10000000 F=99999200001601
+sampled records factored=4564 mismatches=0
+sampled positions=9000 mismatches=0
+VERIFY_DONE basic_mismatches=0 sample_record_mismatches=0 sample_pos_mismatches=0
+
+Prefix check N<=1000000:
+awk filter records.csv m<=1000000 == existing records.csv (54112 lines incl header), diff empty => 0 mismatches.
