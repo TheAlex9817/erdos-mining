@@ -1,0 +1,15 @@
+Frontier check executed 2026-12-25 (UTC 2026-12-25T18:12:40Z)
+--- https://mathmining.xyz (embedded RAW lines for problem 390) ---
+ateamn|390|2026-12-04|Maël Savina|PARTIAL|EXPOSITION
+9v2qs6|390|2026-12-04|Maël Savina|SOLVED|UNVERIFIED
+0kffhd|390|2026-12-24|David Balsa|PARTIAL|PARTIAL
+--- https://erdosproblemaday.com/problem/390 attempts (text) ---
+2026-12-24 David Balsa PARTIAL submission/0kffhd; 2026-12-04 Maël Savina PARTIAL submission/ateamn; 2026-12-04 Maël Savina SOLVED/UNVERIFIED submission/9v2qs6
+--- https://erdosproblemaday.com/submission/0kffhd review excerpt ---
+Verdict PARTIAL; exact f(n) for n=6000,7000,8000,9000,10000,15000 = 12150,14176,16185,18214,20230,30326; 4 of 6 lower bounds certified by D(y)>0, n=7000 and 15000 solver-trusted.
+--- https://erdosproblemaday.com/submission/9v2qs6 review excerpt ---
+Reviewer independently recomputed f(500)=1020,f(1000)=2025,f(1500)=3042,f(2000)=4048,f(2500)=5072 and added f(3000)=6080,f(4000)=8100,f(5000)=10126; OEIS A193429 checked through n=168.
+--- https://oeis.org/A193429 b-file terms ---
+169 /tmp/opencode/390/a193429_b.txt
+0 1
+168 343

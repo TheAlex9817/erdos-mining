@@ -1,0 +1,175 @@
+  LP n=500 M=1057 vars=471 status=0 t=0.01
+  LP n=500 M=977 vars=407 status=2 t=0.00
+  LP n=500 M=1017 vars=441 status=2 t=0.01
+  LP n=500 M=1037 vars=456 status=0 t=0.01
+  LP n=500 M=1027 vars=448 status=0 t=0.01
+  LP n=500 M=1022 vars=443 status=0 t=0.01
+  LP n=500 M=1019 vars=441 status=2 t=0.01
+  LP n=500 M=1020 vars=442 status=0 t=0.01
+  large n=500 LP threshold=1020 elapsed=0.1s
+  MILP n=500 M=1020 vars=442 status=0 t=0.02
+  dual n=500 f=1020 K=50 LPobj=0.200000 D=1/5 (0.200000) den=1000000 t=0.02
+DONE_PREFIX n=500 f=1020 witness=394 lower=LP_dual_D=1/5 total=0.1s
+  LP n=1000 M=2071 vars=921 status=0 t=0.02
+  LP n=1000 M=1991 vars=859 status=2 t=0.01
+  LP n=1000 M=2031 vars=889 status=0 t=0.02
+  LP n=1000 M=2011 vars=874 status=2 t=0.01
+  LP n=1000 M=2021 vars=882 status=2 t=0.01
+  LP n=1000 M=2026 vars=886 status=0 t=0.02
+  LP n=1000 M=2023 vars=884 status=2 t=0.01
+  LP n=1000 M=2024 vars=885 status=2 t=0.02
+  LP n=1000 M=2025 vars=886 status=0 t=0.02
+  large n=1000 LP threshold=2025 elapsed=0.1s
+  MILP n=1000 M=2025 vars=886 status=0 t=0.25
+  dual n=1000 f=2025 K=50 LPobj=0.583333 D=7/12 (0.583333) den=1000000 t=0.03
+DONE_PREFIX n=1000 f=2025 witness=809 lower=LP_dual_D=7/12 total=0.4s
+  LP n=1500 M=3084 vars=1379 status=0 t=0.03
+  LP n=1500 M=3004 vars=1312 status=2 t=0.01
+  LP n=1500 M=3044 vars=1346 status=0 t=0.03
+  LP n=1500 M=3024 vars=1328 status=2 t=0.02
+  LP n=1500 M=3034 vars=1338 status=2 t=0.03
+  LP n=1500 M=3039 vars=1342 status=2 t=0.03
+  LP n=1500 M=3041 vars=1343 status=2 t=0.03
+  LP n=1500 M=3042 vars=1344 status=0 t=0.03
+  large n=1500 LP threshold=3042 elapsed=0.2s
+  MILP n=1500 M=3042 vars=1344 status=0 t=0.06
+  dual n=1500 f=3042 K=50 LPobj=0.272727 D=3/11 (0.272727) den=1000000 t=0.04
+DONE_PREFIX n=1500 f=3042 witness=1228 lower=LP_dual_D=3/11 total=0.3s
+  LP n=2000 M=4097 vars=1830 status=0 t=0.05
+  LP n=2000 M=4017 vars=1765 status=2 t=0.01
+  LP n=2000 M=4057 vars=1796 status=0 t=0.05
+  LP n=2000 M=4037 vars=1780 status=2 t=0.03
+  LP n=2000 M=4047 vars=1790 status=2 t=0.04
+  LP n=2000 M=4052 vars=1793 status=0 t=0.05
+  LP n=2000 M=4049 vars=1791 status=0 t=0.05
+  LP n=2000 M=4048 vars=1791 status=0 t=0.04
+  large n=2000 LP threshold=4048 elapsed=0.3s
+  MILP n=2000 M=4048 vars=1791 status=0 t=0.73
+  dual n=2000 f=4048 K=50 LPobj=0.083333 D=1/12 (0.083333) den=1000000 t=0.08
+DONE_PREFIX n=2000 f=4048 witness=1651 lower=LP_dual_D=1/12 total=1.1s
+  LP n=2500 M=5109 vars=2286 status=0 t=0.08
+  LP n=2500 M=5029 vars=2221 status=2 t=0.02
+  LP n=2500 M=5069 vars=2256 status=2 t=0.07
+  LP n=2500 M=5089 vars=2271 status=0 t=0.08
+  LP n=2500 M=5079 vars=2264 status=0 t=0.07
+  LP n=2500 M=5074 vars=2261 status=0 t=0.06
+  LP n=2500 M=5071 vars=2258 status=2 t=0.06
+  LP n=2500 M=5072 vars=2259 status=0 t=0.06
+  large n=2500 LP threshold=5072 elapsed=0.5s
+  MILP n=2500 M=5072 vars=2259 status=0 t=0.11
+  dual n=2500 f=5072 K=50 LPobj=0.166667 D=1/6 (0.166667) den=1000000 t=0.05
+DONE_PREFIX n=2500 f=5072 witness=2073 lower=LP_dual_D=1/6 total=0.7s
+  LP n=3000 M=6121 vars=2746 status=0 t=0.08
+  LP n=3000 M=6041 vars=2681 status=2 t=0.02
+  LP n=3000 M=6081 vars=2713 status=0 t=0.08
+  LP n=3000 M=6061 vars=2697 status=2 t=0.05
+  LP n=3000 M=6071 vars=2706 status=2 t=0.07
+  LP n=3000 M=6076 vars=2709 status=2 t=0.07
+  LP n=3000 M=6078 vars=2711 status=2 t=0.07
+  LP n=3000 M=6079 vars=2711 status=2 t=0.07
+  LP n=3000 M=6080 vars=2712 status=0 t=0.08
+  large n=3000 LP threshold=6080 elapsed=0.6s
+  MILP n=3000 M=6080 vars=2712 status=0 t=0.23
+  dual n=3000 f=6080 K=50 LPobj=0.500000 D=1/2 (0.500000) den=1000000 t=0.06
+DONE_PREFIX n=3000 f=6080 witness=2500 lower=LP_dual_D=1/2 total=0.9s
+  LP n=4000 M=8144 vars=3662 status=0 t=0.14
+  LP n=4000 M=8064 vars=3594 status=2 t=0.09
+  LP n=4000 M=8104 vars=3626 status=0 t=0.14
+  LP n=4000 M=8084 vars=3612 status=2 t=0.10
+  LP n=4000 M=8094 vars=3619 status=2 t=0.13
+  LP n=4000 M=8099 vars=3623 status=2 t=0.14
+  LP n=4000 M=8101 vars=3624 status=0 t=0.13
+  LP n=4000 M=8100 vars=3624 status=0 t=0.13
+  large n=4000 LP threshold=8100 elapsed=1.0s
+  MILP n=4000 M=8100 vars=3624 status=0 t=1.04
+  dual n=4000 f=8100 K=50 LPobj=0.800000 D=4/5 (0.800000) den=1000000 t=0.14
+DONE_PREFIX n=4000 f=8100 witness=3355 lower=LP_dual_D=4/5 total=2.2s
+  LP n=5000 M=10166 vars=4577 status=0 t=0.23
+  LP n=5000 M=10086 vars=4512 status=2 t=0.13
+  LP n=5000 M=10126 vars=4545 status=0 t=0.21
+  LP n=5000 M=10106 vars=4527 status=2 t=0.12
+  LP n=5000 M=10116 vars=4536 status=2 t=0.18
+  LP n=5000 M=10121 vars=4540 status=2 t=0.17
+  LP n=5000 M=10123 vars=4542 status=2 t=0.19
+  LP n=5000 M=10124 vars=4543 status=2 t=0.18
+  LP n=5000 M=10125 vars=4544 status=0 t=0.19
+  large n=5000 LP threshold=10125 elapsed=1.6s
+  MILP n=5000 M=10125 vars=4544 status=2 t=15.67
+  MILP n=5000 M=10126 vars=4545 status=0 t=2.14
+DONE_PREFIX n=5000 f=10126 witness=4214 lower=proved_infeasible_MILP_at_10125 total=19.4s
+  LP n=6000 M=12188 vars=5502 status=0 t=0.32
+  LP n=6000 M=12108 vars=5435 status=2 t=0.18
+  LP n=6000 M=12148 vars=5469 status=2 t=0.30
+  LP n=6000 M=12168 vars=5484 status=0 t=0.30
+  LP n=6000 M=12158 vars=5476 status=0 t=0.30
+  LP n=6000 M=12153 vars=5473 status=0 t=0.30
+  LP n=6000 M=12150 vars=5470 status=0 t=0.34
+  LP n=6000 M=12149 vars=5469 status=2 t=0.31
+  large n=6000 LP threshold=12150 elapsed=2.4s
+  MILP n=6000 M=12150 vars=5470 status=0 t=1.89
+  dual n=6000 f=12150 K=50 LPobj=0.272727 D=3/11 (0.272727) den=1000000 t=0.16
+DONE_PREFIX n=6000 f=12150 witness=5076 lower=LP_dual_D=3/11 total=4.4s
+  LP n=7000 M=14210 vars=6429 status=0 t=0.44
+  LP n=7000 M=14130 vars=6360 status=2 t=0.28
+  LP n=7000 M=14170 vars=6394 status=2 t=0.44
+  LP n=7000 M=14190 vars=6412 status=0 t=0.42
+  LP n=7000 M=14180 vars=6402 status=0 t=0.42
+  LP n=7000 M=14175 vars=6398 status=0 t=0.44
+  LP n=7000 M=14172 vars=6396 status=2 t=0.43
+  LP n=7000 M=14173 vars=6396 status=2 t=0.42
+  LP n=7000 M=14174 vars=6397 status=2 t=0.42
+  large n=7000 LP threshold=14175 elapsed=3.7s
+  MILP n=7000 M=14175 vars=6398 status=2 t=16.60
+  MILP n=7000 M=14176 vars=6399 status=0 t=2.54
+DONE_PREFIX n=7000 f=14176 witness=5939 lower=proved_infeasible_MILP_at_14175 total=22.9s
+  LP n=8000 M=16231 vars=7338 status=0 t=0.58
+  LP n=8000 M=16151 vars=7272 status=2 t=0.33
+  LP n=8000 M=16191 vars=7305 status=0 t=0.53
+  LP n=8000 M=16171 vars=7291 status=2 t=0.53
+  LP n=8000 M=16181 vars=7299 status=2 t=0.55
+  LP n=8000 M=16186 vars=7302 status=0 t=0.55
+  LP n=8000 M=16183 vars=7300 status=2 t=0.50
+  LP n=8000 M=16184 vars=7301 status=2 t=0.51
+  LP n=8000 M=16185 vars=7302 status=0 t=0.60
+  large n=8000 LP threshold=16185 elapsed=4.7s
+  MILP n=8000 M=16185 vars=7302 status=0 t=5.32
+  dual n=8000 f=16185 K=50 LPobj=0.090909 D=1/11 (0.090909) den=1000000 t=0.23
+DONE_PREFIX n=8000 f=16185 witness=6808 lower=LP_dual_D=1/11 total=10.3s
+  LP n=9000 M=18253 vars=8265 status=0 t=0.72
+  LP n=9000 M=18173 vars=8198 status=2 t=0.43
+  LP n=9000 M=18213 vars=8232 status=2 t=0.69
+  LP n=9000 M=18233 vars=8247 status=0 t=0.74
+  LP n=9000 M=18223 vars=8239 status=0 t=0.69
+  LP n=9000 M=18218 vars=8235 status=0 t=0.73
+  LP n=9000 M=18215 vars=8234 status=0 t=0.70
+  LP n=9000 M=18214 vars=8233 status=0 t=0.73
+  large n=9000 LP threshold=18214 elapsed=5.4s
+  MILP n=9000 M=18214 vars=8233 status=0 t=0.94
+  dual n=9000 f=18214 K=50 LPobj=0.090909 D=1/11 (0.090909) den=1000000 t=0.24
+DONE_PREFIX n=9000 f=18214 witness=7673 lower=LP_dual_D=1/11 total=6.7s
+  LP n=10000 M=20273 vars=9197 status=0 t=0.91
+  LP n=10000 M=20193 vars=9128 status=2 t=0.52
+  LP n=10000 M=20233 vars=9161 status=0 t=0.87
+  LP n=10000 M=20213 vars=9145 status=2 t=0.85
+  LP n=10000 M=20223 vars=9153 status=2 t=0.85
+  LP n=10000 M=20228 vars=9158 status=2 t=0.84
+  LP n=10000 M=20230 vars=9160 status=0 t=0.89
+  LP n=10000 M=20229 vars=9159 status=2 t=0.82
+  large n=10000 LP threshold=20230 elapsed=6.5s
+  MILP n=10000 M=20230 vars=9160 status=0 t=5.82
+  dual n=10000 f=20230 K=50 LPobj=0.545455 D=6/11 (0.545455) den=1000000 t=0.29
+DONE_PREFIX n=10000 f=20230 witness=8544 lower=LP_dual_D=6/11 total=12.7s
+  LP n=15000 M=30375 vars=13828 status=0 t=2.32
+  LP n=15000 M=30295 vars=13759 status=2 t=2.06
+  LP n=15000 M=30335 vars=13793 status=0 t=2.19
+  LP n=15000 M=30315 vars=13776 status=2 t=2.11
+  LP n=15000 M=30325 vars=13783 status=0 t=2.08
+  LP n=15000 M=30320 vars=13780 status=2 t=2.08
+  LP n=15000 M=30322 vars=13781 status=2 t=1.99
+  LP n=15000 M=30323 vars=13781 status=2 t=2.00
+  LP n=15000 M=30324 vars=13782 status=2 t=2.14
+  large n=15000 LP threshold=30325 elapsed=19.0s
+  MILP n=15000 M=30325 vars=13783 status=2 t=40.46
+  MILP n=15000 M=30326 vars=13784 status=0 t=17.59
+DONE_PREFIX n=15000 f=30326 witness=12904 lower=proved_infeasible_MILP_at_30325 total=77.1s
+wrote prefix_large.tsv

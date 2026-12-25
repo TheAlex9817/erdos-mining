@@ -1,0 +1,61 @@
+The claim
+Exact values of f(n), the least M such that n! is a product of distinct
+integers in (n, M], at the 15 new checkpoints n = 16000,17000,...,30000,
+strictly beyond the published exact frontier n = 15000:
+
+n: 16000 17000 18000 19000 20000 21000 22000 23000 24000 25000 26000 27000 28000 29000 30000
+f(n): 32361 34370 36395 38409 40432 42444 44462 46488 48504 50518 52539 54571 56580 58596 60606
+
+Each row has an explicit witness subset of (n,f(n)] with product exactly n!.
+For 13 of 15 rows an exact rational LP-dual vector y with D(y)>0 independently
+certifies f(n) >= stated value. For n=21000 and n=28000 the LP relaxation is
+feasible at f(n)-1 (D=0), so the lower bound is explicitly labelled
+solver-trusted and rests on HiGHS MILP infeasibility at f(n)-1
+(42443 and 56579 respectively); these two cases are not silently omitted.
+
+What we checked
+- Read https://erdosproblemaday.com/problem/390, submissions 0kffhd, 9v2qs6,
+  ateamn, the Balsa GitHub repository, and MathMining's embedded problem-390
+  rows to fix the current frontier and novelty.
+- Reproduced exact prompt definition from the problem statement; formulated the
+  binary prime-exponent problem Ax=b, x_j in {0,1}, excluding candidates with a
+  prime factor > n.
+- Created 15 certificate JSONs (witness + primes + rational dual + exact D).
+- Ran stdlib-only verify.py (independent of the solver): it checks every
+  witness's distinctness, range, max=f, prime exponents equal v_p(n!), checks
+  D(y) exactly with Fraction, applies negative controls (zero dual and
+  perturbed witness), validates 183 published/verified reference values and the
+  169-term OEIS A193429 b-file, and checks the published f(20)<=44 sample.
+  Result: ALL CHECKS PASSED; 15 new values, 13 dual-certified lower bounds,
+  2 honest solver-trusted lower bounds.
+- Prefix agreement: reference values from OEIS A193429 (n=0..168), Savina
+  reviewer checkpoints (500..5000), and Balsa checkpoints (6000..15000) were
+  all reproduced by our solver: 183/183 matched exactly (full table in
+  results/prefix_recompute.tsv; logs reproduce_prefix_small/large.log).
+- Timing: all 15 new checkpoints took about 1373 s (~22.9 min) of compute,
+  <=2 threads, nice -n 10; n=30000 alone 139.4 s. Logs record commands/outputs.
+
+Not checked
+- No values for n other than the 15 listed checkpoints in [16000,30000].
+- The asymptotic constant question f(n)-2n ~ c n/log n remains open; nothing
+  here resolves or bounds c.
+- n=21000 and n=28000 lower bounds are solver-trusted (MILP infeasibility),
+  not dual-certified. No human peer review and no Lean/formal verification.
+- The reproduced lower bounds at the two published solver-trusted rows
+  (n=7000,15000) remain solver-trusted (MILP infeasibility at f-1), as in the
+  original submission; no new independent dual certificate for them is claimed.
+
+Context
+URLs: https://erdosproblemaday.com/problem/390 ;
+https://erdosproblemaday.com/submission/0kffhd ;
+https://erdosproblemaday.com/submission/9v2qs6 ;
+https://erdosproblemaday.com/submission/ateamn ;
+https://github.com/davidbp87-droid/erdos-390-exact-f-values ;
+https://oeis.org/A193429 ; https://mathmining.xyz .
+Prior frontier: largest exact n was 15000 (Balsa 2026-12-24; six checkpoints
+6000,7000,8000,9000,10000,15000; four dual-certified, two solver-trusted);
+OEIS A193429 has 168 terms (n=0..168); Savina/reviewer exact checkpoints run
+to n=5000. MathMining problem-390 rows show only Savina and Balsa submissions,
+no thealex9817 entry; this is a first submission for thealex9817. Novelty:
+exact max verified n extends from 15000 to 30000, with 15 new exact checkpoints
+and independent certificate verification.

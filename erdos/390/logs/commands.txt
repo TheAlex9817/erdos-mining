@@ -1,0 +1,38 @@
+Commands used for the Erdős #390 package (2026-12-25 UTC)
+
+Frontier / source fetches:
+  curl -sL https://erdosproblemaday.com/problem/390
+  curl -sL https://erdosproblemaday.com/submission/0kffhd
+  curl -sL https://erdosproblemaday.com/submission/ateamn
+  curl -sL https://erdosproblemaday.com/submission/9v2qs6
+  curl -sL https://mathmining.xyz   (extract embedded RAW lines: grep '|390|')
+  curl -sL https://oeis.org/A193429/b193429.txt   (169 terms, n=0..168)
+  curl -sL https://raw.githubusercontent.com/davidbp87-droid/erdos-390-exact-f-values/main/{README.md,SUBMISSION.md,ADVERSARIAL.md,solve390.py,verify390.py,solve390.log,verify390.log}
+
+Environment:
+  python3 -m venv /tmp/opencode/390/venv
+  /tmp/opencode/390/venv/bin/pip install scipy numpy   # scipy 1.18.1, numpy 2.5.5
+  OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2 nice -n 10
+
+New computation:
+  OUTDIR=results/certs MILP_TLIM=240 nice -n 10 /tmp/opencode/390/venv/bin/python \
+    code/solve_exact.py 30000 2>&1 | tee logs/run_30000.log
+  OUTDIR=results/certs MILP_TLIM=240 nice -n 10 /tmp/opencode/390/venv/bin/python \
+    code/solve_exact.py $(seq 16000 1000 29000) 2>&1 | tee logs/run_grid_16000_29000.log
+  nice -n 10 /tmp/opencode/390/venv/bin/python /tmp/opencode/390/solve_gap.py 21000 42441 results/certs \
+    2>&1 | tee logs/run_gap_21000.log
+  nice -n 10 /tmp/opencode/390/venv/bin/python /tmp/opencode/390/solve_gap.py 28000 56576 results/certs \
+    2>&1 | tee logs/run_gap_28000.log
+  # packaged identical driver (path-adjusted import): code/solve_gap.py
+
+Summary / prefix / verification:
+  python3 code/make_summary.py
+  nice -n 10 /tmp/opencode/390/venv/bin/python code/reproduce_prefix.py small \
+    2>&1 | tee logs/reproduce_prefix_small.log
+  PREFIX_MILP_TLIM=600 nice -n 10 /tmp/opencode/390/venv/bin/python \
+    code/reproduce_prefix.py large 2>&1 | tee logs/reproduce_prefix_large.log
+  /tmp/opencode/390/venv/bin/python code/reproduce_prefix.py merge
+  python3 verify.py 2>&1 | tee logs/verify.log
+
+Manifest:
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256

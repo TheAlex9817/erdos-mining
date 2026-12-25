@@ -1,0 +1,7 @@
+  MILP n=28000 M=56577 vars=25870 status=2 t=21.27
+  MILP n=28000 M=56578 vars=25870 status=2 t=22.60
+  MILP n=28000 M=56579 vars=25871 status=2 t=21.00
+  MILP n=28000 M=56580 vars=25872 status=0 t=9.37
+LP at f status 0 fun 0.0
+exact D 0
+DONE n=28000 f=56580 delta=580 D=0 total=76.4s saved=results/certs/cert390-28000.json

@@ -1,0 +1,21 @@
+n=16000 f=32361 witness_ok size=13778 D(y)=1/4 certified_lower_bound=True lower_method=dual_D_positive
+n=17000 f=34370 witness_ok size=14653 D(y)=1/6 certified_lower_bound=True lower_method=dual_D_positive
+n=18000 f=36395 witness_ok size=15530 D(y)=1/3 certified_lower_bound=True lower_method=dual_D_positive
+n=19000 f=38409 witness_ok size=16407 D(y)=1/6 certified_lower_bound=True lower_method=dual_D_positive
+n=20000 f=40432 witness_ok size=17284 D(y)=7/11 certified_lower_bound=True lower_method=dual_D_positive
+n=21000 f=42444 witness_ok size=18163 D(y)=0 certified_lower_bound=False lower_method=solver_trusted: HiGHS MILP proved infeasible at M=f-1; LP relaxation feasible there (D=0)
+n=22000 f=44462 witness_ok size=19041 D(y)=2/9 certified_lower_bound=True lower_method=dual_D_positive
+n=23000 f=46488 witness_ok size=19918 D(y)=2/11 certified_lower_bound=True lower_method=dual_D_positive
+n=24000 f=48504 witness_ok size=20798 D(y)=5/11 certified_lower_bound=True lower_method=dual_D_positive
+n=25000 f=50518 witness_ok size=21678 D(y)=1/11 certified_lower_bound=True lower_method=dual_D_positive
+n=26000 f=52539 witness_ok size=22557 D(y)=1/8 certified_lower_bound=True lower_method=dual_D_positive
+n=27000 f=54571 witness_ok size=23437 D(y)=1/12 certified_lower_bound=True lower_method=dual_D_positive
+n=28000 f=56580 witness_ok size=24318 D(y)=0 certified_lower_bound=False lower_method=solver_trusted: HiGHS MILP proved infeasible at M=f-1; LP relaxation feasible there (D=0)
+n=29000 f=58596 witness_ok size=25199 D(y)=1/2 certified_lower_bound=True lower_method=dual_D_positive
+n=30000 f=60606 witness_ok size=26083 D(y)=2/5 certified_lower_bound=True lower_method=dual_D_positive
+reference_ok published_values=183 OEIS_terms=169
+prefix_agreement_ok matched=183
+new_values=15 min_n=16000 max_n=30000 dual_certified=13 solver_trusted=2
+solver_trusted_n=21000,28000
+sample_f20_le_44_ok
+ALL CHECKS PASSED

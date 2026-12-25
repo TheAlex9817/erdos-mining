@@ -1,0 +1,15 @@
+=== n=30000 ===
+  LP n=30000 M=60666 vars=27761 status=0 t=8.26
+  LP n=30000 M=60586 vars=27697 status=2 t=7.96
+  LP n=30000 M=60626 vars=27729 status=0 t=9.22
+  LP n=30000 M=60606 vars=27715 status=0 t=10.57
+  LP n=30000 M=60596 vars=27706 status=2 t=8.58
+  LP n=30000 M=60601 vars=27710 status=2 t=8.89
+  LP n=30000 M=60603 vars=27712 status=2 t=9.61
+  LP n=30000 M=60604 vars=27713 status=2 t=9.34
+  LP n=30000 M=60605 vars=27714 status=2 t=9.57
+  LP threshold M_LP=60606 (LP infeasible at 60605) elapsed=82.0s
+  MILP n=30000 M=60606 vars=27715 status=0 t=56.27
+  witness ok size=26083 max=60606 t_milp=56.3s
+  dual n=30000 f=60606 K=50 LPobj=0.400000 D=2/5 (0.400000) den=1000000 t=1.05
+  DONE n=30000 f=60606 delta=606 D=2/5 total=139.4s saved=out/cert390-30000.json
