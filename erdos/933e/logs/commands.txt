@@ -1,0 +1,3 @@
+$ gcc -O3 -march=native -pthread -o code/compute_a code/compute_a.c -lpthread
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/compute_a 400000000 scratch/a_tmp.u64 2
+$ tail -c 800000000 scratch/a_tmp.u64 | gzip -6 > results/a_n_300000001_400000000.u64.gz

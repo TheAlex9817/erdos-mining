@@ -1,0 +1,15 @@
+Partial computational contribution to Erdos problem #933 / OEIS A401022 (extension of erdos/933d).
+
+A401022(n) is the largest 3-smooth divisor of n(n+1): 2^{v2(n(n+1))} * 3^{v3(n(n+1))}.
+
+New exact range n=300,000,001..400,000,000 (100,000,000 new values), extending the OEIS b-file (n<=10,000) and our prior packages 933 (1e7), 933b (1e8), 933c (2e8), 933d (3e8). Prefix n<=300,000,000 is the exact table in erdos/933d. No new global record in (3e8,4e8]: range maximum 4,586,471,424 at n=304,087,040, below prior global maximum 10,871,635,968 at n=134,217,728. First value a(300,000,001)=2; last value a(400,000,000)=1024. New table results/a_n_300000001_400000000.u64.gz (100M little-endian uint64 entries).
+
+Method: C direct v2/v3 valuation per n, 2 threads, nice 10, elapsed 14.83 s, max RSS 2.7 MB.
+
+What we checked: independent Python verifier streamed all 100,000,000 new entries and recomputed a_direct(n) for every n in the range (0 mismatches); checked first/last/max and prior global maximum from reference_933d_records.csv; VERIFICATION OK. Logs: logs/verify.log.
+
+Not checked: computational table only, no proof of the limsup statement; only the 3-smooth part stored; prefix n<=3e8 not repeated here (see erdos/933d).
+
+Context: OEIS A401022 (https://oeis.org/A401022), Erdos #933 (https://www.erdosproblems.com/933). Prior frontier erdos/933d to 3e8.
+
+claim=partial

@@ -1,0 +1,11 @@
+$ nice -n 10 python3 verify.py
+range: 300000001 .. 400000000
+entries: 100000000
+first: (300000001, 2) last: (400000000, 1024)
+range max: 4586471424 at n= 304087040
+a(300000000) direct: 768 a(400000000) direct: 1024
+direct mismatches: 0
+prior records: 27 prior global max: (134217728, 10871635968)
+no new global record in (300M,400M]: True
+VERIFICATION OK
+elapsed=83.09 maxrss=40228
