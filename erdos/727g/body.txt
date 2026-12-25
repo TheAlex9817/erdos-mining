@@ -1,0 +1,15 @@
+Erdos #727 / OEIS A002503 - extension to k=300,000,000.
+
+The claim
+Extended the exact list of k>=2 with (k+1)^2 | binom(2k,k) from our prior packages erdos/727b..727f (k<=200,000,000) to k<=300,000,000: 36,948,756 total terms; 12,333,906 new terms in (200,000,000,300,000,000] (first 200000002, last 299999996); k=300,000,000 is not a term.
+
+What we checked
+C++ SPF sieve and Legendre-valuation test (digit-sum form), elapsed 119.70 s, 1.26 GB RSS. Independent Python verify.py: streaming prefix<=200,000,000 matches erdos/727f exactly (24,614,850 terms, 0 mismatches); first 10,000 terms match OEIS b002503.txt; 500 random new terms and 2,000 mixed samples pass direct Legendre checks (0 mismatches); entire window [299,900,000,299,999,960] (12,056 terms) matches. Logs/verify.log ALL CHECKS PASSED.
+
+Not checked
+No proof beyond 300,000,000; independent verification is sampling plus one full window, not every k.
+
+Context
+OEIS A002503 b-file has 10,000 terms ending k=90311; prior packages erdos/727b..727f reach 200,000,000; problem https://www.erdosproblems.com/727. New data: terms 200,000,001..300,000,000 in results/all_k.txt.gz (gzip).
+
+claim=partial
