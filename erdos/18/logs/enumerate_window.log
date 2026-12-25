@@ -1,0 +1,2 @@
+k=7 low=994593601 high=1200000000 distinct=67208 practical=67208 completions=183605 closure_prefixes=45018189 visits= 1 7 30 160 1817 99356 60915150
+nice -n 10 timeout 240 ./window 7 994593601 1200000000 > cand_994_1200.tsv  18,28s user 0,02s system 99% cpu 18,369 total

@@ -1,0 +1,63 @@
+Erdos problem #18 -- exact finite result
+Certified 2026-12-25
+========================================
+
+Claim
+-----
+U(7) >= 1,199,998,800.
+
+Champion m
+----------
+m = 1,199,998,800
+factorization = 2^4 * 3^4 * 5^2 * 7 * 11 * 13 * 37
+tau(m) = 1200
+sigma(m) = 5,938,703,232
+Stewart practical condition: holds at every prime step
+  (prime p <= sigma(prefix)+1 for prefixes 2^4, 2^4 3^4, ..., m)
+Explicitly: p=2 <= 2; p=3 <= 2*? check list from script:
+  (2,4,2,True) (3,4,32,True) (5,2,3752,True) (7,1,116282,True)
+  (11,1,930249,True) (13,1,11162977,True) (37,1,156281665,True)
+
+Exact h-values
+--------------
+h(m) = 7
+targets in [1,m] uncovered by <=7 divisors: 0
+targets in [1,m] uncovered by <=6 divisors: 33,596,524
+smallest target requiring 7 divisors: 835,252,549
+largest target requiring 7 divisors: 1,199,998,799 (= m-1)
+explicit 7-term witness:
+  835,252,549 = 599,999,400 + 199,999,800 + 34,285,680
+              + 952,380 + 15,120 + 168 + 1
+
+Distribution of minimum divisor count over s = 1..m:
+  count 1:       1,200
+  count 2:         369,971
+  count 3:      22,577,177
+  count 4:     240,656,150
+  count 5:     543,824,500
+  count 6:     358,973,278
+  count 7:      33,596,524
+  total:     1,199,998,800
+
+Independent computations (both exact, different implementations)
+----------------------------------------------------------------
+1. code/cover_bitset.cpp: 7-layer bitset 0/1 knapsack,
+   divisor generation by factorization.
+   Runtime 3.6 s wall, max RSS 1,322,028 KB, one thread, nice -n 10.
+2. code/verify_bytemincount.cpp: byte min-count 0/1 knapsack,
+   divisor generation by factor-pair scan, AVX2 block min.
+   Runtime 25.4 s wall, max RSS 1,175,592 KB, one thread, nice -n 10.
+Both agree on h=7, tau=1200, first_hardest=835,252,549,
+hardest_count=33,596,524.
+
+Previous verified frontier for comparison
+-----------------------------------------
+U(7) >= 994,593,600
+  (nicogarrr, erdosproblemaday.com/submission/7n8dbc, verified 2026-12-22;
+   controlled here: h=7, first_hardest=690,621,511,
+   hardest_count=18,723,516, zero uncovered by <=7)
+U(6) = 1,801,800 exact
+  (erdosproblemaday.com/submission/ave63u, verified 2026-12-22)
+h(n!) exact through n=13, h(13!)=8
+  (backlands420, erdosproblemaday.com/submission/apdpx7, verified 2026-12-24)
+Improvement: 1,199,998,800 - 994,593,600 = 205,405,200 (20.65%).

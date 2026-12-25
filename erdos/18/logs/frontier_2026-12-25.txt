@@ -1,0 +1,69 @@
+Frontier check for Erdos problem #18 -- fetched live 2026-12-25
+================================================================
+
+Sources fetched
+---------------
+1. https://mathmining.xyz
+   - HTML 484,856 bytes saved in scratch; contains const RAW=`...` and const NOORIG={...}.
+   - RAW lines for problem 18:
+       apdpx7|18|2026-12-23|backlands420|PARTIAL|VERIFIED
+       q5tpve|18|2026-12-24|Scott Duke Kominers|SOLVED|VERIFIED
+       7n8dbc|18|2026-12-21|Nicolas Iglesias Garcia|PARTIAL|VERIFIED
+       ave63u|18|2026-12-21|Nicolas Iglesias Garcia|PARTIAL|VERIFIED
+       efe54z|18|2026-12-21|itsfinidi|PARTIAL|PARTIAL
+   - NOORIG check: q5tpve IS in NOORIG with text
+       "Afina un problema ya respondido"
+     (Kominers SOLVED submission excluded; not used).
+     apdpx7, 7n8dbc, ave63u, efe54z are not in NOORIG.
+   - No RAW row or NOORIG key mentions 1,199,998,800 or a U(7) value
+     above 994,593,600.
+
+2. https://www.erdosproblems.com/18 (HTML/text, last edited 20 December 2026)
+   - Statement: practical m if every 1<=n<m sum of distinct divisors;
+     h(m) many divisors always suffice; questions h(m) < (log log m)^O(1)
+     infinitely often, h(n!) < n^o(1), h(n!) < (log n)^O(1).
+   - $250 prize in [Er81h]; Erdos h(n!)<n; Vose h(m)<<(log m)^(1/2).
+   - Recent developments (claims only, not exact computation):
+       arXiv:2612.01830 claims h(m) >> (log log m)(log log log m);
+       conjectures.io formalisation claims h(n!) <= n^o(1).
+
+3. https://oeis.org/A005153 and https://oeis.org/A005153/b005153.txt
+   - Practical numbers; b-file n=1..10000 (last term 83984).
+   - Links include erdosproblems.com/18, Campbell arXiv:2612.01830,
+     Stewart characterization, etc.
+
+4. https://erdosproblemaday.com/problem/18
+   - Lists attempts and write-up link.
+   - Board note dated 2026-12-24 says Kominers preprint gives h(n!) ~ (log n)^2
+     (two Claude readings, no human referee). Not used for our exact claim.
+
+5. https://erdosproblemaday.com/day/18-factorial-divisor-sums-exact-order-log-squared
+   - Verified exact values quoted: h(n!) for n=2..10 = 2,3,4,5,5,6,7,7,7;
+     h(11!)=7; h(12!)=8 (efe54z); h(13!)=8 (apdpx7).
+   - U(6)=1,801,800 exact (ave63u); U(7)>=994,593,600 (7n8dbc).
+   - Prior lower bound U(7)>=122,522,400 (efe54z).
+
+6. Submissions:
+   - https://erdosproblemaday.com/submission/7n8dbc (VERIFIED 2026-12-22):
+     m=994,593,600 has h(m)=7; first target needing 7 is 690,621,511;
+     18,723,516 targets need 7. "We do not claim that the lower bound is exact."
+   - https://erdosproblemaday.com/submission/ave63u (VERIFIED 2026-12-22):
+     U(6)=1,801,800 exact; first target needing 6 at 1,197,223; 112,530 targets.
+   - https://erdosproblemaday.com/submission/apdpx7 (VERIFIED 2026-12-24):
+     h(13!)=8; 70,010 targets need 8; smallest 5,878,421,039; largest m-19.
+   - https://erdosproblemaday.com/submission/efe54z (PARTIAL 2026-12-21):
+     h(1!..12!) = 1,1,2,3,4,5,5,6,7,7,7,8; U(7)>=122,522,400; U(1..5).
+
+7. Prior code repositories:
+   - https://github.com/nicogarrr/erdos-18-practical
+     (commit 4bcb7fe for U(7) row; u7/README.md; u7/window.cpp, cover.cpp,
+     byte.cpp, count.cpp)
+   - https://github.com/backlands420/erdos-18-h-13-factorial (e18cert.c etc.)
+
+Frontier conclusion at fetch time
+---------------------------------
+Highest verified/claimed exact lower bound for U(7): 994,593,600.
+Exact U(6): 1,801,800.
+Exact h(n!): through n=13 (h(13!)=8).
+Our new certified result: U(7) >= 1,199,998,800, h(m)=7 for that m.
+NOORIG entries avoided; claim not present in the checked frontier.

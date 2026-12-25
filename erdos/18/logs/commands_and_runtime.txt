@@ -1,0 +1,59 @@
+Commands and observed runtimes/memory (2026-12-25, scratch /tmp/opencode/18; all runs nice -n 10)
+====================================================================================================
+
+1. Frontier extraction
+   curl -sL https://mathmining.xyz -o mm.html
+   python3 parse: find const RAW, const NOORIG; problem-18 rows and NOORIG hits
+   (result recorded in logs/frontier_2026-12-25.txt)
+   curl -sL https://www.erdosproblems.com/18 ; https://oeis.org/A005153 ;
+   https://oeis.org/A005153/b005153.txt ; https://erdosproblemaday.com/problem/18 ;
+   write-up and submission pages (see README URLs).
+
+2. Candidate window enumeration
+   g++ -O3 -std=c++17 -o window code/enumerate_window.cpp
+   nice -n 10 ./window 7 994593601 1200000000 > cand_994_1200.tsv
+   Observes: k=7 low=994593601 high=1200000000 distinct=67208 practical=67208
+             completions=183605 closure_prefixes=45018189 visits=1 7 30 160 1817 99356 60915150
+   Wall 18.4 s, single thread (logs/enumerate_window.log).
+   Output compressed at results/candidates_994593601_1200000000.tsv.gz.
+
+3. Shallow exact DFS filter (discovery aid only)
+   g++ -O3 -std=c++17 -o scan code/filter_dfs.cpp
+   nice -n 10 ./scan 100 < cand_desc.txt > survivors_100.txt
+   Observes: tested=67208 rejected=64957 survivors=2251, wall 115.7 s, single thread
+   (logs/filter_dfs.log; survivors in results/survivors_shallow_filter.txt).
+   Largest survivor: 1199998800.
+
+4. Compute exact coverage (layered bitset)
+   g++ -O3 -std=c++17 -o cover_bitset code/cover_bitset.cpp
+   /usr/bin/time -v nice -n 10 ./cover_bitset 1199998800 7
+   Observes: n=1199998800 tau=1200; distribution 1:1200 2:369971 3:22577177
+             4:240656150 5:543824500 6:358973278 7:33596524;
+             uncovered7=0; uncovered6=33596524; first_gap6=835252549; last_gap6=1199998799.
+   Wall 3.81 s, max RSS 1,322,028 KB, one core (logs/cover_bitset_1199998800.log).
+
+   Control on previous verified champion:
+   /usr/bin/time -v nice -n 10 ./cover_bitset 994593600 7
+   Observes uncovered7=0; uncovered6=18,723,516; first_gap6=690,621,511;
+   distribution matches published counts. Wall 3.47 s, max RSS 1,096,420 KB
+   (logs/cover_bitset_control_994593600.log).
+
+5. Independent verification (byte min-count DP, different implementation)
+   g++ -O3 -std=c++17 -mavx2 -o verify_byte code/verify_bytemincount.cpp
+   /usr/bin/time -v nice -n 10 ./verify_byte 1199998800
+   Observes: tau=1200 h=7 first_hardest=835252549 hardest_count=33596524 unreachable=0.
+   Wall 25.63 s, max RSS 1,175,592 KB, one core (logs/verify_byte_1199998800.log).
+
+   Controls:
+   ./verify_byte 6 / 12 / 24 / 180 / 7200 : h=2,3,3,4,6
+   ./verify_byte 1801800 : h=6 first=1197223 count=112530 (U(6) control)
+   ./verify_byte 994593600 : h=7 first=690621511 count=18723516
+   (logs/verify_byte_control_*.log, logs/verify_byte_small_controls.log)
+
+6. Explicit witness check by largest-term DFS (e18cert from backlands420 repo)
+   nice -n 10 e18cert 1199998800 7 835252549
+   Observes: needs 7: 599999400+199999800+34285680+952380+15120+168+1
+   (nodes=168658, 0.015 s; logs/witness_835252549.log).
+
+7. Package verifier
+   bash verify.sh (compiles both programs and checks all expected values)

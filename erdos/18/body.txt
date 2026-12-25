@@ -1,0 +1,23 @@
+The claim
+
+For m = 1,199,998,800 = 2^4 * 3^4 * 5^2 * 7 * 11 * 13 * 37 (tau(m) = 1200), we certify exactly that m is practical and h(m) = 7: every integer s from 1 to m is a sum of at most 7 distinct divisors of m, and exactly 33,596,524 targets are not sums of at most 6. The smallest target requiring 7 is 835,252,549 (witness: 599,999,400 + 199,999,800 + 34,285,680 + 952,380 + 15,120 + 168 + 1) and the largest is 1,199,998,799 = m - 1. Therefore U(7) >= 1,199,998,800, improving the previously verified lower bound U(7) >= 994,593,600 by 205,405,200 (20.65%). The full distribution of the minimum divisor count over 1..m is 1:1200, 2:369971, 3:22577177, 4:240656150, 5:543824500, 6:358973278, 7:33596524. This is finite computational evidence, not a proof of any asymptotic statement about practical numbers or h(n!).
+
+What we checked
+
+Frontier (live fetch, 2026-12-25): https://mathmining.xyz HTML const RAW and const NOORIG (problem-18 rows apdpx7, q5tpve, 7n8dbc, ave63u, efe54z; q5tpve is marked NOORIG "Afina un problema ya respondido" and was excluded); https://www.erdosproblems.com/18; https://oeis.org/A005153 and its b-file; https://erdosproblemaday.com/problem/18, its write-up at /day/18-factorial-divisor-sums-exact-order-log-squared, and submissions /submission/7n8dbc (verified U(7) >= 994,593,600), /submission/ave63u (verified U(6) = 1,801,800), /submission/apdpx7 (verified h(13!) = 8), /submission/efe54z; and prior repositories nicogarrr/erdos-18-practical and backlands420/erdos-18-h-13-factorial. None claims h = 7 above 994,593,600 or mentions 1,199,998,800.
+
+Discovery: the reciprocal-identity window enumerator code/enumerate_window.cpp listed 67,208 necessary candidates in [994,593,601, 1,200,000,000] (18.4 s); an exact largest-term DFS shallow filter code/filter_dfs.cpp left 2,251 survivors; the largest, 1,199,998,800, passed full verification.
+
+Compute: code/cover_bitset.cpp runs a 7-layer bitset 0/1 knapsack over all 1,200 divisors of m, with divisor generation by factorization. Result: 0 uncovered targets in [1,m] by at most 7 divisors, 33,596,524 uncovered by at most 6, first 835,252,549, last 1,199,998,799 (3.6 s wall, 1,322,028 KB max RSS, one thread, nice -n 10). On the prior champion 994,593,600 it reproduces 18,723,516 targets needing 7 and first 690,621,511, matching the published verification.
+
+Independent verification: code/verify_bytemincount.cpp uses a different algorithm (byte min-count 0/1 knapsack in place) and different divisor generation (factor-pair scan), with AVX2 block updates. It reports h = 7, tau = 1200, first_hardest = 835,252,549, hardest_count = 33,596,524, unreachable = 0 (25.4 s wall, 1,175,592 KB max RSS, one thread, nice -n 10). It reproduces known controls h(6)=2, h(12)=3, h(24)=3, h(180)=4, h(7200)=6, h(1,801,800)=6 (first 1,197,223, count 112,530), and h(994,593,600)=7 (first 690,621,511, count 18,723,516). An independent largest-term DFS also confirms the explicit 7-term witness and non-representability with <=6 for 835,252,549.
+
+Not checked
+
+U(7) is not determined: the search window stopped at 1,200,000,000 and larger h <= 7 examples may exist; no maximality is claimed. h(14!) was not computed: sampled DFS tests on 14! found targets requiring 8 but none requiring 9, so no claim about h(14!) is made. No exact value beyond the prior $h(13!)=8$ is claimed. No formal/Lean proof, no human referee, no asymptotic question is resolved. The shallow DFS filter is only used for discovery, not as proof; the claim rests on the two full exact programs.
+
+Context
+
+Erdős problem #18 (https://www.erdosproblems.com/18; OEIS A005153) asks about practical numbers m and h(m), in particular whether h(n!) < n^{o(1)} or h(n!) < (log n)^{O(1)} and whether infinitely many practical m have h(m) < (log log m)^{O(1)}. Verified finite frontier on 2026-12-24 (https://erdosproblemaday.com/problem/18): h(n!) exact through n = 13 (h(13!) = 8, submission apdpx7), U(6) = 1,801,800 exact (submission ave63u), and U(7) >= 994,593,600 (submission 7n8dbc). Our result extends the last numerical lower bound to U(7) >= 1,199,998,800 and adds exact distribution and witness data, while leaving all theoretical questions untouched. Recent theoretical claims on the problem page (arXiv:2612.01830; other 2026 upper-bound and order papers/preprints) are not used or verified here.
+
+claim=partial

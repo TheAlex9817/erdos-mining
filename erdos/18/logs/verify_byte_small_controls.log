@@ -1,0 +1,6 @@
+$ for n in 6 12 24 180 7200; do /tmp/opencode/18/verify_byte $n; done
+n=6 tau=4 h=2 first_hardest=4 hardest_count=2 unreachable=0 simd=1 secs=7.124e-06
+n=12 tau=6 h=3 first_hardest=11 hardest_count=1 unreachable=0 simd=1 secs=6.705e-06
+n=24 tau=8 h=3 first_hardest=17 hardest_count=5 unreachable=0 simd=1 secs=6.705e-06
+n=180 tau=18 h=4 first_hardest=133 hardest_count=22 unreachable=0 simd=1 secs=9.149e-06
+n=7200 tau=54 h=6 first_hardest=6667 hardest_count=25 unreachable=0 simd=1 secs=3.3874e-05

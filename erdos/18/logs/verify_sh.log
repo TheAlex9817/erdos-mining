@@ -1,0 +1,7 @@
+== cover_bitset ==
+distribution_min_count: 1:1200 2:369971 3:22577177 4:240656150 5:543824500 6:358973278 7:33596524
+n=1199998800 cap=1199998800 k=7 divisors=1200 reached7=1199998801 uncovered7(1..cap)=0 first_gap7=-1 last_gap7=-1 uncovered6=33596524 first_gap6=835252549 last_gap6=1199998799 secs=4.70806
+== verify_byte ==
+n=1199998800 tau=1200 h=7 first_hardest=835252549 hardest_count=33596524 unreachable=0 simd=1 secs=29.3221
+explicit 7-term witness for 835252549: OK
+VERIFICATION PASS
