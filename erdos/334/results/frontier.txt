@@ -1,0 +1,44 @@
+Erdős #334 / OEIS A062241 — frontier determined 2026-12-25
+
+Definition:
+  S_y = {m >= 1 : all prime factors of m are <= y} (with P^+(1)=1)
+  G(y) = least n >= 2 not in S_y + S_y
+  A062241(0) = G(1) = 3; for k>=1, A062241(k) = G(prime(k)) (prime(1)=2).
+
+Published OEIS A062241 (b-file n=0..29):
+  a(0)=3 ... a(29)=2570169839 = G(109).
+  Comment in A062241: a(30) > 2570169839.
+  Formula in A062241: a(k) <= A045535(k-1).
+  Crossref question: agreement with A045535 so far: coincidence or theorem?
+
+Prior live claim (erdosproblemaday.com submission axuvqc, jartox11, 2026-12-23, PARTIAL):
+  a(30)=G(113)=328878692999
+  a(31)=G(127)=328878692999
+  a(32)=G(131)=513928659191
+  a(33)=G(137)=844276851239
+  a(34)=G(139)=1043702750999
+  Site review 2026-12-24: upper bounds reproduced; exhaustive lower-bound
+  census not run (only sampled blocks).
+
+Candidate next indices (prime(k) and A045535 b-file):
+  k=35, prime 149: A045535(34) = 4306732833311
+  k=36, prime 151: A045535(35) = 8402847753431
+  k=37, prime 157: A045535(36) = 47375970146951
+
+Certificates produced by this package (results/cert_y*.txt):
+  y=149: M=4306732833311 == 7 (mod 8), explicit r_q^2 == -M (mod q)
+         for all 34 odd primes q <= 149.
+  y=151: M=8402847753431 == 7 (mod 8), explicit r_q^2 == -M (mod q)
+         for all 35 odd primes q <= 151.
+  y=157: M=47375970146951 == 7 (mod 8), explicit r_q^2 == -M (mod q)
+         for all 36 odd primes q <= 157.
+  Lemma A => G(149) <= 4306732833311, G(151) <= 8402847753431,
+            G(157) <= 47375970146951.
+
+Partial census produced by this package:
+  y=149, interval [1043702750999, 2000000000000), non-representable count 0.
+  Hence every n in that interval is a sum of two 149-smooth positive integers.
+  Combined with the cited prior prefix [2,1043702750999):
+  G(149) > 2000000000000, G(151) > 2000000000000, G(157) > 2000000000000
+  (conditional on the cited prior prefix).
+  Equality G(y)=M(y) for y=149,151,157 is NOT certified.

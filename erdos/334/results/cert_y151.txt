@@ -1,0 +1,40 @@
+y=151
+index_in_A045535=35  # number of odd primes <= y
+M=8402847753431
+M_mod_8=7
+odd_primes=35
+q=3 r_q=1 check=0
+q=5 r_q=2 check=0
+q=7 r_q=3 check=0
+q=11 r_q=1 check=0
+q=13 r_q=5 check=0
+q=17 r_q=5 check=0
+q=19 r_q=7 check=0
+q=23 r_q=5 check=0
+q=29 r_q=1 check=0
+q=31 r_q=9 check=0
+q=37 r_q=1 check=0
+q=41 r_q=20 check=0
+q=43 r_q=17 check=0
+q=47 r_q=17 check=0
+q=53 r_q=17 check=0
+q=59 r_q=24 check=0
+q=61 r_q=17 check=0
+q=67 r_q=26 check=0
+q=71 r_q=22 check=0
+q=73 r_q=5 check=0
+q=79 r_q=31 check=0
+q=83 r_q=7 check=0
+q=89 r_q=15 check=0
+q=97 r_q=45 check=0
+q=101 r_q=22 check=0
+q=103 r_q=15 check=0
+q=107 r_q=9 check=0
+q=109 r_q=38 check=0
+q=113 r_q=43 check=0
+q=127 r_q=28 check=0
+q=131 r_q=39 check=0
+q=137 r_q=8 check=0
+q=139 r_q=50 check=0
+q=149 r_q=38 check=0
+q=151 r_q=52 check=0

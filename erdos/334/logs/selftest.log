@@ -1,0 +1,11 @@
+# Self-test of code/census334.c on small known G(y)
+$ nice -n 10 /tmp/opencode/334/work/census334 7 2 312 312 21 25 32 selftest_y7_prog.log selftest_y7_res.txt
+census_result y=7 A=2 B=312 maxX=312 Dbits=21 TBLbits=25 chunkbits=32
+blocks=1 U=1 H=1 walk=82 fallback=1 exhaustive_visited=58 nonrep_count=1
+processed_up_to=312 elapsed=0.02s max_t_min=0 max_t_arg=0
+nonrep 311
+$ nice -n 10 /tmp/opencode/334/work/census334 11 2 480 480 21 25 32 selftest_y11_prog.log selftest_y11_res.txt
+census_result y=11 A=2 B=480 maxX=480 Dbits=21 TBLbits=25 chunkbits=32
+blocks=1 U=1 H=1 walk=130 fallback=1 exhaustive_visited=89 nonrep_count=1
+processed_up_to=480 elapsed=0.02s max_t_min=0 max_t_arg=0
+nonrep 479

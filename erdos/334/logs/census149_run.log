@@ -1,0 +1,457 @@
+# Main partial census run (single thread, nice 10)
+$ OMP_NUM_THREADS=1 timeout 2400 nice -n 10 ./census334 149 1043702750999 2000000000000 2000000000000 21 25 32 /tmp/opencode/334/work/census149_progress.log /tmp/opencode/334/work/census149_summary.txt > /tmp/opencode/334/work/census149_stdout.log 2> /tmp/opencode/334/work/census149_stderr.log
+exit_code=0
+--- stdout ---
+DONE up_to=2000000000000 nonrep=0 elapsed=721.60s
+--- stderr (setup and chunk summaries) ---
+[setup] y=149 L=1057837 M2=1183521 build=0.52s
+[setup] tbl smooth=929898
+[setup] D smooth=173975
+[chunk] up_to=1047972020224 U=154218 H=147281 walk=6963697 fallback=0 exh=0 nonrep=0 blocks=255 elapsed=3.5s
+[chunk] up_to=1052266987520 U=314584 H=300338 walk=14202222 fallback=0 exh=0 nonrep=0 blocks=511 elapsed=6.3s
+[chunk] up_to=1056561954816 U=476105 H=454218 walk=21495119 fallback=0 exh=0 nonrep=0 blocks=767 elapsed=9.6s
+[chunk] up_to=1060856922112 U=643195 H=613499 walk=29070230 fallback=0 exh=0 nonrep=0 blocks=1023 elapsed=12.4s
+[chunk] up_to=1065151889408 U=811315 H=773909 walk=36671598 fallback=0 exh=0 nonrep=0 blocks=1279 elapsed=15.6s
+[chunk] up_to=1069446856704 U=981398 H=936003 walk=44327084 fallback=0 exh=0 nonrep=0 blocks=1535 elapsed=18.3s
+[chunk] up_to=1073741824000 U=1157558 H=1103829 walk=52312473 fallback=0 exh=0 nonrep=0 blocks=1791 elapsed=21.5s
+[chunk] up_to=1078036791296 U=1335960 H=1273614 walk=60352002 fallback=0 exh=0 nonrep=0 blocks=2047 elapsed=24.5s
+[chunk] up_to=1082331758592 U=1518633 H=1447700 walk=68617985 fallback=0 exh=0 nonrep=0 blocks=2303 elapsed=27.9s
+[chunk] up_to=1086626725888 U=1703044 H=1623237 walk=76960898 fallback=0 exh=0 nonrep=0 blocks=2559 elapsed=31.5s
+[chunk] up_to=1090921693184 U=1891836 H=1802850 walk=85524416 fallback=0 exh=0 nonrep=0 blocks=2815 elapsed=35.3s
+[chunk] up_to=1095216660480 U=2083242 H=1984851 walk=94193458 fallback=0 exh=0 nonrep=0 blocks=3071 elapsed=38.4s
+[chunk] up_to=1099511627776 U=2280810 H=2172477 walk=103160360 fallback=0 exh=0 nonrep=0 blocks=3327 elapsed=41.4s
+[chunk] up_to=1103806595072 U=2480820 H=2362660 walk=112187729 fallback=0 exh=0 nonrep=0 blocks=3583 elapsed=44.4s
+[chunk] up_to=1108101562368 U=2683682 H=2555298 walk=121379426 fallback=0 exh=0 nonrep=0 blocks=3839 elapsed=48.1s
+[chunk] up_to=1112396529664 U=2891566 H=2752655 walk=130796777 fallback=0 exh=0 nonrep=0 blocks=4095 elapsed=50.9s
+[chunk] up_to=1116691496960 U=3101725 H=2952229 walk=140339184 fallback=0 exh=0 nonrep=0 blocks=4351 elapsed=53.9s
+[chunk] up_to=1120986464256 U=3317461 H=3156959 walk=150105581 fallback=0 exh=0 nonrep=0 blocks=4607 elapsed=57.2s
+[chunk] up_to=1125281431552 U=3535359 H=3363842 walk=159958621 fallback=0 exh=0 nonrep=0 blocks=4863 elapsed=60.5s
+[chunk] up_to=1129576398848 U=3755703 H=3572713 walk=169918270 fallback=0 exh=0 nonrep=0 blocks=5119 elapsed=63.6s
+[chunk] up_to=1133871366144 U=3981887 H=3787266 walk=180193001 fallback=0 exh=0 nonrep=0 blocks=5375 elapsed=67.0s
+[chunk] up_to=1138166333440 U=4212472 H=4005848 walk=190597229 fallback=0 exh=0 nonrep=0 blocks=5631 elapsed=70.2s
+[chunk] up_to=1142461300736 U=4447337 H=4228246 walk=201247813 fallback=0 exh=0 nonrep=0 blocks=5887 elapsed=73.7s
+[chunk] up_to=1146756268032 U=4686027 H=4454374 walk=212021457 fallback=0 exh=0 nonrep=0 blocks=6143 elapsed=77.2s
+[chunk] up_to=1151051235328 U=4926922 H=4682407 walk=222916127 fallback=0 exh=0 nonrep=0 blocks=6399 elapsed=80.1s
+[chunk] up_to=1155346202624 U=5171323 H=4913785 walk=233989765 fallback=0 exh=0 nonrep=0 blocks=6655 elapsed=84.0s
+[chunk] up_to=1159641169920 U=5422537 H=5151519 walk=245360578 fallback=0 exh=0 nonrep=0 blocks=6911 elapsed=87.5s
+[chunk] up_to=1163936137216 U=5676438 H=5391671 walk=256815302 fallback=0 exh=0 nonrep=0 blocks=7167 elapsed=91.8s
+[chunk] up_to=1168231104512 U=5935642 H=5636916 walk=268546432 fallback=0 exh=0 nonrep=0 blocks=7423 elapsed=95.7s
+[chunk] up_to=1172526071808 U=6198884 H=5885584 walk=280425358 fallback=0 exh=0 nonrep=0 blocks=7679 elapsed=99.9s
+[chunk] up_to=1176821039104 U=6467595 H=6139536 walk=292579144 fallback=0 exh=0 nonrep=0 blocks=7935 elapsed=103.5s
+[chunk] up_to=1181116006400 U=6738465 H=6395374 walk=304856462 fallback=0 exh=0 nonrep=0 blocks=8191 elapsed=106.1s
+[chunk] up_to=1185410973696 U=7013827 H=6655542 walk=317336075 fallback=0 exh=0 nonrep=0 blocks=8447 elapsed=109.6s
+[chunk] up_to=1189705940992 U=7297752 H=6923464 walk=330188097 fallback=0 exh=0 nonrep=0 blocks=8703 elapsed=112.9s
+[chunk] up_to=1194000908288 U=7581026 H=7190705 walk=342971583 fallback=0 exh=0 nonrep=0 blocks=8959 elapsed=116.5s
+[chunk] up_to=1198295875584 U=7868290 H=7461793 walk=355992073 fallback=0 exh=0 nonrep=0 blocks=9215 elapsed=120.2s
+[chunk] up_to=1202590842880 U=8163224 H=7739906 walk=369318390 fallback=0 exh=0 nonrep=0 blocks=9471 elapsed=123.1s
+[chunk] up_to=1206885810176 U=8462425 H=8021808 walk=382845858 fallback=0 exh=0 nonrep=0 blocks=9727 elapsed=126.5s
+[chunk] up_to=1211180777472 U=8766178 H=8308404 walk=396557804 fallback=0 exh=0 nonrep=0 blocks=9983 elapsed=129.9s
+[chunk] up_to=1215475744768 U=9073365 H=8597816 walk=410416421 fallback=0 exh=0 nonrep=0 blocks=10239 elapsed=133.4s
+[chunk] up_to=1219770712064 U=9386310 H=8892513 walk=424514112 fallback=0 exh=0 nonrep=0 blocks=10495 elapsed=138.3s
+[chunk] up_to=1224065679360 U=9703048 H=9190544 walk=438845812 fallback=0 exh=0 nonrep=0 blocks=10751 elapsed=141.6s
+[chunk] up_to=1228360646656 U=10027509 H=9495650 walk=453472442 fallback=0 exh=0 nonrep=0 blocks=11007 elapsed=144.5s
+[chunk] up_to=1232655613952 U=10357584 H=9806011 walk=468308313 fallback=0 exh=0 nonrep=0 blocks=11263 elapsed=148.0s
+[chunk] up_to=1236950581248 U=10689977 H=10118904 walk=483364578 fallback=0 exh=0 nonrep=0 blocks=11519 elapsed=151.7s
+[chunk] up_to=1241245548544 U=11027806 H=10436539 walk=498645882 fallback=0 exh=0 nonrep=0 blocks=11775 elapsed=154.9s
+[chunk] up_to=1245540515840 U=11371016 H=10759148 walk=514205354 fallback=0 exh=0 nonrep=0 blocks=12031 elapsed=158.5s
+[chunk] up_to=1249835483136 U=11720372 H=11087137 walk=530017878 fallback=0 exh=0 nonrep=0 blocks=12287 elapsed=161.7s
+[chunk] up_to=1254130450432 U=12073921 H=11419248 walk=546036038 fallback=0 exh=0 nonrep=0 blocks=12543 elapsed=165.0s
+[chunk] up_to=1258425417728 U=12432281 H=11755518 walk=562204177 fallback=0 exh=0 nonrep=0 blocks=12799 elapsed=167.9s
+[chunk] up_to=1262720385024 U=12796680 H=12097578 walk=578549629 fallback=0 exh=0 nonrep=0 blocks=13055 elapsed=172.0s
+[chunk] up_to=1267015352320 U=13165743 H=12443764 walk=595248574 fallback=0 exh=0 nonrep=0 blocks=13311 elapsed=175.4s
+[chunk] up_to=1271310319616 U=13539794 H=12794826 walk=612171540 fallback=0 exh=0 nonrep=0 blocks=13567 elapsed=178.9s
+[chunk] up_to=1275605286912 U=13920573 H=13151764 walk=629386693 fallback=0 exh=0 nonrep=0 blocks=13823 elapsed=182.4s
+[chunk] up_to=1279900254208 U=14305798 H=13512984 walk=646770875 fallback=0 exh=0 nonrep=0 blocks=14079 elapsed=185.7s
+[chunk] up_to=1284195221504 U=14694731 H=13877514 walk=664331577 fallback=0 exh=0 nonrep=0 blocks=14335 elapsed=189.0s
+[chunk] up_to=1288490188800 U=15095340 H=14252765 walk=682493434 fallback=0 exh=0 nonrep=0 blocks=14591 elapsed=192.5s
+[chunk] up_to=1292785156096 U=15499220 H=14630711 walk=700724010 fallback=0 exh=0 nonrep=0 blocks=14847 elapsed=195.7s
+[chunk] up_to=1297080123392 U=15906762 H=15012069 walk=719101621 fallback=0 exh=0 nonrep=0 blocks=15103 elapsed=198.9s
+[chunk] up_to=1301375090688 U=16319218 H=15397926 walk=737737529 fallback=0 exh=0 nonrep=0 blocks=15359 elapsed=202.7s
+[chunk] up_to=1305670057984 U=16738104 H=15789487 walk=756684000 fallback=0 exh=0 nonrep=0 blocks=15615 elapsed=205.8s
+[chunk] up_to=1309965025280 U=17163751 H=16187779 walk=775942020 fallback=0 exh=0 nonrep=0 blocks=15871 elapsed=209.3s
+[chunk] up_to=1314259992576 U=17594570 H=16590696 walk=795416740 fallback=0 exh=0 nonrep=0 blocks=16127 elapsed=212.7s
+[chunk] up_to=1318554959872 U=18031802 H=16999626 walk=815180209 fallback=0 exh=0 nonrep=0 blocks=16383 elapsed=216.5s
+[chunk] up_to=1322849927168 U=18473856 H=17412488 walk=835202926 fallback=0 exh=0 nonrep=0 blocks=16639 elapsed=220.0s
+[chunk] up_to=1327144894464 U=18922785 H=17831658 walk=855561302 fallback=0 exh=0 nonrep=0 blocks=16895 elapsed=223.5s
+[chunk] up_to=1331439861760 U=19379634 H=18258089 walk=876227992 fallback=0 exh=0 nonrep=0 blocks=17151 elapsed=227.6s
+[chunk] up_to=1335734829056 U=19844391 H=18691581 walk=897155888 fallback=0 exh=0 nonrep=0 blocks=17407 elapsed=230.9s
+[chunk] up_to=1340029796352 U=20312358 H=19128325 walk=918314338 fallback=0 exh=0 nonrep=0 blocks=17663 elapsed=234.6s
+[chunk] up_to=1344324763648 U=20788310 H=19572332 walk=939888171 fallback=0 exh=0 nonrep=0 blocks=17919 elapsed=238.6s
+[chunk] up_to=1348619730944 U=21268476 H=20019912 walk=961582948 fallback=0 exh=0 nonrep=0 blocks=18175 elapsed=242.3s
+[chunk] up_to=1352914698240 U=21757852 H=20475986 walk=983698255 fallback=0 exh=0 nonrep=0 blocks=18431 elapsed=246.1s
+[chunk] up_to=1357209665536 U=22247997 H=20932639 walk=1005895004 fallback=0 exh=0 nonrep=0 blocks=18687 elapsed=250.6s
+[chunk] up_to=1361504632832 U=22749934 H=21399952 walk=1028562715 fallback=0 exh=0 nonrep=0 blocks=18943 elapsed=254.2s
+[chunk] up_to=1365799600128 U=23255670 H=21870946 walk=1051517114 fallback=0 exh=0 nonrep=0 blocks=19199 elapsed=257.5s
+[chunk] up_to=1370094567424 U=23772878 H=22352177 walk=1074882630 fallback=0 exh=0 nonrep=0 blocks=19455 elapsed=261.0s
+[chunk] up_to=1374389534720 U=24294487 H=22837148 walk=1098414199 fallback=0 exh=0 nonrep=0 blocks=19711 elapsed=264.6s
+[chunk] up_to=1378684502016 U=24822048 H=23327740 walk=1122209381 fallback=0 exh=0 nonrep=0 blocks=19967 elapsed=267.9s
+[chunk] up_to=1382979469312 U=25354507 H=23822594 walk=1146282945 fallback=0 exh=0 nonrep=0 blocks=20223 elapsed=271.8s
+[chunk] up_to=1387274436608 U=25896148 H=24325907 walk=1170688013 fallback=0 exh=0 nonrep=0 blocks=20479 elapsed=275.4s
+[chunk] up_to=1391569403904 U=26447052 H=24837496 walk=1195539828 fallback=0 exh=0 nonrep=0 blocks=20735 elapsed=278.6s
+[chunk] up_to=1395864371200 U=27000448 H=25351612 walk=1220587078 fallback=0 exh=0 nonrep=0 blocks=20991 elapsed=281.8s
+[chunk] up_to=1400159338496 U=27559622 H=25870593 walk=1245816526 fallback=0 exh=0 nonrep=0 blocks=21247 elapsed=284.8s
+[chunk] up_to=1404454305792 U=28130714 H=26400541 walk=1271609879 fallback=0 exh=0 nonrep=0 blocks=21503 elapsed=288.3s
+[chunk] up_to=1408749273088 U=28706748 H=26934883 walk=1297668168 fallback=0 exh=0 nonrep=0 blocks=21759 elapsed=291.6s
+[chunk] up_to=1413044240384 U=29284579 H=27470531 walk=1323690486 fallback=0 exh=0 nonrep=0 blocks=22015 elapsed=294.4s
+[chunk] up_to=1417339207680 U=29876963 H=28019649 walk=1350508338 fallback=0 exh=0 nonrep=0 blocks=22271 elapsed=297.4s
+[chunk] up_to=1421634174976 U=30471530 H=28570946 walk=1377372473 fallback=0 exh=0 nonrep=0 blocks=22527 elapsed=300.4s
+[chunk] up_to=1425929142272 U=31074690 H=29129605 walk=1404646865 fallback=0 exh=0 nonrep=0 blocks=22783 elapsed=303.4s
+[chunk] up_to=1430224109568 U=31688992 H=29698548 walk=1432404893 fallback=0 exh=0 nonrep=0 blocks=23039 elapsed=306.4s
+[chunk] up_to=1434519076864 U=32302491 H=30267020 walk=1460121990 fallback=0 exh=0 nonrep=0 blocks=23295 elapsed=309.1s
+[chunk] up_to=1438814044160 U=32926112 H=30844034 walk=1488276756 fallback=0 exh=0 nonrep=0 blocks=23551 elapsed=311.7s
+[chunk] up_to=1443109011456 U=33562435 H=31432242 walk=1517021697 fallback=0 exh=0 nonrep=0 blocks=23807 elapsed=314.9s
+[chunk] up_to=1447403978752 U=34207510 H=32028626 walk=1546212465 fallback=0 exh=0 nonrep=0 blocks=24063 elapsed=317.7s
+[chunk] up_to=1451698946048 U=34860174 H=32632087 walk=1575601481 fallback=0 exh=0 nonrep=0 blocks=24319 elapsed=320.4s
+[chunk] up_to=1455993913344 U=35517134 H=33239121 walk=1605288887 fallback=0 exh=0 nonrep=0 blocks=24575 elapsed=323.2s
+[chunk] up_to=1460288880640 U=36184699 H=33855840 walk=1635415606 fallback=0 exh=0 nonrep=0 blocks=24831 elapsed=326.0s
+[chunk] up_to=1464583847936 U=36854137 H=34474010 walk=1665552150 fallback=0 exh=0 nonrep=0 blocks=25087 elapsed=328.8s
+[chunk] up_to=1468878815232 U=37532642 H=35100111 walk=1696128723 fallback=0 exh=0 nonrep=0 blocks=25343 elapsed=331.7s
+[chunk] up_to=1473173782528 U=38222195 H=35736517 walk=1727287670 fallback=0 exh=0 nonrep=0 blocks=25599 elapsed=334.5s
+[chunk] up_to=1477468749824 U=38916294 H=36377041 walk=1758671422 fallback=0 exh=0 nonrep=0 blocks=25855 elapsed=337.4s
+[chunk] up_to=1481763717120 U=39621920 H=37027347 walk=1790544399 fallback=0 exh=0 nonrep=0 blocks=26111 elapsed=340.0s
+[chunk] up_to=1486058684416 U=40338396 H=37687973 walk=1822830848 fallback=0 exh=0 nonrep=0 blocks=26367 elapsed=342.6s
+[chunk] up_to=1490353651712 U=41052735 H=38346540 walk=1855115339 fallback=0 exh=0 nonrep=0 blocks=26623 elapsed=345.3s
+[chunk] up_to=1494648619008 U=41781753 H=39018357 walk=1888002296 fallback=0 exh=0 nonrep=0 blocks=26879 elapsed=348.0s
+[chunk] up_to=1498943586304 U=42521017 H=39699378 walk=1921370170 fallback=0 exh=0 nonrep=0 blocks=27135 elapsed=351.2s
+[chunk] up_to=1503238553600 U=43261912 H=40381361 walk=1954777242 fallback=0 exh=0 nonrep=0 blocks=27391 elapsed=354.7s
+[chunk] up_to=1507533520896 U=44020034 H=41079187 walk=1988980157 fallback=0 exh=0 nonrep=0 blocks=27647 elapsed=358.0s
+[chunk] up_to=1511828488192 U=44781963 H=41780178 walk=2023381103 fallback=0 exh=0 nonrep=0 blocks=27903 elapsed=361.3s
+[chunk] up_to=1516123455488 U=45558285 H=42493939 walk=2058480616 fallback=0 exh=0 nonrep=0 blocks=28159 elapsed=364.5s
+[chunk] up_to=1520418422784 U=46342586 H=43215385 walk=2093822482 fallback=0 exh=0 nonrep=0 blocks=28415 elapsed=367.5s
+[chunk] up_to=1524713390080 U=47125745 H=43935261 walk=2129212703 fallback=0 exh=0 nonrep=0 blocks=28671 elapsed=370.8s
+[chunk] up_to=1529008357376 U=47921432 H=44666403 walk=2165077186 fallback=0 exh=0 nonrep=0 blocks=28927 elapsed=374.2s
+[chunk] up_to=1533303324672 U=48731928 H=45410300 walk=2201556636 fallback=0 exh=0 nonrep=0 blocks=29183 elapsed=377.8s
+[chunk] up_to=1537598291968 U=49542225 H=46154376 walk=2238144876 fallback=0 exh=0 nonrep=0 blocks=29439 elapsed=381.6s
+[chunk] up_to=1541893259264 U=50364844 H=46909471 walk=2275287526 fallback=0 exh=0 nonrep=0 blocks=29695 elapsed=385.4s
+[chunk] up_to=1546188226560 U=51201945 H=47677577 walk=2313130565 fallback=0 exh=0 nonrep=0 blocks=29951 elapsed=389.5s
+[chunk] up_to=1550483193856 U=52044133 H=48449958 walk=2351068893 fallback=0 exh=0 nonrep=0 blocks=30207 elapsed=393.7s
+[chunk] up_to=1554778161152 U=52892181 H=49227472 walk=2389323923 fallback=0 exh=0 nonrep=0 blocks=30463 elapsed=397.7s
+[chunk] up_to=1559073128448 U=53748687 H=50012534 walk=2427864800 fallback=0 exh=0 nonrep=0 blocks=30719 elapsed=401.8s
+[chunk] up_to=1563368095744 U=54612558 H=50804697 walk=2466870592 fallback=0 exh=0 nonrep=0 blocks=30975 elapsed=405.8s
+[chunk] up_to=1567663063040 U=55490482 H=51609018 walk=2506432843 fallback=0 exh=0 nonrep=0 blocks=31231 elapsed=409.8s
+[chunk] up_to=1571958030336 U=56374164 H=52418153 walk=2546321798 fallback=0 exh=0 nonrep=0 blocks=31487 elapsed=414.2s
+[chunk] up_to=1576252997632 U=57273744 H=53241077 walk=2586900494 fallback=0 exh=0 nonrep=0 blocks=31743 elapsed=419.0s
+[chunk] up_to=1580547964928 U=58180675 H=54070302 walk=2627791271 fallback=0 exh=0 nonrep=0 blocks=31999 elapsed=423.2s
+[chunk] up_to=1584842932224 U=59097744 H=54909050 walk=2669114507 fallback=0 exh=0 nonrep=0 blocks=32255 elapsed=428.1s
+[chunk] up_to=1589137899520 U=60025973 H=55757391 walk=2710865464 fallback=0 exh=0 nonrep=0 blocks=32511 elapsed=432.1s
+[chunk] up_to=1593432866816 U=60961755 H=56612870 walk=2753107636 fallback=0 exh=0 nonrep=0 blocks=32767 elapsed=435.7s
+[chunk] up_to=1597727834112 U=61905582 H=57475896 walk=2795671803 fallback=0 exh=0 nonrep=0 blocks=33023 elapsed=439.2s
+[chunk] up_to=1602022801408 U=62860327 H=58347944 walk=2838784896 fallback=0 exh=0 nonrep=0 blocks=33279 elapsed=443.0s
+[chunk] up_to=1606317768704 U=63822267 H=59226154 walk=2882098488 fallback=0 exh=0 nonrep=0 blocks=33535 elapsed=446.8s
+[chunk] up_to=1610612736000 U=64794638 H=60114335 walk=2925881215 fallback=0 exh=0 nonrep=0 blocks=33791 elapsed=450.7s
+[chunk] up_to=1614907703296 U=65782273 H=61015276 walk=2970404583 fallback=0 exh=0 nonrep=0 blocks=34047 elapsed=454.3s
+[chunk] up_to=1619202670592 U=66772552 H=61918531 walk=3015035547 fallback=0 exh=0 nonrep=0 blocks=34303 elapsed=457.9s
+[chunk] up_to=1623497637888 U=67776856 H=62834217 walk=3060198795 fallback=0 exh=0 nonrep=0 blocks=34559 elapsed=461.6s
+[chunk] up_to=1627792605184 U=68792026 H=63759596 walk=3105853920 fallback=0 exh=0 nonrep=0 blocks=34815 elapsed=465.1s
+[chunk] up_to=1632087572480 U=69815254 H=64691338 walk=3151994267 fallback=0 exh=0 nonrep=0 blocks=35071 elapsed=468.9s
+[chunk] up_to=1636382539776 U=70846502 H=65631138 walk=3198448676 fallback=0 exh=0 nonrep=0 blocks=35327 elapsed=472.5s
+[chunk] up_to=1640677507072 U=71886168 H=66577525 walk=3245186897 fallback=0 exh=0 nonrep=0 blocks=35583 elapsed=476.4s
+[chunk] up_to=1644972474368 U=72938780 H=67536254 walk=3292623469 fallback=0 exh=0 nonrep=0 blocks=35839 elapsed=479.9s
+[chunk] up_to=1649267441664 U=73999975 H=68502042 walk=3340300906 fallback=0 exh=0 nonrep=0 blocks=36095 elapsed=483.6s
+[chunk] up_to=1653562408960 U=75077457 H=69481907 walk=3388770815 fallback=0 exh=0 nonrep=0 blocks=36351 elapsed=487.1s
+[chunk] up_to=1657857376256 U=76163177 H=70469608 walk=3437764259 fallback=0 exh=0 nonrep=0 blocks=36607 elapsed=491.1s
+[chunk] up_to=1662152343552 U=77263613 H=71470064 walk=3487418961 fallback=0 exh=0 nonrep=0 blocks=36863 elapsed=495.0s
+[chunk] up_to=1666447310848 U=78371168 H=72476426 walk=3537216757 fallback=0 exh=0 nonrep=0 blocks=37119 elapsed=498.9s
+[chunk] up_to=1670742278144 U=79485257 H=73488413 walk=3587352024 fallback=0 exh=0 nonrep=0 blocks=37375 elapsed=502.7s
+[chunk] up_to=1675037245440 U=80611619 H=74511325 walk=3637984771 fallback=0 exh=0 nonrep=0 blocks=37631 elapsed=506.5s
+[chunk] up_to=1679332212736 U=81747086 H=75542237 walk=3689108554 fallback=0 exh=0 nonrep=0 blocks=37887 elapsed=510.1s
+[chunk] up_to=1683627180032 U=82893002 H=76582794 walk=3740634216 fallback=0 exh=0 nonrep=0 blocks=38143 elapsed=513.5s
+[chunk] up_to=1687922147328 U=84054204 H=77635854 walk=3792902077 fallback=0 exh=0 nonrep=0 blocks=38399 elapsed=517.2s
+[chunk] up_to=1692217114624 U=85224180 H=78697492 walk=3845472399 fallback=0 exh=0 nonrep=0 blocks=38655 elapsed=521.0s
+[chunk] up_to=1696512081920 U=86397088 H=79761499 walk=3898310413 fallback=0 exh=0 nonrep=0 blocks=38911 elapsed=524.7s
+[chunk] up_to=1700807049216 U=87590046 H=80842554 walk=3951947831 fallback=0 exh=0 nonrep=0 blocks=39167 elapsed=527.9s
+[chunk] up_to=1705102016512 U=88790795 H=81930400 walk=4005908947 fallback=0 exh=0 nonrep=0 blocks=39423 elapsed=531.1s
+[chunk] up_to=1709396983808 U=90006376 H=83031107 walk=4060624583 fallback=0 exh=0 nonrep=0 blocks=39679 elapsed=534.4s
+[chunk] up_to=1713691951104 U=91229840 H=84138212 walk=4115676499 fallback=0 exh=0 nonrep=0 blocks=39935 elapsed=538.1s
+[chunk] up_to=1717986918400 U=92462138 H=85254596 walk=4171041649 fallback=0 exh=0 nonrep=0 blocks=40191 elapsed=541.6s
+[chunk] up_to=1722281885696 U=93718775 H=86391699 walk=4227583724 fallback=0 exh=0 nonrep=0 blocks=40447 elapsed=545.0s
+[chunk] up_to=1726576852992 U=94975265 H=87528167 walk=4284088005 fallback=0 exh=0 nonrep=0 blocks=40703 elapsed=548.3s
+[chunk] up_to=1730871820288 U=96247929 H=88678535 walk=4341130316 fallback=0 exh=0 nonrep=0 blocks=40959 elapsed=551.6s
+[chunk] up_to=1735166787584 U=97521476 H=89830463 walk=4398291553 fallback=0 exh=0 nonrep=0 blocks=41215 elapsed=554.8s
+[chunk] up_to=1739461754880 U=98817464 H=91002149 walk=4456595040 fallback=0 exh=0 nonrep=0 blocks=41471 elapsed=558.2s
+[chunk] up_to=1743756722176 U=100112945 H=92172839 walk=4514832810 fallback=0 exh=0 nonrep=0 blocks=41727 elapsed=561.7s
+[chunk] up_to=1748051689472 U=101437029 H=93368703 walk=4574356912 fallback=0 exh=0 nonrep=0 blocks=41983 elapsed=564.9s
+[chunk] up_to=1752346656768 U=102760618 H=94563443 walk=4633768206 fallback=0 exh=0 nonrep=0 blocks=42239 elapsed=568.1s
+[chunk] up_to=1756641624064 U=104108741 H=95780549 walk=4694474610 fallback=0 exh=0 nonrep=0 blocks=42495 elapsed=571.3s
+[chunk] up_to=1760936591360 U=105461271 H=97000849 walk=4755257448 fallback=0 exh=0 nonrep=0 blocks=42751 elapsed=574.4s
+[chunk] up_to=1765231558656 U=106827069 H=98231964 walk=4816691881 fallback=0 exh=0 nonrep=0 blocks=43007 elapsed=577.7s
+[chunk] up_to=1769526525952 U=108205356 H=99473486 walk=4878583698 fallback=0 exh=0 nonrep=0 blocks=43263 elapsed=581.0s
+[chunk] up_to=1773821493248 U=109602960 H=100732792 walk=4941325646 fallback=0 exh=0 nonrep=0 blocks=43519 elapsed=584.2s
+[chunk] up_to=1778116460544 U=110998677 H=101990378 walk=5004012193 fallback=0 exh=0 nonrep=0 blocks=43775 elapsed=587.4s
+[chunk] up_to=1782411427840 U=112416297 H=103266476 walk=5067552345 fallback=0 exh=0 nonrep=0 blocks=44031 elapsed=590.6s
+[chunk] up_to=1786706395136 U=113839890 H=104548252 walk=5131405943 fallback=0 exh=0 nonrep=0 blocks=44287 elapsed=594.4s
+[chunk] up_to=1791001362432 U=115277975 H=105842999 walk=5196049214 fallback=0 exh=0 nonrep=0 blocks=44543 elapsed=597.8s
+[chunk] up_to=1795296329728 U=116727283 H=107147113 walk=5261130129 fallback=0 exh=0 nonrep=0 blocks=44799 elapsed=601.5s
+[chunk] up_to=1799591297024 U=118189238 H=108462295 walk=5326917416 fallback=0 exh=0 nonrep=0 blocks=45055 elapsed=604.4s
+[chunk] up_to=1803886264320 U=119666216 H=109789797 walk=5393146117 fallback=0 exh=0 nonrep=0 blocks=45311 elapsed=607.4s
+[chunk] up_to=1808181231616 U=121146115 H=111119393 walk=5459498480 fallback=0 exh=0 nonrep=0 blocks=45567 elapsed=610.2s
+[chunk] up_to=1812476198912 U=122647552 H=112468137 walk=5526931786 fallback=0 exh=0 nonrep=0 blocks=45823 elapsed=612.9s
+[chunk] up_to=1816771166208 U=124159457 H=113826409 walk=5594856907 fallback=0 exh=0 nonrep=0 blocks=46079 elapsed=615.5s
+[chunk] up_to=1821066133504 U=125684548 H=115196095 walk=5663356003 fallback=0 exh=0 nonrep=0 blocks=46335 elapsed=618.1s
+[chunk] up_to=1825361100800 U=127225965 H=116579891 walk=5732471969 fallback=0 exh=0 nonrep=0 blocks=46591 elapsed=621.1s
+[chunk] up_to=1829656068096 U=128778489 H=117972196 walk=5802004113 fallback=0 exh=0 nonrep=0 blocks=46847 elapsed=624.1s
+[chunk] up_to=1833951035392 U=130334488 H=119368147 walk=5871779893 fallback=0 exh=0 nonrep=0 blocks=47103 elapsed=626.5s
+[chunk] up_to=1838246002688 U=131916003 H=120785485 walk=5942636268 fallback=0 exh=0 nonrep=0 blocks=47359 elapsed=629.1s
+[chunk] up_to=1842540969984 U=133508636 H=122212715 walk=6014032622 fallback=0 exh=0 nonrep=0 blocks=47615 elapsed=631.7s
+[chunk] up_to=1846835937280 U=135116077 H=123653131 walk=6086129431 fallback=0 exh=0 nonrep=0 blocks=47871 elapsed=634.6s
+[chunk] up_to=1851130904576 U=136730001 H=125099087 walk=6158469988 fallback=0 exh=0 nonrep=0 blocks=48127 elapsed=637.4s
+[chunk] up_to=1855425871872 U=138364471 H=126562109 walk=6231658937 fallback=0 exh=0 nonrep=0 blocks=48383 elapsed=640.3s
+[chunk] up_to=1859720839168 U=140007662 H=128032738 walk=6305465263 fallback=0 exh=0 nonrep=0 blocks=48639 elapsed=643.2s
+[chunk] up_to=1864015806464 U=141663866 H=129515053 walk=6379771605 fallback=0 exh=0 nonrep=0 blocks=48895 elapsed=645.8s
+[chunk] up_to=1868310773760 U=143337595 H=131011148 walk=6454640719 fallback=0 exh=0 nonrep=0 blocks=49151 elapsed=648.4s
+[chunk] up_to=1872605741056 U=145022682 H=132518334 walk=6530259597 fallback=0 exh=0 nonrep=0 blocks=49407 elapsed=651.1s
+[chunk] up_to=1876900708352 U=146721718 H=134037276 walk=6606462252 fallback=0 exh=0 nonrep=0 blocks=49663 elapsed=653.7s
+[chunk] up_to=1881195675648 U=148432882 H=135565988 walk=6683147562 fallback=0 exh=0 nonrep=0 blocks=49919 elapsed=656.5s
+[chunk] up_to=1885490642944 U=150145199 H=137095364 walk=6759814404 fallback=0 exh=0 nonrep=0 blocks=50175 elapsed=659.2s
+[chunk] up_to=1889785610240 U=151883832 H=138649110 walk=6837834163 fallback=0 exh=0 nonrep=0 blocks=50431 elapsed=661.7s
+[chunk] up_to=1894080577536 U=153626479 H=140203790 walk=6915802756 fallback=0 exh=0 nonrep=0 blocks=50687 elapsed=664.2s
+[chunk] up_to=1898375544832 U=155393881 H=141781151 walk=6994975918 fallback=0 exh=0 nonrep=0 blocks=50943 elapsed=666.5s
+[chunk] up_to=1902670512128 U=157172293 H=143368547 walk=7074666899 fallback=0 exh=0 nonrep=0 blocks=51199 elapsed=668.8s
+[chunk] up_to=1906965479424 U=158962332 H=144964430 walk=7154898302 fallback=0 exh=0 nonrep=0 blocks=51455 elapsed=671.1s
+[chunk] up_to=1911260446720 U=160759711 H=146567947 walk=7235393285 fallback=0 exh=0 nonrep=0 blocks=51711 elapsed=673.4s
+[chunk] up_to=1915555414016 U=162581959 H=148192442 walk=7317173528 fallback=0 exh=0 nonrep=0 blocks=51967 elapsed=675.7s
+[chunk] up_to=1919850381312 U=164431078 H=149839702 walk=7399985404 fallback=0 exh=0 nonrep=0 blocks=52223 elapsed=677.9s
+[chunk] up_to=1924145348608 U=166289211 H=151494011 walk=7483260001 fallback=0 exh=0 nonrep=0 blocks=52479 elapsed=680.1s
+[chunk] up_to=1928440315904 U=168152963 H=153152869 walk=7566684623 fallback=0 exh=0 nonrep=0 blocks=52735 elapsed=682.4s
+[chunk] up_to=1932735283200 U=170023433 H=154817859 walk=7650329947 fallback=0 exh=0 nonrep=0 blocks=52991 elapsed=684.6s
+[chunk] up_to=1937030250496 U=171917196 H=156502002 walk=7734952074 fallback=0 exh=0 nonrep=0 blocks=53247 elapsed=686.9s
+[chunk] up_to=1941325217792 U=173825633 H=158199235 walk=7820345939 fallback=0 exh=0 nonrep=0 blocks=53503 elapsed=689.0s
+[chunk] up_to=1945620185088 U=175749641 H=159909240 walk=7906371797 fallback=0 exh=0 nonrep=0 blocks=53759 elapsed=691.2s
+[chunk] up_to=1949915152384 U=177685294 H=161629261 walk=7992846959 fallback=0 exh=0 nonrep=0 blocks=54015 elapsed=693.4s
+[chunk] up_to=1954210119680 U=179629775 H=163357563 walk=8079863691 fallback=0 exh=0 nonrep=0 blocks=54271 elapsed=695.6s
+[chunk] up_to=1958505086976 U=181602066 H=165108507 walk=8168166317 fallback=0 exh=0 nonrep=0 blocks=54527 elapsed=697.8s
+[chunk] up_to=1962800054272 U=183576987 H=166863184 walk=8256560808 fallback=0 exh=0 nonrep=0 blocks=54783 elapsed=700.0s
+[chunk] up_to=1967095021568 U=185584553 H=168643643 walk=8346553365 fallback=0 exh=0 nonrep=0 blocks=55039 elapsed=702.1s
+[chunk] up_to=1971389988864 U=187591333 H=170424799 walk=8436384343 fallback=0 exh=0 nonrep=0 blocks=55295 elapsed=705.2s
+[chunk] up_to=1975684956160 U=189623863 H=172227030 walk=8527200786 fallback=0 exh=0 nonrep=0 blocks=55551 elapsed=708.8s
+[chunk] up_to=1979979923456 U=191665533 H=174036961 walk=8618553068 fallback=0 exh=0 nonrep=0 blocks=55807 elapsed=711.7s
+[chunk] up_to=1984274890752 U=193718728 H=175856244 walk=8710492058 fallback=0 exh=0 nonrep=0 blocks=56063 elapsed=714.1s
+[chunk] up_to=1988569858048 U=195786518 H=177690038 walk=8803054529 fallback=0 exh=0 nonrep=0 blocks=56319 elapsed=716.1s
+[chunk] up_to=1992864825344 U=197869205 H=179536120 walk=8896299791 fallback=0 exh=0 nonrep=0 blocks=56575 elapsed=718.2s
+[chunk] up_to=1997159792640 U=199973738 H=181399626 walk=8990399260 fallback=0 exh=0 nonrep=0 blocks=56831 elapsed=720.2s
+[chunk] up_to=2000000000000 U=201377102 H=182641984 walk=9053151548 fallback=0 exh=0 nonrep=0 blocks=57001 elapsed=721.6s
+--- progress log (full) ---
+# census y=149 A=1043702750999 B=2000000000000 maxX=2000000000000 D=2^21 TBL=2^25 chunk=2^32
+1047972020224 U=154218 H=147281 walk=6963697 fallback=0 exh=0 nonrep=0 blocks=255 elapsed=3.5s maxT=9291625 maxTarg=1044293421121
+1052266987520 U=314584 H=300338 walk=14202222 fallback=0 exh=0 nonrep=0 blocks=511 elapsed=6.3s maxT=10547072 maxTarg=1048757918821
+1056561954816 U=476105 H=454218 walk=21495119 fallback=0 exh=0 nonrep=0 blocks=767 elapsed=9.6s maxT=11560280 maxTarg=1054845829769
+1060856922112 U=643195 H=613499 walk=29070230 fallback=0 exh=0 nonrep=0 blocks=1023 elapsed=12.4s maxT=11560280 maxTarg=1054845829769
+1065151889408 U=811315 H=773909 walk=36671598 fallback=0 exh=0 nonrep=0 blocks=1279 elapsed=15.6s maxT=11560280 maxTarg=1054845829769
+1069446856704 U=981398 H=936003 walk=44327084 fallback=0 exh=0 nonrep=0 blocks=1535 elapsed=18.3s maxT=11560280 maxTarg=1054845829769
+1073741824000 U=1157558 H=1103829 walk=52312473 fallback=0 exh=0 nonrep=0 blocks=1791 elapsed=21.5s maxT=12719751 maxTarg=1072868497031
+1078036791296 U=1335960 H=1273614 walk=60352002 fallback=0 exh=0 nonrep=0 blocks=2047 elapsed=24.5s maxT=12719751 maxTarg=1072868497031
+1082331758592 U=1518633 H=1447700 walk=68617985 fallback=0 exh=0 nonrep=0 blocks=2303 elapsed=27.9s maxT=12719751 maxTarg=1072868497031
+1086626725888 U=1703044 H=1623237 walk=76960898 fallback=0 exh=0 nonrep=0 blocks=2559 elapsed=31.5s maxT=12719751 maxTarg=1072868497031
+1090921693184 U=1891836 H=1802850 walk=85524416 fallback=0 exh=0 nonrep=0 blocks=2815 elapsed=35.3s maxT=13718971 maxTarg=1090650377071
+1095216660480 U=2083242 H=1984851 walk=94193458 fallback=0 exh=0 nonrep=0 blocks=3071 elapsed=38.4s maxT=13718971 maxTarg=1090650377071
+1099511627776 U=2280810 H=2172477 walk=103160360 fallback=0 exh=0 nonrep=0 blocks=3327 elapsed=41.4s maxT=13718971 maxTarg=1090650377071
+1103806595072 U=2480820 H=2362660 walk=112187729 fallback=0 exh=0 nonrep=0 blocks=3583 elapsed=44.4s maxT=13718971 maxTarg=1090650377071
+1108101562368 U=2683682 H=2555298 walk=121379426 fallback=0 exh=0 nonrep=0 blocks=3839 elapsed=48.1s maxT=13718971 maxTarg=1090650377071
+1112396529664 U=2891566 H=2752655 walk=130796777 fallback=0 exh=0 nonrep=0 blocks=4095 elapsed=50.9s maxT=13718971 maxTarg=1090650377071
+1116691496960 U=3101725 H=2952229 walk=140339184 fallback=0 exh=0 nonrep=0 blocks=4351 elapsed=53.9s maxT=13718971 maxTarg=1090650377071
+1120986464256 U=3317461 H=3156959 walk=150105581 fallback=0 exh=0 nonrep=0 blocks=4607 elapsed=57.2s maxT=13718971 maxTarg=1090650377071
+1125281431552 U=3535359 H=3363842 walk=159958621 fallback=0 exh=0 nonrep=0 blocks=4863 elapsed=60.5s maxT=13718971 maxTarg=1090650377071
+1129576398848 U=3755703 H=3572713 walk=169918270 fallback=0 exh=0 nonrep=0 blocks=5119 elapsed=63.6s maxT=13718971 maxTarg=1090650377071
+1133871366144 U=3981887 H=3787266 walk=180193001 fallback=0 exh=0 nonrep=0 blocks=5375 elapsed=67.0s maxT=13718971 maxTarg=1090650377071
+1138166333440 U=4212472 H=4005848 walk=190597229 fallback=0 exh=0 nonrep=0 blocks=5631 elapsed=70.2s maxT=13718971 maxTarg=1090650377071
+1142461300736 U=4447337 H=4228246 walk=201247813 fallback=0 exh=0 nonrep=0 blocks=5887 elapsed=73.7s maxT=13718971 maxTarg=1090650377071
+1146756268032 U=4686027 H=4454374 walk=212021457 fallback=0 exh=0 nonrep=0 blocks=6143 elapsed=77.2s maxT=13718971 maxTarg=1090650377071
+1151051235328 U=4926922 H=4682407 walk=222916127 fallback=0 exh=0 nonrep=0 blocks=6399 elapsed=80.1s maxT=13718971 maxTarg=1090650377071
+1155346202624 U=5171323 H=4913785 walk=233989765 fallback=0 exh=0 nonrep=0 blocks=6655 elapsed=84.0s maxT=13718971 maxTarg=1090650377071
+1159641169920 U=5422537 H=5151519 walk=245360578 fallback=0 exh=0 nonrep=0 blocks=6911 elapsed=87.5s maxT=13891150 maxTarg=1157599709677
+1163936137216 U=5676438 H=5391671 walk=256815302 fallback=0 exh=0 nonrep=0 blocks=7167 elapsed=91.8s maxT=13891150 maxTarg=1157599709677
+1168231104512 U=5935642 H=5636916 walk=268546432 fallback=0 exh=0 nonrep=0 blocks=7423 elapsed=95.7s maxT=13891150 maxTarg=1157599709677
+1172526071808 U=6198884 H=5885584 walk=280425358 fallback=0 exh=0 nonrep=0 blocks=7679 elapsed=99.9s maxT=13891150 maxTarg=1157599709677
+1176821039104 U=6467595 H=6139536 walk=292579144 fallback=0 exh=0 nonrep=0 blocks=7935 elapsed=103.5s maxT=13891150 maxTarg=1157599709677
+1181116006400 U=6738465 H=6395374 walk=304856462 fallback=0 exh=0 nonrep=0 blocks=8191 elapsed=106.1s maxT=13891150 maxTarg=1157599709677
+1185410973696 U=7013827 H=6655542 walk=317336075 fallback=0 exh=0 nonrep=0 blocks=8447 elapsed=109.6s maxT=13891150 maxTarg=1157599709677
+1189705940992 U=7297752 H=6923464 walk=330188097 fallback=0 exh=0 nonrep=0 blocks=8703 elapsed=112.9s maxT=16006965 maxTarg=1185666495493
+1194000908288 U=7581026 H=7190705 walk=342971583 fallback=0 exh=0 nonrep=0 blocks=8959 elapsed=116.5s maxT=16006965 maxTarg=1185666495493
+1198295875584 U=7868290 H=7461793 walk=355992073 fallback=0 exh=0 nonrep=0 blocks=9215 elapsed=120.2s maxT=16006965 maxTarg=1185666495493
+1202590842880 U=8163224 H=7739906 walk=369318390 fallback=0 exh=0 nonrep=0 blocks=9471 elapsed=123.1s maxT=16006965 maxTarg=1185666495493
+1206885810176 U=8462425 H=8021808 walk=382845858 fallback=0 exh=0 nonrep=0 blocks=9727 elapsed=126.5s maxT=16006965 maxTarg=1185666495493
+1211180777472 U=8766178 H=8308404 walk=396557804 fallback=0 exh=0 nonrep=0 blocks=9983 elapsed=129.9s maxT=16006965 maxTarg=1185666495493
+1215475744768 U=9073365 H=8597816 walk=410416421 fallback=0 exh=0 nonrep=0 blocks=10239 elapsed=133.4s maxT=16006965 maxTarg=1185666495493
+1219770712064 U=9386310 H=8892513 walk=424514112 fallback=0 exh=0 nonrep=0 blocks=10495 elapsed=138.3s maxT=16006965 maxTarg=1185666495493
+1224065679360 U=9703048 H=9190544 walk=438845812 fallback=0 exh=0 nonrep=0 blocks=10751 elapsed=141.6s maxT=16006965 maxTarg=1185666495493
+1228360646656 U=10027509 H=9495650 walk=453472442 fallback=0 exh=0 nonrep=0 blocks=11007 elapsed=144.5s maxT=16006965 maxTarg=1185666495493
+1232655613952 U=10357584 H=9806011 walk=468308313 fallback=0 exh=0 nonrep=0 blocks=11263 elapsed=148.0s maxT=16006965 maxTarg=1185666495493
+1236950581248 U=10689977 H=10118904 walk=483364578 fallback=0 exh=0 nonrep=0 blocks=11519 elapsed=151.7s maxT=16006965 maxTarg=1185666495493
+1241245548544 U=11027806 H=10436539 walk=498645882 fallback=0 exh=0 nonrep=0 blocks=11775 elapsed=154.9s maxT=16006965 maxTarg=1185666495493
+1245540515840 U=11371016 H=10759148 walk=514205354 fallback=0 exh=0 nonrep=0 blocks=12031 elapsed=158.5s maxT=16006965 maxTarg=1185666495493
+1249835483136 U=11720372 H=11087137 walk=530017878 fallback=0 exh=0 nonrep=0 blocks=12287 elapsed=161.7s maxT=16006965 maxTarg=1185666495493
+1254130450432 U=12073921 H=11419248 walk=546036038 fallback=0 exh=0 nonrep=0 blocks=12543 elapsed=165.0s maxT=16006965 maxTarg=1185666495493
+1258425417728 U=12432281 H=11755518 walk=562204177 fallback=0 exh=0 nonrep=0 blocks=12799 elapsed=167.9s maxT=16006965 maxTarg=1185666495493
+1262720385024 U=12796680 H=12097578 walk=578549629 fallback=0 exh=0 nonrep=0 blocks=13055 elapsed=172.0s maxT=16006965 maxTarg=1185666495493
+1267015352320 U=13165743 H=12443764 walk=595248574 fallback=0 exh=0 nonrep=0 blocks=13311 elapsed=175.4s maxT=16006965 maxTarg=1185666495493
+1271310319616 U=13539794 H=12794826 walk=612171540 fallback=0 exh=0 nonrep=0 blocks=13567 elapsed=178.9s maxT=16006965 maxTarg=1185666495493
+1275605286912 U=13920573 H=13151764 walk=629386693 fallback=0 exh=0 nonrep=0 blocks=13823 elapsed=182.4s maxT=16006965 maxTarg=1185666495493
+1279900254208 U=14305798 H=13512984 walk=646770875 fallback=0 exh=0 nonrep=0 blocks=14079 elapsed=185.7s maxT=16006965 maxTarg=1185666495493
+1284195221504 U=14694731 H=13877514 walk=664331577 fallback=0 exh=0 nonrep=0 blocks=14335 elapsed=189.0s maxT=16006965 maxTarg=1185666495493
+1288490188800 U=15095340 H=14252765 walk=682493434 fallback=0 exh=0 nonrep=0 blocks=14591 elapsed=192.5s maxT=16006965 maxTarg=1185666495493
+1292785156096 U=15499220 H=14630711 walk=700724010 fallback=0 exh=0 nonrep=0 blocks=14847 elapsed=195.7s maxT=16006965 maxTarg=1185666495493
+1297080123392 U=15906762 H=15012069 walk=719101621 fallback=0 exh=0 nonrep=0 blocks=15103 elapsed=198.9s maxT=17081617 maxTarg=1293418805933
+1301375090688 U=16319218 H=15397926 walk=737737529 fallback=0 exh=0 nonrep=0 blocks=15359 elapsed=202.7s maxT=17081617 maxTarg=1293418805933
+1305670057984 U=16738104 H=15789487 walk=756684000 fallback=0 exh=0 nonrep=0 blocks=15615 elapsed=205.8s maxT=17081617 maxTarg=1293418805933
+1309965025280 U=17163751 H=16187779 walk=775942020 fallback=0 exh=0 nonrep=0 blocks=15871 elapsed=209.3s maxT=17081617 maxTarg=1293418805933
+1314259992576 U=17594570 H=16590696 walk=795416740 fallback=0 exh=0 nonrep=0 blocks=16127 elapsed=212.7s maxT=17081617 maxTarg=1293418805933
+1318554959872 U=18031802 H=16999626 walk=815180209 fallback=0 exh=0 nonrep=0 blocks=16383 elapsed=216.5s maxT=17081617 maxTarg=1293418805933
+1322849927168 U=18473856 H=17412488 walk=835202926 fallback=0 exh=0 nonrep=0 blocks=16639 elapsed=220.0s maxT=17081617 maxTarg=1293418805933
+1327144894464 U=18922785 H=17831658 walk=855561302 fallback=0 exh=0 nonrep=0 blocks=16895 elapsed=223.5s maxT=17081617 maxTarg=1293418805933
+1331439861760 U=19379634 H=18258089 walk=876227992 fallback=0 exh=0 nonrep=0 blocks=17151 elapsed=227.6s maxT=17081617 maxTarg=1293418805933
+1335734829056 U=19844391 H=18691581 walk=897155888 fallback=0 exh=0 nonrep=0 blocks=17407 elapsed=230.9s maxT=17081617 maxTarg=1293418805933
+1340029796352 U=20312358 H=19128325 walk=918314338 fallback=0 exh=0 nonrep=0 blocks=17663 elapsed=234.6s maxT=17081617 maxTarg=1293418805933
+1344324763648 U=20788310 H=19572332 walk=939888171 fallback=0 exh=0 nonrep=0 blocks=17919 elapsed=238.6s maxT=17081617 maxTarg=1293418805933
+1348619730944 U=21268476 H=20019912 walk=961582948 fallback=0 exh=0 nonrep=0 blocks=18175 elapsed=242.3s maxT=17081617 maxTarg=1293418805933
+1352914698240 U=21757852 H=20475986 walk=983698255 fallback=0 exh=0 nonrep=0 blocks=18431 elapsed=246.1s maxT=17081617 maxTarg=1293418805933
+1357209665536 U=22247997 H=20932639 walk=1005895004 fallback=0 exh=0 nonrep=0 blocks=18687 elapsed=250.6s maxT=17081617 maxTarg=1293418805933
+1361504632832 U=22749934 H=21399952 walk=1028562715 fallback=0 exh=0 nonrep=0 blocks=18943 elapsed=254.2s maxT=17081617 maxTarg=1293418805933
+1365799600128 U=23255670 H=21870946 walk=1051517114 fallback=0 exh=0 nonrep=0 blocks=19199 elapsed=257.5s maxT=17081617 maxTarg=1293418805933
+1370094567424 U=23772878 H=22352177 walk=1074882630 fallback=0 exh=0 nonrep=0 blocks=19455 elapsed=261.0s maxT=17081617 maxTarg=1293418805933
+1374389534720 U=24294487 H=22837148 walk=1098414199 fallback=0 exh=0 nonrep=0 blocks=19711 elapsed=264.6s maxT=17081617 maxTarg=1293418805933
+1378684502016 U=24822048 H=23327740 walk=1122209381 fallback=0 exh=0 nonrep=0 blocks=19967 elapsed=267.9s maxT=17081617 maxTarg=1293418805933
+1382979469312 U=25354507 H=23822594 walk=1146282945 fallback=0 exh=0 nonrep=0 blocks=20223 elapsed=271.8s maxT=17081617 maxTarg=1293418805933
+1387274436608 U=25896148 H=24325907 walk=1170688013 fallback=0 exh=0 nonrep=0 blocks=20479 elapsed=275.4s maxT=17081617 maxTarg=1293418805933
+1391569403904 U=26447052 H=24837496 walk=1195539828 fallback=0 exh=0 nonrep=0 blocks=20735 elapsed=278.6s maxT=17081617 maxTarg=1293418805933
+1395864371200 U=27000448 H=25351612 walk=1220587078 fallback=0 exh=0 nonrep=0 blocks=20991 elapsed=281.8s maxT=17081617 maxTarg=1293418805933
+1400159338496 U=27559622 H=25870593 walk=1245816526 fallback=0 exh=0 nonrep=0 blocks=21247 elapsed=284.8s maxT=17081617 maxTarg=1293418805933
+1404454305792 U=28130714 H=26400541 walk=1271609879 fallback=0 exh=0 nonrep=0 blocks=21503 elapsed=288.3s maxT=17081617 maxTarg=1293418805933
+1408749273088 U=28706748 H=26934883 walk=1297668168 fallback=0 exh=0 nonrep=0 blocks=21759 elapsed=291.6s maxT=17081617 maxTarg=1293418805933
+1413044240384 U=29284579 H=27470531 walk=1323690486 fallback=0 exh=0 nonrep=0 blocks=22015 elapsed=294.4s maxT=17081617 maxTarg=1293418805933
+1417339207680 U=29876963 H=28019649 walk=1350508338 fallback=0 exh=0 nonrep=0 blocks=22271 elapsed=297.4s maxT=17081617 maxTarg=1293418805933
+1421634174976 U=30471530 H=28570946 walk=1377372473 fallback=0 exh=0 nonrep=0 blocks=22527 elapsed=300.4s maxT=17081617 maxTarg=1293418805933
+1425929142272 U=31074690 H=29129605 walk=1404646865 fallback=0 exh=0 nonrep=0 blocks=22783 elapsed=303.4s maxT=17736187 maxTarg=1424527782047
+1430224109568 U=31688992 H=29698548 walk=1432404893 fallback=0 exh=0 nonrep=0 blocks=23039 elapsed=306.4s maxT=17736187 maxTarg=1424527782047
+1434519076864 U=32302491 H=30267020 walk=1460121990 fallback=0 exh=0 nonrep=0 blocks=23295 elapsed=309.1s maxT=17736187 maxTarg=1424527782047
+1438814044160 U=32926112 H=30844034 walk=1488276756 fallback=0 exh=0 nonrep=0 blocks=23551 elapsed=311.7s maxT=17736187 maxTarg=1424527782047
+1443109011456 U=33562435 H=31432242 walk=1517021697 fallback=0 exh=0 nonrep=0 blocks=23807 elapsed=314.9s maxT=17736187 maxTarg=1424527782047
+1447403978752 U=34207510 H=32028626 walk=1546212465 fallback=0 exh=0 nonrep=0 blocks=24063 elapsed=317.7s maxT=17736187 maxTarg=1424527782047
+1451698946048 U=34860174 H=32632087 walk=1575601481 fallback=0 exh=0 nonrep=0 blocks=24319 elapsed=320.4s maxT=17736187 maxTarg=1424527782047
+1455993913344 U=35517134 H=33239121 walk=1605288887 fallback=0 exh=0 nonrep=0 blocks=24575 elapsed=323.2s maxT=21638155 maxTarg=1455776535019
+1460288880640 U=36184699 H=33855840 walk=1635415606 fallback=0 exh=0 nonrep=0 blocks=24831 elapsed=326.0s maxT=21638155 maxTarg=1455776535019
+1464583847936 U=36854137 H=34474010 walk=1665552150 fallback=0 exh=0 nonrep=0 blocks=25087 elapsed=328.8s maxT=21638155 maxTarg=1455776535019
+1468878815232 U=37532642 H=35100111 walk=1696128723 fallback=0 exh=0 nonrep=0 blocks=25343 elapsed=331.7s maxT=21638155 maxTarg=1455776535019
+1473173782528 U=38222195 H=35736517 walk=1727287670 fallback=0 exh=0 nonrep=0 blocks=25599 elapsed=334.5s maxT=21638155 maxTarg=1455776535019
+1477468749824 U=38916294 H=36377041 walk=1758671422 fallback=0 exh=0 nonrep=0 blocks=25855 elapsed=337.4s maxT=21638155 maxTarg=1455776535019
+1481763717120 U=39621920 H=37027347 walk=1790544399 fallback=0 exh=0 nonrep=0 blocks=26111 elapsed=340.0s maxT=21638155 maxTarg=1455776535019
+1486058684416 U=40338396 H=37687973 walk=1822830848 fallback=0 exh=0 nonrep=0 blocks=26367 elapsed=342.6s maxT=21638155 maxTarg=1455776535019
+1490353651712 U=41052735 H=38346540 walk=1855115339 fallback=0 exh=0 nonrep=0 blocks=26623 elapsed=345.3s maxT=21638155 maxTarg=1455776535019
+1494648619008 U=41781753 H=39018357 walk=1888002296 fallback=0 exh=0 nonrep=0 blocks=26879 elapsed=348.0s maxT=21638155 maxTarg=1455776535019
+1498943586304 U=42521017 H=39699378 walk=1921370170 fallback=0 exh=0 nonrep=0 blocks=27135 elapsed=351.2s maxT=21638155 maxTarg=1455776535019
+1503238553600 U=43261912 H=40381361 walk=1954777242 fallback=0 exh=0 nonrep=0 blocks=27391 elapsed=354.7s maxT=21638155 maxTarg=1455776535019
+1507533520896 U=44020034 H=41079187 walk=1988980157 fallback=0 exh=0 nonrep=0 blocks=27647 elapsed=358.0s maxT=21638155 maxTarg=1455776535019
+1511828488192 U=44781963 H=41780178 walk=2023381103 fallback=0 exh=0 nonrep=0 blocks=27903 elapsed=361.3s maxT=21638155 maxTarg=1455776535019
+1516123455488 U=45558285 H=42493939 walk=2058480616 fallback=0 exh=0 nonrep=0 blocks=28159 elapsed=364.5s maxT=21638155 maxTarg=1455776535019
+1520418422784 U=46342586 H=43215385 walk=2093822482 fallback=0 exh=0 nonrep=0 blocks=28415 elapsed=367.5s maxT=21638155 maxTarg=1455776535019
+1524713390080 U=47125745 H=43935261 walk=2129212703 fallback=0 exh=0 nonrep=0 blocks=28671 elapsed=370.8s maxT=21638155 maxTarg=1455776535019
+1529008357376 U=47921432 H=44666403 walk=2165077186 fallback=0 exh=0 nonrep=0 blocks=28927 elapsed=374.2s maxT=21638155 maxTarg=1455776535019
+1533303324672 U=48731928 H=45410300 walk=2201556636 fallback=0 exh=0 nonrep=0 blocks=29183 elapsed=377.8s maxT=21638155 maxTarg=1455776535019
+1537598291968 U=49542225 H=46154376 walk=2238144876 fallback=0 exh=0 nonrep=0 blocks=29439 elapsed=381.6s maxT=21638155 maxTarg=1455776535019
+1541893259264 U=50364844 H=46909471 walk=2275287526 fallback=0 exh=0 nonrep=0 blocks=29695 elapsed=385.4s maxT=21638155 maxTarg=1455776535019
+1546188226560 U=51201945 H=47677577 walk=2313130565 fallback=0 exh=0 nonrep=0 blocks=29951 elapsed=389.5s maxT=21764666 maxTarg=1544904080327
+1550483193856 U=52044133 H=48449958 walk=2351068893 fallback=0 exh=0 nonrep=0 blocks=30207 elapsed=393.7s maxT=21764666 maxTarg=1544904080327
+1554778161152 U=52892181 H=49227472 walk=2389323923 fallback=0 exh=0 nonrep=0 blocks=30463 elapsed=397.7s maxT=21764666 maxTarg=1544904080327
+1559073128448 U=53748687 H=50012534 walk=2427864800 fallback=0 exh=0 nonrep=0 blocks=30719 elapsed=401.8s maxT=21764666 maxTarg=1544904080327
+1563368095744 U=54612558 H=50804697 walk=2466870592 fallback=0 exh=0 nonrep=0 blocks=30975 elapsed=405.8s maxT=21764666 maxTarg=1544904080327
+1567663063040 U=55490482 H=51609018 walk=2506432843 fallback=0 exh=0 nonrep=0 blocks=31231 elapsed=409.8s maxT=21764666 maxTarg=1544904080327
+1571958030336 U=56374164 H=52418153 walk=2546321798 fallback=0 exh=0 nonrep=0 blocks=31487 elapsed=414.2s maxT=21764666 maxTarg=1544904080327
+1576252997632 U=57273744 H=53241077 walk=2586900494 fallback=0 exh=0 nonrep=0 blocks=31743 elapsed=419.0s maxT=21764666 maxTarg=1544904080327
+1580547964928 U=58180675 H=54070302 walk=2627791271 fallback=0 exh=0 nonrep=0 blocks=31999 elapsed=423.2s maxT=21764666 maxTarg=1544904080327
+1584842932224 U=59097744 H=54909050 walk=2669114507 fallback=0 exh=0 nonrep=0 blocks=32255 elapsed=428.1s maxT=21764666 maxTarg=1544904080327
+1589137899520 U=60025973 H=55757391 walk=2710865464 fallback=0 exh=0 nonrep=0 blocks=32511 elapsed=432.1s maxT=21764666 maxTarg=1544904080327
+1593432866816 U=60961755 H=56612870 walk=2753107636 fallback=0 exh=0 nonrep=0 blocks=32767 elapsed=435.7s maxT=21764666 maxTarg=1544904080327
+1597727834112 U=61905582 H=57475896 walk=2795671803 fallback=0 exh=0 nonrep=0 blocks=33023 elapsed=439.2s maxT=21764666 maxTarg=1544904080327
+1602022801408 U=62860327 H=58347944 walk=2838784896 fallback=0 exh=0 nonrep=0 blocks=33279 elapsed=443.0s maxT=21764666 maxTarg=1544904080327
+1606317768704 U=63822267 H=59226154 walk=2882098488 fallback=0 exh=0 nonrep=0 blocks=33535 elapsed=446.8s maxT=21764666 maxTarg=1544904080327
+1610612736000 U=64794638 H=60114335 walk=2925881215 fallback=0 exh=0 nonrep=0 blocks=33791 elapsed=450.7s maxT=21764666 maxTarg=1544904080327
+1614907703296 U=65782273 H=61015276 walk=2970404583 fallback=0 exh=0 nonrep=0 blocks=34047 elapsed=454.3s maxT=21764666 maxTarg=1544904080327
+1619202670592 U=66772552 H=61918531 walk=3015035547 fallback=0 exh=0 nonrep=0 blocks=34303 elapsed=457.9s maxT=21764666 maxTarg=1544904080327
+1623497637888 U=67776856 H=62834217 walk=3060198795 fallback=0 exh=0 nonrep=0 blocks=34559 elapsed=461.6s maxT=21764666 maxTarg=1544904080327
+1627792605184 U=68792026 H=63759596 walk=3105853920 fallback=0 exh=0 nonrep=0 blocks=34815 elapsed=465.1s maxT=21764666 maxTarg=1544904080327
+1632087572480 U=69815254 H=64691338 walk=3151994267 fallback=0 exh=0 nonrep=0 blocks=35071 elapsed=468.9s maxT=21764666 maxTarg=1544904080327
+1636382539776 U=70846502 H=65631138 walk=3198448676 fallback=0 exh=0 nonrep=0 blocks=35327 elapsed=472.5s maxT=21764666 maxTarg=1544904080327
+1640677507072 U=71886168 H=66577525 walk=3245186897 fallback=0 exh=0 nonrep=0 blocks=35583 elapsed=476.4s maxT=21764666 maxTarg=1544904080327
+1644972474368 U=72938780 H=67536254 walk=3292623469 fallback=0 exh=0 nonrep=0 blocks=35839 elapsed=479.9s maxT=21764666 maxTarg=1544904080327
+1649267441664 U=73999975 H=68502042 walk=3340300906 fallback=0 exh=0 nonrep=0 blocks=36095 elapsed=483.6s maxT=21764666 maxTarg=1544904080327
+1653562408960 U=75077457 H=69481907 walk=3388770815 fallback=0 exh=0 nonrep=0 blocks=36351 elapsed=487.1s maxT=21764666 maxTarg=1544904080327
+1657857376256 U=76163177 H=70469608 walk=3437764259 fallback=0 exh=0 nonrep=0 blocks=36607 elapsed=491.1s maxT=21764666 maxTarg=1544904080327
+1662152343552 U=77263613 H=71470064 walk=3487418961 fallback=0 exh=0 nonrep=0 blocks=36863 elapsed=495.0s maxT=21764666 maxTarg=1544904080327
+1666447310848 U=78371168 H=72476426 walk=3537216757 fallback=0 exh=0 nonrep=0 blocks=37119 elapsed=498.9s maxT=21764666 maxTarg=1544904080327
+1670742278144 U=79485257 H=73488413 walk=3587352024 fallback=0 exh=0 nonrep=0 blocks=37375 elapsed=502.7s maxT=21764666 maxTarg=1544904080327
+1675037245440 U=80611619 H=74511325 walk=3637984771 fallback=0 exh=0 nonrep=0 blocks=37631 elapsed=506.5s maxT=21764666 maxTarg=1544904080327
+1679332212736 U=81747086 H=75542237 walk=3689108554 fallback=0 exh=0 nonrep=0 blocks=37887 elapsed=510.1s maxT=21764666 maxTarg=1544904080327
+1683627180032 U=82893002 H=76582794 walk=3740634216 fallback=0 exh=0 nonrep=0 blocks=38143 elapsed=513.5s maxT=22924748 maxTarg=1680550765181
+1687922147328 U=84054204 H=77635854 walk=3792902077 fallback=0 exh=0 nonrep=0 blocks=38399 elapsed=517.2s maxT=22924748 maxTarg=1680550765181
+1692217114624 U=85224180 H=78697492 walk=3845472399 fallback=0 exh=0 nonrep=0 blocks=38655 elapsed=521.0s maxT=22924748 maxTarg=1680550765181
+1696512081920 U=86397088 H=79761499 walk=3898310413 fallback=0 exh=0 nonrep=0 blocks=38911 elapsed=524.7s maxT=23945883 maxTarg=1692331434187
+1700807049216 U=87590046 H=80842554 walk=3951947831 fallback=0 exh=0 nonrep=0 blocks=39167 elapsed=527.9s maxT=23945883 maxTarg=1692331434187
+1705102016512 U=88790795 H=81930400 walk=4005908947 fallback=0 exh=0 nonrep=0 blocks=39423 elapsed=531.1s maxT=23945883 maxTarg=1692331434187
+1709396983808 U=90006376 H=83031107 walk=4060624583 fallback=0 exh=0 nonrep=0 blocks=39679 elapsed=534.4s maxT=23945883 maxTarg=1692331434187
+1713691951104 U=91229840 H=84138212 walk=4115676499 fallback=0 exh=0 nonrep=0 blocks=39935 elapsed=538.1s maxT=23945883 maxTarg=1692331434187
+1717986918400 U=92462138 H=85254596 walk=4171041649 fallback=0 exh=0 nonrep=0 blocks=40191 elapsed=541.6s maxT=23945883 maxTarg=1692331434187
+1722281885696 U=93718775 H=86391699 walk=4227583724 fallback=0 exh=0 nonrep=0 blocks=40447 elapsed=545.0s maxT=23945883 maxTarg=1692331434187
+1726576852992 U=94975265 H=87528167 walk=4284088005 fallback=0 exh=0 nonrep=0 blocks=40703 elapsed=548.3s maxT=23945883 maxTarg=1692331434187
+1730871820288 U=96247929 H=88678535 walk=4341130316 fallback=0 exh=0 nonrep=0 blocks=40959 elapsed=551.6s maxT=23945883 maxTarg=1692331434187
+1735166787584 U=97521476 H=89830463 walk=4398291553 fallback=0 exh=0 nonrep=0 blocks=41215 elapsed=554.8s maxT=23945883 maxTarg=1692331434187
+1739461754880 U=98817464 H=91002149 walk=4456595040 fallback=0 exh=0 nonrep=0 blocks=41471 elapsed=558.2s maxT=23945883 maxTarg=1692331434187
+1743756722176 U=100112945 H=92172839 walk=4514832810 fallback=0 exh=0 nonrep=0 blocks=41727 elapsed=561.7s maxT=23945883 maxTarg=1692331434187
+1748051689472 U=101437029 H=93368703 walk=4574356912 fallback=0 exh=0 nonrep=0 blocks=41983 elapsed=564.9s maxT=23945883 maxTarg=1692331434187
+1752346656768 U=102760618 H=94563443 walk=4633768206 fallback=0 exh=0 nonrep=0 blocks=42239 elapsed=568.1s maxT=23945883 maxTarg=1692331434187
+1756641624064 U=104108741 H=95780549 walk=4694474610 fallback=0 exh=0 nonrep=0 blocks=42495 elapsed=571.3s maxT=23945883 maxTarg=1692331434187
+1760936591360 U=105461271 H=97000849 walk=4755257448 fallback=0 exh=0 nonrep=0 blocks=42751 elapsed=574.4s maxT=23945883 maxTarg=1692331434187
+1765231558656 U=106827069 H=98231964 walk=4816691881 fallback=0 exh=0 nonrep=0 blocks=43007 elapsed=577.7s maxT=23945883 maxTarg=1692331434187
+1769526525952 U=108205356 H=99473486 walk=4878583698 fallback=0 exh=0 nonrep=0 blocks=43263 elapsed=581.0s maxT=23945883 maxTarg=1692331434187
+1773821493248 U=109602960 H=100732792 walk=4941325646 fallback=0 exh=0 nonrep=0 blocks=43519 elapsed=584.2s maxT=23945883 maxTarg=1692331434187
+1778116460544 U=110998677 H=101990378 walk=5004012193 fallback=0 exh=0 nonrep=0 blocks=43775 elapsed=587.4s maxT=23945883 maxTarg=1692331434187
+1782411427840 U=112416297 H=103266476 walk=5067552345 fallback=0 exh=0 nonrep=0 blocks=44031 elapsed=590.6s maxT=23945883 maxTarg=1692331434187
+1786706395136 U=113839890 H=104548252 walk=5131405943 fallback=0 exh=0 nonrep=0 blocks=44287 elapsed=594.4s maxT=23945883 maxTarg=1692331434187
+1791001362432 U=115277975 H=105842999 walk=5196049214 fallback=0 exh=0 nonrep=0 blocks=44543 elapsed=597.8s maxT=23945883 maxTarg=1692331434187
+1795296329728 U=116727283 H=107147113 walk=5261130129 fallback=0 exh=0 nonrep=0 blocks=44799 elapsed=601.5s maxT=23945883 maxTarg=1692331434187
+1799591297024 U=118189238 H=108462295 walk=5326917416 fallback=0 exh=0 nonrep=0 blocks=45055 elapsed=604.4s maxT=23945883 maxTarg=1692331434187
+1803886264320 U=119666216 H=109789797 walk=5393146117 fallback=0 exh=0 nonrep=0 blocks=45311 elapsed=607.4s maxT=23945883 maxTarg=1692331434187
+1808181231616 U=121146115 H=111119393 walk=5459498480 fallback=0 exh=0 nonrep=0 blocks=45567 elapsed=610.2s maxT=23945883 maxTarg=1692331434187
+1812476198912 U=122647552 H=112468137 walk=5526931786 fallback=0 exh=0 nonrep=0 blocks=45823 elapsed=612.9s maxT=23945883 maxTarg=1692331434187
+1816771166208 U=124159457 H=113826409 walk=5594856907 fallback=0 exh=0 nonrep=0 blocks=46079 elapsed=615.5s maxT=23945883 maxTarg=1692331434187
+1821066133504 U=125684548 H=115196095 walk=5663356003 fallback=0 exh=0 nonrep=0 blocks=46335 elapsed=618.1s maxT=23945883 maxTarg=1692331434187
+1825361100800 U=127225965 H=116579891 walk=5732471969 fallback=0 exh=0 nonrep=0 blocks=46591 elapsed=621.1s maxT=23945883 maxTarg=1692331434187
+1829656068096 U=128778489 H=117972196 walk=5802004113 fallback=0 exh=0 nonrep=0 blocks=46847 elapsed=624.1s maxT=23945883 maxTarg=1692331434187
+1833951035392 U=130334488 H=119368147 walk=5871779893 fallback=0 exh=0 nonrep=0 blocks=47103 elapsed=626.5s maxT=23945883 maxTarg=1692331434187
+1838246002688 U=131916003 H=120785485 walk=5942636268 fallback=0 exh=0 nonrep=0 blocks=47359 elapsed=629.1s maxT=23945883 maxTarg=1692331434187
+1842540969984 U=133508636 H=122212715 walk=6014032622 fallback=0 exh=0 nonrep=0 blocks=47615 elapsed=631.7s maxT=23945883 maxTarg=1692331434187
+1846835937280 U=135116077 H=123653131 walk=6086129431 fallback=0 exh=0 nonrep=0 blocks=47871 elapsed=634.6s maxT=23945883 maxTarg=1692331434187
+1851130904576 U=136730001 H=125099087 walk=6158469988 fallback=0 exh=0 nonrep=0 blocks=48127 elapsed=637.4s maxT=23945883 maxTarg=1692331434187
+1855425871872 U=138364471 H=126562109 walk=6231658937 fallback=0 exh=0 nonrep=0 blocks=48383 elapsed=640.3s maxT=25428528 maxTarg=1851226018921
+1859720839168 U=140007662 H=128032738 walk=6305465263 fallback=0 exh=0 nonrep=0 blocks=48639 elapsed=643.2s maxT=25428528 maxTarg=1851226018921
+1864015806464 U=141663866 H=129515053 walk=6379771605 fallback=0 exh=0 nonrep=0 blocks=48895 elapsed=645.8s maxT=25428528 maxTarg=1851226018921
+1868310773760 U=143337595 H=131011148 walk=6454640719 fallback=0 exh=0 nonrep=0 blocks=49151 elapsed=648.4s maxT=25428528 maxTarg=1851226018921
+1872605741056 U=145022682 H=132518334 walk=6530259597 fallback=0 exh=0 nonrep=0 blocks=49407 elapsed=651.1s maxT=25428528 maxTarg=1851226018921
+1876900708352 U=146721718 H=134037276 walk=6606462252 fallback=0 exh=0 nonrep=0 blocks=49663 elapsed=653.7s maxT=25428528 maxTarg=1851226018921
+1881195675648 U=148432882 H=135565988 walk=6683147562 fallback=0 exh=0 nonrep=0 blocks=49919 elapsed=656.5s maxT=25428528 maxTarg=1851226018921
+1885490642944 U=150145199 H=137095364 walk=6759814404 fallback=0 exh=0 nonrep=0 blocks=50175 elapsed=659.2s maxT=25428528 maxTarg=1851226018921
+1889785610240 U=151883832 H=138649110 walk=6837834163 fallback=0 exh=0 nonrep=0 blocks=50431 elapsed=661.7s maxT=25428528 maxTarg=1851226018921
+1894080577536 U=153626479 H=140203790 walk=6915802756 fallback=0 exh=0 nonrep=0 blocks=50687 elapsed=664.2s maxT=25428528 maxTarg=1851226018921
+1898375544832 U=155393881 H=141781151 walk=6994975918 fallback=0 exh=0 nonrep=0 blocks=50943 elapsed=666.5s maxT=25428528 maxTarg=1851226018921
+1902670512128 U=157172293 H=143368547 walk=7074666899 fallback=0 exh=0 nonrep=0 blocks=51199 elapsed=668.8s maxT=25428528 maxTarg=1851226018921
+1906965479424 U=158962332 H=144964430 walk=7154898302 fallback=0 exh=0 nonrep=0 blocks=51455 elapsed=671.1s maxT=25428528 maxTarg=1851226018921
+1911260446720 U=160759711 H=146567947 walk=7235393285 fallback=0 exh=0 nonrep=0 blocks=51711 elapsed=673.4s maxT=25428528 maxTarg=1851226018921
+1915555414016 U=162581959 H=148192442 walk=7317173528 fallback=0 exh=0 nonrep=0 blocks=51967 elapsed=675.7s maxT=25428528 maxTarg=1851226018921
+1919850381312 U=164431078 H=149839702 walk=7399985404 fallback=0 exh=0 nonrep=0 blocks=52223 elapsed=677.9s maxT=25428528 maxTarg=1851226018921
+1924145348608 U=166289211 H=151494011 walk=7483260001 fallback=0 exh=0 nonrep=0 blocks=52479 elapsed=680.1s maxT=25428528 maxTarg=1851226018921
+1928440315904 U=168152963 H=153152869 walk=7566684623 fallback=0 exh=0 nonrep=0 blocks=52735 elapsed=682.4s maxT=25428528 maxTarg=1851226018921
+1932735283200 U=170023433 H=154817859 walk=7650329947 fallback=0 exh=0 nonrep=0 blocks=52991 elapsed=684.6s maxT=25428528 maxTarg=1851226018921
+1937030250496 U=171917196 H=156502002 walk=7734952074 fallback=0 exh=0 nonrep=0 blocks=53247 elapsed=686.9s maxT=25428528 maxTarg=1851226018921
+1941325217792 U=173825633 H=158199235 walk=7820345939 fallback=0 exh=0 nonrep=0 blocks=53503 elapsed=689.0s maxT=25428528 maxTarg=1851226018921
+1945620185088 U=175749641 H=159909240 walk=7906371797 fallback=0 exh=0 nonrep=0 blocks=53759 elapsed=691.2s maxT=25428528 maxTarg=1851226018921
+1949915152384 U=177685294 H=161629261 walk=7992846959 fallback=0 exh=0 nonrep=0 blocks=54015 elapsed=693.4s maxT=25428528 maxTarg=1851226018921
+1954210119680 U=179629775 H=163357563 walk=8079863691 fallback=0 exh=0 nonrep=0 blocks=54271 elapsed=695.6s maxT=25428528 maxTarg=1851226018921
+1958505086976 U=181602066 H=165108507 walk=8168166317 fallback=0 exh=0 nonrep=0 blocks=54527 elapsed=697.8s maxT=25428528 maxTarg=1851226018921
+1962800054272 U=183576987 H=166863184 walk=8256560808 fallback=0 exh=0 nonrep=0 blocks=54783 elapsed=700.0s maxT=26666464 maxTarg=1961685240079
+1967095021568 U=185584553 H=168643643 walk=8346553365 fallback=0 exh=0 nonrep=0 blocks=55039 elapsed=702.1s maxT=26666464 maxTarg=1961685240079
+1971389988864 U=187591333 H=170424799 walk=8436384343 fallback=0 exh=0 nonrep=0 blocks=55295 elapsed=705.2s maxT=27265161 maxTarg=1969204165241
+1975684956160 U=189623863 H=172227030 walk=8527200786 fallback=0 exh=0 nonrep=0 blocks=55551 elapsed=708.8s maxT=27265161 maxTarg=1969204165241
+1979979923456 U=191665533 H=174036961 walk=8618553068 fallback=0 exh=0 nonrep=0 blocks=55807 elapsed=711.7s maxT=27265161 maxTarg=1969204165241
+1984274890752 U=193718728 H=175856244 walk=8710492058 fallback=0 exh=0 nonrep=0 blocks=56063 elapsed=714.1s maxT=27265161 maxTarg=1969204165241
+1988569858048 U=195786518 H=177690038 walk=8803054529 fallback=0 exh=0 nonrep=0 blocks=56319 elapsed=716.1s maxT=27265161 maxTarg=1969204165241
+1992864825344 U=197869205 H=179536120 walk=8896299791 fallback=0 exh=0 nonrep=0 blocks=56575 elapsed=718.2s maxT=27971629 maxTarg=1989643931629
+1997159792640 U=199973738 H=181399626 walk=8990399260 fallback=0 exh=0 nonrep=0 blocks=56831 elapsed=720.2s maxT=27971629 maxTarg=1989643931629
+2000000000000 U=201377102 H=182641984 walk=9053151548 fallback=0 exh=0 nonrep=0 blocks=57001 elapsed=721.6s maxT=27971629 maxTarg=1989643931629

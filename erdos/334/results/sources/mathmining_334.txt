@@ -1,0 +1,6 @@
+mathmining.xyz snapshot 2026-12-25 (root HTML)
+RAW rows total: 1712
+RAW rows for problem 334:
+axuvqc|334|2026-12-23|jartox11|PARTIAL|PARTIAL
+NOORIG contains key '334': False
+NOORIG is a slug->reason JSON object; problem 334 row slug axuvqc not present in NOORIG.

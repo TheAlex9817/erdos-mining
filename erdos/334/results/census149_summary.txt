@@ -1,0 +1,3 @@
+census_result y=149 A=1043702750999 B=2000000000000 maxX=2000000000000 Dbits=21 TBLbits=25 chunkbits=32
+blocks=57001 U=201377102 H=182641984 walk=9053151548 fallback=0 exhaustive_visited=0 nonrep_count=0
+processed_up_to=2000000000000 elapsed=721.60s max_t_min=27971629 max_t_arg=1989643931629

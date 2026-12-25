@@ -1,0 +1,54 @@
+ 
+ Erdős Problem #334: Sums of two smooth numbers — working report 
+ Erdős Problem a Day the open tracker 
+ ☰ 
+ Board Guide Submit Submissions Our attempts About 
+ Our attempts / #334 / working report 
+ ERDőS #334 · PARTIAL 
+ Community database OPEN as of 2025-08-31 tags number theory problem page · erdosproblems.com/334 
+ Erdős problem #334 — live-page audit, exact finite certificate, and obstruction 
+ Date of audit: 2026-07-28 UTC. 
+ Claim labels used below: 
+ (a) elementary-rigorous : a complete argument is given here and uses only 
+ elementary facts. 
+ (b) rigorous-modulo-named-theorem : the deduction is complete once the 
+ explicitly named theorem is accepted. 
+ (c) plausible/structural-unverified : heuristic or literature-search 
+ diagnosis, not a theorem. 
+ (d) computational-only : exact finite computation, reproducible by the 
+ standalone checker, but not promoted to an asymptotic theorem. 
+ 0. Status check 
+ Before any mathematics, this run (July 2026) checked the problem's status against erdosproblems.com/334 , where the problem statement lives, and found nothing that stopped it. Our record of the problem, with the statement as formalised by Formal Conjectures where one exists, is at /problem/334 . 
+ 1. Precise normalization 
+ Let $P^+(m)$ be the greatest prime factor of $m>1$, and set $P^+(1)=1$. The original Erdős source and the page-linked OEIS entry use positive summands, so for $n\geq2$ define 
+ \[
+ F(n):=\min_{1\leq a<n}
+ \max\!\bigl(P^+(a),P^+(n-a)\bigr).
+\] 
+ This is the pointwise best version of the page's $f(n)$. Also define 
+ \[
+ S_y:=\{m\geq1:P^+(m)\leq y\},\qquad
+ G(y):=\min\{n\geq2:n\notin S_y+S_y\}.
+\] 
+ Then, (a) , 
+ \[
+ G(y)=\min\{n\geq2:F(n)>y\}.
+\] 
+ The finite computation is most naturally stated in terms of $G(y)$. 
+ 2. Primary-source literature check 
+ Original formulations 
+ In [Erdős, Problems and results on consecutive integers , p.272 
+ (1976)](https://doi.org/10.5486/PMD.1976.23.3-4.15), the scan explicitly asks whether, for every $\alpha$, every sufficiently large $n$ is $a+b$ with positive $a,b$ and $P^+(ab)<n^{1/\alpha}$. 
+ In [Erdős, Some new problems and results in number theory , p.55 
+ (1982)](https://combinatorica.hu/~p_erdos/1982-32.pdf), Erdős uses the equivalent threshold formulation: the least integer not representable with prime factors below a bound should exceed every fixed power of that bound. 
+ The other source cited on the live page is Erdős--Graham, 
+ Old and new problems and results in combinatorial number theory (1980), p.70, MR 0592420. 
+ Best binary theorem located 
+ I retrieved the primary scan of A. Balog, On additive representation of integers , Acta Math. Hungar. 54 (1989), 297--301. Its theorem is exactly: for each fixed $\epsilon>0$, every sufficiently large $N$ is $a+b$ with 
+ \[
+ P^+(ab)\leq N^{4/(9\sqrt e)+\epsilon}.
+\] 
+ Balog's proof invokes Fouvry's large-modulus distribution theorem. On the first page Balog also observes that the method cannot prove even an $N^\epsilon$ bound and says new ideas are needed for the conjectured subpolynomial scale. This directly verifies the live page's bibliographic and exponent claims. 
+ Ben Green's current 100 Open Problems , Problem 59 (PDF most recently updated December 2025) still identifies Balog's exponent as the record. Green also states the quadratic-nonresidue barrier proved elementarily in Section 5 below. 
+ Related work that does not improve the binary theorem 
+ The primary abstract for G. N. Sárközy, On sums with small p

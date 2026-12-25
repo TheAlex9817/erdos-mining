@@ -1,0 +1,43 @@
+# Source fetch log (actual commands run 2026-12-25, scratch dir /tmp/opencode/334)
+$ curl -sL https://mathmining.xyz -o mathmining.html
+size=484856 sha256=c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+$ curl -sL https://www.erdosproblems.com/334 -o erdosproblems334.html
+size=29080 sha256=684c0ca466557b5128bae510241106d7ba2c6b94a2a3a0d99772d21cc9f44bbd
+$ curl -sL https://erdosproblemaday.com/problem/334 -o erdosproblemaday334.html
+size=54454 sha256=ecf09d6e23938967abae12199e94bd5d2cfe658c7088c7da4226cd12faa41b73
+$ curl -sL https://erdosproblemaday.com/submission/axuvqc -o epad_sub_axuvqc.html
+size=57577 sha256=b49ba38dbd553344350a4e6ebee4da33df49699fc26088d77eb76ab4b3143eb8
+$ curl -sL https://erdosproblemaday.com/report/334 -o epad_report334.html
+size=69594 sha256=8ee705bf76a21845c166e3d003d581fe51cd2b73de39ab45e35bb2f65ca33908
+$ curl -sL https://oeis.org/A062241 -o oeis_A062241.html
+size=17391 sha256=b5222ecb3b6a3f71f27c0d9ed507f4f233a7d298b7517d0aaf6f5be995a4e8e7
+$ curl -sL https://oeis.org/A062241/b062241.txt -o b062241.txt
+size=353 sha256=bfecd458efe364071450698903c9dcc08a2bdb4a2ed5a328dc8122be917e3ac3
+$ curl -sL https://oeis.org/A045535 -o oeis_A045535.html
+size=18774 sha256=1fc5d57bd241e87c288d9ac29e95410ef34703c02010667ef4bc8df9e76d2aa7
+$ curl -sL https://oeis.org/A045535/b045535.txt -o b045535.txt
+size=710 sha256=cd77b33e152c86d13ac366034de0633517fa135b4ee8af1dd4701493f5a3de24
+--- parsed mathmining 334 RAW row and NOORIG membership ---
+--- b062241.txt (first lines) ---
+# A062241 (b-file synthesized from sequence entry)
+0 3
+1 7
+2 23
+3 71
+4 311
+--- b045535.txt indices 29..37 ---
+29 328878692999
+30 328878692999
+31 513928659191
+32 844276851239
+33 1043702750999
+34 4306732833311
+35 8402847753431
+36 47375970146951
+37 52717232543951
+mathmining.xyz snapshot 2026-12-25 (root HTML)
+RAW rows total: 1712
+RAW rows for problem 334:
+axuvqc|334|2026-12-23|jartox11|PARTIAL|PARTIAL
+NOORIG contains key '334': False
+NOORIG is a slug->reason JSON object; problem 334 row slug axuvqc not present in NOORIG.

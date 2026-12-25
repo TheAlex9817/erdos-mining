@@ -1,0 +1,21 @@
+ 
+ Submission on Erdős #334 — PARTIAL — Erdős Problem a Day 
+ Erdős Problem a Day the open tracker 
+ ☰ 
+ Board Guide Submit Submissions Our attempts About 
+ ERDŐS #334 · READER SUBMISSION 
+ A verified partial result (a case, a bound, an exact value) 
+ PARTIAL 2026-12-23 · jartox11 
+ Community database OPEN as of 2025-08-31 tags number theory problem page · erdosproblems.com/334 
+ Our review · 2026-12-24 Verdict: PARTIAL. The upper bounds are reproduced. The exhaustive lower-bound search was only sampled. Reviewed 24 December 2026 by one Claude Sonnet 5.6 referee seat. erdosproblems.com not read (site excludes AI agents since 2026-11-19). 
+ The claim. Five new terms of OEIS A062241: the least n that is not a sum of two y-smooth numbers, for y = 113 to 139. Each equals the least negative pseudosquare. 
+ What we checked. 
+ Our own exhaustive two-pointer search finds no representation of 328878692999 (y = 127, hence 113), 513928659191 (131), 844276851239 (137) and 1043702750999 (139). A positive control succeeded in each case. So the upper bounds hold. We wrote our own block checker and tested 12 blocks of 2^24 integers: the first, the last and one random block of each of the four new stages. Every integer in them is representable. The OEIS b-files give a(29) = 2570169839 as the last listed term, and A045535 carries the claimed values. 
+ Not checked. That every n below each claimed value is representable, apart from the sampled blocks and the range already covered by OEIS. That is the part that makes the values exact. We did not run the author's census. 
+ Context. The upper bound a(k) ≤ A045535(k−1) is already noted on OEIS. The five exact values would be new OEIS terms. The author's two censuses and review all come from one AI system, as they say. An independent full run by someone else is the natural next step before submitting to OEIS. Nothing here is asymptotic. 
+ Tools, as declared by the submitter: Claude Fable 5.2 (Anthropic), in Claude Code, chose the method and wrote the lemmas, the programs (Node.js census, Python/numpy second program, checker) and the text, and ran them. A separate Claude session reviewed it and wrote an independent program. No Lean. I chose to submit and provided the machines; no human mathematician reviewed it. 
+ Links supplied https://github.com/jartox11/erdos-mining/blob/main/problems/334/WRITEUP.md ↗ 
+ https://github.com/jartox11/erdos-mining/tree/main/problems/334 ↗ 
+ The submission PARTIAL, computational only: an exact finite table, five new terms of OEIS A062241. Nothing about the asymptotic question. 
+ G(y) = least n >= 2 that is NOT a sum of two positive y-smooth integers; A062241(k) = G(prime(k)). For nondecreasing f, "every n is a sum of two f(n)-smooth numbers" means n < G(f(n)), so G is the inverse of the best nondecreasing f. Public before: OEIS stops at a(29) = G(109) = 2570169839 (Schroeppel, Wilson, McCranie 2001; Johnson 2010), with "a(30) > 2570169839", the bound a(k) <= A045535(k-1) (least negative pseudosquares; Sungkawichai, March 2026) and the question whether its agreement with A045535 so far is "a coincidence or a theorem". 
+ RESULT. For every prime y <= 139, G(y) is the least negative pseudosquare for the odd primes <= y: G(113) = G(127) = 328878692999 (a(30), a(31)) G(131) = 513928659191 (a(32)) G(137) = 844276851239 (a(33)) G(139) = 1043702750999 (a(34)) So every n with 2 <= n < 1043702750999 is a sum of two 139-smooth positive integers (likewise below each of the other three bounds, 

@@ -1,0 +1,129 @@
+Erdős Problem #334 / OEIS A062241 — frontier check and certified partial result
+
+The claim
+
+We determine the live frontier for Erdős problem #334 / OEIS A062241 and give a
+certified partial computational result toward the next terms.  OEIS A062241 is
+published through a(29) = G(109) = 2570169839 (b-file n=0..29).  The live
+erdosproblemaday.com submission axuvqc (jartox11, 2026-12-23, PARTIAL) claims
+a(30)..a(34) for y=113,127,131,137,139:
+G(113)=G(127)=328878692999, G(131)=513928659191, G(137)=844276851239,
+G(139)=1043702750999; that site's review (2026-12-24) reproduced the upper
+bounds and sampled, but did not run, the exhaustive lower-bound census.
+
+For the next three candidate primes we certify explicit negative-pseudosquare
+obstructions:
+  G(149) <= 4306732833311  (A045535 index 34),
+  G(151) <= 8402847753431  (A045535 index 35),
+  G(157) <= 47375970146951 (A045535 index 36).
+For each y we give, for every odd prime q <= y, an explicit integer r_q with
+r_q^2 == -M (mod q) and M == 7 (mod 8) (results/cert_y*.txt).  By the
+negative-pseudosquare obstruction (Lemma A in README) these M are not sums of
+two positive y-smooth integers, hence G(y) <= M.
+
+We also run a single-threaded exhaustive census at y=149 over the interval
+[1043702750999, 2000000000000) and find no non-representable odd integer
+without a prime factor <= 149.  Thus every integer in that interval is a sum
+of two positive 149-smooth integers.  Combined with the cited published prior
+prefix [2, 1043702750999), this yields G(149) > 2000000000000, and since
+149-smooth is also 151-smooth and 157-smooth, also G(151) > 2000000000000 and
+G(157) > 2000000000000 (conditional on the cited prefix).  We do not certify
+G(y)=M(y) for y=149,151,157, and we do not run censuses at y=151 or y=157.
+
+What we checked
+
+1. Live sources fetched on 2026-12-25 (commands, sizes and SHA-256 in
+   logs/sources_fetch.log; snapshots in results/sources/):
+   - mathmining.xyz root RAW/NOORIG: 1712 RAW rows; exactly one row for problem
+     334: axuvqc|334|2026-12-23|jartox11|PARTIAL|PARTIAL.  Problem 334 is not
+     in NOORIG, and no row for 334 is attributed to thealex9817.  (The problem
+     page route /problem/334 returned GitHub Pages 404; the root HTML contains
+     the RAW/NOORIG data.)
+   - erdosproblems.com/334: statement asks for the best f(n) such that every n
+     is n=a+b with a,b f(n)-smooth; notes Balog's bound f(n) <<_eps
+     n^{4/(9 sqrt e)+eps} and lists A062241, A045535.
+   - OEIS A062241 and b-file: offset 0, a(0)=3, a(29)=2570169839, comment
+     a(30)>2570169839, formula a(n)<=A045535(n-1), and the crossref question
+     whether agreement with A045535 is a coincidence or theorem.
+   - OEIS A045535 and b-file (indices 0..50): index 34 = 4306732833311,
+     index 35 = 8402847753431, index 36 = 47375970146951.
+   - erdosproblemaday.com/problem/334, submission/axuvqc and report/334:
+     open status, the axuvqc PARTIAL claim and its sampled review, and the
+     2026-07-28 working report (G(73)=G(79)=131486759, F(131486759)=83,
+     Lemma A obstruction, Balog/asymptotic context).
+2. Indexing and definition checks (code/verify_independent.py, log in
+   logs/independent_verify.log):
+   - A062241(k)=A045535(k-1) for k=1..29 in the downloaded b-files;
+     a(0)=3; next indices k=35,36,37 correspond to primes 149,151,157.
+   - Literal definition of G(y) (sums of two positive y-smooth integers)
+     computed from scratch for y=1,2,3,5,7,11 gives 3,7,23,71,311,479,
+     matching A062241 a(0..5).
+   - Boundary control: A=1043702750999 = 48374 + 1043702702625 with both
+     summands 149-smooth.
+3. Explicit pseudosquare certificates for y=149,151,157:
+   - results/cert_y149.txt, cert_y151.txt, cert_y157.txt list all odd primes
+     q <= y with r_q and r_q^2 + M == 0 (mod q); M == 7 (mod 8) and every
+     r_q is nonzero mod q.  Independent recomputation matches the stored
+     files line-for-line.
+4. Exhaustive partial census at y=149 on [1043702750999, 2000000000000):
+   - code/census334.c, single thread, nice -n 10, RSS about 38988 kB (well
+     under 1 GB), no file over 100 MB.
+   - Lemmas A/B/C and the block walk: all odd n with no prime factor <=149
+     are tested by a bitset pass with D=2^21, then an exact walk/table and a
+     final exhaustive fallback if needed; non-representable odd y-rough n
+     would be reported.  No non-representable n was found.
+   - Summary: processed_up_to=2000000000000, blocks=57001, U=201377102,
+     H=182641984, walk=9053151548, fallback=0, exhaustive_visited=0,
+     nonrep_count=0, elapsed=721.60s, max_t_min=27971629 at
+     max_t_arg=1989643931629.
+   - Self-test: code/census334.c on y=7 up to 312 returns only nonrep 311;
+     on y=11 up to 480 returns only nonrep 479 (logs/selftest.log).
+   - Progress lines and outputs (full) are in logs/census149_run.log; all
+     blocks in the interval were processed; nonrep_count=0.
+5. Independent verification (code/verify_independent.py, stdlib Python only):
+   - PASS: OEIS consistency k=1..29; literal G(y) for y=1,2,3,5,7,11;
+     boundary control; all three certificates; census summary checked.
+   - The verifier checks 8 deterministic 2^18-integer windows (one overlapping
+     the boundary at A, the last aligned window ending at B, one around the
+     maximum least-summand record, and 5 seeded-random windows), 2,097,152
+     integers in total, using its own big-int bitset implementation with
+     D=2^20 and trial-division smoothness tests, different from the C census
+     kernel.  All windows passed; explicit sample representations were
+     printed in logs/independent_verify.log and the JSON result is in
+     results/independent_verify_result.json.
+
+Not checked
+
+- We did not search [2000000000000, M(149)) or any interval above M(149);
+  therefore G(149)=4306732833311 is not certified, nor
+  G(151)=8402847753431, nor G(157)=47375970146951.  Only the upper bounds via
+  explicit pseudosquare certificates and the lower bounds >2000000000000 are
+  established.
+- The prefix [2, 1043702750999) (including y<=139 claims) was not re-run by
+  this package; the published/submitted claim axuvqc and the OEIS terms are
+  cited, not independently re-derived here.  Thus the lower bound
+  >2000000000000 for y=149,151,157 is conditional on that cited prefix.
+- The independent verifier checked sampled windows, certificates and small
+  literal values, not the entire interval [1043702750999, 2000000000000); the
+  full interval rests on the single-threaded C census.
+- The leastness of the A045535 entries was not recomputed from scratch; the
+  values were taken from the OEIS b-file snapshot and their modular conditions
+  were verified.
+- No asymptotic statement about Erdős #334 is proved, and there is no Lean
+  formalization.  All computations are finite.
+
+Context
+
+Erdős problem #334 asks for the best f(n) such that every n is a sum of two
+positive f(n)-smooth integers.  The finite threshold G(y)=min{n>=2: n is not
+a sum of two y-smooth positives} gives a(k)=G(prime(k)) (OEIS A062241 and
+A045535).  The page states Balog's bound f(n) <<_eps n^{4/(9 sqrt e)+eps}
+with 4/(9 sqrt e)=0.2695..., and expects f(n)<=n^{o(1)}; the 2026-07-28 report
+records a quadratic-nonresidue obstruction and a congruence construction, but
+the uniform asymptotic question remains open.  Negative pseudosquares give the
+inequality a(k)<=A045535(k-1), and whether equality always holds is explicitly
+asked in OEIS A062241.  Our contribution is only finite: explicit modular
+witnesses for the next three pseudosquare upper bounds and a partial y=149
+census extending the verified lower-bound region to 2000000000000 on one
+thread.
+claim=partial

@@ -1,0 +1,31 @@
+== independent verification (stdlib Python) ==
+frontier y=149: odd_primes=34 A045535[34]=4306732833311 A062241[35] candidate
+frontier y=151: odd_primes=35 A045535[35]=8402847753431 A062241[36] candidate
+frontier y=157: odd_primes=36 A045535[36]=47375970146951 A062241[37] candidate
+PASS OEIS consistency k=1..29 and candidate mapping
+PASS literal G(y) for y=1,2,3,5,7,11 matches A062241 a(0..5)
+PASS boundary control A=1043702750999 = 48374 + 1043702702625 (both 149-smooth)
+PASS certificate y=149: M=4306732833311, all 34 odd primes have explicit square roots of -M
+PASS certificate y=151: M=8402847753431, all 35 odd primes have explicit square roots of -M
+PASS certificate y=157: M=47375970146951, all 36 odd primes have explicit square roots of -M
+census summary: census_result y=149 A=1043702750999 B=2000000000000 maxX=2000000000000 Dbits=21 TBLbits=25 chunkbits=32 | blocks=57001 U=201377102 H=182641984 walk=9053151548 fallback=0 exhaustive_visited=0 nonrep_count=0 | processed_up_to=2000000000000 elapsed=721.60s max_t_min=27971629 max_t_arg=1989643931629
+PASS census summary: full range [1043702750999,2000000000000) processed, nonrep_count=0
+independent lists: L=1057837 M2=1183521 (split at 23)
+PASS window [1043702743040,1043703005184): shifts=130 U=94 H=85 lemmaB=9 walk=3460 resolved=85
+  example n=1043702746727 = 1743687 + 1043701003040 (both 149-smooth)
+PASS window [1314693578752,1314693840896): shifts=98 U=494 H=421 lemmaB=73 walk=13792 resolved=421
+  example n=1314693579401 = 1649330 + 1314691930071 (both 149-smooth)
+PASS window [1463423598592,1463423860736): shifts=105 U=313 H=262 lemmaB=51 walk=11086 resolved=262
+  example n=1463423602339 = 2183555 + 1463421418784 (both 149-smooth)
+PASS window [1505702707200,1505702969344): shifts=96 U=370 H=304 lemmaB=66 walk=11037 resolved=304
+  example n=1505702708891 = 1271651 + 1505701437240 (both 149-smooth)
+PASS window [1653665693696,1653665955840): shifts=89 U=730 H=545 lemmaB=185 walk=22367 resolved=545
+  example n=1653665693699 = 2138372 + 1653663555327 (both 149-smooth)
+PASS window [1919169855488,1919170117632): shifts=102 U=432 H=362 lemmaB=70 walk=11631 resolved=362
+  example n=1919169857711 = 1115506 + 1919168742205 (both 149-smooth)
+PASS window [1989643862016,1989644124160): shifts=88 U=473 H=393 lemmaB=80 walk=20344 resolved=393
+  example n=1989643862123 = 1626399 + 1989642235724 (both 149-smooth)
+PASS window [1999999598592,1999999860736): shifts=74 U=1875 H=1446 lemmaB=429 walk=57072 resolved=1446
+  example n=1999999598669 = 1099169 + 1999998499500 (both 149-smooth)
+PASS independent window samples: 8 windows, 2097152 integers
+ALL INDEPENDENT CHECKS PASSED

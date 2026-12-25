@@ -1,0 +1,11 @@
+# Resource check of running main census (sampled mid-run)
+$ ps -C census334 -o pid,pcpu,rss,etime,nlwp,cmd
+    PID %CPU   RSS     ELAPSED NLWP CMD
+3837004 92.2 38988       07:21    1 ./census334 149 1043702750999 2000000000000 2000000000000 21 25 32 /tmp/opencode/334/work/census149_progress.log /tmp/opencode/334/work/census149_summary.txt
+$ grep -E 'Threads|VmRSS|VmHWM' /proc/3837004/status
+VmHWM:	   38988 kB
+VmRSS:	   38988 kB
+Threads:	1
+# nice value:
+    PID  NI
+3837004  10

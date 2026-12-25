@@ -1,0 +1,38 @@
+# Commands used (2026-12-25)
+
+## Source downloads (scratch /tmp/opencode/334)
+curl -sL --max-time 60 https://mathmining.xyz -o /tmp/opencode/334/mathmining.html
+curl -sL --max-time 60 https://www.erdosproblems.com/334 -o /tmp/opencode/334/erdosproblems334.html
+curl -sL --max-time 60 https://erdosproblemaday.com/problem/334 -o /tmp/opencode/334/erdosproblemaday334.html
+curl -sL --max-time 60 https://erdosproblemaday.com/submission/axuvqc -o /tmp/opencode/334/epad_sub_axuvqc.html
+curl -sL --max-time 60 https://erdosproblemaday.com/report/334 -o /tmp/opencode/334/epad_report334.html
+curl -sL --max-time 60 https://oeis.org/A062241 -o /tmp/opencode/334/oeis_A062241.html
+curl -sL --max-time 60 https://oeis.org/A062241/b062241.txt -o /tmp/opencode/334/b062241.txt
+curl -sL --max-time 60 https://oeis.org/A045535 -o /tmp/opencode/334/oeis_A045535.html
+curl -sL --max-time 60 https://oeis.org/A045535/b045535.txt -o /tmp/opencode/334/b045535.txt
+# Parsed with Python (regex over const RAW=`...` and const NOORIG={...}) -> results/sources/mathmining_334.txt
+# See logs/sources_fetch.log for byte sizes and SHA-256.
+
+## Build and certificates
+cd /home/alexis/Documentos/git/General/erdos/334
+gcc -O3 -march=native -funroll-loops -o /tmp/opencode/334/work/repro_census334 code/census334.c
+nice -n 10 python3 code/make_certificates.py
+
+## Main partial census (single thread, nice 10, scratch /tmp/opencode/334; launched in background)
+cd /tmp/opencode/334/work
+OMP_NUM_THREADS=1 timeout 2400 nice -n 10 ./census334 149 1043702750999 2000000000000 2000000000000 21 25 32 \
+  /tmp/opencode/334/work/census149_progress.log \
+  /tmp/opencode/334/work/census149_summary.txt \
+  > /tmp/opencode/334/work/census149_stdout.log \
+  2> /tmp/opencode/334/work/census149_stderr.log
+
+## Self-tests
+nice -n 10 /tmp/opencode/334/work/census334 7 2 312 312 21 25 32 /tmp/opencode/334/work/selftest_y7_prog.log /tmp/opencode/334/work/selftest_y7_res.txt
+nice -n 10 /tmp/opencode/334/work/census334 11 2 480 480 21 25 32 /tmp/opencode/334/work/selftest_y11_prog.log /tmp/opencode/334/work/selftest_y11_res.txt
+
+## Independent verifier (after copying summary/progress into results/ and logs/)
+cd /home/alexis/Documentos/git/General/erdos/334
+nice -n 10 python3 code/verify_independent.py
+
+## Manifest
+cd /home/alexis/Documentos/git/General/erdos/334 && find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256 && sha256sum -c manifest.sha256
