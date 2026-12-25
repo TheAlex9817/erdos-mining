@@ -1,0 +1,87 @@
+Live-source checks (accessed 2026-12-25, UTC-03; scratch /tmp/opencode/396)
+
+1) https://www.erdosproblems.com/396
+   Statement: "Is it true that for every k there exists n such that
+   prod_{0 <= i <= k} (n - i) | C(2n,n)?"
+   Tags: number theory, binomial coefficients; OEIS A375077.
+   Page mentions n+1 | C(2n,n) (Catalan), Pomerance results, and says the
+   smallest n for each k are listed as A375077. "Recent developments" notes
+   a formalisation claims a positive answer to the original question;
+   the Formal Conjectures Lean statement itself is labelled research open.
+   No finite census counts beyond what is listed below were found there.
+
+2) https://erdosproblemaday.com/problem/396 and /submission/nngg67
+   Problem page: OPEN (database updated 2025-08-31), OEIS A375077.
+   One submission: nngg67, 2026-11-30, Jacob Branch (@oakplank), PARTIAL,
+   VERIFIED (review 2026-12-01): strict ordinary upper-density gap between
+   E_0 and E_k for k>=1, conditional on Ford-Konyagin and
+   Matomaki-Radziwill. The review reports an independent recomputation of
+   E_0..E_3 up to 10^8; E_0 counts match Ford-Konyagin's published table at
+   10^5..10^8, and E_1 has density about 0.0139 at 10^8 (our exact count is
+   1,393,355 at 10^8, density 0.01393355). No exact E_1..E_k count beyond
+   10^8 and no non-governor minima beyond k=4 were found there.
+   Link in submission: github.com/oakplank/mathematics/.../ordinary-density-gap.md
+   (checked; it states the density proof and cites Ford-Konyagin Table 1).
+
+3) https://mathmining.xyz (live HTML, parsed const RAW / const NOORIG)
+   RAW row for problem 396:
+     nngg67|396|2026-11-30|Jacob Branch (@oakplank)|PARTIAL|VERIFIED
+   NOORIG has no key for nngg67 and no entry for problem 396.
+   No thealex9817 (our) ruby exists for problem 396: this is a first-ruby
+   target for thealex9817. There is one counted ruby by another player.
+
+4) https://oeis.org/A375077 and b-file (synthesized from sequence entry)
+   Sequence: Smallest k such that Product_{i=0..n} (k-i) divides C(2k,k).
+   Current 16 terms (OEIS index n=1..16):
+     1 2
+     2 2480
+     3 8178
+     4 45153
+     5 3648841
+     6 7979090
+     7 101130029
+     8 339949252
+     9 1019547844
+    10 17609764994
+    11 1070858041585
+    12 5048891644646
+    13 18253129921842
+    14 359503904702190
+    15 2394789405254721
+    16 20021368432952099
+   Credits: a(5) Wu; a(6)-a(7) Alekseyev; a(8)-a(11) Kesarwani;
+   a(12)-a(13) Dehorty; a(14) Dehorty & Kesarwani; a(15) Kesarwani;
+   a(16) Dehorty. Comments cite Dehorty exhaustive search + small-prime
+   barrier; links github.com/jdehorty/erdos396 and optimization gist.
+
+5) github.com/jdehorty/erdos396 (cloned read-only into scratch, commit
+   ff2ca6020b8e8fc0c2a2154e79dd2e606ea6dd5d, 2026-04-04)
+   README: exhaustive search and validation certificates for k=8..13
+   (k=13 search range 0..25T). docs/formal_verification_rationale.md:
+   "non-governor witnesses ... k=2 smallest 40,664; k=3 1,441,378;
+   k=4 2,366,563" (and 137 non-governor k=2 below 10^7, 7,198 k=4 below
+   10^11). Our independent census reproduces ng(2)=40664, ng(3)=1441378,
+   ng(4)=2366563, and adds ng(1)=561, ng(5)=9345089, ng(6)=9345089
+   (smallest non-governor witnesses below 10^9; none for k=7,8 below 10^9).
+
+6) Ford & Konyagin, arXiv:1909.03903 / Trans. AMS 374 (2021), Table 1
+   Published E_0 counts #{n <= 10^j : n | C(2n,n)}:
+     10^5: 11,360
+     10^6: 118,094
+     10^7: 1,211,889
+     10^8: 12,325,351
+     10^9: 123,795,966
+   (Table 1 also gives 10^10: 1,240,345,721 and 10^11: 12,383,984,058.)
+   Our E_0 values at 10^5..10^9 agree exactly.
+
+Frontier assessment:
+   The published exact minimal-witness frontier is A375077 a(16)=
+   20,021,368,432,952,099. Extending a(17) means an exhaustive search over
+   at least [0, a(16)] of size >2e16 integers (a(k) is nondecreasing).
+   Even a highly optimized single-core Rust/C sieve at ~3e7 candidates/s
+   would need >20 years; our single-thread census C code runs at ~4.7e6
+   checks/s. Therefore finding a(17) is infeasible under the 1-thread,
+   512 MB limits. The feasible new exact data delivered here is the census
+   E_0..E_8 up to 10^9 (extending exact E_1..E_3 counts from the documented
+   10^8 bound to 10^9, and giving first exact E_4..E_8 counts at 10^9),
+   together with exact non-governor minima for k=5,6 below 10^9.

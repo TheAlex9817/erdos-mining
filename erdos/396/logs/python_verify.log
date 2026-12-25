@@ -1,0 +1,43 @@
+$ cd /home/alexis/Documentos/git/General/erdos/396
+$ nice -n 10 python3 code/verify.py logs/census_1e9.log logs/verify_direct_1e9.log
+== 1. Compare census.c and verify_direct.c outputs ==
+PASS: all checkpoints (10..10^9), final counts, first witnesses and first non-governor records match exactly.
+== 2. Published Ford-Konyagin Table 1 E_0 counts ==
+  E0(100000) = 11360 == published 11360
+  E0(1000000) = 118094 == published 118094
+  E0(10000000) = 1211889 == published 1211889
+  E0(100000000) = 12325351 == published 12325351
+  E0(1000000000) = 123795966 == published 123795966
+PASS: E_0 prefix counts agree with Ford-Konyagin Table 1 at 10^5..10^9.
+== 3. Full independent Python brute force up to 100000 ==
+  Python counts up to 100000: [11360, 1029, 99, 8, 1, 0, 0, 0, 0]
+  Python first witnesses <=100000: {0: 1, 1: 2, 2: 2480, 3: 8178, 4: 45153}
+  Python first non-governor <=100000: {1: 561, 2: 40664}
+PASS: Python brute force agrees with both C runs up to 100000.
+== 4. OEIS A375077 witnesses a(1)..a(9) ==
+  a(1) = 2: exact divisibility OK
+  a(2) = 2480: exact divisibility OK
+  a(3) = 8178: exact divisibility OK
+  a(4) = 45153: exact divisibility OK
+  a(5) = 3648841: exact divisibility OK
+  a(6) = 7979090: exact divisibility OK
+  a(7) = 101130029: exact divisibility OK
+  a(8) = 339949252: exact divisibility OK
+  a(9) = 1019547844: exact divisibility OK
+PASS: a(1)..a(8) reproduced by the exhaustive census; a(9) witness also verified.
+== 5. Non-governor witnesses ==
+  k=2: smallest non-governor witness 40664 (matches Dehorty docs); witness OK
+  k=3: smallest non-governor witness 1441378 (matches Dehorty docs); witness OK
+  k=4: smallest non-governor witness 2366563 (matches Dehorty docs); witness OK
+  k=1: first non-governor witness 561; governor flags=[True, False]; witness OK
+  k=5: first non-governor witness 9345089; governor flags=[True, True, True, True, True, False]; witness OK
+  k=6: first non-governor witness 9345089; governor flags=[True, True, True, True, True, False, False]; witness OK
+  n=9345089, k=5: witness OK, governor flags=[True, True, True, True, True, False]
+  n=9345089, k=6: witness OK, governor flags=[True, True, True, True, True, False, False]
+PASS: non-governor witness checks succeeded.
+== SUMMARY ==
+Final counts at N=10^9: E0=123795966 E1=14291213 E2=1593838 E3=171164 E4=17952 E5=1883 E6=188 E7=20 E8=2
+First witnesses: a1=2 a2=2480 a3=8178 a4=45153 a5=3648841 a6=7979090 a7=101130029 a8=339949252
+First non-governor: ng0=0 ng1=561 ng2=40664 ng3=1441378 ng4=2366563 ng5=9345089 ng6=9345089 ng7=0 ng8=0
+ALL VERIFICATION CHECKS PASSED
+EXIT_CODE=0

@@ -1,0 +1,95 @@
+The claim
+Exact finite census of the Erdős Problem #396 sets E_k = {n>k :
+n(n-1)...(n-k) divides C(2n,n)} up to N=10^9 for k=0..8:
+E_0(10^9)=123,795,966 (reproduces Ford-Konyagin Table 1 exactly),
+E_1(10^9)=14,291,213, E_2(10^9)=1,593,838, E_3(10^9)=171,164,
+E_4(10^9)=17,952, E_5(10^9)=1,883, E_6(10^9)=188, E_7(10^9)=20,
+E_8(10^9)=2.
+This extends the documented exact E_1..E_3 counts from 10^8 to 10^9 and
+gives first exact E_4..E_8 counts at 10^9 (no E_k beyond E_3 was found
+published past 10^8 in the live sources checked).
+
+Also new/verified exact non-governor witness data below 10^9. A k-witness n
+is non-governor if some block term n-i fails m | C(2m,m). First such n:
+k=1: 561, k=2: 40,664, k=3: 1,441,378, k=4: 2,366,563,
+k=5: 9,345,089, k=6: 9,345,089; no non-governor k=7 or k=8 witness
+below 10^9. The k=2,3,4 values reproduce the Dehorty repository docs;
+k=1,5,6 and the k=7,8 absence are exact outputs of this exhaustive scan.
+
+Reproduced frontier checks: exhaustive scan up to 10^9 also reproduces
+OEIS A375077 a(1)..a(8) = 2, 2480, 8178, 45153, 3648841, 7979090,
+101130029, 339949252 exactly (a(9)=1,019,547,844 is above 10^9 and its
+witness was verified separately). No new A375077 term is claimed.
+
+What we checked
+- Live sources: erdosproblems.com/396; erdosproblemaday.com/problem/396 and
+  submission nngg67 (Jacob Branch, PARTIAL VERIFIED, density gap; reviewer
+  recomputed E_0..E_3 only to 10^8); mathmining.xyz RAW/NOORIG (row
+  nngg67|396|2026-11-30|...|PARTIAL|VERIFIED; problem 396 not NOORIG; no
+  thealex9817 ruby, so this is a first-ruby target); OEIS A375077 and its
+  b-file (16 terms, a(16)=20,021,368,432,952,099); github.com/jdehorty/erdos396
+  (exhaustive/search docs, non-governor minima k=2,3,4); Ford-Konyagin
+  arXiv:1909.03903 Table 1 (E_0 counts 10^5..10^11).
+- Exact formulation: E_k condition is v_p(product_{i=0}^k (n-i)) <=
+  v_p(C(2n,n)) = carries_p(n) for every prime p (Kummer/Legendre).
+- Census method (code/census.c): segmented sieve. If p | m with m=p^e q and
+  p>2K, then for n=m+i (0<=i<=K < p/2) the carry count at p is independent
+  of i and equals v_p(C(2q,q)) = carries_p(q); a failure caps Kmax(m+i) <= i-1.
+  Small primes p<=16 use precomputed fixed-width base-p carry tables;
+  residual primes > sqrt(hi) are handled by the sqrt(2n) barrier test.
+  Kmax(n) gives all k=0..8 in one pass; counts checkpoint at powers of 10.
+- Independent verifier (code/verify_direct.c): different algorithm, full
+  segmented prime factorization lists per term and direct per-n accumulation
+  of prime demands against carry counts of n+n base p. Run over 0..10^9.
+  All checkpoints (10..10^9), final counts, first witnesses and first
+  non-governor records match census.c exactly.
+- Independent Python verifier (code/verify.py): full SPF+Legendre/Kummer
+  brute force for n<=100,000 matches both C runs; checks E_0 at
+  10^5..10^9 against Ford-Konyagin Table 1 (all exact); checks exact
+  divisibility of A375077 witnesses a(1)..a(9) by prime valuations; checks
+  non-governor witnesses including n=9,345,089 for k=5,6 (governor flags
+  show terms 9,345,084 and 9,345,083 non-governor).
+- Resource measurements: single-threaded, nice -n 10; census 3m37s wall,
+  15.6 MB RSS; verify_direct 8m29s wall, 70.8 MB RSS; all outputs/files
+  <100 MB. Both runs are in logs with /usr/bin/time -v records.
+  Prefix counts at 10^1..10^9 are in results/prefix_counts.tsv; exact
+  counts and records in results/. Logs contain commands, outputs, timings
+  and RSS.
+
+Not checked
+- No new minimal witness a(17) was searched: published frontier is
+  a(16)=20,021,368,432,952,099; since a(k) is nondecreasing, extending
+  A375077 needs an exhaustive scan over at least 2e16 integers, infeasible
+  with one core (our ~4.7e6 checks/s would need centuries).
+- No E_k census beyond 10^9 and no k>8 census. E_0 beyond 10^9 is not
+  recomputed (Ford-Konyagin/Resta publish E_0 to 10^11); E_1..E_8 beyond
+  10^9 unknown here.
+- Exact E_k counts at intermediate integers other than the powers of 10
+  checkpoints were not saved; only first witness/non-governor records and
+  counts at checkpoints are reported.
+- Minimality of non-governor values is exhaustive only inside [1,10^9];
+  for k=7,8 the result is absence below 10^9, not a claimed minimum.
+- Full 10^9 independent check was done by a second C implementation;
+  Python brute force was only to 10^5. Witness checks a(1)..a(9) used exact
+  prime valuation/division in Python, not direct huge-binomial evaluation.
+  Formal Lean proof, peer review, and the open status of Problem #396 are
+  outside this computation; no asymptotic or density theorem is claimed.
+- OEIS terms a(10)..a(16) were read and cited, not recomputed here.
+
+Context
+URLs: https://www.erdosproblems.com/396 ;
+https://erdosproblemaday.com/problem/396 ;
+https://erdosproblemaday.com/submission/nngg67 ;
+https://mathmining.xyz ; https://oeis.org/A375077 ;
+https://github.com/jdehorty/erdos396 ;
+https://github.com/oakplank/mathematics/blob/bfdb022fb08561b16a5567d5ee5c27f017890dfb/erdos/396-central-binomial-divisibility/ordinary-density-gap.md ;
+https://arxiv.org/abs/1909.03903 .
+Prior frontier: OEIS A375077 has 16 terms through a(16)=20021368432952099;
+exact E_0 counts published to 10^11 (Ford-Konyagin/Resta); Branch's verified
+density-gap review computed E_0..E_3 only to 10^8; Dehorty docs list
+non-governor minima k=2,3,4. MathMining has one PARTIAL/VERIFIED ruby by
+Jacob Branch and no thealex9817 ruby on #396. New here: exact E_1..E_8 counts
+at 10^9, exact first witnesses a(1)..a(8) reproduced exhaustively, and
+non-governor minima k=1,5,6 plus k=7,8 absence below 10^9.
+
+claim=partial

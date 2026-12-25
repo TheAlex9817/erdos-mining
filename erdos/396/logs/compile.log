@@ -1,0 +1,8 @@
+$ gcc -O3 -march=native -o /tmp/opencode/396/bin/census code/census.c -lm
+$ gcc -O3 -march=native -o /tmp/opencode/396/bin/verify_direct code/verify_direct.c -lm
+$ ls -l /tmp/opencode/396/bin
+total 52
+-rwxr-xr-x. 1 alexis alexis 25504 dic 25 21:59 census
+-rwxr-xr-x. 1 alexis alexis 21232 dic 25 21:59 verify_direct
+$ gcc --version | head -1
+gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
