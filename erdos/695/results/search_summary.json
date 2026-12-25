@@ -1,0 +1,262 @@
+{
+  "parameters": {
+    "KMAX": 500,
+    "BEAM": 300,
+    "HMAX": 36
+  },
+  "seconds_total": 56.203,
+  "records": [
+    {
+      "height": 1,
+      "status": "unchanged_exact",
+      "published_bound": 2,
+      "endpoint": 2,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 2,
+      "status": "unchanged_exact",
+      "published_bound": 3,
+      "endpoint": 3,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 3,
+      "status": "unchanged_exact",
+      "published_bound": 7,
+      "endpoint": 7,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 4,
+      "status": "unchanged_exact",
+      "published_bound": 23,
+      "endpoint": 23,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 5,
+      "status": "unchanged_exact",
+      "published_bound": 47,
+      "endpoint": 47,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 6,
+      "status": "unchanged_exact",
+      "published_bound": 283,
+      "endpoint": 283,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 7,
+      "status": "unchanged_exact",
+      "published_bound": 719,
+      "endpoint": 719,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 8,
+      "status": "unchanged_exact",
+      "published_bound": 1439,
+      "endpoint": 1439,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 9,
+      "status": "unchanged_exact",
+      "published_bound": 2879,
+      "endpoint": 2879,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 10,
+      "status": "unchanged_exact",
+      "published_bound": 34549,
+      "endpoint": 34549,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 11,
+      "status": "unchanged_exact",
+      "published_bound": 138197,
+      "endpoint": 138197,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 12,
+      "status": "unchanged_exact",
+      "published_bound": 1266767,
+      "endpoint": 1266767,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 13,
+      "status": "unchanged_exact",
+      "published_bound": 14619833,
+      "endpoint": 14619833,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 14,
+      "status": "unchanged_exact",
+      "published_bound": 36449279,
+      "endpoint": 36449279,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 15,
+      "status": "unchanged_exact",
+      "published_bound": 377982107,
+      "endpoint": 377982107,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 16,
+      "status": "unchanged_exact",
+      "published_bound": 1432349099,
+      "endpoint": 1432349099,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 17,
+      "status": "unchanged_exact",
+      "published_bound": 22111003847,
+      "endpoint": 22111003847,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 18,
+      "status": "unchanged_exact",
+      "published_bound": 54560052479,
+      "endpoint": 54560052479,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 19,
+      "status": "unchanged_exact",
+      "published_bound": 619108107719,
+      "endpoint": 619108107719,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 20,
+      "status": "unchanged_exact",
+      "published_bound": 7242080052479,
+      "endpoint": 7242080052479,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 21,
+      "status": "unchanged_exact",
+      "published_bound": 64750853277599,
+      "endpoint": 64750853277599,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 22,
+      "status": "unchanged_exact",
+      "published_bound": 866284735109723,
+      "endpoint": 866284735109723,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 23,
+      "status": "unchanged_upper",
+      "published_bound": 2957807053316399,
+      "endpoint": 2957807053316399,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 24,
+      "status": "improved",
+      "published_bound": 102340420623911299,
+      "endpoint": 94649825706124769,
+      "improvement_factor": 1.081253133435922
+    },
+    {
+      "height": 25,
+      "status": "unchanged_upper",
+      "published_bound": 693027787614237463,
+      "endpoint": 693027787614237463,
+      "improvement_factor": 1.0
+    },
+    {
+      "height": 26,
+      "status": "improved",
+      "published_bound": 11989855155001502477,
+      "endpoint": 4609551154974565799,
+      "improvement_factor": 2.601089509997565
+    },
+    {
+      "height": 27,
+      "status": "improved",
+      "published_bound": 167857972170021034679,
+      "endpoint": 82971920789542184383,
+      "improvement_factor": 2.023069618886995
+    },
+    {
+      "height": 28,
+      "status": "improved",
+      "published_bound": 3506325202899107096567,
+      "endpoint": 829719207895421843827,
+      "improvement_factor": 4.22591784007614
+    },
+    {
+      "height": 29,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 23895913187388149102323,
+      "improvement_factor": null
+    },
+    {
+      "height": 30,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 214858204377626924389127,
+      "improvement_factor": null
+    },
+    {
+      "height": 31,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 5034072378143103410889197,
+      "improvement_factor": null
+    },
+    {
+      "height": 32,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 57350191649731557845575283,
+      "improvement_factor": null
+    },
+    {
+      "height": 33,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 2286091294577950475500311563,
+      "improvement_factor": null
+    },
+    {
+      "height": 34,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 12081773707543448186134072823,
+      "improvement_factor": null
+    },
+    {
+      "height": 35,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 24163547415086896372268145647,
+      "improvement_factor": null
+    },
+    {
+      "height": 36,
+      "status": "new_upper_bound",
+      "published_bound": null,
+      "endpoint": 1208177370754344818613407282351,
+      "improvement_factor": null
+    }
+  ]
+}

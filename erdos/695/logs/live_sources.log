@@ -1,0 +1,80 @@
+{
+  "mathmining": {
+    "raw_rows": 1712,
+    "noorig_keys": 160,
+    "rows_695": [
+      {
+        "slug": "rgj598",
+        "problem": 695,
+        "date": "2026-12-23",
+        "player": "backlands420",
+        "claim": "PARTIAL",
+        "verdict": "VERIFIED",
+        "in_NOORIG": false,
+        "NOORIG_reason": null
+      },
+      {
+        "slug": "waifuq",
+        "problem": 695,
+        "date": "2026-12-23",
+        "player": "David Balsa",
+        "claim": "PARTIAL",
+        "verdict": "VERIFIED",
+        "in_NOORIG": false,
+        "NOORIG_reason": null
+      },
+      {
+        "slug": "qpz92x",
+        "problem": 695,
+        "date": "2026-12-25",
+        "player": "Nicolas Fernando Martini",
+        "claim": "PARTIAL",
+        "verdict": "VERIFIED",
+        "in_NOORIG": false,
+        "NOORIG_reason": null
+      }
+    ],
+    "not_Noorig": true,
+    "thealex9817_rows_695": [],
+    "thealex9817_total_rows": 91
+  },
+  "oeis_A061092": {
+    "definition_present": true,
+    "b_file_rows": 101,
+    "b_file_first": [
+      0,
+      1
+    ],
+    "b_file_last": [
+      100,
+      5350416710442291208770954715078417776233541500841226102505226283564995498314115842300563162203515694335592397183391171189764726739087255470851866540228079006887790040524777701
+    ]
+  },
+  "oeis_A082449": {
+    "definition_present": true,
+    "b_file_rows": 23,
+    "b_file_last": [
+      22,
+      2957807053316399
+    ],
+    "comment_bounds_line": "a(18), a(19), ..., a(27) <= 619108107719, 7242080052479, 85301359593119, 866284735109723, 11407852252734739, 115504631269039577, 693027787614237463, 11989855155001502477, 167857972170021034679, 3506325202899107096567 respectively"
+  },
+  "erdosproblemaday_attempts": [
+    {
+      "date": "2026-12-25",
+      "who_or_text": "Nicolas Fernando Martini",
+      "claim": "PARTIAL"
+    },
+    {
+      "date": "2026-12-23",
+      "who_or_text": "backlands420",
+      "claim": "PARTIAL"
+    },
+    {
+      "date": "2026-12-23",
+      "who_or_text": "David Balsa",
+      "claim": "PARTIAL"
+    }
+  ]
+}
+LIVE SOURCE PARSE DONE

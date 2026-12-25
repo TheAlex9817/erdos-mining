@@ -1,0 +1,46 @@
+{
+  "exact_M_h": {
+    "1": 2,
+    "10": 34549,
+    "11": 138197,
+    "12": 1266767,
+    "13": 14619833,
+    "14": 36449279,
+    "15": 377982107,
+    "16": 1432349099,
+    "17": 22111003847,
+    "18": 54560052479,
+    "19": 619108107719,
+    "2": 3,
+    "20": 7242080052479,
+    "21": 64750853277599,
+    "22": 866284735109723,
+    "3": 7,
+    "4": 23,
+    "5": 47,
+    "6": 283,
+    "7": 719,
+    "8": 1439,
+    "9": 2879
+  },
+  "note": "M_1..M_22 are published exact values; M_23..M_28 are published upper bounds only; M_23 is not known exactly.",
+  "published_upper_bounds": {
+    "23": 2957807053316399,
+    "24": 102340420623911299,
+    "25": 693027787614237463,
+    "26": 11989855155001502477,
+    "27": 167857972170021034679,
+    "28": 3506325202899107096567
+  },
+  "sources": {
+    "1..14": "erdosproblemaday report 695 (2026-07-28), exact M_h table",
+    "15..21": "erdosproblemaday submission rgj598 (backlands420, 2026-12-23, VERIFIED)",
+    "22": "erdosproblemaday submission qpz92x (Nicolas Fernando Martini, 2026-12-25, VERIFIED)",
+    "23": "OEIS A082449 b-file a(22)=2957807053316399 (greatest-prime-factor chain gives upper bound)",
+    "24": "erdosproblemaday submission waifuq (David Balsa, 2026-12-23, VERIFIED) m(24); improves OEIS A082449 comment a(23)<=115504631269039577",
+    "25": "OEIS A082449 comment a(24)<=693027787614237463 and submission waifuq m(25)",
+    "26": "OEIS A082449 comment a(25)<=11989855155001502477",
+    "27": "OEIS A082449 comment a(26)<=167857972170021034679",
+    "28": "OEIS A082449 comment a(27)<=3506325202899107096567"
+  }
+}

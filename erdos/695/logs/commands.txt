@@ -1,0 +1,48 @@
+All commands were run from /home/alexis/Documentos/git/General/erdos/695
+with nice -n 10 and one-thread environment variables
+(OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1). Scratch and fetched
+snapshots live under /tmp/opencode/695; only erdos/695 and /tmp/opencode/695
+were written. No git add/commit/push was run.
+
+1) Fetch live sources (curl; HTTP 200 for all; see logs/fetch_live_sources.log):
+   curl -sSL --max-time 60 -A <browser UA> -o /tmp/opencode/695/live/... <URL>
+   URLs: https://mathmining.xyz/
+         https://www.erdosproblems.com/695
+         https://erdosproblemaday.com/problem/695
+         https://erdosproblemaday.com/report/695
+         https://erdosproblemaday.com/submission/{qpz92x,rgj598,waifuq}
+         https://oeis.org/A061092
+         https://oeis.org/A061092/b061092.txt
+         https://oeis.org/A082449
+         https://oeis.org/A082449/b082449.txt
+
+2) Parse live snapshots:
+   nice -n 10 python3 code/check_live_sources.py > logs/live_sources.log 2>&1
+   exit 0; output ends "LIVE SOURCE PARSE DONE" (see logs/live_sources.log).
+
+3) Conditional M_23 lower bound:
+   nice -n 10 /usr/bin/time -v python3 code/lower_bound.py \
+       > logs/lower_bound.log 2> logs/lower_bound.time
+   exit 0; wall 0.14 s, peak RSS 13192 KiB;
+   output ends "CONDITIONAL M23 LOWER BOUND >= 1732569470219619".
+
+4) Primary search + Pocklington certificates:
+   nice -n 10 /usr/bin/time -v python3 code/search_chains.py \
+       > logs/search_chains.log 2> logs/search_chains.time
+   exit 0; wall 0:56.38, peak RSS 14752 KiB;
+   output ends "SEARCH DONE". Produced results/best_chains.json,
+   results/frontier.json, results/records_table.tsv,
+   results/search_summary.json.
+
+5) Independent verification:
+   nice -n 10 /usr/bin/time -v python3 independent_verification/verify_chains.py \
+       > logs/independent_verify.log 2> logs/independent_verify.time
+   exit 0; wall 0.13 s, peak RSS 17916 KiB;
+   output ends "INDEPENDENT VERIFICATION PASS". Produced
+   results/independent_verify.json.
+
+6) Manifest generation and check:
+   cd /home/alexis/Documentos/git/General/erdos/695 && \
+     find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+   sha256sum -c manifest.sha256 > logs/manifest_check.log 2>&1

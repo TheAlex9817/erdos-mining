@@ -1,0 +1,72 @@
+h=2 src=1 tests=500 pool=167 best=3 published=3 time=0.00s
+h=3 src=167 tests=41750 pool=300 best=7 published=7 time=0.11s
+h=4 src=300 tests=75000 pool=300 best=23 published=23 time=0.25s
+h=5 src=300 tests=75000 pool=300 best=47 published=47 time=0.23s
+h=6 src=300 tests=75000 pool=300 best=283 published=283 time=0.22s
+h=7 src=300 tests=75000 pool=300 best=719 published=719 time=0.37s
+h=8 src=300 tests=75000 pool=300 best=1439 published=1439 time=0.71s
+h=9 src=300 tests=75000 pool=300 best=2879 published=2879 time=0.77s
+h=10 src=300 tests=75000 pool=300 best=34549 published=34549 time=0.90s
+h=11 src=300 tests=75000 pool=300 best=138197 published=138197 time=1.14s
+h=12 src=300 tests=75000 pool=300 best=1266767 published=1266767 time=1.52s
+h=13 src=300 tests=75000 pool=300 best=14619833 published=14619833 time=1.87s
+h=14 src=300 tests=75000 pool=300 best=36449279 published=36449279 time=2.11s
+h=15 src=300 tests=75000 pool=300 best=377982107 published=377982107 time=2.10s
+h=16 src=300 tests=75000 pool=300 best=1432349099 published=1432349099 time=1.48s
+h=17 src=300 tests=75000 pool=300 best=22111003847 published=22111003847 time=1.36s
+h=18 src=300 tests=75000 pool=300 best=54560052479 published=54560052479 time=1.30s
+h=19 src=300 tests=75000 pool=300 best=619108107719 published=619108107719 time=1.20s
+h=20 src=300 tests=75000 pool=300 best=7242080052479 published=7242080052479 time=1.24s
+h=21 src=300 tests=75000 pool=300 best=64750853277599 published=64750853277599 time=1.31s
+h=22 src=300 tests=75000 pool=300 best=866284735109723 published=866284735109723 time=1.36s
+h=23 src=300 tests=75000 pool=300 best=2957807053316399 published=2957807053316399 time=1.49s
+h=24 src=300 tests=75000 pool=300 best=94649825706124769 published=102340420623911299 time=2.10s
+h=25 src=300 tests=75000 pool=300 best=693027787614237463 published=693027787614237463 time=2.19s
+h=26 src=300 tests=75000 pool=300 best=4609551154974565799 published=11989855155001502477 time=2.25s
+h=27 src=300 tests=75000 pool=300 best=82971920789542184383 published=167857972170021034679 time=2.40s
+h=28 src=300 tests=75000 pool=300 best=829719207895421843827 published=3506325202899107096567 time=2.32s
+h=29 src=300 tests=75000 pool=300 best=23895913187388149102323 published=None time=2.43s
+h=30 src=300 tests=75000 pool=300 best=214858204377626924389127 published=None time=2.33s
+h=31 src=300 tests=75000 pool=300 best=5034072378143103410889197 published=None time=2.63s
+h=32 src=300 tests=75000 pool=300 best=57350191649731557845575283 published=None time=2.91s
+h=33 src=300 tests=75000 pool=300 best=2286091294577950475500311563 published=None time=2.62s
+h=34 src=300 tests=75000 pool=300 best=12081773707543448186134072823 published=None time=2.61s
+h=35 src=300 tests=75000 pool=300 best=24163547415086896372268145647 published=None time=2.80s
+h=36 src=300 tests=75000 pool=300 best=1208177370754344818613407282351 published=None time=3.17s
+record h=1 status=unchanged_exact endpoint=2 published=2 factor=1.0000
+record h=2 status=unchanged_exact endpoint=3 published=3 factor=1.0000
+record h=3 status=unchanged_exact endpoint=7 published=7 factor=1.0000
+record h=4 status=unchanged_exact endpoint=23 published=23 factor=1.0000
+record h=5 status=unchanged_exact endpoint=47 published=47 factor=1.0000
+record h=6 status=unchanged_exact endpoint=283 published=283 factor=1.0000
+record h=7 status=unchanged_exact endpoint=719 published=719 factor=1.0000
+record h=8 status=unchanged_exact endpoint=1439 published=1439 factor=1.0000
+record h=9 status=unchanged_exact endpoint=2879 published=2879 factor=1.0000
+record h=10 status=unchanged_exact endpoint=34549 published=34549 factor=1.0000
+record h=11 status=unchanged_exact endpoint=138197 published=138197 factor=1.0000
+record h=12 status=unchanged_exact endpoint=1266767 published=1266767 factor=1.0000
+record h=13 status=unchanged_exact endpoint=14619833 published=14619833 factor=1.0000
+record h=14 status=unchanged_exact endpoint=36449279 published=36449279 factor=1.0000
+record h=15 status=unchanged_exact endpoint=377982107 published=377982107 factor=1.0000
+record h=16 status=unchanged_exact endpoint=1432349099 published=1432349099 factor=1.0000
+record h=17 status=unchanged_exact endpoint=22111003847 published=22111003847 factor=1.0000
+record h=18 status=unchanged_exact endpoint=54560052479 published=54560052479 factor=1.0000
+record h=19 status=unchanged_exact endpoint=619108107719 published=619108107719 factor=1.0000
+record h=20 status=unchanged_exact endpoint=7242080052479 published=7242080052479 factor=1.0000
+record h=21 status=unchanged_exact endpoint=64750853277599 published=64750853277599 factor=1.0000
+record h=22 status=unchanged_exact endpoint=866284735109723 published=866284735109723 factor=1.0000
+record h=23 status=unchanged_upper endpoint=2957807053316399 published=2957807053316399 factor=1.0000
+record h=24 status=improved endpoint=94649825706124769 published=102340420623911299 factor=1.0813
+record h=25 status=unchanged_upper endpoint=693027787614237463 published=693027787614237463 factor=1.0000
+record h=26 status=improved endpoint=4609551154974565799 published=11989855155001502477 factor=2.6011
+record h=27 status=improved endpoint=82971920789542184383 published=167857972170021034679 factor=2.0231
+record h=28 status=improved endpoint=829719207895421843827 published=3506325202899107096567 factor=4.2259
+record h=29 status=new_upper_bound endpoint=23895913187388149102323 published=None
+record h=30 status=new_upper_bound endpoint=214858204377626924389127 published=None
+record h=31 status=new_upper_bound endpoint=5034072378143103410889197 published=None
+record h=32 status=new_upper_bound endpoint=57350191649731557845575283 published=None
+record h=33 status=new_upper_bound endpoint=2286091294577950475500311563 published=None
+record h=34 status=new_upper_bound endpoint=12081773707543448186134072823 published=None
+record h=35 status=new_upper_bound endpoint=24163547415086896372268145647 published=None
+record h=36 status=new_upper_bound endpoint=1208177370754344818613407282351 published=None
+SEARCH DONE

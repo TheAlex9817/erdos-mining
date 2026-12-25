@@ -1,0 +1,9 @@
+date_utc: 2026-12-25T21:21:07Z
+pwd: /home/alexis/Documentos/git/General/erdos/695
+uname: Linux fedora 7.3.8-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026 x86_64 GNU/Linux
+python: Python 3.15.3
+nice level used: nice -n 10
+thread env: OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+nproc: 16
+mem_total: MemTotal:       15705780 kB
+git: git version 2.56.1

@@ -1,0 +1,450 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A082449 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A082449"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()">
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA082449" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A082449 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A082449
+                    
+                </div>
+                <div class=seqname>
+                    Let f(p) = greatest prime divisor of p-1. Sequence gives smallest prime which takes at least n steps to reach 2 when f is iterated.
+                    
+                    
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        6
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>2, 3, 7, 23, 47, 283, 719, 1439, 2879, 34549, 138197, 1266767, 14619833, 36449279, 377982107, 1432349099, 22111003847, 54560052479, 619108107719, 7242080052479, 64750853277599, 866284735109723, 2957807053316399</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A082449/list">list</a>;
+                
+                
+                
+                    <a href="/A082449/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A082449+-id:A082449">refs</a>;
+                <a href="/A082449/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A082449">history</a>;
+                
+                <a href="/search?q=id:A082449&fmt=text">text</a>;
+                <a href="/A082449/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>0,1</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>There is a remarkable and unexplained agreement: if 3 and 7 are replaced by 11 and 14619833 is replaced by 14920303, the result is sequence <a href="/A056637" title="a(n) is the least prime of class n-, according to the Erdős-Selfridge classification of primes.">A056637</a> (least prime of class n-, according to the Erdős-Selfridge classification of primes).</div>
+                             
+                                 <div class=sectline>From <a href="/wiki/User:David_A._Corneth">David A. Corneth</a>, Oct 18 2016, corrected and updated, Apr 18 2026: (Start):</div>
+                             
+                                 <div class=sectline>a(18), a(19), ..., a(27) &lt;= 619108107719, 7242080052479, 85301359593119, 866284735109723, 11407852252734739, 115504631269039577, 693027787614237463, 11989855155001502477, 167857972170021034679, 3506325202899107096567 respectively. (End)</div>
+                             
+                                 <div class=sectline>Conjecture: a(n) is the smallest prime p such that b(p) = n, where f(2) = 0 and for an odd prime p, f(p) = 1 + max{q|(p-1), q prime} f(q). In other words, a(n) is the smallest prime p such that <a href="/A364332" title="a(n) = f(prime(n)), where f(2) = 0 and for an odd prime p, f(p) = max{f(q)+1: q ranges over all prime factors of p-1}.">A364332</a>(primepi(p)) = n. Verified for n &lt;= 13. - <a href="/wiki/User:Jianing_Song">Jianing Song</a>, Apr 28 2024</div>
+                             
+                                 <div class=sectline>This sequence and <a href="/A056637" title="a(n) is the least prime of class n-, according to the Erdős-Selfridge classification of primes.">A056637</a> both involve the prime factors of p-1, when p is prime. This sequence depends on the largest factor of p-1 whereas <a href="/A056637" title="a(n) is the least prime of class n-, according to the Erdős-Selfridge classification of primes.">A056637</a> depends on the largest class number of its factors. If the largest prime factor of p-1 is also the one with the largest class number, the terms should coincide. - <a href="/wiki/User:Jud_McCranie">Jud McCranie</a>, Apr 30 2026</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>REFERENCES</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Steven G. Johnson, Postings to Number Theory List, Apr 23 and Apr 25, 2003.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/A082449/b082449.txt">Table of n, a(n) for n=0..22.</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(2) = 7 since 7 -&gt; 3 -&gt; 2 takes two steps, and smaller primes require less than 2 steps.</div>
+                             
+                                 <div class=sectline>For p = 2879, 8 steps are needed (2879 -&gt; 1439 -&gt; 719 -&gt; 359 -&gt; 179 -&gt; 89 -&gt; 11 -&gt; 5 -&gt; 2), so a(8) = 2879, since smaller primes require less than 8 steps.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MATHEMATICA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(* Assuming a(n) &gt; 2 a(n-1) if n&gt;1 *) Clear[a, f]; f[p_] := FactorInteger[p - 1][[-1, 1]]; f[2] = 2; a[n_] := a[n] = For[p = NextPrime[2 a[n-1]], True, p = NextPrime[p], k = 0; If[Length[FixedPointList[f, p]] == n+2, Return[p]]]; a[0]=2; a[1]=3; Table[Print[a[n]]; a[n], {n, 0, 16}] (* <a href="/wiki/User:Jean-François_Alcover">Jean-François Alcover</a>, Oct 18 2016 *)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Cf. <a href="/A006530" title="Gpf(n): greatest prime dividing n, for n &gt;= 2; a(1)=1.">A006530</a>, <a href="/A023503" title="Greatest prime divisor of prime(n) - 1.">A023503</a>, <a href="/A083647" title="For primes p: Number of steps to reach 2 when iterating f(p) = greatest prime divisor of p-1.">A083647</a>, <a href="/A056637" title="a(n) is the least prime of class n-, according to the Erdős-Selfridge classification of primes.">A056637</a>, <a href="/A364332" title="a(n) = f(prime(n)), where f(2) = 0 and for an odd prime p, f(p) = max{f(q)+1: q ranges over all prime factors of p-1}.">A364332</a>.</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A401219" title="Smallest prime that has n distinct primes in its Pratt primality certificate.">A401219</a> <a href="/A376187" title="For a line L in the plane, let C(L) denote the number of prime points [k, prime(k)] on L, and let M(L) denote the maximum pr...">A376187</a> <a href="/A346161" title="Prime numbers p such that the number of iterations of map A039634 required for p to reach 2 sets a new record.">A346161</a> * <a href="/A129741" title="List of primitive prime divisors of the Somos-4 sequence (A006720) in their order of occurrence.">A129741</a> <a href="/A006720" title="Somos-4 sequence: a(0)=a(1)=a(2)=a(3)=1; for n &gt;= 4, a(n) = (a(n-1) * a(n-3) + a(n-2)^2) / a(n-4).">A006720</a> <a href="/A084710" title="Beginning with 2 the smallest prime greater than the previous term such that the difference of successive terms is a distinc...">A084710</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A082446" title="a(0)=0, a(1)=1, a(2)=0; thereafter, if k&gt;=0 and a block of the first 3*2^k terms is known, then a(3*2^k+i)=1-a(i) for 0&lt;=i&lt;3...">A082446</a> <a href="/A082447" title="a(n) = the number k such that s(k)=0 where s(0)=n and s(i)=s(i-1)-(s(i-1) modulo (i+1)).">A082447</a> <a href="/A082448" title="Add 1, multiply by 1, add 2, multiply by 2, etc.; start with 4.">A082448</a> * <a href="/A082450" title="a(n) = 5*(n^2 - n + 2)/2.">A082450</a> <a href="/A082451" title="Sum over divisors d of n of Kronecker symbol (-60, d).">A082451</a> <a href="/A082452" title="a(n)=2n+1 where n is such that A083344(n) is not zero.">A082452</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span>,<span title="more terms are needed! please extend this sequence">more</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Apr 25 2003</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXTENSIONS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Edited by <a href="/wiki/User:Klaus_Brockhaus">Klaus Brockhaus</a>, May 01 2003</div>
+                             
+                                 <div class=sectline>a(16) from <a href="/wiki/User:Donovan_Johnson">Donovan Johnson</a>, Nov 17 2008</div>
+                             
+                                 <div class=sectline>a(17)-a(18) by <a href="/wiki/User:Jud_McCranie">Jud McCranie</a>, Apr 17 2026</div>
+                             
+                                 <div class=sectline>a(19) by <a href="/wiki/User:Jud_McCranie">Jud McCranie</a>, Apr 21 2026</div>
+                             
+                                 <div class=sectline>a(20) by <a href="/wiki/User:Jud_McCranie">Jud McCranie</a>, Apr 30 2026</div>
+                             
+                                 <div class=sectline>a(21)-a(22) from <a href="/wiki/User:Nicolas_Kudeba">Nicolas Kudeba</a>, Oct 18 2026</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 25 15:57 EST 2026.  Contains 403137 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fac1e7b980cf6f',t:'MTc5ODIzMjIzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fac1e7b980cf6f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

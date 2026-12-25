@@ -1,0 +1,14 @@
+Live source fetch on 2026-12-25 (curl -sSL --max-time 60 -A <browser UA>, all HTTP 200):
+
+url                                                                          bytes   saved snapshot
+https://mathmining.xyz/                                                      484856  results/live/mathmining_2026-12-25.html
+https://www.erdosproblems.com/695                                             28932  results/live/erdosproblems_695_2026-12-25.html
+https://erdosproblemaday.com/problem/695                                      56249  results/live/erdosproblemaday_695_2026-12-25.html
+https://erdosproblemaday.com/report/695                                       64093  results/live/erdosproblemaday_report_695_2026-12-25.html
+https://erdosproblemaday.com/submission/qpz92x                                53815  results/live/erdosproblemaday_submission_qpz92x_2026-12-25.html
+https://erdosproblemaday.com/submission/rgj598                                53568  results/live/erdosproblemaday_submission_rgj598_2026-12-25.html
+https://erdosproblemaday.com/submission/waifuq                                53248  results/live/erdosproblemaday_submission_waifuq_2026-12-25.html
+https://oeis.org/A061092                                                      17646  results/live/oeis_A061092_2026-12-25.html
+https://oeis.org/A061092/b061092.txt                                           7786  results/live/oeis_A061092_b061092_2026-12-25.txt
+https://oeis.org/A082449                                                      20560  results/live/oeis_A082449_2026-12-25.html
+https://oeis.org/A082449/b082449.txt                                            299  results/live/oeis_A082449_b082449_2026-12-25.txt
