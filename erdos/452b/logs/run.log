@@ -1,0 +1,12 @@
+# Run log for Erdos 452b / A400378 deeper extension
+
+Commands:
+1. mkdir -p erdos/452b/{code,results,logs,independent} /tmp/opencode/452b
+2. nice -n 10 env OMP_NUM_THREADS=2 SCRATCH_DIR=/tmp/opencode/452b python3 code/compute.py
+   Observed: sieve 2N=2000000 in 1.8s; runs=557039; new range n=5001..1000000 min a=7 max a=23; global max remains 29 (n=680..1332).
+3. nice -n 10 env OMP_NUM_THREADS=2 SCRATCH_DIR=/tmp/opencode/452b python3 code/witnesses.py
+   Observed: new-range max 23 for n=519726..1000000; witness run [1039430,1039452]; global max witness [1332,1360].
+4. nice -n 10 env OMP_NUM_THREADS=2 SCRATCH_DIR=/tmp/opencode/452b python3 independent/verify.py
+   Observed: OEIS prefix n=2..101 mismatches 0; vs 452 n=102..5000 mismatches 0; vs 452b n=5001..1000000 mismatches 0; min boundary diff 1.4887169558219782e-05 at k=1618; factorization checks OK; global max 29 count 653.
+
+Environment: nice 10, at most 2 threads, under 4 GB RAM. Scratch: /tmp/opencode/452b.

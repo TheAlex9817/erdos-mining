@@ -1,0 +1,13 @@
+Partial computational extension of Erdos problem #452 / OEIS A400378: a(n) = maximum run length in [n,2n] of consecutive integers k with omega(k) > ln(ln(k)).
+
+Definition and documented frontier: OEIS A400378 https://oeis.org/A400378 (b-file n=2..101, a(101)=9); Erdos problem #452 https://www.erdosproblems.com/452. Prior package in this repository covered n=102..5000 (prefix 2..101 matched OEIS, 0 mismatches). Fresh check on 2026-12-25 found no published table beyond n=101.
+
+New exact range: n=5001..1000000 (995000 values). New-range minimum 7, maximum 23 (a(n)=23 for n=519726..1000000, witness run [1039430,1039452]). Global maximum over n=2..1000000 remains 29 (n=680..1332; witness [1332,1360]).
+
+Method: linear sieve for omega(k) up to 2N=2000000; boundary/internal run analysis for each n. Runtime ~1.8 s sieve and ~4 s scan, at most 2 threads, under 4 GB.
+
+Verification: prefix n=2..101 vs freshly fetched OEIS b-file 0 mismatches; n=102..5000 vs prior package 0 mismatches; independent segmented sieve (primes to sqrt(2N)) and independent a(n) recomputation 0 mismatches; witness runs [1332,1360] and [1039430,1039452] factorized and verified; strict threshold boundary min difference 1.49e-05 at k=1618 (omega=2).
+
+Limitations: finite computation n<=1000000; no asymptotic proof.
+
+Novelty: first exact extension of A400378 beyond n=101 to n=1000000, independently verified.

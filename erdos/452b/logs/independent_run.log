@@ -1,0 +1,8 @@
+segmented sieve (all primes up to 2000000) omega mismatches: 0
+OEIS prefix n=2..101: 0 mismatches
+vs erdos/452 n=102..5000: 0 mismatches
+vs erdos/452b n=5001..1000000: 0 mismatches
+min boundary diff: 1.4887169558219782e-05 at k=1618 (omega=2)
+factorization check run [1332,1360]: OK
+factorization check run [1039430,1039452]: OK
+global max over n=2..1000000: 29 at n=680..1332 (653 indices)
