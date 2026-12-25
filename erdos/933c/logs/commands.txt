@@ -1,0 +1,5 @@
+$ gcc -O3 -march=native -pthread -o code/compute_a code/compute_a.c -lpthread
+$ /usr/bin/time -f 'elapsed=%e maxrss=%M' nice -n 10 ./code/compute_a 200000000 a_tmp.u64 2
+$ gzip -6 -c a_tmp.u64 > results/a_n_1_to_200000000.u64.gz
+$ rm -f a_tmp.u64
+$ python3 independent/verify.py
