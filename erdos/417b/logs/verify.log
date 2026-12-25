@@ -1,0 +1,8 @@
+$ python3 verify.py
+reference checkpoints 105 new checkpoints 155
+prefix <=1e8 mismatches 0
+last checkpoint 150000000 (20218152, 22254494)
+brute 10000 (2160, 2374) want (2160, 2374)
+brute 100000 (18412, 20254) want (18412, 20254)
+ALL CHECKS PASSED
+elapsed=0.42 maxrss=27176

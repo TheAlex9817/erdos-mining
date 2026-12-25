@@ -1,0 +1,15 @@
+Erdos #417 — exact counts V'(x) and V(x) extended to x=150,000,000 (417b).
+
+The claim
+We compute V'(x) = #{φ(m): 1<=m<=x} and V(x) = #{t<=x: exists m with φ(m)=t} for every multiple of 10^6 up to x=150,000,000, extending erdos/417 (to 10^8). New endpoint: V'(150,000,000)=20,218,152; V(150,000,000)=22,254,494; ratio 1.1007185029.
+
+What we checked
+Same C++ sieve implementation as erdos/417 (φ up to M=3x=315,000,000), single thread nice 10, elapsed 55.20 s, max RSS 2.57 GB. verify.py: all 105 checkpoints up to 10^8 match erdos/417 exactly (0 mismatches); V'<=V; brute-force independent Python at N=10000,M=30000 gives (2160,2374) and N=100000,M=300000 gives (18412,20254), matching published values and C++ on same inputs. Logs/verify.log ALL CHECKS PASSED.
+
+Not checked
+No proof of asymptotic ratio; results exact for stated M=3x bound; only checkpoints every 10^6 stored, not full near table.
+
+Context
+https://www.erdosproblems.com/417 ; OEIS A061070 and A264810; prior erdos/417 reached 10^8. Results in results/run_1.5e8.txt.
+
+claim=partial

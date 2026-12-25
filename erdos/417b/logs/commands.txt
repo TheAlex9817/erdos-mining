@@ -1,0 +1,2 @@
+$ g++ -O2 -std=c++17 -o code/compute code/compute.cpp
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/compute 150000000 315000000 > results/run_1.5e8.txt
