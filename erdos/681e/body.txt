@@ -1,0 +1,15 @@
+Erdos #681 census to N=500,000,000 (extension of erdos/681d).
+
+Definition: for each n >= 1 we determined whether there exists k >= 1 such that m=n+k is composite and its least prime factor p(m) satisfies p(m) > k^2.
+
+Range 1 <= n <= 500,000,000: 498,453,032 n with a witness; 1,546,968 exceptions (no witness); largest exception 499,999,612; maximum minimal witness k = 147 at n=472,481,146 (m=472,481,293). Prefix n<=4*10^8 matches erdos/681d exactly (1,386,117 exceptions). New range (4e8,5e8]: 160,851 new exceptions; new max minimal k is 147 (previous max 139 in 681d); occurrences k>=131: 131:1140, 133:1079, 135:378, 137:323, 139:481, 141:207, 143:115, 145:96, 147:9.
+
+Method: smallest-prime-factor sieve to N+300, then per-n scan k=2,3,... while k^4 < n+k; Python array('I'), single thread, nice 10, elapsed 1010.72 s, max RSS 1.92 GB. Full exception list results/exceptions_5e8.json (1,546,968 ints).
+
+What we checked: code/verify.py (independent trial-division definition and lpf) checks checked_n+exceptions=N, sorted unique list, prefix<=4e8 equals erdos/681d (1,386,117), all 100 checkpoints (every 5e6) exception counts and last exceptions plus overlapping 681d checkpoints, distribution sums, max-k witness at n=472,481,146 recomputed (k=147, p(m)>k^2), 60 new exceptions confirmed no-witness, 150 random n in (4e8,5e8] match membership, positive controls. Logs/verify.log ALL CHECKS PASSED.
+
+Not checked: computational census, not a proof beyond 5e8; only minimal k distribution stored, not full k(n) table.
+
+Context: https://www.erdosproblems.com/681 (related OEIS A389680 for the i>1 variant). Prior packages erdos/681 (1e8), 681b (2e8), 681c (3e8), 681d (4e8). New exact exception list to 5e8 and max minimal k 147 at n=472,481,146.
+
+claim=partial

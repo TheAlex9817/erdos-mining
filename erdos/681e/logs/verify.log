@@ -1,0 +1,11 @@
+$ python3 code/verify.py
+N 500000000 checked 498453032 exceptions 1546968 last_exc 499999612 max_minimal_k 147
+prefix <=4e8 exceptions match reference: 1386117
+checkpoints checked: 100 exception counts and last exceptions match
+distribution sum 498453032 max k 147
+max minimal k verified at n=472481146: k=147
+sample new exceptions no-witness confirmed: 60
+random samples in (4e8,5e8] checked: 150 mismatches 0
+positive controls: min_k(3)=1, min_k(1)=None
+ALL CHECKS PASSED
+elapsed=23.37 maxrss=253852
