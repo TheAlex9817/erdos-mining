@@ -1,0 +1,40 @@
+The claim
+=========
+
+Partial computational verification and exact census for Erdős problem #945 / OEIS A048892. Let tau(m) be the number of positive divisors of m, and let a(k) be the least start of k consecutive integers whose tau values are pairwise distinct (a(k) = min{s : tau(s),...,tau(s+k-1) all distinct}). The published OEIS b-file https://oeis.org/A048892/b048892.txt has 18 terms, a(1)..a(18), ending a(18) = 239,919,791,836,864.
+
+We do NOT extend the b-file index to a(19) (or compute a(19)); that remains out of reach in this run. What we do provide is new exact computed data beyond the previously verified census frontier:
+
+(1) An exhaustive single-threaded segmented tau sieve to N = 31,300,000,000 certifies the least-start value a(k) for every k <= 15, in particular a(15) = 31,287,652,672 (run 31,287,652,672..31,287,652,686), extending the earlier verified minimality frontier a(14) (computed through 2*10^9 in submission xxk996) to a(15). The value a(15) itself is already listed in the OEIS b-file (credited to Donovan Johnson, 2010); independently certifying its minimality by exhaustive scan through 31.3*10^9 is the new computation here, together with the exact table/counts below.
+
+(2) Exact step function F(x) for all x <= 31,300,000,000 (F(x)=15 for 31,287,652,686 <= x <= 31,300,000,000; F(x)<=14 before that), exact first-record table for k=1..15 with independently recomputed tau vectors, and exact counts/first-last starts of length-10..15 windows up to N.
+
+(3) Independent witness verification of all 18 published OEIS terms a(1)..a(18): direct prime-trial factorization confirms the 18th term is a valid start of 18 consecutive distinct-tau integers, that its maximal extension is exactly 18 (it does not extend to 19), and likewise records maximal extension lengths for every published term.
+
+What we checked
+===============
+
+- Live sources on 2026-12-25 (logs/source_checks.txt): https://mathmining.xyz parsed via const RAW / const NOORIG (1712 RAW rows, 160 NOORIG entries); problem 945 has exactly one row xxk996|945|2026-12-24|David Balsa|PARTIAL|VERIFIED; xxk996 is NOT in NOORIG; there is NO thealex9817 row for 945 (first-ruby condition holds). https://www.erdosproblems.com/945 last edited 05 October 2025; https://oeis.org/A048892 last modified December 25 2026, b-file has 18 terms; https://erdosproblemaday.com/problem/945 says OPEN, database updated 2025-08-31; /report/945 (computation date 2026-07-28) proves exact first starts only through k=13 and F(x) for x <= 20,000,000, with exactly three length-12 windows (16023339, 16475964, 16475965) and one length-13 window (16475964), no length-14 window; /submission/xxk996 (24 Dec 2026) claims F(10^9)=13, F(2*10^9)=14 and a length-15 witness at 10000000018426211, and its review notes the numbers were already in OEIS and withdraws novelty.
+
+- Primary computation code/census.c (single thread, nice -n 10, elapsed 618.569 s, peak RSS 32,320 KB, command and timing in logs/commands.txt and results/summary.json): segmented tau sieve and streaming distinct-window scan to N=31,300,000,000. Results in results/a048892_records.tsv (k=1..15), results/step_function.tsv, results/checkpoints.tsv, results/run_counts.tsv, results/summary.json. Prefix through 20,000,000 reproduces the erdosproblemaday report table and counts exactly; checkpoint at 2*10^9 matches F=14 first at 1,745,175,039 from xxk996; at N the maximum run is 15 with first start 31,287,652,672 and no length-16 window exists up to N (counts of length-10..15 windows at N: 37555008, 4625575, 286601, 20656, 371, 1).
+
+- Independent verifier independent/verify.py (log: logs/verify.log, ending ALL CHECKS PASSED), a different implementation: (a) direct trial-division factorization with a primes sieve for all record tau vectors and for all OEIS b-file witnesses a(1)..a(18), writing results/oeis_b048892_witnesses.tsv; (b) full linear-SPF sieve recomputation of tau(1..1,000,000) and an independent window scan, compared with primary records through k=11 and checkpoint counts at 10^6; (c) all checkpoint values, step-function contiguity/consistency, run_counts consistency, OEIS prefix a(1..15), a(15) endpoint 31,287,652,686 and summary consistency; (d) negative controls (duplicate tau vector rejected, perturbed start rejected; direct checks tau(45..49)=6,4,2,10,3).
+
+Not checked
+===========
+
+- No a(19): the published b-file frontier a(18) is not extended in sequence index/value, and no lower bound beyond the OEIS frontier is proved. a(19) is far beyond the 31,300,000,000 exhaustive scan and was not searched.
+- Exhaustive minimality of a(16), a(17), a(18) is NOT verified here (that would require scanning to about 3.47*10^11, 2.62*10^12 and 2.40*10^14 endpoints); only their witness runs and maximal extension lengths are checked by direct factorization. The OEIS entries credit a(15)-a(16) to Donovan Johnson (2010) and a(17)-a(18) to Martin Ehrenstein (2023).
+- No second full-range independent implementation: the exhaustive no-earlier-a(15) claim relies on the single C implementation code/census.c; independent verification covers a prefix to 10^6, every record/witness vector, checkpoints and consistency, not a second 31.3-billion scan.
+- No asymptotic result on F(x), no proof/disproof of the polylogarithmic question, no Lean formalization, no human refereeing.
+
+Context
+=======
+
+- Problem: https://www.erdosproblems.com/945 (Erdős-Mirsky [ErMi52]; F(x) maximal k with some n+1..n+k <= x having distinct tau values; asks whether F(x) <= (log x)^{O(1)}). Live page last edited 05 Oct 2025; erdosproblemaday.com/problem/945 records OPEN, database updated 2025-08-31.
+- OEIS: https://oeis.org/A048892, "Start of n consecutive integers with distinct number of divisors"; b-file https://oeis.org/A048892/b048892.txt fetched 2026-12-25 has 18 terms (last update credits a(17)-a(18) to Martin Ehrenstein, Aug 07 2023; OEIS page modified Dec 25 2026). Sequence name does not literally say "least", but OEIS terms and the erdosproblemaday report consistently define a(k) as the least start; this package uses that convention.
+- https://erdosproblemaday.com/problem/945 and /report/945: working report computed 2026-07-28, exact through k=13 and F(x) for x <= 20,000,000, with a reduction to r-free gaps; it did not certify a(14) minimality. Submission xxk996 (David Balsa, 2026-12-24, PARTIAL VERIFIED) ran a census to 2*10^9 (F(1e9)=13, F(2e9)=14 first at 1,745,175,039) and gave a length-15 witness at 10,000,000,018,426,211; its review noted these were already in OEIS and the author withdrew novelty. The witness is not the least start a(15)=31,287,652,672.
+- https://mathmining.xyz fetched 2026-12-25: RAW row xxk996|945|2026-12-24|David Balsa|PARTIAL|VERIFIED; xxk996 is not in NOORIG; no thealex9817 row exists for problem 945, so this is a first-ruby candidate (not an existing our ruby). No existing our ruby on 945 was found.
+- Ambiguity: OEIS b-file is marked "synthesized from sequence entry"; minimality of terms beyond independently reproduced ranges is taken from OEIS attribution, not reproved here. "Extending beyond the published b-file frontier" in the sequence-index sense (a(19)) is not achieved; the new verified computation extends the minimality-certified census frontier to a(15) and the exact F(x)/window-count table to 31,300,000,000.
+
+claim=partial

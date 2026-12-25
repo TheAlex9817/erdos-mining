@@ -1,0 +1,43 @@
+== source snapshot audit (commands + outputs) ==
+fetch date/time (UTC): 2026-12-25T20:35:22Z
+
+$ curl -sS -L -o /tmp/opencode/773/mm.html https://mathmining.xyz/
+$ curl -sS -L -o /tmp/opencode/773/b390813.txt https://oeis.org/A390813/b390813.txt
+$ curl -sS -L -o /tmp/opencode/773/oeis_page.html https://oeis.org/A390813
+$ curl -sS -L -o /tmp/opencode/773/ep773.html https://www.erdosproblems.com/773
+$ curl -sS -L -o /tmp/opencode/773/epad773.html https://erdosproblemaday.com/problem/773
+$ curl -sS -L -o /tmp/opencode/773/epad_writeup.html https://erdosproblemaday.com/day/773-square-sidon-frontier
+
+$ sha256sum /tmp/opencode/773/mm.html /tmp/opencode/773/b390813.txt /tmp/opencode/773/oeis_page.html /tmp/opencode/773/ep773.html /tmp/opencode/773/epad773.html /tmp/opencode/773/epad_writeup.html
+c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d  /tmp/opencode/773/mm.html
+dce8e0faa57f6373f1f9fa7e33afe1b1819723cf3a3535b1e4d94ad62d056916  /tmp/opencode/773/b390813.txt
+02bae0f23ec39a6eb639c501a842e1cd93a436ed9f7d9e504efcd04224a61f72  /tmp/opencode/773/oeis_page.html
+5dbd710f5c190afedb4fce0b5a9d5fa911192b5ccf19db04a6fd2fe850f265b9  /tmp/opencode/773/ep773.html
+986231e3ef939ff3033c5d08076f486399b4e77a2d6ecc1374deb56ae86f5e67  /tmp/opencode/773/epad773.html
+f6d099c7bf286b85bd313e5bd22887f226e61151d9f7604b6e6903ce4ee876a8  /tmp/opencode/773/epad_writeup.html
+
+$ wc -l /tmp/opencode/773/b390813.txt; head -2; tail -2
+69 /tmp/opencode/773/b390813.txt
+# A390813 (b-file synthesized from sequence entry)
+1 1
+67 32
+68 32
+
+MathMining parse (const RAW / const NOORIG):
+RAW rows: 1712 problems: 531
+773 rows: [['hezj6x', '773', '2026-12-21', 'Tyler Holland', 'SOLVED', 'VERIFIED'], ['s8smmw', '773', '2026-11-27', 'Adrian Tušar', 'PARTIAL', 'VERIFIED']]
+NOORIG count: 160 773 slugs in NOORIG: {'hezj6x': None, 's8smmw': None}
+thealex9817 rows: 91 773 rows: []
+
+erdosproblemaday full write-up extract (date and claims):
+21 triples
+23 triples
+691 quadruples
+741 quadruples
+a(69)=32
+a(70)=33
+a(71)=33
+AUG 12, 2026
+
+OEIS page metadata extract:
+Last modified December 25 15:05 EST 2026.  Contains 403134 sequences.

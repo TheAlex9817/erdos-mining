@@ -1,0 +1,34 @@
+loaded N=31300000000 max_run=15 records=15 oeis_terms=18
+building primes up to 15489346 for direct factorization...
+primes ready: 1000217
+direct_factorization_basic_checks ok (tau(45..49)=6,4,2,10,3)
+records_checked 15 direct_factorization=ok oeis_prefix_1_15=ok
+oeis_witnesses_1_18 all_distinct=ok
+  bfile n= 1 start=1 maximal_extension=2 ok
+  bfile n= 2 start=1 maximal_extension=2 ok
+  bfile n= 3 start=4 maximal_extension=3 ok
+  bfile n= 4 start=9 maximal_extension=4 ok
+  bfile n= 5 start=45 maximal_extension=5 ok
+  bfile n= 6 start=76 maximal_extension=6 ok
+  bfile n= 7 start=270 maximal_extension=7 ok
+  bfile n= 8 start=2204 maximal_extension=8 ok
+  bfile n= 9 start=3718 maximal_extension=9 ok
+  bfile n=10 start=95499 maximal_extension=10 ok
+  bfile n=11 start=590890 maximal_extension=11 ok
+  bfile n=12 start=16023339 maximal_extension=12 ok
+  bfile n=13 start=16475964 maximal_extension=13 ok
+  bfile n=14 start=1745175039 maximal_extension=14 ok
+  bfile n=15 start=31287652672 maximal_extension=15 ok
+  bfile n=16 start=347321438520 maximal_extension=16 ok
+  bfile n=17 start=2620400333120 maximal_extension=17 ok
+  bfile n=18 start=239919791836864 maximal_extension=18 ok
+independent linear-sieve prefix 1..1000000 ...
+prefix max_run=11 at 590890; counts10..12=89,4,0
+prefix_comparison records_1_11=ok counts_10_13=ok checkpoint_1e6=ok
+checkpoints_20M_1e9_2e9_N match known/expected values
+step_function contiguous and consistent with records
+run_counts match final checkpoint
+negative_controls ok (duplicate tau rejected, perturbed start rejected)
+summary_consistency ok
+ALL CHECKS PASSED
+EXIT=0

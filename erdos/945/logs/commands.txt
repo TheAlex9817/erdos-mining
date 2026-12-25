@@ -1,0 +1,40 @@
+# Commands and observed outputs (run from /home/alexis/Documentos/git/General/erdos/945)
+# All work stayed under erdos/945 and /tmp/opencode/945. No git add/commit/push.
+
+# Live source checks (output saved in logs/source_checks.txt)
+python3 code/check_sources.py > logs/source_checks.txt
+# Observed: MathMining RAW 1712 rows, problem 945 row:
+#   xxk996|945|2026-12-24|David Balsa|PARTIAL|VERIFIED
+#   160 NOORIG entries; xxk996 not in NOORIG; no thealex9817 row for 945.
+# Observed: OEIS b-file has 18 terms, last "18 239919791836864";
+#   erdosproblemaday working report computed 2026-07-28 exact only to k=13
+#   and x<=20,000,000; submission xxk996 VERIFIED 2026-12-24 claims
+#   F(1e9)=13, F(2e9)=14 and witness length-15 at 10,000,000,018,426,211.
+
+# Compile primary implementation (source: code/census.c)
+gcc -O3 -march=native -o code/census code/census.c -lm
+
+# Small correctness check on prefix (N=20,000,000, scratch output)
+nice -n 10 taskset -c 0 ./code/census 20000000 /tmp/opencode/945/testout 131072
+# Observed:
+# N=20000000 max_run=13 max_start=16475964 max_end=16475976 elapsed=0.236 maxrss_kb=3812
+# tau vectors match the erdosproblemaday report table exactly for k=1..13;
+# counts at 20M: count12=3, count13=1, count14=0.
+
+# Primary full census to N=31,300,000,000 (single thread, nice 10, <1 GB)
+nice -n 10 taskset -c 0 ./code/census 31300000000 results 131072 > logs/census_stdout.txt 2> logs/census_stderr.txt
+# Observed (logs/census_stdout.txt, exit 0):
+# N=31300000000 max_run=15 max_start=31287652672 max_end=31287652686 elapsed=618.569 maxrss_kb=32320
+# results/summary.json matches; results/a048892_records.tsv has k=1..15;
+# results/run_counts.tsv: count15=1, count14=371, count13=20656, count12=286601,
+# count11=4625575, count10=37555008; count16..20=0.
+
+# Independent verification (different implementation: direct prime trial
+# factorization for witnesses + linear-SPF sieve for prefix 1..1,000,000)
+nice -n 10 taskset -c 0 python3 independent/verify.py > logs/verify.log 2>&1
+# Observed: logs/verify.log ends "ALL CHECKS PASSED"; EXIT=0; writes
+# results/oeis_b048892_witnesses.tsv.
+
+# Manifest (exact commands requested by task)
+find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+sha256sum -c manifest.sha256

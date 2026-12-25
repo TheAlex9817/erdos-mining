@@ -1,0 +1,11 @@
+== independent definition-level verification ==
+OEIS b-file: 68 rows, sha256=dce8e0faa57f6373f1f9fa7e33afe1b1819723cf3a3535b1e4d94ad62d056916, a(68)=32: PASS
+published witnesses N=69 (32, 528 sums), N=70/71 (33, 561 sums): PASS
+witnesses n=69..90: 22 sorted valid sets, sizes monotone with increments <=1: PASS
+lower-bound vector: 32 33 33 33 34 34 35 35 35 35 35 36 36 37 37 37 37 37 38 38 38 39
+bounds table: 22 rows consistent with witnesses: PASS
+direct collision supports N=69: 712 (21 triples, 691 quadruples): PASS
+direct collision supports N=71: 764 (23 triples, 741 quadruples): PASS
+independent exact search n=1..18 matches OEIS A390813 prefix: PASS
+source metadata: all required URLs and dated hashes present: PASS
+INDEPENDENT VERIFICATION PASS

@@ -1,0 +1,5 @@
+Date (UTC): 2026-12-25
+Host: shared Linux machine (16 logical CPUs, 14 GiB RAM; busy)
+Resource limits used: nice -n 10, taskset -c 0 (single thread), < 1 GB RAM, scratch /tmp/opencode/945
+Compiler: gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+Python: Python 3.15.3

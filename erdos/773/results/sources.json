@@ -1,0 +1,46 @@
+{
+ "fetched_utc_date": "2026-12-25",
+ "sources": [
+  {
+   "url": "https://mathmining.xyz/",
+   "fetched_utc": "2026-12-25",
+   "snapshot_sha256": "c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d",
+   "observations": "const RAW has 1712 rows covering 531 problems; 2 rows for problem 773: hezj6x|773|2026-12-21|Tyler Holland|SOLVED|VERIFIED and s8smmw|773|2026-11-27|Adrian Tu\u0161ar|PARTIAL|VERIFIED. const NOORIG has 160 slugs; neither 773 slug is in NOORIG. Player thealex9817 has 91 rows total and 0 rows for problem 773 (no existing our ruby)."
+  },
+  {
+   "url": "https://www.erdosproblems.com/773",
+   "fetched_utc": "2026-12-25",
+   "snapshot_sha256": "5dbd710f5c190afedb4fce0b5a9d5fa911192b5ccf19db04a6fd2fe850f265b9",
+   "observations": "Problem 773: largest Sidon subset A of {1,2^2,...,N^2}; asks whether size is N^{1-o(1)}. Open; refers to Alon-Erdos 1985, Lefmann-Thiele 1995, Croot-Mao-Yip, and a 2026 Lean formalisation link claiming an improved upper bound N^{1-c}; 0 proof claims on the page."
+  },
+  {
+   "url": "https://oeis.org/A390813",
+   "fetched_utc": "2026-12-25",
+   "snapshot_sha256": "02bae0f23ec39a6eb639c501a842e1cd93a436ed9f7d9e504efcd04224a61f72",
+   "observations": "A390813: a(n) is the size of the largest Sidon subset of the first n positive perfect squares. 68 listed terms ending a(68)=32; offset 1,2; author Giorgos Kalogeropoulos (Nov 20 2025); extensions a(43)-a(68) from Christian Sievers (Nov 27 2025); page last modified Dec 25 15:05 EST 2026."
+  },
+  {
+   "url": "https://oeis.org/A390813/b390813.txt",
+   "fetched_utc": "2026-12-25",
+   "snapshot_sha256": "dce8e0faa57f6373f1f9fa7e33afe1b1819723cf3a3535b1e4d94ad62d056916",
+   "observations": "b-file synthesized from sequence entry; 1 comment line + 68 data lines n=1..68, last line '68 32'."
+  },
+  {
+   "url": "https://erdosproblemaday.com/problem/773",
+   "fetched_utc": "2026-12-25",
+   "snapshot_sha256": "986231e3ef939ff3033c5d08076f486399b4e77a2d6ecc1374deb56ae86f5e67",
+   "observations": "Status OPEN (community database updated 2025-08-31). Attempts listed: site full write-up 'conditional exact values through a(71)=33' PARTIAL dated AUG 12 2026; Tyler Holland submission hezj6x dated 2026-12-21 claimed SOLVED (verified verdict: fixed asymptotic power saving); Adrian Tu\u0161ar submission s8smmw dated 2026-11-27 claimed PARTIAL (verified verdict: prime-filter obstruction)."
+  },
+  {
+   "url": "https://erdosproblemaday.com/day/773-square-sidon-frontier",
+   "fetched_utc": "2026-12-25",
+   "snapshot_sha256": "f6d099c7bf286b85bd313e5bd22887f226e61151d9f7604b6e6903ce4ee876a8",
+   "observations": "Claims conditional on full published OEIS prefix through N=68: a(69)=32, a(70)=33, a(71)=33. Reports 712 collision supports at N=69 (21 triples, 691 quadruples) and 764 at N=71 (23 triples, 741 quadruples), seven exhaustive cubes each, and gives size-32 N=69 witness and size-33 N=70 witness. We independently rechecked witness validity and both support counts; we did not rerun the published exhaustive upper searches."
+  },
+  {
+   "url": "https://github.com/GitDrippin/Erdos773",
+   "fetched_utc": "2026-12-25",
+   "observations": "Linked from Tyler Holland's 2026-12-21 submission; contains Lean/manuscript files on the fixed power-saving upper bound. ResearchHistory.md mentions prior computational observations S(59)=29, S(108)=44, S(118)=47, S(125)=49 as constructions/conjecture motivation, not exact OEIS extensions."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+n	lower_bound	upper_bound	status	source
+69	32	32	exact (conditional on published OEIS prefix through 68 + published exhaustive certificates)	published_n69
+70	33	33	exact (conditional on published OEIS prefix through 68 + published exhaustive certificates)	published_n70
+71	33	33	exact (conditional on published A390813 prefix and n69/n71 certificates)	published_n70
+72	33	34	lower bound (conditional upper bound a(71)+(n-71)=34)	published_n70
+73	34	35	lower bound (conditional upper bound a(71)+(n-71)=35)	satw_73_34
+74	34	36	lower bound (conditional upper bound a(71)+(n-71)=36)	satw_73_34
+75	35	37	lower bound (conditional upper bound a(71)+(n-71)=37)	satw_75_35
+76	35	38	lower bound (conditional upper bound a(71)+(n-71)=38)	satw_75_35
+77	35	39	lower bound (conditional upper bound a(71)+(n-71)=39)	satw_75_35
+78	35	40	lower bound (conditional upper bound a(71)+(n-71)=40)	w_78
+79	35	41	lower bound (conditional upper bound a(71)+(n-71)=41)	w_78
+80	36	42	lower bound (conditional upper bound a(71)+(n-71)=42)	satw_82_37
+81	36	43	lower bound (conditional upper bound a(71)+(n-71)=43)	satw_82_37
+82	37	44	lower bound (conditional upper bound a(71)+(n-71)=44)	satw_82_37
+83	37	45	lower bound (conditional upper bound a(71)+(n-71)=45)	satw_82_37
+84	37	46	lower bound (conditional upper bound a(71)+(n-71)=46)	satw_82_37
+85	37	47	lower bound (conditional upper bound a(71)+(n-71)=47)	w_88
+86	37	48	lower bound (conditional upper bound a(71)+(n-71)=48)	w_88
+87	38	49	lower bound (conditional upper bound a(71)+(n-71)=49)	satw_87_38
+88	38	50	lower bound (conditional upper bound a(71)+(n-71)=50)	w_88
+89	38	51	lower bound (conditional upper bound a(71)+(n-71)=51)	w_88
+90	39	52	lower bound (conditional upper bound a(71)+(n-71)=52)	w_90

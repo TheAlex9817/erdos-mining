@@ -1,0 +1,66 @@
+== Live source checks (2026-12-25) ==
+URL: https://mathmining.xyz
+  fetched_at_utc: 2026-12-25T20:44:43.244332+00:00
+  http_status: 200
+  content_length: 484856
+  sha256: c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+MathMining const RAW: total rows 1712
+MathMining rows for problem 945: ['xxk996|945|2026-12-24|David Balsa|PARTIAL|VERIFIED']
+MathMining xxk996 in NOORIG: False
+MathMining NOORIG entries: 160
+MathMining thealex9817 rows for 945: []
+
+URL: https://www.erdosproblems.com/945
+  fetched_at_utc: 2026-12-25T20:44:43.691483+00:00
+  http_status: 200
+  content_length: 30542
+  sha256: f79ec11810e017f6a4ad26c576a77d001cdba417088d97b75aa88e9da381e637
+erdosproblems/945 last edited line: This page was last edited 05 October 2025.
+ (
+
+URL: https://oeis.org/A048892
+  fetched_at_utc: 2026-12-25T20:44:43.990472+00:00
+  http_status: 200
+  content_length: 16225
+  sha256: 2aabbd7fb898845ff81fa0ef968e68428619d464cdd78a9379e8b2aeb4bc508a
+OEIS title: A048892 - OEIS
+OEIS last modified: Last modified December 25 15:39 EST 2026.  Contains 403134 sequences.
+URL: https://oeis.org/A048892/b048892.txt
+  fetched_at_utc: 2026-12-25T20:44:44.410863+00:00
+  http_status: 200
+  content_length: 221
+  sha256: e291a66ae66dcc3ebc49cbf53d7dc6d760618eec443b36d4346ccdc7fd3c7cad
+OEIS b-file term count: 18
+OEIS b-file first: 1 1
+OEIS b-file last: 18 239919791836864
+
+URL: https://erdosproblemaday.com/problem/945
+  fetched_at_utc: 2026-12-25T20:44:44.652412+00:00
+  http_status: 200
+  content_length: 55828
+  sha256: ed8ff9a1195d41773f5e0cd1d44814ee39e7273eabf6fab48cdcb5016c32c582
+erdosproblemaday/945 match 'OPEN': OPEN
+erdosproblemaday/945 match 'database updated[^<]*': database updated 2025-08-31
+erdosproblemaday/945 match 'Dual exhaustive[^<]*': Dual exhaustive computation proves the exact first starts through \(k=13\), the full step function \(F(x)\) for integer \(x\leq20{,}000{,}000\), and no length-14 run there; an elementary reduction iso
+erdosproblemaday/945 match 'PARTIAL': PARTIAL
+
+URL: https://erdosproblemaday.com/report/945
+  fetched_at_utc: 2026-12-25T20:44:44.744179+00:00
+  http_status: 200
+  content_length: 65409
+  sha256: 5433d1950027364044e15ca463db1b703249d2dc5d0e2e97a6ba57632055feab
+erdosproblemaday report/945 match 'Access and computation date:[^<]*': Access and computation date: 2026-07-28 UTC.
+erdosproblemaday report/945 match 'independently recomputed starts below agree through[^<]*': independently recomputed starts below agree through \(k=13\).
+erdosproblemaday report/945 match 'exact table for[^<]*': exact table for \(1\leq k\leq13\).
+erdosproblemaday report/945 match 'exactly three length-12[^<]*': exactly three length-12 windows exist, starting at
+erdosproblemaday report/945 match 'no length-14 window[^<]*': no length-14 window exists.
+
+URL: https://erdosproblemaday.com/submission/xxk996
+  fetched_at_utc: 2026-12-25T20:44:44.981594+00:00
+  http_status: 200
+  content_length: 53217
+  sha256: 1381463d2d6fd1ed6c75f2e662d547d25d1ebf2a0fd02e70eaa9533a380cb487
+erdosproblemaday submission/xxk996 match 'VERIFIED': VERIFIED
+erdosproblemaday submission/xxk996 match 'F\\(10\\^9\\)[^<]*': F(10^9) = 13, F(2·10^9) = 14 with the first length-14 run at 1,745,175,039, and a run of 15 consecutive integers with distinct divisor counts starting at 10,000,000,018,426,211.
+erdosproblemaday submission/xxk996 match 'Rebuilt and reran[^<]*': Rebuilt and reran their census to 2×10^9. Longest run 14, first at 1,745,175,039.
+erdosproblemaday submission/xxk996 match 'OEIS A048892[^<]*': OEIS A048892 lists the first start of n consecutive integers with distinct divisor counts. It contains every record in the repository (…, 95499, 590890, 16023339, 16475964, 1745175039) and goes on to length 18, with terms from 2010 and 2023. Length 15 first occurs at 31,287,652,672, far below the wi
