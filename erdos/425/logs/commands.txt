@@ -1,0 +1,47 @@
+# Commands actually run for the reported results (paths shown relative to package root where applicable;
+# binaries/sources were built and run in scratch /tmp/opencode/425, then code and logs copied here).
+
+# Fetch/read sources (via HTTP): problem page https://erdosproblemaday.com/problem/425,
+# report https://erdosproblemaday.com/report/425, submissions q7bsjv and fq6are,
+# OEIS https://oeis.org/A400464 (and A401472), https://mathmining.xyz, and
+# https://zenodo.org/records/25586694/files/code.zip  (read on 2026-12-25).
+
+# Compiles (g++ 16.2.1):
+g++ -O3 -std=c++17 -o chain83 chain83.cpp
+g++ -O3 -std=c++17 -o decision2 decision2.cpp
+g++ -O3 -fopenmp -std=c++17 -o decision3 decision3.cpp
+g++ -O3 -std=c++17 -o coremax3 coremax3.cpp
+
+# Program 1 resumed from logged n=83 state (killed while working on n=90; completed n=84..89):
+nice -n 10 ./chain83 100 > chain83_100.out 2> chain83_100.log
+# -> completed lines n=84..89 ; wall 915.9 s ; 129,896,332 nodes (exit 143 on kill at n=90)
+
+# Independent decision search, N=88 (exit 0):
+nice -n 10 ./decision 88 13 11 1 > dec88.out 2> dec88.log
+# -> BOUND F4(88) <= 32 ; 16,493 families ; 2,210,355,009 nodes ; 878.9 s
+
+# Independent decision search, N=96 (exit 0):
+nice -n 10 ./decision3 96 13 11 1 > dec96.out 2> dec96.log
+# -> BOUND F4(96) <= 33 ; 38,442 families ; 6,161,294,637 nodes ; 2204.9 s
+
+# Controls at published frontier N=82:
+nice -n 10 ./decision3 82 13 11 1 > dec82.out 2> dec82.log
+# -> BOUND F4(82) <= 31 ; 5,887 families ; 915,320,327 nodes ; 333.8 s (exit 0)
+nice -n 10 ./decision3 82 12 11 1 > dec82_lower.out 2> dec82_lower.log
+# -> LARGER (exit 1), as expected when the bound is lowered by 1
+
+# Exact core maxima:
+nice -n 10 ./coremax3 96 11 1 2 3 4 5 7 9 16 25 49 81
+# -> max=11 ; 346,135,850 nodes ; 69.62 s
+nice -n 10 ./coremax3 100 11 1 2 3 4 5 7 9 16 25 49 81
+# -> max=12 ; 466,526,914 nodes ; 82.90 s
+
+# Optional N=100 attempt (started, stopped at level 2; not used for any claim):
+nice -n 10 ./decision3 100 13 12 1 > dec100.out 2> dec100.log  (killed; exit 143)
+
+# Verification:
+python3 verify.py > logs/verify_output.txt
+# -> VERIFY: OK ; wall 5.82 s
+
+# Manifest:
+find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256

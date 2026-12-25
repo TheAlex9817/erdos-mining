@@ -1,0 +1,4 @@
+N=100 T=13 V0=12 targetF<=34 core=46 patterns=391 medium=11 large=10 base=21 t=0.0
+level 1 p=11: valid=391 t=0.0
+level 1 done: checked=391 levelnodes=1587130070 totalnodes=1587130070 t=393.2
+level 2 p=13: valid=9465 t=393.3

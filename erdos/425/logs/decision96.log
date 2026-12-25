@@ -1,0 +1,24 @@
+N=96 T=13 V0=11 targetF<=33 core=44 patterns=191 medium=11 large=9 base=20 t=0.0
+level 1 p=11: valid=191 t=0.0
+level 1 done: checked=191 levelnodes=110610215 totalnodes=110610215 t=25.1
+level 2 p=13: valid=3882 t=25.1
+level 2 done: checked=4073 levelnodes=1794945536 totalnodes=1905555751 t=565.6
+level 3 p=17: valid=13977 t=566.9
+level 3 done: checked=18050 levelnodes=2955821483 totalnodes=4861377234 t=1685.6
+level 4 p=19: valid=14785 t=1689.9
+level 4 done: checked=32835 levelnodes=1114009958 totalnodes=5975387192 t=2111.7
+level 5 p=23: valid=5128 t=2116.4
+level 5 done: checked=37963 levelnodes=177963105 totalnodes=6153350297 t=2198.7
+level 6 p=29: valid=479 t=2200.3
+level 6 done: checked=38442 levelnodes=7944340 totalnodes=6161294637 t=2204.8
+level 7 p=31: valid=0 t=2204.9
+level 7 done: checked=38442 levelnodes=0 totalnodes=6161294637 t=2204.9
+level 8 p=37: valid=0 t=2204.9
+level 8 done: checked=38442 levelnodes=0 totalnodes=6161294637 t=2204.9
+level 9 p=41: valid=0 t=2204.9
+level 9 done: checked=38442 levelnodes=0 totalnodes=6161294637 t=2204.9
+level 10 p=43: valid=0 t=2204.9
+level 10 done: checked=38442 levelnodes=0 totalnodes=6161294637 t=2204.9
+level 11 p=47: valid=0 t=2204.9
+level 11 done: checked=38442 levelnodes=0 totalnodes=6161294637 t=2204.9
+BOUND F4(96) <= 33 families=38442 nodes=6161294637 t=2204.9

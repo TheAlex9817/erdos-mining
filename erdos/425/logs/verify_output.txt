@@ -1,0 +1,33 @@
+ok   witness rows present for every n=1..97
+ok   all 97 witnesses have distinct products of 4 distinct elements (direct definition check)
+ok   F_4(n-1) <= F_4(n) <= F_4(n-1)+1 for n=2..97
+ok   F_4(p) = F_4(p-1)+1 at every prime p (necessary condition)
+ok   F_4(n) agrees with the published table q7bsjv for all n<=83
+ok   OEIS A400464 internal monotonicity (64 terms)
+ok   A400464 prime increment property
+ok   published F_3 table internal monotonicity (97 terms)
+ok   F_4(n) <= F_3(n) for n=9..97 (necessary)
+ok   F_4(n) <= F_2(n)=A400464 for n=9..64 (necessary)
+ok   F_4(n) = g(n)+1 = A401472(n)+1 for n=1..43
+ok   F_4(n) = 1 + pi(n) + #{4,9,16,25,32,49,64,81 <= n} for n=32..83
+ok   sample n=6: {1,2,3,4,5} is 4-good, {1,...,6} is not (1*6=2*3)
+ok   sample E={3,5,8,9,10,12}: 4-good, 2-good, yet 3-relation 3*10*12=5*8*9
+ok   free-set vs unique-k-subset-product criterion on 4070 small sets (0 mismatches)
+ok   Lemma 1(i): 9377 small cases (0 failures)
+ok   Lemma 1(ii): 6118 small cases (0 failures)
+ok   Lemma 2 duality: 16398 small cases (0 failures)
+ok   upper-bound log logs/decision88.log contains "BOUND F4(88) <= 32"
+ok   table F_4(88) matches plateau value 32
+ok   upper-bound log logs/decision96.log contains "BOUND F4(96) <= 33"
+ok   table F_4(96) matches plateau value 33
+ok   step monotonicity + bound at 88 gives F_4(k) <= 32 for k <= 88
+ok   step monotonicity + bound at 96 gives F_4(k) <= 33 for k <= 96
+ok   prime 97: F_4(97) = F_4(96)+1
+ok   plateau 89..96 has value 33
+ok   plateau 84..88 has value 32
+ok   control: decision search at published N=82 returns F_4(82) <= 31
+ok   negative control: lowered bound at N=82 finds a larger set
+ok   core maximum at N=96 recorded: V0(96)=11
+ok   core maximum at N=100 recorded: V0(100)=12
+verified witnesses for n=1..97; max F_4 = 34
+VERIFY: OK

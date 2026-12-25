@@ -1,0 +1,3 @@
+  clauses=622257 nodes=2219509 V=11 t_rel=1.817 t_search=318.725
+N=88 core=42 patterns=191 G_7=11 t=322.4
+level 1 p=11: families=191 solved=191 G=13 t=719.9 jump with: 11 33

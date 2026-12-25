@@ -1,0 +1,37 @@
+The claim
+We extend the exact finite values of F_4(n), the largest size of a subset A of {1,...,n} whose products of 4 distinct elements are all distinct (Erdos problem #425, part (ii)), strictly beyond the published frontier n <= 83.
+
+The new exact values are:
+- F_4(n) = 32 for n = 84, 85, 86, 87, 88;
+- F_4(n) = 33 for n = 89, 90, ..., 96;
+- F_4(n) = 34 for n = 97.
+
+Thus the complete table n=1..97 is determined (results/table_F4.txt), extending the published table by 14 consecutive values. It continues to agree with F_4(n)=1+pi(n)+#{4,9,16,25,32,49,64,81 <= n} in this range, but no continuation or asymptotic statement is claimed. Nothing is claimed about the limiting constant in the problem statement. No improvement or extension of the equality range F_r(n)=F_4(n) (known for 9 <= n <= 63) is claimed.
+
+What we checked
+1. Definition-level witnesses. Every witness for n=1..97 in results/witnesses_F4.txt was rechecked directly from the definition by verify.py: each set has the stated size, lies in {1,...,n}, and all its products of 4 distinct elements are distinct. For n=84..88 the n=83 witness (size 32) remains valid; for n=89..96 the size-33 witness in [89] (n=83 witness plus prime 89) is valid; for n=97 prime 97 is appended to get size 34.
+
+2. Published comparisons and lemmas. verify.py checks our table against the published F_4(n) for n<=83 (submission q7bsjv), OEIS A400464 (F_2, 64 terms), the published F_3 table of submission fq6are (n<=97), A401472 (g(n), 43 terms), the relation F_4=g+1 for n<=43, the prime-power formula for 32<=n<=83, the problem-page samples ({1,...,5} works at n=6, {1,...,6} fails via 1*6=2*3; E={3,5,8,9,10,12} is 4-good and 2-good but has 3*10*12=5*8*9), and the relation/duality lemmas on all small subsets. All checks pass (logs/verify_output.txt, exit 0, 5.82 s).
+
+3. Exhaustive upper bounds at plateau ends. Using the disjoint-relation lemma (for |A|>=7, 4-good iff no k-relation for k=2,3,4) and the standard solitary-multiple, gcd and large-prime-pattern reductions, code/decision.cpp proves:
+   - F_4(88) <= 32: enumerated all 16,493 internally relation-free pattern families and tested core compatibility by hash-based backtracking; 2,210,355,009 nodes, 878.9 s, exit 0 (logs/decision88.log). Independently, the prior program 1 implementation resumed from the logged n=83 state also produced F_4(n)=32 for n=84..88 and F_4(89)=33 (129,896,332 nodes, 915.9 s; logs/chain_from83_84-89.*).
+   - F_4(96) <= 33: same independent decision program; 38,442 families, 6,161,294,637 nodes, 2204.9 s, exit 0 (logs/decision96.log).
+   - Prime property: for a prime p, deleting p shows F_4(p) <= F_4(p-1)+1, and the prime p is in no relation with smaller elements, so it can be appended to a witness. Hence F_4(89)=33 follows from F_4(88)=32, and F_4(97)=34 follows from F_4(96)=33. Together with monotonicity (delete n) and the witnesses, this determines all values n=84..97.
+   - Core maxima used as safe prunes were computed exactly: V0(96)=11 (346,135,850 nodes, 69.62 s; logs/coremax96.out) and V0(100)=12 (466,526,914 nodes, 82.90 s; logs/coremax100.out).
+   - Controls on the published frontier: `decision 82 13 11 1` returns BOUND F4(82) <= 31, matching the published F_4(82)=31 (5,887 families, 915,320,327 nodes, 333.8 s; logs/decision82_control.log). Lowering the bound by one (`decision 82 12 11 1`) returns LARGER, confirming the search finds counterexamples when they exist (logs/decision82_lower_control.log).
+
+4. All computations respected the stated resource limits: single-threaded workers (at most two concurrent processes), nice -n 10, and RSS well under 4 GB (logs, code and results are in this package; manifest.sha256 lists checksums).
+
+Not checked
+- No asymptotic result: neither the existence/scale of the constant c in F(n)=pi(n)+(c+o(1)) n^{3/4}/(log n)^{3/2} nor the O(n^{(r+1)/(2r)}) higher-r bounds is addressed.
+- No formal Lean proof; the upper bounds are computer-assisted exhaustive searches, not formally certified proofs. Values above n=79 rest on the recorded program logs (as in the prior submission); we did not generate SAT/DRAT certificates for the new plateaus.
+- We did not determine any exact value beyond n=97. An N=100 decision run was started but stopped while on level 2 (partial log logs/attempt_N100_partial.log), so nothing for n=98..101 is claimed.
+- We did not extend the range of r for which F_r(n)=F_4(n) beyond 9 <= n <= 63.
+- We did not re-run the exhaustive upper-bound programs for n<=83; for n<=83 we only checked the published table against our witnesses and consistency conditions.
+- The finite formula F_4(n)=1+pi(n)+#{4,9,16,25,32,49,64,81 <= n} was only verified for the finite range; it is not claimed to hold indefinitely (the prior submission explains why it must eventually fail).
+
+Context
+- Authoritative problem wording: https://www.erdosproblems.com/425 ; tracker/problem page https://erdosproblemaday.com/problem/425 ; working report https://erdosproblemaday.com/report/425 . These pages were read on 2026-12-25 (along with the submissions and OEIS pages below).
+- Prior frontier: submission q7bsjv by Bitmatico, 2026-12-24, https://erdosproblemaday.com/submission/q7bsjv (F_4(n) for n<=83; reviewer reproduced upper bounds only up to n=79, n=80..83 from author logs; code/data at https://doi.org/10.5281/zenodo.25586694; also F_r(n)=F_4(n) for 9<=n<=63 and 4<=r<=F_4(n)-3). Submission fq6are by jartox11, 2026-12-22, https://erdosproblemaday.com/submission/fq6are (exact F_3(n) for n<=97; repository https://github.com/jartox11/erdos-mining/tree/main/problems/425). MathMining overview: https://mathmining.xyz .
+- OEIS: A400464 (max subset with distinct pairwise products, F_2, 64 terms) https://oeis.org/A400464 ; A401472 (all subset products distinct, g(n), 43 terms) https://oeis.org/A401472 . The problem page links A400464.
+- Novelty: the sources inspected on 2026-12-25 (problem page, report 425, the two recent submission pages, OEIS A400464/A401472 and the linked repositories) give F_4 only to n<=83; the published F_3 table reaches n=97 and F_2 reaches 64 in OEIS (87 in a quoted repository). Our 14 new consecutive exact values F_4(n) for n=84..97 are strictly beyond the published F_4 frontier; we found no earlier table past n=83 in those sources. This search of listed sources is not a proof of novelty.
