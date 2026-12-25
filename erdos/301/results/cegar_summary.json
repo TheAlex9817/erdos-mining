@@ -1,0 +1,124 @@
+{
+ "nmax": 85,
+ "frontier": {
+  "f73": 54,
+  "f74": 55,
+  "f75": 55
+ },
+ "counts": {
+  "k_le_8_clauses": 34066,
+  "k_ge_9_cuts": 101
+ },
+ "per_n": {
+  "75": {
+   "f": 55,
+   "K_tested": 56,
+   "increment": false,
+   "added_cuts": 9,
+   "cuts_total_at_time": 13,
+   "clauses_used": 16475,
+   "time_s": 12.6,
+   "witness_size": 55
+  },
+  "76": {
+   "f": 56,
+   "K_tested": 56,
+   "increment": true,
+   "added_cuts": 13,
+   "cuts_total_at_time": 26,
+   "clauses_used": 17254,
+   "time_s": 28.1,
+   "witness_size": 56
+  },
+  "77": {
+   "f": 56,
+   "K_tested": 57,
+   "increment": false,
+   "added_cuts": 13,
+   "cuts_total_at_time": 39,
+   "clauses_used": 19919,
+   "time_s": 26.0,
+   "witness_size": 56
+  },
+  "78": {
+   "f": 56,
+   "K_tested": 57,
+   "increment": false,
+   "added_cuts": 27,
+   "cuts_total_at_time": 66,
+   "clauses_used": 20781,
+   "time_s": 57.7,
+   "witness_size": 56
+  },
+  "79": {
+   "f": 57,
+   "K_tested": 57,
+   "increment": true,
+   "added_cuts": 2,
+   "cuts_total_at_time": 68,
+   "clauses_used": 20781,
+   "time_s": 16.5,
+   "witness_size": 57
+  },
+  "80": {
+   "f": 58,
+   "K_tested": 58,
+   "increment": true,
+   "added_cuts": 0,
+   "cuts_total_at_time": 68,
+   "clauses_used": 25267,
+   "time_s": 18.8,
+   "witness_size": 58
+  },
+  "81": {
+   "f": 59,
+   "K_tested": 59,
+   "increment": true,
+   "added_cuts": 0,
+   "cuts_total_at_time": 68,
+   "clauses_used": 25267,
+   "time_s": 19.7,
+   "witness_size": 59
+  },
+  "82": {
+   "f": 60,
+   "K_tested": 60,
+   "increment": true,
+   "added_cuts": 0,
+   "cuts_total_at_time": 68,
+   "clauses_used": 25267,
+   "time_s": 39.8,
+   "witness_size": 60
+  },
+  "83": {
+   "f": 61,
+   "K_tested": 61,
+   "increment": true,
+   "added_cuts": 0,
+   "cuts_total_at_time": 68,
+   "clauses_used": 25267,
+   "time_s": 41.4,
+   "witness_size": 61
+  },
+  "84": {
+   "f": 61,
+   "K_tested": 62,
+   "increment": false,
+   "added_cuts": 8,
+   "cuts_total_at_time": 76,
+   "clauses_used": 33299,
+   "time_s": 67.4,
+   "witness_size": 61
+  },
+  "85": {
+   "f": 62,
+   "K_tested": 62,
+   "increment": true,
+   "added_cuts": 25,
+   "cuts_total_at_time": 101,
+   "clauses_used": 34167,
+   "time_s": 95.4,
+   "witness_size": 62
+  }
+ }
+}

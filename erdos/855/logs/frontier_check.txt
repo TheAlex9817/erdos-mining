@@ -1,0 +1,31 @@
+Frontier and live-source check for Erdos problem #855 / OEIS A023193
+Executed: 2026-12-25T20:57:40Z
+
+--- https://mathmining.xyz (embedded const RAW) ---
+RAW rows: 1712; rows with problem field 855: 0
+NOORIG object present (const NOORIG); since there are no problem-855 rows, #855 has no MathMining submission and no NOORIG/our-ruby entry.
+
+--- https://oeis.org/A023193 and b-file ---
+A023193 b-file: 2330 lines; first: 1 1; last: 2330 342 (a(2330)=342).
+A008407 b-file: 342 lines; first: 1 0; last: 342 2328 (d(342)=2328).
+A008407 comment (fetched 2026-12-25): "Engelsma points out that the values he lists past a(342)=2328 are only the 'best known' values, and are not confirmed as minimal."
+
+--- https://www.erdosproblems.com/855 ---
+If $\pi(x)$ counts the number of primes in $[1,x]$ then is it true that (for large $x$ and $y$)\[\pi(x+y) \leq \pi(x)+\pi(y)?\] #855 : [Er61] [Er65b] [Er80,p.108] [Er82e] [Er85c] number theory | primes Commonly known as the second Hardy-Littlewood conjecture . In [Er85c] Erdős describes it as 'an old conjecture of mine which was probably already stated by Hardy and Littlewood'. This is probably false, since Hensley and Richards [HeRi73] have shown that this is false assuming the Hardy-Littlewood prime tuples conjecture . Indeed, assuming this conjecture, they prove that for every large $y$ there are infinitely many $x$ such that\[\pi(x+y)&gt;\pi(x)+\pi(y)+(\log 2-o(1))\frac{y}{(\log y)^2},\]where the $o(1)$ term tends to $0$ as $y\to \infty$. Erdős [Er85c] reports Straus as remarking that the 'correct way' of stating this conjecture would have been\[\pi(x+y) \leq \pi(x)+2\pi(y/2).\]Clark
+
+--- https://erdosproblemaday.com/problem/855 ---
+Erdős Problem #855: Second Hardy-Littlewood conjecture — Open Erdős Problem a Day the open tracker ☰ Board Guide Submit Submissions Our attempts About The board / number theory / #855 Erdős Problem #855 second Hardy-Littlewood conjecture Asks whether the prime counting function satisfies pi of x plus y at most pi of x plus pi of y for all sufficiently large x and y. Our one-line summary. The formal statement is below. OPEN database updated 2026-03-14 No proof or disproof is known, and it isn&#39;t known whether a finite computation could settle it. What the community database records, not our verdict. erdosproblems.com no longer shows statuses ( why ). Erdős Problem 855 (Segal's conjecture): \(\pi(x + y) \le \pi(x) + \pi(y)\) for all sufficiently large \(x, y\), i.e. for all \(x, y \ge N\) for some \(N\). Statement as formalized in Formal Conjectures (Google DeepMind, Apache-2.0) &middot; their label: research open. The authoritative wording is on erdosproblems.com/855 . Prize none Topics number theory , primes Statement in Lean Formal Conjectures Solution in Lean no OEIS A023193 Original page erdosproblems.com/855 Follow this problem Hear when #855 changes. One short email if its 
+
+--- https://web.archive.org/web/20240211201124/http://www.opertech.com/primes/k-tuples.html (snapshot 2024-02-11) ---
+Exhaustive searching has verified the Hardy-Littlewood conjecture is true for intervals up to 2529 . Exhaustive searching has identified all maximum density k-tuple patterns in intervals of 3 to 2331 . 2529 &lt; y &lt;= 3159 lower bound of&nbsp; 2529 &lt; y (Apr 09) upper bound of&nbsp; y &lt;= 3159 (Feb 05) Verified as maximum density p (x+ 1417 ) - p (x) = p ( 1417 ) = 223 p (x+ 2529 ) - p (x) = p ( 2529 ) = 369 p (x+ 2655 ) - p (x) = p ( 2655 ) = 384 Patterns exist - not verified as maximum p (x+ 3153 ) - p (x) = p ( 3153 ) = 446 p (x+ 3157 ) - p (x) = p ( 3157 ) = 446 List of residues for the 447-tuples of width 3159 . Calculations on the first occurrence of 447-tuples of width 3159 . Pl
+Using an exhaustive search program, written in assembler, ALL minimum width k-tuple variations have been identified for k-values of 1 through 342. These k-values correspond to widths of 3 through 2331. For k-values of 343 and larger, one or more variations of the listed k-tuple exist. K-tuple patterns found Current number of variations : 1,722,826&nbsp;(widths of 1 to 5000) Update History Patterns from exhaustive sea
+
+--- https://math.mit.edu/~primegaps/ (Narrow admissible tuples database, fetched 2026-12-25) ---
+Table data array has 4999 rows k=2..5000; directory https://math.mit.edu/~primegaps/tuples/
+Downloaded minimal-diameter tuple files for k=342..1246 (905 files; entries label optimal only through k=342; k>=343 uncertified best-known).
+Engelsma 2009 summary https://web.archive.org/web/20240211201124/http://www.opertech.com/primes/summary.txt: 20871 width rows; used only for comparison (104 of k=343..1246 have strictly smaller Sutherland diameters).
+
+--- Exact frontier ---
+OEIS b-file certified exact prefix: n=1..2330, last a(2330)=342.
+Published Engelsma exhaustive search through width 2331 has max k=342, so a(2331)=342 is exact under that published exhaustive claim (not recomputed here).
+For n>=2332, no exhaustive optimality proof was produced; our table gives certified lower bounds from verified admissible witness tuples.

@@ -1,0 +1,65 @@
+ok   table.tsv has rows n=75..85 in order
+ok   witness n=75: size=55, distinct, within [1,75]
+ok   witness n=76: size=56, distinct, within [1,76]
+ok   witness n=77: size=56, distinct, within [1,77]
+ok   witness n=78: size=56, distinct, within [1,78]
+ok   witness n=79: size=57, distinct, within [1,79]
+ok   witness n=80: size=58, distinct, within [1,80]
+ok   witness n=81: size=59, distinct, within [1,81]
+ok   witness n=82: size=60, distinct, within [1,82]
+ok   witness n=83: size=61, distinct, within [1,83]
+ok   witness n=84: size=61, distinct, within [1,84]
+ok   witness n=85: size=62, distinct, within [1,85]
+ok   OEIS b390394.txt: 74 terms with a(73)=54, a(74)=55
+ok   frontier agreement: f(75)=55 (submission sa0bzi / prior frontier)
+ok   f(n-1) <= f(n) <= f(n-1)+1 for n=76..85
+ok   f(75) in {f(74), f(74)+1} relative to OEIS a(74)=55
+ok   all 34066 k<=8 clauses genuine (exact scaled-int equality)
+ok   all k<=8 clauses have k=2..8
+ok   all 101 k>=9 cuts genuine (exact scaled-int equality)
+ok   all cut clauses have k>=9
+ok   clause files have no duplicates
+ok   independent exact enumeration reproduces k<=8 clause set (34066 clauses, 4.9s)
+ok   p-adic prefilter soundness tested exhaustively on N0=12: 4095 (a,B) cases, 0 failures
+ok   witness n=75 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=75 has no k>=9 violation (exact sort-MITM, 2.5s)
+ok   witness n=76 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=76 has no k>=9 violation (exact sort-MITM, 3.7s)
+ok   witness n=77 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=77 has no k>=9 violation (exact sort-MITM, 4.5s)
+ok   witness n=78 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=78 has no k>=9 violation (exact sort-MITM, 4.2s)
+ok   witness n=79 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=79 has no k>=9 violation (exact sort-MITM, 4.0s)
+ok   witness n=80 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=80 has no k>=9 violation (exact sort-MITM, 10.0s)
+ok   witness n=81 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=81 has no k>=9 violation (exact sort-MITM, 9.3s)
+ok   witness n=82 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=82 has no k>=9 violation (exact sort-MITM, 21.3s)
+ok   witness n=83 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=83 has no k>=9 violation (exact sort-MITM, 17.9s)
+ok   witness n=84 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=84 has no k>=9 violation (exact sort-MITM, 17.8s)
+ok   witness n=85 avoids all stored k<=8 and k>=9 clauses
+ok   witness n=85 has no k>=9 violation (exact sort-MITM, 0.1s)
+ok   UNSAT at K=56=55+1 for n=75 (Glucose3, 16475 clauses, 7.33s)
+ok   UNSAT at K=57=56+1 for n=76 (Glucose3, 17254 clauses, 6.62s)
+ok   UNSAT at K=57=56+1 for n=77 (Glucose3, 19919 clauses, 20.60s)
+ok   UNSAT at K=57=56+1 for n=78 (Glucose3, 20781 clauses, 35.23s)
+ok   UNSAT at K=58=57+1 for n=79 (Glucose3, 20781 clauses, 30.54s)
+ok   UNSAT at K=59=58+1 for n=80 (Glucose3, 25267 clauses, 22.92s)
+ok   UNSAT at K=60=59+1 for n=81 (Glucose3, 25267 clauses, 26.37s)
+ok   UNSAT at K=61=60+1 for n=82 (Glucose3, 25267 clauses, 28.97s)
+ok   UNSAT at K=62=61+1 for n=83 (Glucose3, 25267 clauses, 33.59s)
+ok   UNSAT at K=62=61+1 for n=84 (Glucose3, 33299 clauses, 74.76s)
+ok   UNSAT at K=63=62+1 for n=85 (Glucose3, 34167 clauses, 54.55s)
+ok   positive clause controls: (1,2,3,6), (2,3,6) genuine
+ok   negative clause controls: (1,2,3,7), (2,3,7) rejected
+ok   MITM positive control: 1/1=1/2+1/3+1/6 detected
+ok   MITM positive control: 1/2=1/3+1/6 detected
+ok   MITM negative control: (1,2,3,7) not a violation
+ok   clause-subset control: synthetic witness {1,2,3,6} is rejected
+verified values n=75..85: 75:55 76:56 77:56 78:56 79:57 80:58 81:59 82:60 83:61 84:61 85:62
+total verification time 444.2s
+VERIFY: OK

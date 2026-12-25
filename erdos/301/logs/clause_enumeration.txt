@@ -1,0 +1,61 @@
+# k<=8 unit-fraction violation enumeration for N=85 (2026-12-25)
+
+## Commands (search enumeration, edges binary from prior73/edges.c compiled as ./edges)
+gcc -O3 -o edges edges.c
+nice -n 10 ./edges 85 4 > work/edges85_k4.txt 2> work/edges85_k4.err
+nice -n 10 ./edges 85 5 > work/edges85_k5.txt 2> work/edges85_k5.err
+nice -n 10 ./edges 85 6 > work/edges85_k6.txt 2> work/edges85_k6.err
+nice -n 10 ./edges 85 7 > work/edges85_k7.txt 2> work/edges85_k7.err
+nice -n 10 ./edges 85 8 > work/edges85_k8.txt 2> work/edges85_k8.err
+python3 inline exact k=2,3 generation and merge into work/clauses_k8_85.json (equivalent script: code/gen_k23_clauses.py)
+
+## Counts and edge-count outputs
+--- k=4 ---
+N=85 k=4 edges=477 nodes=173347
+k=4 elapsed=0.03 maxrss=1952KB
+lines=477
+--- k=5 ---
+N=85 k=5 edges=1321 nodes=1845184
+k=5 elapsed=0.35 maxrss=1840KB
+lines=1321
+--- k=6 ---
+N=85 k=6 edges=3425 nodes=17369976
+k=6 elapsed=1.63 maxrss=1896KB
+lines=3425
+--- k=7 ---
+N=85 k=7 edges=8514 nodes=147445337
+k=7 elapsed=13.44 maxrss=2028KB
+lines=8514
+--- k=8 ---
+N=85 k=8 edges=20105 nodes=1136870265
+lines=20105
+--- k=8 timing (GNU time -v) ---
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:12.31
+	Maximum resident set size (kbytes): 1608
+
+## Merged counts for N=85 by k (from work/clauses_k8_85.json)
+k=2: 49
+k=3: 175
+k=4: 477
+k=5: 1321
+k=6: 3425
+k=7: 8514
+k=8: 20105
+total k=2..8: 34066
+max element <=75: 16448 max<=80: 25191
+
+## Independent exact enumerator enum_exact (exact __int128 bounds, no floating point)
+gcc -O3 -o work/enum_exact work/enum_exact.c && nice -n 10 ./work/enum_exact 85 8
+N=85 KMAX=8 total=34066 Lbits=128
+elapsed=5.06 rss=1840
+enum_exact N=85 count: 34066
+sets equal to results clauses_k8_85.json: True
+
+## Control comparisons with prior pool at max<=80
+k=2: prior=44 ours=44 equal=True
+k=3: prior=157 ours=157 equal=True
+k=4: prior=400 ours=400 equal=True
+k=5: prior=1070 ours=1070 equal=True
+k=6: prior=2635 ours=2635 equal=True
+k=7: prior=6374 ours=6374 equal=True
+k=8: prior=14511 ours=14511 equal=True

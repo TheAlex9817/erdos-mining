@@ -1,0 +1,99 @@
+The claim
+
+We propose exact values of f(n), the largest subset A of {1,...,n} with no
+distinct a,b_1,...,b_k in A satisfying 1/a = 1/b_1+...+1/b_k (k >= 2,
+Erdos problem #301, OEIS A390394), for n = 75..85:
+
+  n      75 76 77 78 79 80 81 82 83 84 85
+  f(n)   55 56 56 56 57 58 59 60 61 61 62
+
+The values f(73)=54, f(74)=55 are in OEIS A390394, and f(75)=55 is the
+verified other-player frontier (submission sa0bzi, David Balsa, 2026-12-24).
+The new exact finite values here are f(76)..f(85). Explicit extremal sets
+(witnesses) for every n=75..85 are in results/table.tsv. This is a finite
+partial result: no asymptotic statement, no value beyond 85, and no solution
+of problem #301 is claimed. claim=partial
+
+What we checked
+
+1. Live sources fetched 2026-12-25 UTC with URL/byte counts/sha256 recorded in
+   logs/frontier_fetch.txt and excerpts in logs/frontier_summary.txt:
+   https://oeis.org/A390394 and its b-file (74 terms ending a(74)=55);
+   https://www.erdosproblems.com/301; https://erdosproblemaday.com/problem/301
+   and submission https://erdosproblemaday.com/submission/sa0bzi (VERIFIED:
+   f(73)=54, f(74)=55, f(75)=55); https://mathmining.xyz (RAW has four
+   problem-301 rows from other players, 301 is not in NOORIG, and no
+   thealex9817 row exists for 301). No source inspected gives f(n) for
+   n >= 76.
+
+2. Complete k<=8 violations: a k-term violation in [1,N] has a <= N/k, so
+   k>=9 requires a <= N/9. We enumerated all violations with k=2..8 in
+   [1,85]: 34,066 clauses (k=2:49, 3:175, 4:477, 5:1321, 6:3425, 7:8514,
+   8:20105), stored in results/clauses_k8_85.json. An independent exact C
+   enumerator (code/enum_exact.c, exact __int128 bounds, no floating point)
+   reproduces exactly the same 34,066 clauses in 4.9 s (logs clause counts and
+   equality in logs/clause_enumeration.txt and logs/verify_output.txt).
+
+3. CEGAR over SAT: variables x_v for v in A; each violation is a clause
+   "not all x_v in e", plus sequential-counter cardinality |A| >= K. Search
+   used Cadical195. k>=9 separation used exact hash meet-in-the-middle scaled
+   by lcm(1..85) after a p-adic prefilter. The prefilter removes b from a
+   candidate set B if some prime p has v_p(b) > v_p(a) and v_p(b) strictly
+   larger than v_p(b') for all other b' in B; then b cannot occur in any
+   solution S subseteq B because, after scaling to integers, the unique
+   term of minimal p-adic valuation cannot cancel. This lemma is proved and
+   exhaustively tested for all (a,B) with numbers <=12 (4095 cases, 0
+   failures). The search found 101 k>=9 clauses (results/cuts_ge9.json). By
+   deletion f(n) <= f(n-1)+1; starting from f(74)=55, testing K=f(n-1)+1 at
+   each n gave results/cegar_summary.json and logs/cegar_run.log.
+
+4. Witness validity (independent verification, verify.py, logs/verify_output.txt):
+   every witness has the asserted size, is a subset of [1,n], avoids every
+   stored genuine clause, and has no k>=9 violation by an independent
+   sort-based exact MITM (different code path from the search), for all
+   n=75..85. Positive/negative controls pass.
+
+5. Upper bounds (independent verification): for each n=75..85, every stored
+   clause is a genuine violation checked by exact scaling, and the clause set
+   (all genuine clauses with max <= n) plus |A| >= f(n)+1 is UNSAT under
+   Glucose3, a different SAT solver from the search's Cadical195. Hence no
+   feasible A of size f(n)+1 exists. All 11 UNSAT checks pass (total
+   verification 444.2 s, peak RSS ~63 MB); the result is a finite
+   computer-assisted certification, not a Lean/DRAT formal proof.
+
+Not checked
+
+- No asymptotic result and no solution of Erdos problem #301; the asymptotic
+  question remains open. No value beyond n=85 is determined.
+- No formal (Lean/DRAT) proof; UNSAT depends on the correctness of two SAT
+  solvers (Cadical195 for search, Glucose3 for verification). The p-adic
+  prefilter proof is mathematical and tested exhaustively only for N0=12.
+- No re-derivation of published values n<=74 beyond matching OEIS a(73),a(74)
+  and the verified f(75)=55 frontier; no independent check of the asymptotic
+  or divisor-block claims on the source pages.
+- No exhaustive literature/search novelty proof beyond the listed live
+  sources; no other private repositories were searched.
+
+Context
+
+Fetched 2026-12-25 UTC (URLs, dates, sha256 in logs/frontier_fetch.txt;
+excerpts in logs/frontier_summary.txt):
+- OEIS A390394 https://oeis.org/A390394 and b-file
+  https://oeis.org/A390394/b390394.txt: 74 terms, a(73)=54, a(74)=55;
+  earlier terms a(39)-a(60) credited to ILP + lazy constraints.
+- https://www.erdosproblems.com/301: statement, lower bound N/2, upper bound
+  25/28+o(1), recent claimed 179/240+o(1) upper bound.
+- https://erdosproblemaday.com/problem/301 : OPEN; submission
+  https://erdosproblemaday.com/submission/sa0bzi (2026-12-24, VERIFIED,
+  David Balsa) gives f(73)=54, f(74)=55, f(75)=55 and points to
+  https://github.com/davidbp87-droid/erdos-301-exact-f73-f75 (commit f09ab92).
+- https://mathmining.xyz : embedded RAW snapshot (1712 rows) has only other
+  players' 301 rows (sa0bzi VERIFIED, hpvvyy PARTIAL, bt5932 VERIFIED,
+  a2mxfv VERIFIED); 301 is not NOORIG and there is no thealex9817 row for 301
+  (no existing our ruby). The prior package was inspected for methodology and
+  its edges.c code; our clause set, fresh CEGAR cuts, witnesses and
+  independent verification were regenerated independently.
+- Novelty of f(76)..f(85) is relative to these fetched sources only; this is
+  a first-ruby finite computational package, labeled partial.
+
+claim=partial

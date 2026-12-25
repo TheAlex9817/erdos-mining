@@ -1,0 +1,38 @@
+Commands used for the Erdős #855 / OEIS A023193 package (2026-12-25 UTC)
+Environment: Linux, single-threaded builds/runs, nice -n 10; scratch /tmp/opencode/855.
+
+Frontier and source fetches (curl):
+  curl -sL https://mathmining.xyz -o /tmp/opencode/855/mathmining.html
+    # parsed embedded const RAW (1712 rows): zero rows with problem 855; no NOORIG/our ruby
+  curl -sL https://www.erdosproblems.com/855 -o /tmp/opencode/855/erdosproblems855.html
+  curl -sL https://erdosproblemaday.com/problem/855 -o /tmp/opencode/855/ep855.html
+  curl -sL https://oeis.org/A023193 -o /tmp/opencode/855/a023193.html
+  curl -sL https://oeis.org/A023193/b023193.txt -o /tmp/opencode/855/b023193.txt   # 2330 terms, last a(2330)=342
+  curl -sL https://oeis.org/A008407/b008407.txt -o /tmp/opencode/855/b008407.txt   # 342 terms, last d(342)=2328
+  curl -sL https://oeis.org/A292224/b292224.txt -o /tmp/opencode/855/b292224.txt
+  curl -sL 'https://web.archive.org/web/20240211201124/http://www.opertech.com/primes/k-tuples.html' -o /tmp/opencode/855/engelsma.html
+  curl -sL 'https://web.archive.org/web/20240211201124/http://www.opertech.com/primes/summary.txt' -o /tmp/opencode/855/summary.txt
+  curl -sL https://math.mit.edu/~primegaps/ -o /tmp/opencode/855/primegaps.html
+  curl -sL https://math.mit.edu/~primegaps/tuples/ -o /tmp/opencode/855/tuples_dir.html
+
+Witness download:
+  nice -n 10 python3 /tmp/opencode/855/fetch.py > /tmp/opencode/855/fetch.log
+    # fetched minimal-diameter admissible_<k>_<d>.txt for k=342..1246 into /tmp/opencode/855/tuples (905 files)
+
+Build results:
+  cd /home/alexis/Documentos/git/General/erdos/855
+  python3 code/build_results.py /tmp/opencode/855/tuples results
+    # writes results/witnesses.tsv (905 tuples) and results/a023193_2331_10000.tsv (7670 rows)
+
+Independent SA search (single thread, nice -n 10):
+  gcc -O3 -march=native -o /tmp/opencode/855/proto/search_sa code/sa_search.c -lm
+  # exact-frontier width 2341 attempts (10 seeds, 15M moves each) in logs/search_sa_343_exact_attempts.log
+  # wider width M=1200, 10M moves, seed 1, success: results/independent_search_343_tuple.txt
+  nice -n 10 /tmp/opencode/855/proto/search_sa 343 1200 10000000 2.0 0.1 2 1 results/independent_search_343_tuple.txt
+
+Independent verification:
+  nice -n 10 python3 code/verify.py 2>&1 | tee logs/verify.log
+
+Manifest:
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+  sha256sum -c manifest.sha256

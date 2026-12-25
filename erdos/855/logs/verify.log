@@ -1,0 +1,10 @@
+CHECK 1: OEIS b-files loaded: A023193 2330 terms, A008407 342 terms
+CHECK 1 PASS: all 2330 prefix terms equal max{k: A008407(k) <= n-1}; last a(2330)=342, A008407(342)=2328
+CHECK 2: 905 witness tuples loaded (k=342..1246)
+CHECK 2 PASS: all 905 tuples are ordered, even, start at 0, match diameter/width, and are admissible (checked 124792 prime-tuple constraints)
+CHECK 3: witness widths strictly increasing in k
+CHECK 3 PASS: witness widths <= Engelsma 2009 for all 904 k; 800 equal, 104 strictly smaller
+CHECK 4 PASS: a023193_2331_10000.tsv (7670 rows) matches witness lower bounds; L(2331)=342, L(2341)=343, L(10000)=1246; only n=2331 labelled exact
+CHECK 5 PASS: independent SA search tuple has k=343, diameter 2394, and is admissible (certifies a(2395)>=343 independently)
+CHECK 6 PASS: negative controls reject inadmissible [0,2,4] mod 3, odd-perturbed witness, corrupted A023193 term, and wrong table bound
+ALL CHECKS PASSED

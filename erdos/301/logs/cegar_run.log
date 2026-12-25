@@ -1,0 +1,182 @@
+2026-12-25 21:43:21 === start 75..75; allk8=34066 cuts=0 ===
+2026-12-25 21:43:21 N=75 finding feasible witness of size 55 with clauses max<=75
+2026-12-25 21:43:21 N=75 K=55 find it0 sat=True solve=0.00s cuts=0
+2026-12-25 21:43:22   |A|=56 viols=3 sep=0.58s first=(1, 2, 4, 26, 27, 35, 36, 39, 45, 52, 54, 60, 63)
+2026-12-25 21:43:22   added 3 new cuts
+2026-12-25 21:43:22 N=75 K=55 find it1 sat=True solve=0.00s cuts=3
+2026-12-25 21:43:23   |A|=55 viols=1 sep=1.35s first=(3, 26, 27, 28, 36, 39, 40, 45, 50, 52, 54, 56, 60, 63, 75)
+2026-12-25 21:43:23   added 1 new cuts
+2026-12-25 21:43:23 N=75 K=55 find it2 sat=True solve=0.00s cuts=4
+2026-12-25 21:43:26   |A|=55 viols=0 sep=2.74s
+2026-12-25 21:43:29 N=75 witness55 found size=55
+2026-12-25 21:43:29 N=75 K=56 upper it0 sat=True solve=0.01s cuts=4
+2026-12-25 21:43:30   |A|=56 viols=3 sep=0.50s first=(1, 2, 4, 22, 27, 35, 36, 44, 45, 54, 60, 63, 66)
+2026-12-25 21:43:30   added 3 new cuts
+2026-12-25 21:43:30 N=75 K=56 upper it1 sat=True solve=0.00s cuts=7
+2026-12-25 21:43:31   |A|=56 viols=3 sep=0.73s first=(1, 2, 4, 27, 28, 36, 40, 45, 50, 54, 56, 60, 63, 75)
+2026-12-25 21:43:31   added 3 new cuts
+2026-12-25 21:43:31 N=75 K=56 upper it2 sat=True solve=0.02s cuts=10
+2026-12-25 21:43:32   |A|=56 viols=3 sep=0.54s first=(1, 2, 4, 27, 30, 35, 36, 40, 42, 45, 54, 56, 63)
+2026-12-25 21:43:32   added 3 new cuts
+2026-12-25 21:43:37 N=75 K=56 upper it3 sat=False solve=5.13s cuts=13
+2026-12-25 21:43:42 N=75 RESULT f=55 (UNSAT at K=56) added=9 time=12.6s
+2026-12-25 21:43:42 === done ===
+2026-12-25 21:43:50 === start 76..85; allk8=34066 cuts=13 ===
+2026-12-25 21:43:50 initialized from stored 75: f=55
+2026-12-25 21:43:50 N=76 K=56 upper it0 sat=True solve=0.01s cuts=13
+2026-12-25 21:43:54   |A|=56 viols=2 sep=3.36s first=(1, 2, 19, 26, 27, 28, 35, 36, 39, 40, 42, 45, 50, 52, 54, 55, 56, 57, 63, 66, 70, 75, 76)
+2026-12-25 21:43:54   added 2 new cuts
+2026-12-25 21:43:54 N=76 K=56 upper it1 sat=True solve=0.00s cuts=15
+2026-12-25 21:43:55   |A|=56 viols=3 sep=0.91s first=(1, 2, 4, 19, 26, 36, 39, 45, 50, 52, 57, 75, 76)
+2026-12-25 21:43:55   added 3 new cuts
+2026-12-25 21:43:55 N=76 K=56 upper it2 sat=True solve=0.00s cuts=18
+2026-12-25 21:43:58   |A|=56 viols=2 sep=2.42s first=(1, 2, 13, 19, 22, 26, 27, 28, 40, 44, 50, 52, 54, 56, 57, 63, 65, 66, 75, 76)
+2026-12-25 21:43:58   added 2 new cuts
+2026-12-25 21:43:58 N=76 K=56 upper it3 sat=True solve=0.00s cuts=20
+2026-12-25 21:44:03   |A|=56 viols=1 sep=5.15s first=(3, 13, 19, 26, 27, 36, 52, 54, 57, 60, 65, 76)
+2026-12-25 21:44:03   added 1 new cuts
+2026-12-25 21:44:04 N=76 K=56 upper it4 sat=True solve=0.00s cuts=21
+2026-12-25 21:44:06   |A|=56 viols=2 sep=1.99s first=(1, 2, 13, 19, 26, 27, 28, 35, 36, 40, 42, 45, 52, 54, 56, 57, 63, 65, 70, 76)
+2026-12-25 21:44:06   added 2 new cuts
+2026-12-25 21:44:06 N=76 K=56 upper it5 sat=True solve=0.07s cuts=23
+2026-12-25 21:44:07   |A|=56 viols=3 sep=0.70s first=(1, 2, 4, 19, 27, 35, 36, 45, 54, 57, 60, 63, 76)
+2026-12-25 21:44:07   added 3 new cuts
+2026-12-25 21:44:07 N=76 K=56 upper it6 sat=True solve=0.01s cuts=26
+2026-12-25 21:44:14   |A|=56 viols=0 sep=6.82s
+2026-12-25 21:44:18 N=76 RESULT f=56 (feasible at K=56) added=13 time=28.1s
+2026-12-25 21:44:20 N=77 K=57 upper it0 sat=True solve=0.81s cuts=26
+2026-12-25 21:44:20   |A|=57 viols=2 sep=0.45s first=(1, 2, 11, 14, 15, 16, 22, 26, 33, 35, 39, 48, 52)
+2026-12-25 21:44:20   added 2 new cuts
+2026-12-25 21:44:22 N=77 K=57 upper it1 sat=True solve=1.47s cuts=28
+2026-12-25 21:44:23   |A|=57 viols=2 sep=0.80s first=(1, 2, 11, 13, 16, 20, 26, 28, 42, 45, 48, 52, 63, 65, 66, 77)
+2026-12-25 21:44:23   added 2 new cuts
+2026-12-25 21:44:23 N=77 K=57 upper it2 sat=True solve=0.00s cuts=30
+2026-12-25 21:44:24   |A|=57 viols=2 sep=1.04s first=(1, 3, 11, 13, 16, 19, 20, 21, 26, 27, 35, 48, 50, 52, 54, 57, 63, 65, 66, 75, 76, 77)
+2026-12-25 21:44:24   added 2 new cuts
+2026-12-25 21:44:25 N=77 K=57 upper it3 sat=True solve=0.32s cuts=32
+2026-12-25 21:44:25   |A|=57 viols=2 sep=0.06s first=(1, 2, 9, 10, 13, 16, 18, 26, 48, 52, 65)
+2026-12-25 21:44:25   added 2 new cuts
+2026-12-25 21:44:26 N=77 K=57 upper it4 sat=True solve=1.39s cuts=34
+2026-12-25 21:44:27   |A|=57 viols=2 sep=0.75s first=(1, 2, 11, 13, 20, 21, 24, 26, 35, 40, 45, 52, 63, 65, 66, 77)
+2026-12-25 21:44:27   added 2 new cuts
+2026-12-25 21:44:27 N=77 K=57 upper it5 sat=True solve=0.00s cuts=36
+2026-12-25 21:44:31   |A|=57 viols=1 sep=4.08s first=(3, 11, 13, 26, 28, 35, 52, 65, 66, 77)
+2026-12-25 21:44:31   added 1 new cuts
+2026-12-25 21:44:34 N=77 K=57 upper it6 sat=True solve=2.22s cuts=37
+2026-12-25 21:44:34   |A|=57 viols=2 sep=0.38s first=(1, 2, 10, 11, 13, 16, 21, 26, 48, 52, 65, 66, 77)
+2026-12-25 21:44:34   added 2 new cuts
+2026-12-25 21:44:40 N=77 K=57 upper it7 sat=False solve=5.15s cuts=39
+2026-12-25 21:44:45 N=77 RESULT f=56 (UNSAT at K=57) added=13 time=26.0s
+2026-12-25 21:44:45 N=78 K=57 upper it0 sat=True solve=0.00s cuts=39
+2026-12-25 21:44:47   |A|=57 viols=2 sep=1.95s first=(1, 2, 13, 19, 26, 27, 35, 36, 40, 42, 45, 50, 52, 54, 56, 57, 60, 63, 65, 75, 76)
+2026-12-25 21:44:47   added 2 new cuts
+2026-12-25 21:44:48 N=78 K=57 upper it1 sat=True solve=0.88s cuts=41
+2026-12-25 21:44:49   |A|=57 viols=2 sep=0.26s first=(1, 2, 11, 14, 15, 16, 20, 22, 30, 33, 35, 48)
+2026-12-25 21:44:49   added 2 new cuts
+2026-12-25 21:44:49 N=78 K=57 upper it2 sat=True solve=0.67s cuts=43
+2026-12-25 21:44:50   |A|=57 viols=2 sep=0.98s first=(1, 2, 11, 13, 19, 26, 27, 30, 40, 52, 54, 56, 57, 63, 65, 66, 76, 77)
+2026-12-25 21:44:50   added 2 new cuts
+2026-12-25 21:44:51 N=78 K=57 upper it3 sat=True solve=0.37s cuts=45
+2026-12-25 21:44:51   |A|=57 viols=3 sep=0.25s first=(1, 2, 4, 11, 19, 50, 57, 66, 70, 75, 76, 77)
+2026-12-25 21:44:51   added 3 new cuts
+2026-12-25 21:44:56 N=78 K=57 upper it4 sat=True solve=4.56s cuts=48
+2026-12-25 21:44:57   |A|=57 viols=2 sep=1.07s first=(1, 2, 11, 13, 20, 21, 24, 27, 39, 45, 52, 54, 65, 66, 72, 77, 78)
+2026-12-25 21:44:57   added 2 new cuts
+2026-12-25 21:44:58 N=78 K=57 upper it5 sat=True solve=0.00s cuts=50
+2026-12-25 21:45:03   |A|=57 viols=1 sep=5.59s first=(3, 11, 19, 20, 21, 50, 57, 66, 75, 76, 77)
+2026-12-25 21:45:03   added 1 new cuts
+2026-12-25 21:45:09 N=78 K=57 upper it6 sat=True solve=4.81s cuts=51
+2026-12-25 21:45:09   |A|=57 viols=3 sep=0.34s first=(1, 2, 4, 13, 27, 35, 39, 52, 54, 63, 65, 78)
+2026-12-25 21:45:09   added 3 new cuts
+2026-12-25 21:45:09 N=78 K=57 upper it7 sat=True solve=0.10s cuts=54
+2026-12-25 21:45:11   |A|=57 viols=2 sep=1.27s first=(1, 2, 11, 13, 19, 21, 26, 27, 36, 52, 54, 57, 60, 65, 66, 76, 77)
+2026-12-25 21:45:11   added 2 new cuts
+2026-12-25 21:45:16 N=78 K=57 upper it8 sat=True solve=5.13s cuts=56
+2026-12-25 21:45:16   |A|=57 viols=2 sep=0.21s first=(1, 2, 9, 10, 11, 16, 21, 40, 48, 66, 72, 77)
+2026-12-25 21:45:16   added 2 new cuts
+2026-12-25 21:45:17 N=78 K=57 upper it9 sat=True solve=0.56s cuts=58
+2026-12-25 21:45:19   |A|=57 viols=2 sep=1.36s first=(1, 2, 11, 13, 16, 20, 28, 39, 42, 45, 48, 52, 63, 65, 66, 77, 78)
+2026-12-25 21:45:19   added 2 new cuts
+2026-12-25 21:45:19 N=78 K=57 upper it10 sat=True solve=0.12s cuts=60
+2026-12-25 21:45:20   |A|=57 viols=2 sep=0.70s first=(1, 2, 10, 11, 13, 16, 21, 39, 48, 52, 65, 66, 77, 78)
+2026-12-25 21:45:20   added 2 new cuts
+2026-12-25 21:45:26 N=78 K=57 upper it11 sat=True solve=5.92s cuts=62
+2026-12-25 21:45:26   |A|=57 viols=2 sep=0.18s first=(1, 2, 9, 11, 14, 15, 22, 27, 33, 35, 54)
+2026-12-25 21:45:26   added 2 new cuts
+2026-12-25 21:45:27 N=78 K=57 upper it12 sat=True solve=0.16s cuts=64
+2026-12-25 21:45:27   |A|=57 viols=2 sep=0.40s first=(1, 2, 11, 14, 15, 16, 20, 22, 33, 35, 48, 50, 75)
+2026-12-25 21:45:27   added 2 new cuts
+2026-12-25 21:45:35 N=78 K=57 upper it13 sat=False solve=7.25s cuts=66
+2026-12-25 21:45:43 N=78 RESULT f=56 (UNSAT at K=57) added=27 time=57.7s
+2026-12-25 21:45:43 N=79 K=57 upper it0 sat=True solve=0.01s cuts=66
+2026-12-25 21:45:44   |A|=57 viols=1 sep=1.22s first=(4, 19, 27, 36, 40, 42, 54, 56, 57, 60, 76)
+2026-12-25 21:45:44   added 1 new cuts
+2026-12-25 21:45:45 N=79 K=57 upper it1 sat=True solve=0.00s cuts=67
+2026-12-25 21:45:48   |A|=57 viols=1 sep=3.03s first=(3, 19, 27, 35, 36, 40, 42, 45, 54, 55, 56, 57, 63, 66, 76)
+2026-12-25 21:45:48   added 1 new cuts
+2026-12-25 21:45:48 N=79 K=57 upper it2 sat=True solve=0.00s cuts=68
+2026-12-25 21:45:55   |A|=57 viols=0 sep=6.75s
+2026-12-25 21:46:00 N=79 RESULT f=57 (feasible at K=57) added=2 time=16.5s
+2026-12-25 21:46:00 N=80 K=58 upper it0 sat=True solve=0.00s cuts=68
+2026-12-25 21:46:09   |A|=58 viols=0 sep=8.87s
+2026-12-25 21:46:19 N=80 RESULT f=58 (feasible at K=58) added=0 time=18.8s
+2026-12-25 21:46:19 N=81 K=59 upper it0 sat=True solve=0.00s cuts=68
+2026-12-25 21:46:30   |A|=59 viols=0 sep=10.58s
+2026-12-25 21:46:39 N=81 RESULT f=59 (feasible at K=59) added=0 time=19.7s
+2026-12-25 21:46:39 N=82 K=60 upper it0 sat=True solve=0.00s cuts=68
+2026-12-25 21:46:58   |A|=60 viols=0 sep=18.90s
+2026-12-25 21:47:19 N=82 RESULT f=60 (feasible at K=60) added=0 time=39.8s
+2026-12-25 21:47:19 N=83 K=61 upper it0 sat=True solve=0.00s cuts=68
+2026-12-25 21:47:39   |A|=61 viols=0 sep=19.86s
+2026-12-25 21:48:01 N=83 RESULT f=61 (feasible at K=61) added=0 time=41.4s
+2026-12-25 21:48:02 N=84 K=62 upper it0 sat=True solve=1.52s cuts=68
+2026-12-25 21:48:03   |A|=62 viols=2 sep=0.27s first=(1, 2, 7, 11, 14, 22, 24, 33, 35, 40, 42)
+2026-12-25 21:48:03   added 2 new cuts
+2026-12-25 21:48:05 N=84 K=62 upper it1 sat=True solve=2.30s cuts=70
+2026-12-25 21:48:06   |A|=62 viols=3 sep=0.52s first=(1, 2, 4, 13, 26, 40, 42, 48, 52, 56, 65, 80)
+2026-12-25 21:48:06   added 3 new cuts
+2026-12-25 21:48:06 N=84 K=62 upper it2 sat=True solve=0.00s cuts=73
+2026-12-25 21:48:08   |A|=62 viols=3 sep=1.30s first=(1, 2, 4, 13, 39, 40, 42, 48, 52, 56, 65, 78, 80)
+2026-12-25 21:48:08   added 3 new cuts
+2026-12-25 21:48:49 N=84 K=62 upper it3 sat=False solve=40.63s cuts=76
+2026-12-25 21:49:08 N=84 RESULT f=61 (UNSAT at K=62) added=8 time=67.4s
+2026-12-25 21:49:09 N=85 K=62 upper it0 sat=True solve=0.01s cuts=76
+2026-12-25 21:49:09   |A|=62 viols=3 sep=0.29s first=(1, 2, 4, 17, 19, 34, 40, 42, 56, 57, 76, 85)
+2026-12-25 21:49:09   added 3 new cuts
+2026-12-25 21:49:09 N=85 K=62 upper it1 sat=True solve=0.00s cuts=79
+2026-12-25 21:49:29   |A|=62 viols=1 sep=19.30s first=(3, 13, 17, 19, 26, 34, 52, 57, 65, 76, 85)
+2026-12-25 21:49:29   added 1 new cuts
+2026-12-25 21:49:29 N=85 K=62 upper it2 sat=True solve=0.00s cuts=80
+2026-12-25 21:49:32   |A|=62 viols=2 sep=3.39s first=(1, 2, 13, 17, 19, 26, 27, 34, 42, 45, 52, 54, 55, 56, 57, 65, 66, 72, 76, 85)
+2026-12-25 21:49:32   added 2 new cuts
+2026-12-25 21:49:33 N=85 K=62 upper it3 sat=True solve=0.04s cuts=82
+2026-12-25 21:49:35   |A|=62 viols=2 sep=2.30s first=(1, 2, 11, 13, 17, 19, 26, 34, 52, 56, 57, 63, 65, 66, 72, 76, 77, 85)
+2026-12-25 21:49:35   added 2 new cuts
+2026-12-25 21:49:36 N=85 K=62 upper it4 sat=True solve=0.25s cuts=84
+2026-12-25 21:49:37   |A|=62 viols=3 sep=0.75s first=(1, 2, 4, 17, 26, 27, 34, 36, 54, 65, 78, 85)
+2026-12-25 21:49:37   added 3 new cuts
+2026-12-25 21:49:37 N=85 K=62 upper it5 sat=True solve=0.00s cuts=87
+2026-12-25 21:49:38   |A|=62 viols=3 sep=1.17s first=(1, 2, 4, 17, 27, 34, 36, 40, 42, 54, 56, 85)
+2026-12-25 21:49:38   added 3 new cuts
+2026-12-25 21:49:39 N=85 K=62 upper it6 sat=True solve=0.00s cuts=90
+2026-12-25 21:49:49   |A|=62 viols=2 sep=10.22s first=(1, 2, 17, 19, 26, 27, 34, 35, 36, 40, 42, 45, 54, 55, 56, 57, 63, 65, 66, 76, 78, 85)
+2026-12-25 21:49:49   added 2 new cuts
+2026-12-25 21:49:49 N=85 K=62 upper it7 sat=True solve=0.00s cuts=92
+2026-12-25 21:50:07   |A|=62 viols=2 sep=17.84s first=(1, 2, 17, 19, 27, 34, 35, 36, 40, 42, 45, 48, 50, 54, 55, 56, 57, 63, 66, 75, 76, 80, 85)
+2026-12-25 21:50:07   added 2 new cuts
+2026-12-25 21:50:08 N=85 K=62 upper it8 sat=True solve=0.00s cuts=94
+2026-12-25 21:50:34   |A|=62 viols=1 sep=26.37s first=(3, 13, 17, 26, 27, 34, 36, 52, 54, 65, 85)
+2026-12-25 21:50:34   added 1 new cuts
+2026-12-25 21:50:34 N=85 K=62 upper it9 sat=True solve=0.00s cuts=95
+2026-12-25 21:50:38   |A|=62 viols=2 sep=3.86s first=(1, 2, 13, 17, 26, 27, 34, 35, 36, 40, 42, 45, 50, 52, 54, 56, 63, 65, 75, 85)
+2026-12-25 21:50:38   added 2 new cuts
+2026-12-25 21:50:39 N=85 K=62 upper it10 sat=True solve=0.00s cuts=97
+2026-12-25 21:50:41   |A|=62 viols=2 sep=2.25s first=(1, 2, 13, 17, 19, 26, 27, 34, 35, 36, 45, 52, 54, 57, 60, 63, 65, 76, 85)
+2026-12-25 21:50:41   added 2 new cuts
+2026-12-25 21:50:41 N=85 K=62 upper it11 sat=True solve=0.00s cuts=99
+2026-12-25 21:50:43   |A|=62 viols=2 sep=1.82s first=(1, 2, 13, 17, 19, 26, 27, 34, 36, 40, 42, 52, 54, 56, 57, 60, 65, 76, 85)
+2026-12-25 21:50:43   added 2 new cuts
+2026-12-25 21:50:43 N=85 K=62 upper it12 sat=True solve=0.00s cuts=101
+2026-12-25 21:50:44   |A|=62 viols=0 sep=0.30s
+2026-12-25 21:50:44 N=85 RESULT f=62 (feasible at K=62) added=25 time=95.4s
+2026-12-25 21:50:44 === done ===
