@@ -1,0 +1,469 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A327909 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A327909"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()"><a href="https://oeis.org/cdn-cgi/content?id=lm7fbQ6rUQ1cm2eG2zEB1pKVIc2krKkyd3_wVAO1ol0-1798231909.9404209-1.2.1.1-hJKDTsstPqcuZ1Oo26uDkwhHRbJLz0IT9roxCY9WNmwlXJEvJI2BjgiEvEV.oGaC" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA327909" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A327909 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A327909
+                    
+                </div>
+                <div class=seqname>
+                    a(n) is the smallest start of a run of n or more integers having a prime factor greater than n.
+                    
+                    
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        2
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>2, 5, 13, 19, 55, 65, 113, 151, 151, 226, 364, 406, 736, 736, 1057, 1057, 1409, 1409, 2059, 2059, 2313, 2313, 2313, 2313, 2313, 2313, 2313, 6007, 6961, 6961, 10305, 12013, 12013, 12013, 12013, 12013, 12026, 12026, 17501, 17501, 17501, 17501, 20833, 20833</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A327909/list">list</a>;
+                
+                
+                
+                    <a href="/A327909/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A327909+-id:A327909">refs</a>;
+                <a href="/A327909/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A327909">history</a>;
+                
+                <a href="/search?q=id:A327909&fmt=text">text</a>;
+                <a href="/A327909/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,1</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Is a(n) an upper bound on <a href="/A327265" title="a(n) is the smallest k such that A309981(k) = n.">A327265</a>(n)? <a href="/A327265" title="a(n) is the smallest k such that A309981(k) = n.">A327265</a>(n) = a(n) at n = 1, 2, 4, and 9.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Kevin Russell, <a href="/A327909/b327909.txt">Table of n, a(n) for n = 1..1600</a> (terms 1..369 from Thomas Garrison, terms 370..999 from David Spencer)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>      |     prime     |</div>
+                             
+                                 <div class=sectline>   k  | factorization | gpf(k) | tau(k)</div>
+                             
+                                 <div class=sectline>  ----+---------------+--------+-------</div>
+                             
+                                 <div class=sectline>  151 |      151      |   151  |   2</div>
+                             
+                                 <div class=sectline>  152 |   2^3 * 19    |    19  |   8</div>
+                             
+                                 <div class=sectline>  153 |   3^2 * 17    |    17  |   6</div>
+                             
+                                 <div class=sectline>  154 |  2 * 7 * 11   |    11  |   8</div>
+                             
+                                 <div class=sectline>  155 |    5 * 31     |    31  |   4</div>
+                             
+                                 <div class=sectline>  156 | 2^2 * 3 * 13  |    13  |  12</div>
+                             
+                                 <div class=sectline>  157 |      157      |   157  |   2</div>
+                             
+                                 <div class=sectline>  158 |    2 * 79     |    79  |   4</div>
+                             
+                                 <div class=sectline>  159 |    3 * 53     |    53  |   4</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MAPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>A:= Vector(100): A[1]:= 2: count:= 1:</div>
+                             
+                                 <div class=sectline>B:= Vector(100):</div>
+                             
+                                 <div class=sectline>for i from 2 while count &lt; 100 do</div>
+                             
+                                 <div class=sectline>  p:= max(numtheory:-factorset(i));</div>
+                             
+                                 <div class=sectline>  for j from 1 to min(p-1, 100) do</div>
+                             
+                                 <div class=sectline>    if B[j] = 0 then B[j]:= i fi</div>
+                             
+                                 <div class=sectline>  od;</div>
+                             
+                                 <div class=sectline>  for j from p to 100 do</div>
+                             
+                                 <div class=sectline>    if B[j] &gt; 0 and B[j] &lt;= i-j and A[j] = 0 then A[j]:= B[j]; count:= count+1; fi</div>
+                             
+                                 <div class=sectline>  od;</div>
+                             
+                                 <div class=sectline>  if p &lt;= 99 then B[p..100]:= 0 fi;</div>
+                             
+                                 <div class=sectline>od:</div>
+                             
+                                 <div class=sectline>convert(A, list); # <a href="/wiki/User:Robert_Israel">Robert Israel</a>, Jan 23 2023</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>PROG</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(PARI) a(n) = {my(k=1); x=0; while(x&lt;n, if(vecmax(factor(k++)[, 1])&gt;n, x++, x=0)); k-n+1; } \\ <a href="/wiki/User:Jinyuan_Wang">Jinyuan Wang</a>, Oct 26 2019</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Cf. <a href="/A006530" title="Gpf(n): greatest prime dividing n, for n &gt;= 2; a(1)=1.">A006530</a> (greatest prime factor of n).</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A309981" title="a(n) is the smallest number k such that the value of n can be deduced given only the values tau(n), tau(n+1), ..., tau(n+k),...">A309981</a>, <a href="/A327265" title="a(n) is the smallest k such that A309981(k) = n.">A327265</a>.</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A191082" title="Primes that are not squares mod 83.">A191082</a> <a href="/A068374" title="Primes p such that positive values of p - A002110(k) are all primes for k &gt; 0.">A068374</a> <a href="/A068371" title="Primes p such that positive values of p - k! are all primes for k &gt; 1.">A068371</a> * <a href="/A072899" title="Denominator of c(n) where c(0)=1 c(n+1) = n/c(n) + 1.">A072899</a> <a href="/A099982" title="Bisection of A000043.">A099982</a> <a href="/A298991" title="Indices i in A112058 where records of 17*i - 3*A112058(i)/8 occur.">A298991</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A327906" title="Numbers with only one factorization into factors &gt; 1 with integer mean (namely, as a singleton).">A327906</a> <a href="/A327907" title="Numbers with more than one factorization into at factors &gt; 1 with integer mean.">A327907</a> <a href="/A327908" title="Nonprime squarefree numbers whose prime indices all have the same Omega (A001222) and the same sum of prime indices (A056239).">A327908</a> * <a href="/A327910" title="This is the reduced A317745, with primes -&gt; 1 and prime + prime -&gt; 2.">A327910</a> <a href="/A327911" title="Numbers with equal counts of 1's and 0's in both their binary and Zeckendorf representations.">A327911</a> <a href="/A327912" title="Orders of perfect non-simple groups.">A327912</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:Jon_E._Schoenfield">Jon E. Schoenfield</a>, Oct 06 2019</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 25 15:48 EST 2026.  Contains 403137 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fab9dd191b7c0b',t:'MTc5ODIzMTkwOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fab9dd191b7c0b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

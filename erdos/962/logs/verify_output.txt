@@ -1,0 +1,60 @@
+check: fetch manifest has 10 files
+check: snapshot exists: b327909.txt
+check: snapshot sha256 matches: b327909.txt
+check: snapshot exists: backlands_a327909_1_2200.txt
+check: snapshot sha256 matches: backlands_a327909_1_2200.txt
+check: snapshot exists: backlands_new_1601_2200.txt
+check: snapshot sha256 matches: backlands_new_1601_2200.txt
+check: snapshot exists: backlands_README.md
+check: snapshot sha256 matches: backlands_README.md
+check: snapshot exists: erdosproblemaday_problem_962.html
+check: snapshot sha256 matches: erdosproblemaday_problem_962.html
+check: snapshot exists: erdosproblemaday_report_962.html
+check: snapshot sha256 matches: erdosproblemaday_report_962.html
+check: snapshot exists: erdosproblemaday_submission_zh7pfa.html
+check: snapshot sha256 matches: erdosproblemaday_submission_zh7pfa.html
+check: snapshot exists: erdosproblems_962.html
+check: snapshot sha256 matches: erdosproblems_962.html
+check: snapshot exists: mathmining.html
+check: snapshot sha256 matches: mathmining.html
+check: snapshot exists: oeis_A327909.html
+check: snapshot sha256 matches: oeis_A327909.html
+check: mathmining RAW found
+check: mathmining RAW rows parsed: 1712
+check: mathmining RAW lists backlands420 PARTIAL on 962 (zh7pfa)
+check: no thealex9817 row on 962 before this package
+check: mathmining NOORIG found
+check: zh7pfa is not in NOORIG
+check: embedded status 962 open
+check: OEIS b-file has 1600 terms, a(1600)=344421234376
+check: backlands data has 2200 terms
+check: backlands data matches OEIS b-file on 1..1600
+check: backlands A(n) nondecreasing
+check: backlands plateau starts for 1601..2200 match its README
+check: anchor X0 = A(2200) = 1575356265925
+check: X0-1 is 2200-smooth
+check: X0 has a prime factor > 2200
+check: run at X0 under threshold 2200 has length exactly 2203 (got 2203)
+check: certificate: run at X0 length 2201 all gpf>2201
+check: certificate: run at X0 length 2202 all gpf>2202
+check: certificate: run at X0 length 2203 all gpf>2203
+check: results/a327909_extension.txt exists
+check: extension file nonempty
+check: extension n values are contiguous
+check: extension starts at n=2201
+check: A(2201)=X0
+check: A(2202)=X0
+check: A(2203)=X0
+check: extension A(n) nondecreasing
+check: all extension A(n)>=X0
+extension n range 2201..2203, 1 plateau(s): [(2201, 2203, 1575356265925)]
+check: plateau 2201..2203 s=1575356265925: s-1 is 2201-smooth
+check: run certificate plateau 2201..2203 at s=1575356265925: every claimed n has prefix min gpf>n
+check: logs/independent_gap_verify.log exists
+check: independent gap verifier unit validation (known plateau A(260)=31183251)
+OK L=24525225 R=31183251 K=260 barriers=238302 maxgap=253 last=31183250 elapsed_sec=0.033
+check: largest file 484856 bytes <100MB: /home/alexis/Documentos/git/General/erdos/962/logs/fetch/mathmining.html
+total package files bytes=856236, largest=484856 (logs/fetch/mathmining.html)
+VERIFY: OK
+extension: n=2201..2203, 1 plateau(s)
+  A(2201..2203) = 1575356265925

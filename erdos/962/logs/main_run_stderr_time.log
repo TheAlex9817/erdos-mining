@@ -1,0 +1,24 @@
+DONE X0=1575356265925 scan_end=1669711328709 NLO=2201 NMAX=2600 events=1101228368 sec=420.886
+	Command being timed: "./scan962 1575356265925 2600 420 10000000000000 main_run.txt 2201 main_prog.txt"
+	User time (seconds): 404.95
+	System time (seconds): 0.44
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:01.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46828
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 10871
+	Voluntary context switches: 19
+	Involuntary context switches: 22246
+	Swaps: 0
+	File system inputs: 24
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,4 @@
+# Independent gap verifier unit validation (known plateau A(260)=31183251)
+OK L=24525225 R=31183251 K=260 barriers=238302 maxgap=253 last=31183250 elapsed_sec=0.031
+# Smoke check on first 1e8 above X0 at threshold 2204
+OK L=1575356265925 R=1575456265925 K=2204 barriers=982157 maxgap=2203 last=1575456265915 elapsed_sec=0.389

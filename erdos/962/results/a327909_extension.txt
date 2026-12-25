@@ -1,0 +1,9 @@
+# X0=1575356265925 NLO=2201 NMAX=2600 time_limit=420.0 X1max=10000000000000
+# scan_end=1669711328709 elapsed_sec=420.886 smooth_events=1101228368 stopped_by_time=1
+# A(n) values (n start) and lower bounds for unfound
+# Claimed exact extension beyond prior A(k) k<=2200 (backlands420 zh7pfa):
+# Plateau continuation of the run at A(2200)=1575356265925 to k=2201..2203.
+# No new plateau start was found in [1575356265925, 1669711328709).
+2201 1575356265925
+2202 1575356265925
+2203 1575356265925

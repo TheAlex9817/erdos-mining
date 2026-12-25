@@ -1,0 +1,70 @@
+Erdos #962 / OEIS A327909 package — commands and observed outputs (2026-12-25 UTC)
+
+# Live source snapshots (saved in logs/fetch/, SHA-256 in logs/fetch_manifest.txt)
+cp /tmp/opencode/962/mathmining.html logs/fetch/mathmining.html
+cp /tmp/opencode/962/b327909.txt logs/fetch/b327909.txt
+curl -sL https://oeis.org/A327909 -o logs/fetch/oeis_A327909.html
+curl -sL https://www.erdosproblems.com/962 -o logs/fetch/erdosproblems_962.html
+curl -sL https://erdosproblemaday.com/problem/962 -o logs/fetch/erdosproblemaday_problem_962.html
+curl -sL https://erdosproblemaday.com/submission/zh7pfa -o logs/fetch/erdosproblemaday_submission_zh7pfa.html
+curl -sL https://erdosproblemaday.com/report/962 -o logs/fetch/erdosproblemaday_report_962.html
+curl -sL https://raw.githubusercontent.com/backlands420/erdos-962-a327909-2200/main/README.md -o logs/fetch/backlands_README.md
+curl -sL https://raw.githubusercontent.com/backlands420/erdos-962-a327909-2200/main/data/new_1601_2200.txt -o logs/fetch/backlands_new_1601_2200.txt
+curl -sL https://raw.githubusercontent.com/backlands420/erdos-962-a327909-2200/main/data/a327909_1_2200.txt -o logs/fetch/backlands_a327909_1_2200.txt
+cd logs/fetch && sha256sum * > ../fetch_manifest.txt   # 10 files
+
+Parsed live-source evidence (logs/live_sources.txt):
+  MathMining RAW rows: 1712; RAW rows for problem 962: zh7pfa|962|2026-12-24|backlands420|PARTIAL|PARTIAL
+  RAW rows by thealex9817 on 962: []; NOORIG entries: 160; zh7pfa in NOORIG: False
+  embedded status 962: open number theory
+  OEIS b-file lines: 1600; first 1 2; last 1600 344421234376
+  backlands data n count 2200; matches b-file 1..1600: True
+  backlands 1601..2200 distinct starts: 10, last (2003, 1575356265925)
+  X0-1 2200-smooth: True (residual 1)
+
+# Compile
+g++ -O3 -march=native -std=c++17 -o /tmp/opencode/962/a327909_scan code/a327909_scan.cpp
+g++ -O3 -march=native -std=c++17 -o /tmp/opencode/962/verify_independent code/verify_independent.cpp
+
+# Validation of main scanner against a known OEIS plateau (sanity, not in package claims):
+nice -n 10 /tmp/opencode/962/a327909_scan 24525225 260 60 60000000 val.txt 239 val_prog.txt
+  DONE X0=24525225 scan_end=60000000 NLO=239 NMAX=260 events=1100218 sec=0.169
+  mismatches vs OEIS b-file for n=239..260: 0
+
+# Main clean computation (single thread, nice -n 10, foreground; stopped by 420 s limit):
+nice -n 10 /usr/bin/time -v /tmp/opencode/962/a327909_scan \
+  1575356265925 2600 420 10000000000000 /tmp/opencode/962/main_run.txt 2201 /tmp/opencode/962/main_prog.txt
+Observed (logs/main_run_stderr_time.log, results/main_scan_raw.txt):
+  DONE X0=1575356265925 scan_end=1669711328709 NLO=2201 NMAX=2600 events=1101228368 sec=420.886
+  Elapsed wall 7:01.10; Maximum resident set size 46828 kbytes; Exit status 0
+  A(2201)=A(2202)=A(2203)=1575356265925; no A(n) found for n=2204..2600
+  Lower bounds: A(n) > 1669711328709 - n (results/lower_bounds.txt)
+
+# Earlier interrupted attempt (background supervisor killed the process):
+nice -n 10 ./scan962 1575356265925 2600 850 10000000000000 main_run.txt 2201 main_prog.txt
+Last progress log (logs/main_run_interrupted_progress.txt):
+  elapsed=647.9 Xcur=1743665296837 smooth_events=1951415398 found=3 maxfound=2203 lastA=1575356265925
+(Not used for the clean scan claim; noted for honesty.)
+
+# Independent gap verifier (different algorithm: float log sieve + wheel, no gpf/stack):
+# unit validation on known OEIS plateau A(260)=31183251 (no qualifying gap in [24525225,31183251)):
+nice -n 10 /tmp/opencode/962/verify_independent 24525225 31183251 260
+  OK L=24525225 R=31183251 K=260 barriers=238302 maxgap=253 last=31183250 elapsed_sec=0.031
+# smoke check first 1e8 above X0 at threshold K=2204 (no gap >=2204):
+nice -n 10 /tmp/opencode/962/verify_independent 1575356265925 1575456265925 2204
+  OK L=1575356265925 R=1575456265925 K=2204 barriers=982157 maxgap=2203 last=1575456265915 elapsed_sec=0.389
+# a second implementation (double logs, no wheel) gave the same unit-validation barriers/maxgap:
+  OK L=24525225 R=31183251 K=260 barriers=238302 maxgap=253 last=31183250
+
+# Full verification (reads snapshots, recomputes trial-division certificates, checks logs):
+nice -n 10 /usr/bin/time -v python3 verify.py > logs/verify_output.txt 2> logs/verify_time.log
+  tail logs/verify_output.txt:
+    VERIFY: OK
+    extension: n=2201..2203, 1 plateau(s)
+      A(2201..2203) = 1575356265925
+  Exit status 0; Elapsed wall 0:00.68; Maximum resident set size 20112 kbytes
+
+# Manifest (final step, after all files fixed):
+cd /home/alexis/Documentos/git/General/erdos/962 && \
+  find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256 && \
+  sha256sum -c manifest.sha256

@@ -1,0 +1,7 @@
+Erdos #962 / OEIS A327909 extension
+Prior frontier: OEIS b-file n<=1600; backlands420 submission zh7pfa claims n<=2200 (reviewed PARTIAL 2026-12-25).
+Anchor: X0=A(2200)=1575356265925.
+New exact terms claimed: A(2201)=A(2202)=A(2203)=1575356265925.
+Main clean scan: [1575356265925, 1669711328709), NLO=2201, NMAX=2600, 420.9 s, 1,101,228,368 smooth events, single thread.
+New plateau starts found in main scan: NONE.
+All n=2204..2600 have lower bound A(n) > scan_end - n (listed in lower_bounds.txt).

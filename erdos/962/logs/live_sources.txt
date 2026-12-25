@@ -1,0 +1,29 @@
+MathMining RAW rows: 1712
+RAW rows for problem 962:
+  zh7pfa|962|2026-12-24|backlands420|PARTIAL|PARTIAL
+RAW rows by thealex9817 on 962: []
+RAW rows by thealex9817 total: 91
+NOORIG entries: 160
+zh7pfa in NOORIG: False None
+NOORIG keys mentioning 962 submission: []
+embedded status 962: open number theory
+OEIS b-file lines: 1600 first: 1 2 last: 1600 344421234376
+OEIS snippet: Table of n, a(n) for n = 1..1600
+OEIS snippet: a(n) is the smallest start of a run of n or more integers having a prime factor greater than n.
+                    
+                    
+                
+OEIS snippet: Last modified December 25 15:48 EST 2026.  Contains 403137 sequences.
+erdosproblems snippet: Let $k(n)$ be the maximal $k$ such that there exists $m\leq n$ such that each of the integers\[m+1,\ldots,m+k\]are divisible by at least one prime $&#62;k$. Estimate $k(n)$ - in particular, is it true that\[\log k(n) \leq (\log n)^{1/2+o(1)}?\] #962 : [Er65] [Er76e,p.273] number theory Erdős [Er65] wrote it is 'not hard to prove' that\[\log k(n)\geq (\log n)^{1/2-o(1)}\]and it 'seems likely' that $k(n)=o(n^\epsilon)$, but had no non-trivial upper bound for $k(n)$. In [Er76e] he gives an argument which proves\[\log k(n) \gg \sqrt{\log n\log\log n},\]and thought that this bound was 'fairly sharp
+erdosproblems mentions edited: ['edited 03 April 2026']
+submission zh7pfa contains PARTIAL: True contains 2200: True contains 1945: True
+snapshot sha256:
+  8a6dbfd30d35a63a4499ae565221e2657e85ff4faaaf67cd86efc2c3374203cc b327909.txt
+  2187659f6c2dd4f6ea6de05afd718793f9a4494942851df30154e6be053fc43d backlands_README.md
+  09cd41be01ba4f23da6ba520b9e428901f953b6b186940aa753aa087e2f0347a backlands_new_1601_2200.txt
+  bca661fc92b98cf581faedc4fb56aa4f590d0a583f4edf6e6293e62e27f58f0e erdosproblemaday_problem_962.html
+  f7e67065c4eb1161798bd126d7f1445b710d0d12c254920ccf6537fa19447e61 erdosproblemaday_report_962.html
+  9e8d63442ec25c1142e267be433be7aa5fd381dccc47031341c3cf96f052c36d erdosproblemaday_submission_zh7pfa.html
+  7ae4034c87ffeb52c613e3d0c556e226f721636b6ee6c4f4a1e807421f4623f2 erdosproblems_962.html
+  c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d mathmining.html
+  4f8ae8dd835f85da6349aebdf0261584a3f6d213b09a848968c4c7fc34025296 oeis_A327909.html

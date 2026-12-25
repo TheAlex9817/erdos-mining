@@ -1,0 +1,40 @@
+The claim
+We extend the exact OEIS A327909 table beyond the prior claimed frontier n<=2200 by three terms from the same run:
+  A(2201) = A(2202) = A(2203) = 1575356265925.
+Here A(k) = min{s>=1 : every integer in [s,s+k-1] has a prime factor > k}, and k(n)=max{k : A(k)<=n+1}.
+Honest scope: this is a small genuine extension (n=2201..2203) of the plateau at A(2200)=1575356265925, not a new plateau/run. Our clean single-threaded scan of [1575356265925, 1669711328709) at NMAX=2600 found no new plateau start and no further A(n) for n=2204..2600; for those n it gives only lower bounds A(n) > 1669711328709 - n (results/lower_bounds.txt). It does not change k(10^12)=1945 or any reported k(n) landmark; the asymptotic question is untouched.
+
+What we checked
+1. Live sources (fetched 2026-12-25 UTC; raw snapshots, SHA-256 manifest and parsed evidence in logs/fetch/, logs/fetch_manifest.txt, logs/live_sources.txt):
+   - https://mathmining.xyz: parsed const RAW (1712 rows) and const NOORIG (160 entries). Problem 962 has exactly one row: zh7pfa|962|2026-12-24|backlands420|PARTIAL|PARTIAL. There is no row for problem 962 by thealex9817 (91 rows by that miner overall), zh7pfa is not in NOORIG, and the embedded status is "962":["open","number theory"].
+   - https://www.erdosproblems.com/962 (last edited 03 April 2026): authoritative statement and history (Er65, Er76e p.273, Tao comment k(n) <= (1+o(1)) n^{1/2}, Tang lower bound with 1/sqrt(2)); open, no proof exposition.
+   - https://oeis.org/A327909 and https://oeis.org/A327909/b327909.txt: definition "a(n) is the smallest start of a run of n or more integers having a prime factor greater than n"; 1600 b-file terms, last 1600 344421234376; table credits Kevin Russell (terms 1..1600, with T. Garrison and D. Spencer).
+   - https://erdosproblemaday.com/problem/962, /report/962 and /submission/zh7pfa: problem OPEN (database updated 2025-08-31); working report 2026-07-28 gives k(10^6)=121 and the Laishram-Murty reduction k(n)<n^{0.46}; submission zh7pfa (backlands420, 2026-12-24) reviewed PARTIAL 2026-12-25 claims A(k) for k<=2200 (ten starts 1601..2200, last A(2003..2200)=1575356265925) and k(10^12)=1945.
+   - https://github.com/backlands420/erdos-962-a327909-2200 (README, data/a327909_1_2200.txt, data/new_1601_2200.txt; snapshots in logs/fetch/): downloaded data has 2200 values, agrees term-by-term with the 1600 OEIS b-file values on n=1..1600, and its ten 1601..2200 plateau starts match its README. This establishes the prior frontier we extend.
+
+2. Definition/equivalence and anchor facts (verify.py, exact integer arithmetic):
+   - A(k) = min{s>=1 : every integer in [s,s+k-1] has a prime factor > k}; then k(n)=max{k : A(k)<=n+1}, and A(k) is nondecreasing in k. A run valid for k is valid for every k'<=k.
+   - The backlands data has A(2200)=X0=1575356265925; X0-1 is 2200-smooth (residual 1 after dividing primes <=2200), X0 has a prime factor >2200, and the maximal run from X0 under threshold 2200 has length exactly 2203.
+   - Consequently A(k)>=A(2200)=X0 for all k>=2200. The exact run at X0 independently certifies A(2201)=A(2202)=A(2203)=1575356265925 (verified for each k by trial division against primes <=k; s-1 is smooth; prefix-min gpf > k for each prefix length k).
+   - Main clean computation (code/a327909_scan.cpp, logs/main_run.txt, logs/main_run_stderr_time.log): single-threaded fixed-point u16 (256 units/bit) log sieve with threshold log2(lo)-5 (margin > 11 bits since log2(2601)=11.34 bits, rounding <=0.08 bits), anchored at X0, NLO=2201, NMAX=2600, run to scan_end=1669711328709 in 420.886 s (420 s time cutoff + finalization), 1,101,228,368 2600-smooth events. It produced exactly A(2201..2203)=X0 and assigned no A(n) for n=2204..2600; thus every n=2204..2600 has A(n)>1669711328709-n. An earlier run of the same binary was killed by the process supervisor after its progress log recorded elapsed=647.9 s, Xcur=1743665296837, found=3, maxfound=2203 (logs/main_run_interrupted_progress.txt); that progress is consistent but is not used for the clean scan claim.
+
+3. Independent verification (code/verify_independent.cpp and verify.py; logs/independent_gap_verify.log, logs/verify_output.txt):
+   - Trial division by all primes <=nhi confirms, for every claimed n in [2201,2203]: s-1=1575356265924 is 2201-smooth and the prefix [s,s+n-1] has minimum largest-prime-factor > n. This independently certifies the run (upper bounds A(n)<=s).
+   - There are no new plateau starts above X0 in the claimed range, so no lower-gap interval scan is needed for minimality beyond the prior anchor: A(2201)=A(2202)=A(2203)=X0 follows from A(2200)=X0, monotonicity in k, and the run certificate. The independent gap verifier (different algorithm: float log sieve with small-prime wheel 2^5 3^3 5 7, no gpf array, no stack/union-find) was unit-validated on the known plateau A(260)=31183251 (OK, barriers=238302, maxgap=253<260, last=31183250; matches an independent second implementation), and smoke-tested on [X0,X0+10^8) at K=2204 (OK, barriers=982157, maxgap=2203<2204).
+   - verify.py rechecked all snapshots, b-file/data equality, anchor facts, trial-division certificates, log consistency and file-size limits; output ends VERIFY: OK.
+
+4. Resources/hygiene: main scanner single-threaded (~47 MB max RSS measured by /usr/bin/time -v), nice -n 10, no file in the package exceeds 100 MB (largest 484,856 bytes); scratch under /tmp/opencode/962.
+
+Not checked
+- We did not re-sieve [1,X0) or re-prove the prior anchor A(2200)=X0 from scratch; all statements above n=2200 are conditional on the prior published computation recorded in submission zh7pfa and its repository data (we verified its match with the complete OEIS b-file on n<=1600 and its stated plateau structure, and independently verified the run at X0). No per-number smoothness certificate is supplied for the billions of barriers; minimality beyond X0 rests on the exhaustive scans whose code, windows and logs are included.
+- No new plateau/run beyond X0 was found up to 1669711328709 (clean run); an interrupted run reached 1743665296837 with found=3 before the process supervisor killed it, so we do not claim a clean scan beyond the former. We did not reproduce backlands420's full scan to 2*10^12 or recompute k(10^12)=1945 from scratch; k(10^12)=1945 is cited as prior context.
+- No proof of the asymptotic bounds or of the main log k(n) <= (log n)^{1/2+o(1)} question; no Lean/formal proof.
+- Novelty was checked only against live sources on 2026-12-25; the search is not exhaustive.
+
+Context
+- Authoritative statement: https://www.erdosproblems.com/962, accessed 2026-12-25 (last edited 03 April 2026). Erdős [Er65], [Er76e p.273]; known lower bounds log k(n) >= (log n)^{1/2-o(1)} and Tang's (1/sqrt(2)-o(1))*sqrt(log n log log n), upper bound k(n) <= (1+o(1))n^{1/2} (Tao comment) and Erdős's n^{1/2}exp(-(log n)^c).
+- OEIS: https://oeis.org/A327909 and b327909.txt, accessed 2026-12-25: 1600 terms, a(1600)=344421234376; sequence "a(n) is the smallest start of a run of n or more integers having a prime factor greater than n"; author Jon E. Schoenfield, table by Kevin Russell et al.
+- Tracker: https://erdosproblemaday.com/problem/962 (OPEN; database updated 2025-08-31); working report /report/962 (2026-07-28) with k(10^6)=121 and Grimm-function bound; submission /submission/zh7pfa (backlands420, 2026-12-24; review 2026-12-25 PARTIAL) claiming A(k) for k<=2200 and k(10^12)=1945.
+- MathMining: https://mathmining.xyz, accessed 2026-12-25: RAW has 1712 rows and NOORIG 160 entries; the only row for problem 962 is backlands420's zh7pfa (PARTIAL/PARTIAL); no NOORIG entry for zh7pfa and no row by thealex9817 on 962.
+- Package contents: README.md, body.txt, code/a327909_scan.cpp, code/verify_independent.cpp, verify.py, results/, logs/, manifest.sha256. All computation single-threaded, nice -n 10, scratch /tmp/opencode/962.
+claim=partial

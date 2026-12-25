@@ -1,0 +1,1 @@
+elapsed=418.5 Xcur=1669308675525 smooth_events=1096568867 found=3 maxfound=2203 lastA=1575356265925
