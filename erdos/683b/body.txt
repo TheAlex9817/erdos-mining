@@ -1,0 +1,12 @@
+Claim: partial finite computational census for Erdős #683.
+
+We computed P(n,k), the largest prime factor of C(n,k), for all 1 <= n <= 10000 and 1 <= k <= floor(n/2): 25,000,000 pairs. Method: SPF sieve plus exact recurrence C(n,k)=C(n,k-1)*(n-k+1)/k with prime exponent vectors; independent verification via Legendre valuations on 2000 random pairs and 50 extremal pairs (0 mismatches), plus prefix check against the N=5000 census (0 mismatches). Positive controls all passed.
+
+Results:
+- Sylvester-Schur bound P(n,k) > k: 0 exceptions in range.
+- Any admissible constant satisfies c <= 0.46497352071792686 (binding witness (n,k,P) = (10,3,5)); equivalently, the finite census verifies the inequality in range for every 0 < c <= 0.46497352071792686.
+- Top small-c pairs: (10,3,5), (9,2,3), (28,5,13), (126,13,61), (125,12,61), etc. (see census_summary.json).
+
+Not checked: asymptotic proof; ranges beyond 10000; no published full P(n,k) table found for this range (OEIS A006530 is single-argument; A074399/A121359 are different polynomials).
+
+Sources: https://www.erdosproblems.com/683 ; https://erdosproblemaday.com/problem/683 ; https://www.unsolvedmath.com/problems/EP-683 ; FormalConjectures ErdosProblems/683.lean ; OEIS A006530, A074399, A121359.

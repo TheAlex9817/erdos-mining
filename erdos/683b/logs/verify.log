@@ -1,0 +1,17 @@
+Prefix n<=5000 checked: 6250000, mismatches: 0
+Row count OK: 25000000
+Positive controls:
+  C(10,3) P=5 expected 5 table 5 OK
+  C(8,4) P=7 expected 7 table 7 OK
+  C(6,3) P=5 expected 5 table 5 OK
+  C(12,5) P=11 expected 11 table 11 OK
+  C(20,10) P=19 expected 19 table 19 OK
+  C(7,3) P=7 expected 7 table 7 OK
+  C(5,2) P=5 expected 5 table 5 OK
+  C(4,2) P=3 expected 3 table 3 OK
+Random sample mismatches: 0/2000
+Extremal sample mismatches: 0/50
+Binding c upper bound: 0.46497352071792686
+Sylvester violations in sample: 0
+Sylvester exceptions count: 0
+ALL_CHECKS_PASS
