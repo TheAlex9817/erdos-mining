@@ -1,0 +1,8 @@
+Independent verification (separate implementation from compute):
+  gcc -O3 -march=native -o independent_verification/verify independent_verification/verify.c -lm
+  /usr/bin/time -f 'elapsed=%e user=%U maxrss_kb=%M' nice -n 10 ./independent_verification/verify 1200000000
+
+Output:
+PASS: no zero pair r in [1, 1199999999]
+exit=0
+elapsed=132.97 user=131.32 maxrss_kb=7268

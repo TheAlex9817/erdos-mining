@@ -1,0 +1,15 @@
+Erdos #727 / OEIS A002503 - extension to k=400,000,000 (new range only).
+
+The claim
+Extended the exact list of k>=2 with (k+1)^2 | binom(2k,k) from our prior package erdos/727g (k<=300,000,000) to k<=400,000,000: 12,276,098 new terms in (300,000,000,400,000,000] (first 300000005, last 399999995). Combined total terms up to 400,000,000: 49,224,854 (36,948,756 in erdos/727g plus 12,276,098 new). Prefix k<=300,000,000 is the exact table in erdos/727g.
+
+What we checked
+C++ SPF sieve and Legendre-valuation test (same as erdos/727g, loop restricted to KSTART=300000001), elapsed 73.10 s, 1.61 GB RSS. Independent Python verify.py: all 12,276,098 new terms strictly increasing and in range; 500 random new terms pass direct Legendre checks (0 bad); 2,000 mixed samples in (3e8,4e8] compared with direct is_term (0 mismatches); full window [399,900,000,399,999,960] and all 100k positions compared (0 mismatches). Logs/verify.log ALL CHECKS PASSED.
+
+Not checked
+No proof beyond 400,000,000; prefix not repeated here (see erdos/727g); independent verification of new range is sampling plus one full window, not every k.
+
+Context
+OEIS A002503 b-file has 10,000 terms ending k=90311; prior packages erdos/727b..727g reach 300,000,000; problem https://www.erdosproblems.com/727. New data: terms in (300,000,000,400,000,000] in results/new_terms_300m_400m.txt.gz (gzip, 29 MB).
+
+claim=partial

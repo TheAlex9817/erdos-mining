@@ -1,0 +1,21 @@
+Command (run from a scratch copy; single thread, nice -n 10):
+  /usr/bin/time -v nice -n 10 ./beam2 10 1200000000 1 0 - 3:0 5:0
+
+Output:
+primes=60454705
+base built X=1200000000 time=103.61s
+start score=1200000000 (t=113.7s)
+BEST score=1200000000 X=1200000000 |E|=2
+3:0
+5:0
+
+Resource summary from /usr/bin/time -v:
+  User time (seconds): 110.12
+  System time (seconds): 2.67
+  Elapsed (wall clock) time: 1:53.96
+  Maximum resident set size (kbytes): 1411612
+Exit status: 0
+
+Interpretation of "start score=1200000000": first_pair() returns X when no
+r with 1 <= r < X satisfies chi(r)=chi(r+1)=0, with chi computed on [1,X].
+Here X=1200000000 and chi(3)=chi(5)=0, chi(q)=1 otherwise.

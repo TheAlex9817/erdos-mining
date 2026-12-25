@@ -1,0 +1,37 @@
+Exploration runs (single thread, nice -n 10). beam = global prime-power
+sieve for chi mod 10, beam search over exception sets E (chi(q)=1 default;
+q:0 for q=3,5 starts from an empty run with 5:0).
+
+Command: ./beam 10 10000000 6 20 - 5:0
+base built X=10000000 primes=664579 time=0.43s
+start score=4402431 E=5:0
+round 0 t=1.1s top=10000000 7914752 ... best=10000000 |E|=2
+SATURATED at X=10000000
+BEST score=10000000 X=10000000 |E|=2
+3:0
+5:0
+
+Command: ./beam 10 100000000 3 5 best_witness.txt   (start E={3:0,5:0})
+base built X=100000000 primes=5761455 time=4.45s
+start score=100000000 E=3:0 5:0
+no candidates at round 0
+BEST score=100000000 X=100000000 |E|=2
+3:0
+5:0
+
+Command: ./beam2 10 300000000 3 6 best_witness.txt   (start E={3:0,5:0})
+primes=16252325
+base built X=300000000 time=18.01s
+start score=300000000 (t=19.6s)
+BEST score=300000000 X=300000000 |E|=2
+3:0
+5:0
+
+Command: ./beam2 10 1000000000 1 0 - 3:0 5:0
+primes=50847534
+base built X=1000000000 time=59.41s
+start score=1000000000 (t=66.1s)
+BEST score=1000000000 X=1000000000 |E|=2
+3:0
+5:0
+(max RSS 1179140 KB, user 64.31s, elapsed 1:06.33)

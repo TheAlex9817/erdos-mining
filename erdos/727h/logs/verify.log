@@ -1,0 +1,9 @@
+$ nice -n 10 python3 verify.py
+new terms in (300000000, 400000000]: 12276098
+first: 300000005 last: 399999995
+combined total terms up to 400000000 would be 49224854 (prior 36948756 + new 12276098)
+500 random new terms verified by direct Legendre: bad= 0
+2000 mixed samples mismatches: 0
+window 399900000 .. 399999960 checked: 12836 terms; mismatches= 0
+ALL CHECKS PASSED
+elapsed=41.49 maxrss=60348

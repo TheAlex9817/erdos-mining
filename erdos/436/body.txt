@@ -1,0 +1,122 @@
+Erdos problem #436 / OEIS A000445: new computational lower-bound witness for a(10) = Lambda(10,2)
+
+The claim
+---------
+Define the completely multiplicative labeled character chi: primes -> Z/10 by
+  chi(3) = 0, chi(5) = 0, chi(q) = 1 for every prime q not in {3,5},
+and extend additively by chi(n) = sum_q v_q(n) chi(q) mod 10.
+We exhaustively checked that there is no r with 1 <= r <= 1,199,999,999
+such that chi(r) = chi(r+1) = 0 (mod 10).
+Using the standard Kummer/Chebotarev transfer for k=10 (details below), this
+gives infinitely many primes p = 1 (mod 10) for which
+  r(10,2,p) >= 1,200,000,000,
+hence
+  Lambda(10,2) = a(10) >= 1,200,000,000.
+
+This is a new lower bound. The previously recorded lower bound for a(10) was
+  a(10) >= 22,458,303
+(Brillhart, Lehmer and Lehmer 1964, as recorded in the guillochon/oeis-results
+A000445 README; see context URLs). No later bound for a(10) was found in the
+sources checked. This is a partial result: it is a lower bound only, not the
+exact value of a(10), and it does not give an upper bound.
+
+What we checked
+---------------
+1. Frontier check (live, 2026-12-25):
+   - https://mathmining.xyz : fetched page; parsed const RAW (1712 lines) and
+     const NOORIG. Only one RAW entry has problem 436:
+       r8ahdb|436|2026-12-13|Jonathan Agustin|PARTIAL|PARTIAL
+     NOORIG has no key r8ahdb (no NOORIG entry for problem 436). That entry is
+     about Lambda(k,3), not a(10).
+   - https://www.erdosproblems.com/436 : statement and known exact values
+     Lambda(2,2)=9, Lambda(3,2)=77, Lambda(4,2)=1224, Lambda(5,2)=7888,
+     Lambda(6,2)=202124, Lambda(7,2)=1649375, Lambda(3,3)=23532; finiteness
+     of Lambda(k,2) (Hildebrand), recent claims on Lambda(k,3).
+   - https://oeis.org/A000445 and https://oeis.org/A000445/b000445.txt :
+     terms n=2..8: 9, 77, 1224, 7888, 202124, 1649375, 1508324;
+     a(8)=1508324 attributed to James Guillochon, Nov 21 2026; no a(10) term.
+   - https://erdosproblemaday.com/problem/436 ,
+     https://erdosproblemaday.com/report/436 ,
+     https://erdosproblemaday.com/submission/r8ahdb : working report lower
+     bounds for Lambda(5,3) (37,329,226) and submission r8ahdb (Lambda(k,3)
+     >= 43^k - 2 for odd k>=5); not about a(10).
+   - https://proofxiv.org/problems/erdos-problem-436-runs-of-three-consecutive-k-th-power-residues-for-odd-k :
+     record tables for Lambda(5,3) >= 3,669,607,237 (E. Sufiyanov, Dec 2026)
+     and Lambda(7,3) >= 9,999,999; not about a(10).
+   - https://guillochon.github.io/consecutive-residues/ and
+     https://github.com/guillochon/oeis-results/tree/main/A000445/README.md :
+     a(8)=1508324; a(9) >= 550,000,096; a(10) >= 22,458,303 (BLL 1964,
+     constraint R(5) even). We did not find a newer a(10) bound there.
+2. Construction/search:
+   - code/beam_search.cpp evaluates chi via a global prime-power sieve and can
+     perform exception-set beam search. Starting from chi(5)=0, changing
+     chi(3) to 0 immediately gave no pair below 10^7, 10^8, 3*10^8 and 10^9.
+   - Final compute run: ./beam2 10 1200000000 1 0 - 3:0 5:0, which builds
+     chi on [1,1200000000] and scans all pairs r,r+1 with r < 1200000000.
+     Observed: start score=1200000000 (no zero pair below X), elapsed
+     1:53.96, user 110.12s, max RSS 1,411,612 KB (~1.38 GiB), one thread,
+     nice -n 10. Log: logs/compute_k10_1.2e9.log.
+3. Independent verification:
+   - independent_verification/verify.c uses a different implementation: a
+     segmented sieve with explicit cofactor division (not the global
+     prime-power sieve used by the compute program). It checks every n in
+     [1,1200000000] and every pair r,r+1 for r in [1,1199999999]. Result:
+     PASS (log in logs/verify_k10_1.2e9.log).
+   Logs are under logs/; results/witness_k10.txt records the witness rule.
+4. Transfer argument (not machine-formalized):
+   - For p = 1 (mod 10), a primitive 10th-power residue character psi maps
+     F_p^* onto mu_10, and n is a 10th power residue mod p iff psi(n)=1, i.e.
+     its exponent mod 10 is 0. Any finite assignment of exponents to primes
+     is realizable by infinitely many p = 1 (mod 10) provided it is consistent
+     with relations in Q(zeta_10)^*/10th powers.
+   - K = Q(zeta_10) = Q(zeta_5) contains sqrt(5), so 5 = (sqrt(5))^2 gives the
+     relation 5^5 = (sqrt(5))^10; the only constraint on positive rational
+     primes is chi(5) even. Our chi(5)=0 is even. For q != 5, valuations at
+     prime ideals of K show no relation modulo 10 (K has class number 1,
+     unramified q != 5). Thus Kummer theory plus Chebotarev gives infinitely
+     many p = 1 (mod 10) realizing the finite prescription on all primes
+     <= 1,200,000,001, so no pair r < 1,200,000,000 is a pair of 10th power
+     residues for those p. Hence Lambda(10,2) >= 1,200,000,000.
+   - This is the same standard transfer used in the A000445 literature for
+     even k (e.g. Guillochon's README states the k=8 constraint chi(2) even;
+     the analogous k=10 constraint is chi(5) even).
+
+Not checked
+-----------
+- Not exact: no upper bound on a(10), no refutation tree, and no search
+  proving our coloring is optimal. The true a(10) is at least 1.2e9 and could
+  be much larger. The first zero pair for chi may occur beyond 1.2e9; we did
+  not locate it because the global array approach would need >2 GB at larger X
+  (we stopped at X=1.2e9 under the 2 GB RSS limit).
+- The Kummer/Chebotarev realizability argument was reasoned by hand, not
+  formalized in Lean and not checked by an independent referee. It relies on
+  standard algebraic number theory (class number 1 for Q(zeta_5), Kummer
+  theory, Chebotarev).
+- The BLL 1964 lower bound a(10) >= 22,458,303 was taken from the secondary
+  source guillochon/oeis-results README; the original 1964 paper PDF was not
+  fetched/read directly. Other literature not listed above was not searched
+  exhaustively.
+- No other frontier quantity (Lambda(k,3), a(9), exact a(2..8)) was extended
+  or re-verified.
+- The beam search is heuristic and not exhaustive; missing a better coloring
+  is not claimed.
+
+Context
+-------
+Erdos problem #436 (https://www.erdosproblems.com/436) defines r(k,m,p) as the
+least r such that r,...,r+m-1 are all nonzero k-th power residues mod p, and
+Lambda(k,m) = limsup_{p->infty} r(k,m,p). It asks finiteness and sizes of
+Lambda(k,2) and Lambda(k,3); OEIS A000445 records a(n)=Lambda(n,2). Known
+exact a(2..8) = 9, 77, 1224, 7888, 202124, 1649375, 1508324; a(9) >= 550000096
+(Guillochon, Nov 2026); previously recorded a(10) >= 22,458,303 (BLL 1964).
+Frontier URLs: https://www.erdosproblems.com/436 ,
+https://oeis.org/A000445 , https://oeis.org/A000445/b000445.txt ,
+https://erdosproblemaday.com/problem/436 ,
+https://erdosproblemaday.com/report/436 ,
+https://erdosproblemaday.com/submission/r8ahdb ,
+https://proofxiv.org/problems/erdos-problem-436-runs-of-three-consecutive-k-th-power-residues-for-odd-k ,
+https://guillochon.github.io/consecutive-residues/ ,
+https://github.com/guillochon/oeis-results/tree/main/A000445 ,
+https://mathmining.xyz (RAW/NOORIG parsed).
+
+claim=partial

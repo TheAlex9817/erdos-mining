@@ -1,0 +1,19 @@
+Erdos problem #436 / OEIS A000445: lower-bound witness for a(10) = Lambda(10,2)
+
+Coloring (completely multiplicative character mod 10):
+  chi(3) = 0, chi(5) = 0,
+  chi(q) = 1 for every prime q not in {3, 5}.
+For n >= 1:
+  chi(n) = sum_q v_q(n) chi(q) (mod 10).
+
+Checked bound:
+  No r in [1, 1199999999] has chi(r) = chi(r+1) = 0 (mod 10).
+  Therefore, for infinitely many primes p = 1 (mod 10) realizing these
+  values on primes up to 1200000000+1 (Kummer/Chebotarev; chi(5)=0 is even),
+  r(10,2,p) >= 1200000000, hence Lambda(10,2) = a(10) >= 1200000000.
+
+Previously documented lower bound: a(10) >= 22458303 (Brillhart, Lehmer,
+Lehmer 1964, as recorded in guillochon/oeis-results/A000445/README.md).
+
+This is a lower bound only. The exact value of a(10) and an upper bound
+beyond 1200000000 were not computed.
