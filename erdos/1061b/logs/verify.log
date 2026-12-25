@@ -1,0 +1,10 @@
+$ python3 code/verify.py --small-X 200
+brute S(200)=198
+n=3 count=2
+n=8 count=2
+n=9 count=2
+n=10 count=2
+n=31 count=0
+n=32 count=4
+prefix mismatches (first 2000000): 0
+cumulative prefix S(2000000)=20617696

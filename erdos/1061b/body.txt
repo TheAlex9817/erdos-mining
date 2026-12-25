@@ -1,0 +1,15 @@
+Erdos #1061 - exact extension of cumulative sigma-pair counts.
+
+The claim
+For S(x) = #{(a,b) in N^2 : a+b <= x, sigma(a)+sigma(b)=sigma(a+b)} (ordered pairs), computed exact values: S(3000000)=33678326, S(4000000)=47669348, S(5000000)=62398158, extending our table from x=2000000 (S(2000000)=20617696; S(10^k)=8,74,1620,30012,529922,8887844 for k=1..6). Full per-n counts (A110177-style) for n<=5,000,000 included.
+
+What we checked
+O(X log X) sigma sieve with 2-thread OpenMP C++ code; prefix n<=2,000,000 matches the previous package with 0 mismatches; independent Python trial-division/direct count script gives S(200)=198, sampled per-n counts n=3,8,9,10,31,32 match, prefix 2e6 mismatch 0.
+
+Not checked
+x > 5,000,000; unordered variant beyond S/2; per-n table not brute-forced entry-by-entry beyond samples; asymptotic regime.
+
+Context
+Problem: https://www.erdosproblems.com/1061 . OEIS per-n A110177 has terms only up to n=16384; Li 2026 (https://arxiv.org/abs/2606.25849) proves only lower bounds. Frontier checked 2026-12-25: previous own package to 2e6; no published cumulative exact counts beyond that found. Novel data are S(3e6), S(4e6), S(5e6) and the per-n table to 5e6.
+
+claim=partial
