@@ -1,0 +1,3 @@
+$ g++ -O3 -march=native code/compute_range.cpp -o code/compute_range
+$ /usr/bin/time -f "elapsed=%e maxrss=%M" nice -n 10 ./code/compute_range 100001 200000 > results/G_100001_200000.txt
+elapsed=5200.74 maxrss=9888

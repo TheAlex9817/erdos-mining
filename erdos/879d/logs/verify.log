@@ -1,0 +1,30 @@
+$ python3 code/verify_sample.py
+sample_count=102 mismatches=0 min=100001 max=200000
+$ python3 code/verify_exact.py
+example n=30: pairwise_coprime=True sum=193
+example n=51: pairwise_coprime=True sum=453
+python_exact n=1: G=1 set_size=1 pairwise=True max=1 time=0.0000s
+python_exact n=2: G=3 set_size=2 pairwise=True max=2 time=0.0000s
+python_exact n=5: G=13 set_size=4 pairwise=True max=5 time=0.0000s
+python_exact n=10: G=30 set_size=5 pairwise=True max=9 time=0.0000s
+python_exact n=30: G=193 set_size=10 pairwise=True max=29 time=0.0001s
+python_exact n=51: G=453 set_size=14 pairwise=True max=51 time=0.0002s
+python_exact n=100: G=1356 set_size=23 pairwise=True max=97 time=0.0004s
+
+Cross-check Python exact vs fast C++:
+n=100: python=1356 fast=1356 match=True python_time=0.0004s
+n=200: python=5105 fast=5105 match=True python_time=0.0070s
+n=500: python=24915 fast=24915 match=True python_time=0.0291s
+ALL_EXACT_CHECKS_PASSED
+$ python3 code/verify_sets.py
+n=1: G_python=1 G_fast=1 match=True set_size=1 pairwise=True max=1 sum_check=True time=0.0000s
+n=2: G_python=3 G_fast=3 match=True set_size=2 pairwise=True max=2 sum_check=True time=0.0000s
+n=5: G_python=13 G_fast=13 match=True set_size=4 pairwise=True max=5 sum_check=True time=0.0000s
+n=8: G_python=24 G_fast=24 match=True set_size=5 pairwise=True max=8 sum_check=True time=0.0000s
+n=10: G_python=30 G_fast=30 match=True set_size=5 pairwise=True max=9 sum_check=True time=0.0001s
+n=30: G_python=193 G_fast=193 match=True set_size=10 pairwise=True max=29 sum_check=True time=0.0001s
+n=51: G_python=453 G_fast=453 match=True set_size=14 pairwise=True max=51 sum_check=True time=0.0004s
+n=100: G_python=1356 G_fast=1356 match=True set_size=23 pairwise=True max=97 sum_check=True time=0.0010s
+n=200: G_python=5105 G_fast=5105 match=True set_size=42 pairwise=True max=199 sum_check=True time=0.0080s
+n=500: G_python=24915 G_fast=24915 match=True set_size=88 pairwise=True max=499 sum_check=True time=0.0349s
+ALL_SET_CHECKS_PASSED

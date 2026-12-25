@@ -1,0 +1,7 @@
+reference 879c entries: 100000 last n: 100000 G(100000)= 460762887
+independent fast(100000)= 460762887 match= True
+new entries: 100000 min n: 100001 max n: 200000
+first rows: [(100001, 460762887), (100002, 460762887), (100003, 460862890), (100004, 460862890), (100005, 460862890)]
+boundary: fast(100000)= 460762887 ref(100000)= 460762887 new(100001)= 460762887
+monotonic violations in new range: 0
+CONTINUITY_AND_MONOTONIC_OK
