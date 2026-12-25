@@ -29,7 +29,7 @@ Elapsed 55.20 s, max RSS 2,698,468 KB (~2.57 GB) (`logs/run.log`).
 - `results/run_1.5e8.txt`: checkpoints every 10^6 up to 150,000,000 plus
   powers of ten; columns checkpoint,V_prime,V,Vprime_ratio.
 - `results/reference_417_1e8.txt`: prior `erdos/417` output to 10^8.
-- Checkpoints: 10^6: (1,485,793? see file); 10^7: (1485793,1634372);
+- Checkpoints: 10^6: (163861,180184); 10^7: (1485793,1634372);
   10^8: (13663779,15037909); 1.5e8: (20218152,22254494).
 
 ## Independent verification
