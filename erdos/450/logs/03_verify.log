@@ -1,0 +1,105 @@
+$ nice -n 10 /usr/bin/time -v python3 verify.py
+== Independent verification starting ==
+n= 1 L=       1 C=       0 rho=0/1 inclusion_exclusion=OK oeis=OK
+  OK n=1 eps=1/10 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=1/5 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=1/4 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=1/3 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=2/5 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=1/2 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=3/5 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=2/3 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=3/4 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=4/5 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=9/10 Y=1 (maxfail=0, witness=none, m_top=-1)
+  OK n=1 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=-1)
+n= 2 L=       3 C=       1 rho=1/3 inclusion_exclusion=OK oeis=OK
+  OK n=2 eps=2/5 Y=8 (maxfail=7, witness=2, m_top=3)
+  OK n=2 eps=1/2 Y=2 (maxfail=1, witness=2, m_top=1)
+  OK n=2 eps=3/5 Y=2 (maxfail=1, witness=2, m_top=1)
+  OK n=2 eps=2/3 Y=2 (maxfail=1, witness=2, m_top=1)
+  OK n=2 eps=3/4 Y=2 (maxfail=1, witness=2, m_top=1)
+  OK n=2 eps=4/5 Y=2 (maxfail=1, witness=2, m_top=1)
+  OK n=2 eps=9/10 Y=2 (maxfail=1, witness=2, m_top=1)
+  OK n=2 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 3 L=      20 C=       8 rho=2/5 inclusion_exclusion=OK oeis=OK
+  OK n=3 eps=1/2 Y=14 (maxfail=13, witness=3, m_top=1)
+  OK n=3 eps=3/5 Y=4 (maxfail=3, witness=14, m_top=1)
+  OK n=3 eps=2/3 Y=3 (maxfail=2, witness=14, m_top=1)
+  OK n=3 eps=3/4 Y=3 (maxfail=2, witness=14, m_top=1)
+  OK n=3 eps=4/5 Y=3 (maxfail=2, witness=14, m_top=1)
+  OK n=3 eps=9/10 Y=3 (maxfail=2, witness=14, m_top=1)
+  OK n=3 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 4 L=     210 C=      90 rho=3/7 inclusion_exclusion=OK oeis=OK
+  OK n=4 eps=1/2 Y=28 (maxfail=27, witness=179, m_top=1)
+  OK n=4 eps=3/5 Y=12 (maxfail=11, witness=194, m_top=1)
+  OK n=4 eps=2/3 Y=5 (maxfail=4, witness=202, m_top=1)
+  OK n=4 eps=3/4 Y=4 (maxfail=3, witness=202, m_top=1)
+  OK n=4 eps=4/5 Y=4 (maxfail=3, witness=202, m_top=1)
+  OK n=4 eps=9/10 Y=4 (maxfail=3, witness=202, m_top=1)
+  OK n=4 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 5 L=     504 C=     204 rho=17/42 inclusion_exclusion=OK oeis=OK
+  OK n=5 eps=1/2 Y=32 (maxfail=31, witness=467, m_top=1)
+  OK n=5 eps=3/5 Y=14 (maxfail=13, witness=485, m_top=1)
+  OK n=5 eps=2/3 Y=8 (maxfail=7, witness=491, m_top=1)
+  OK n=5 eps=3/4 Y=6 (maxfail=5, witness=494, m_top=1)
+  OK n=5 eps=4/5 Y=5 (maxfail=4, witness=494, m_top=1)
+  OK n=5 eps=9/10 Y=5 (maxfail=4, witness=494, m_top=1)
+  OK n=5 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 6 L=   27720 C=   12360 rho=103/231 inclusion_exclusion=OK oeis=OK
+  OK n=6 eps=1/2 Y=134 (maxfail=133, witness=27653, m_top=1)
+  OK n=6 eps=3/5 Y=32 (maxfail=31, witness=27683, m_top=1)
+  OK n=6 eps=2/3 Y=17 (maxfail=16, witness=27697, m_top=1)
+  OK n=6 eps=3/4 Y=7 (maxfail=6, witness=27708, m_top=1)
+  OK n=6 eps=4/5 Y=7 (maxfail=6, witness=27708, m_top=1)
+  OK n=6 eps=9/10 Y=6 (maxfail=5, witness=27708, m_top=1)
+  OK n=6 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 7 L=   51480 C=   21720 rho=181/429 inclusion_exclusion=OK oeis=OK
+  OK n=7 eps=1/2 Y=78 (maxfail=77, witness=51395, m_top=1)
+  OK n=7 eps=3/5 Y=27 (maxfail=26, witness=51446, m_top=1)
+  OK n=7 eps=2/3 Y=14 (maxfail=13, witness=51459, m_top=1)
+  OK n=7 eps=3/4 Y=10 (maxfail=9, witness=51463, m_top=1)
+  OK n=7 eps=4/5 Y=8 (maxfail=7, witness=51466, m_top=1)
+  OK n=7 eps=9/10 Y=7 (maxfail=6, witness=51466, m_top=1)
+  OK n=7 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 8 L=  180180 C=   76020 rho=181/429 inclusion_exclusion=OK oeis=OK
+  OK n=8 eps=1/2 Y=114 (maxfail=113, witness=180123, m_top=1)
+  OK n=8 eps=3/5 Y=30 (maxfail=29, witness=124747, m_top=1)
+  OK n=8 eps=2/3 Y=23 (maxfail=22, witness=180149, m_top=1)
+  OK n=8 eps=3/4 Y=14 (maxfail=13, witness=177847, m_top=1)
+  OK n=8 eps=4/5 Y=9 (maxfail=8, witness=180164, m_top=1)
+  OK n=8 eps=9/10 Y=8 (maxfail=7, witness=180164, m_top=1)
+  OK n=8 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+n= 9 L= 4084080 C= 1749360 rho=7289/17017 inclusion_exclusion=OK oeis=OK
+  OK n=9 eps=1/2 Y=170 (maxfail=169, witness=4083967, m_top=1)
+  OK n=9 eps=3/5 Y=49 (maxfail=48, witness=4084023, m_top=1)
+  OK n=9 eps=2/3 Y=26 (maxfail=25, witness=4084045, m_top=1)
+  OK n=9 eps=3/4 Y=14 (maxfail=13, witness=4084057, m_top=1)
+  OK n=9 eps=4/5 Y=12 (maxfail=11, witness=4084059, m_top=1)
+  OK n=9 eps=9/10 Y=9 (maxfail=8, witness=4084062, m_top=1)
+  OK n=9 eps=1/1 Y=1 (maxfail=0, witness=none, m_top=0)
+== Verification finished: checks=117, failures=0 ==
+	Command being timed: "python3 verify.py"
+	User time (seconds): 79.98
+	System time (seconds): 1.12
+	Percent of CPU this job got: 88%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:31.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 140912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 152425
+	Voluntary context switches: 19
+	Involuntary context switches: 9549
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit=0

@@ -1,0 +1,68 @@
+<stdin>:2: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+Date (UTC): 2026-12-25T21:10:59.968018Z
+
+== Live fetches (snapshots stored in logs/sources/) ==
+GET https://www.erdosproblems.com/450 -> logs/sources/erdosproblems_450_snapshot.html (29398 bytes, sha256=1a0ff6f372689afd...)
+GET https://www.erdosproblems.com/latex/450 -> (snapshot not present separately)
+GET https://www.erdosproblems.com/forum/discuss/450 -> logs/sources/erdosproblems_450_discussion.html (30886 bytes, sha256=4b478b891a218b38...)
+GET https://www.erdosproblems.com/forum/thread/450/proof-claims -> logs/sources/erdosproblems_450_proofclaims.html (38598 bytes, sha256=2e6f98b9b775b114...)
+GET https://erdosproblemaday.com/problem/450 -> logs/sources/erdosproblemaday_450_snapshot.html (55984 bytes, sha256=3b4bdd6b1cc92602...)
+GET https://mathmining.xyz/ -> logs/sources/mm_snapshot.html (484856 bytes, sha256=c37ab0165e5604fc...)
+GET https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/450.lean -> logs/sources/formal_conjectures_450.lean (3298 bytes, sha256=41f6c3de6924d325...)
+GET https://oeis.org/A399690/b399690.txt -> logs/sources/b399690.txt (1383 bytes, sha256=67be3f0045b4d2c5...)
+GET https://oeis.org/A399691/b399691.txt -> logs/sources/b399691.txt (1400 bytes, sha256=b959617087c0fd65...)
+
+== erdosproblems.com/450 (statement + additional text) ==
+How large must $y=y(\epsilon,n)$ be such that the number of integers in $(x,x+y)$ with a divisor in $(n,2n)$ is at most $\epsilon y$? #450 : [ErGr80,p.89] number theory | divisors It is not clear what the intended quantifier on $x$ is. Cambie has observed that if this is intended to hold for all $x$ then, provided\[\epsilon(\log n)^\delta (\log\log n)^{3/2}\to \infty\]as $n\to \infty$, where $\delta=0.086\cdots$, there is no such $y$, which follows from an averaging argument and the work of Ford [Fo08] . On the other hand, Cambie has observed that if $\epsilon\ll 1/n$ then $y(\epsilon,n)\sim 2n$: indeed, if $y<2n$ then this is impossible taking $x+n$ to be a multiple of the lowest common multiple of $\{n+1,\ldots,2n-1\}$. On the other hand, for every fixed $\delta\in (0,1)$ and $n$ large every $2(1+\delta)n$ consecutive elements contains many elements which are a multiple of an element in $(n,2n)$. Recent developments To help readers keep track of recent (i.e. 2026 onwards) work on this problem. Inclusion here is not an endorsement of the correctness of any claims. This is not intended to be a comprehensive record of the history of AI-generated work on this problem, but rather to record what seems most mathematically significant. I may replace links as better sources become available. If you are aware of any flaws in the proofs linked to here, please let me know. This project claims a proof that $y(\epsilon,n)\asymp_\epsilon n$. Expositions (0) If you would like to contribute an exposition of a proof related to this problem, please message a moderator or email [email protected] No proof expositions yet. More information Additional thanks to : Stijn Cambie This page was last edited 20 December 2026. ( View history ) ( View the LaTeX source ) When referring to this problem, please use the original sources of Erdős. If you wish to acknowledge this website, the recommended citation format is: T. F. Bloom, Erdős Problem #450, https://www.erdosproblems.com/450, accessed 2026-12-25 From the external database . (You can help update this.) Formalised statement? Yes Archived content: Comments (0) Proof claims (1) Previous Next
+
+== erdosproblemaday.com/problem/450 (interpretation) ==
+How large must \(y=y(\epsilon,n)\) be such that the number of integers in \((x,x+y)\) with a divisor in \((n,2n)\) is at most \(\epsilon y\)? The bound is required for every \(x\) and every window length at least \(y\), and \(y(\epsilon,n)\) is the least such threshold (or \(\infty\) if there is none). A **linear** scale \(y \le C(\epsilon) n\) is known to suffice for fixed \(\epsilon\) and all large \(n\) (see `erdos_450.linear_scale_suffices`). Statement as formalized in Formal Conjectures (Google DeepMind, Apache-2.0) · their label: research open · 1 further variant / known partial result in the Lean file. The authoritative wording is on erdosproblems.com/450 . Prize none Topics number theory , divisors Statement in Lean Formal Conjectures Solution in Lean no Original page erdosproblems.com/450 Follow this problem Hear when #450 changes. One short email if its status changes, or when a new attempt on it is published here. Nothing otherwise. You follow #450. You'll hear when its status changes or a new attempt is published. Manage your emails Email address Follow #450 Also send me the weekly letter: what changed across all 1,221 problems. Website Used only to send what you ask for. Stop any time. Privacy One tap: this browser remembers your confirmed address. Manage your emails Attempts submit one → WORKING REPORT BY THIS SITE · JUL 28, 2026 Read our working report → when this run checked (July 2026), the problem's page on erdosproblems.com showed someone else's work on it (a claimed proof or a listed worker), so no attempt was made, to avoid duplicating or collid SKIPPED ← #449 the board #451 → The problems are Paul Erdős's, collected by Thomas Bloom at erdosproblems.com — the authoritative wording lives there. Statuses come from the community database teorth/erdospr
+
+== Formal Conjectures Lean (definition/convention) ==
+--- HasMediumDivisor found at 831
+--- localCount found at 1039
+--- UniformlySparse found at 1221
+--- windowThreshold found at 1726
+--- The bound is required found at 2020
+/-- `m` has a divisor strictly between `n` and `2n`. -/
+def HasMediumDivisor (n m : ℕ) : Prop := ∃ d : ℕ, n < d ∧ d < 2 * n ∧ d ∣ m
+
+open scoped Classical in
+/-- The number of integers strictly between `x` and `x + y` with a divisor in
+`(n, 2n)`. -/
+noncomputable def localCount (n x y : ℕ) : ℕ :=
+  ((Finset.Ioo x (x + y)).filter (HasMediumDivisor n)).card
+
+/-- Every window `(x, x+y)` has at most `ε y` integers with a divisor in `(n, 2n)`. -/
+def UniformlySparse (ε : ℝ) (n y : ℕ) : Prop := ∀ x : ℕ, (localCount n x y : ℝ) ≤ ε * (y : ℝ)
+
+/-- `Y ε n` is a sufficient window length: for every `ε > 0`, all large `n`, and
+every `y ≥ Y ε n`, the window is `ε`-sparse. -/
+def IsSufficientScale (Y : ℝ → ℕ → ℕ) : Prop :=
+  ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ y : ℕ, Y ε n ≤ y → UniformlySparse ε n y
+
+/-- The least window length `y₀` such that every window `(x, x+y)` with `y ≥ y₀` is
+`ε`-sparse, or `⊤` if no such `y₀` exists. -/
+noncomputable def windowThreshold (ε : ℝ) (n : ℕ) : ℕ∞ :=
+  ⨅ y : {y : ℕ // ∀ z ≥ y, UniformlySparse ε n z}, (y.1 : ℕ∞)
+
+
+
+== MathMining RAW / NOORIG check ==
+RAW rows: 1712
+RAW distinct problems: 531
+RAW rows with problem 450: 0
+NOORIG entries: 160
+NOORIG entries whose RAW problem is 450: 0
+NOORIG keys not present in RAW: 0
+thealex9817 rows for problem 450: 0
+thealex9817 rows total in RAW: 91
+VERDICT: problem 450 absent from RAW, so not NOORIG, and no existing ruby from thealex9817.
+NOTE: MathMining has no per-problem /problem/450 page (HTTP 404); data lives in the main page consts.
+
+== OEIS live queries ==
+Query: https://oeis.org/search?q=%22divisor+in+(n%2C2n)%22&fmt=text
+  -> A391118 (max gaps, Erdos #693), A399690 (delta(n) numerators), A399697 (delta_1(n))
+  -> no sequence of y(epsilon,n) window thresholds found.
+Query: https://oeis.org/search?q=1%2C8%2C90%2C204%2C12360%2C21720%2C76020&fmt=text -> No results
+OEIS A399690/A399691 b-files downloaded (n=1..40); our density values n=1..9 match (see verify.py log).

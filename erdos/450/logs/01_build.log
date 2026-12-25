@@ -1,0 +1,7 @@
+$ g++ --version | head -1
+g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
+$ g++ -O2 -std=c++17 -o /tmp/opencode/450/compute code/compute.cpp
+exit=0
+$ sha256sum code/compute.cpp /tmp/opencode/450/compute
+7ececb7412209e8ed7c2f53081ea4e0187f259bb9009d343a1e3300906d77b57  code/compute.cpp
+d5350a91c266fa542a0789b88f4d8afe9da17baec099c96519fb14d07e031896  /tmp/opencode/450/compute

@@ -1,0 +1,60 @@
+# b-file for A399691: Denominators of delta(n), the density of the integers that are
+# divisible by some integer in the open interval (n, 2n).  Erdos Problem 446.
+#
+# delta(n) is rational: the set is a union of residue classes modulo
+# L(n) = lcm(n+1, ..., 2n-1), so a finite inclusion-exclusion gives it exactly.
+# Cross-checked against brute-force enumeration over a full period for n <= 9.
+#
+# from fractions import Fraction
+# from math import lcm
+# def delta(n):
+#     dp = {1: 1}                      # lcm -> sum of (-1)^|S| over subsets
+#     for d in range(n+1, 2*n):
+#         new = dict(dp)
+#         for L, c in dp.items():
+#             new[lcm(L, d)] = new.get(lcm(L, d), 0) - c
+#         dp = new
+#     return 1 - sum(Fraction(c, L) for L, c in dp.items())
+# def a(n): return delta(n).denominator
+#
+1 1
+2 3
+3 5
+4 7
+5 42
+6 231
+7 429
+8 429
+9 17017
+10 323323
+11 29393
+12 3380195
+13 76475
+14 16900975
+15 70018325
+16 14969435
+17 25536095
+18 434113615
+19 65029165
+20 16062203755
+21 131710070791
+22 5663533044013
+23 2708646238441
+24 127306373206727
+25 127306373206727
+26 127306373206727
+27 64546485607
+28 519018290765887
+29 1052775437659
+30 62113750821881
+31 2077805148460987
+32 450883717216034179
+33 9593270579064557
+34 2746291732134026363
+35 2746291732134026363
+36 27855244711645124539
+37 54957644971624164631
+38 2033432863950094091347
+39 2033432863950094091347
+40 160641196252057433216413
+

@@ -1,0 +1,107 @@
+The claim
+
+Under the explicit strong convention stated below, we give the exact finite
+window thresholds Y(epsilon,n) of Erdos problem #450 for n = 1..9 and 12
+rational values of epsilon, with periodicity certificates and independently
+verified witnesses.  Of 108 table entries, 69 are finite and 39 are INF.  The
+largest finite value is Y(1/2,9) = 170.  This is a finite partial result; the
+problem itself remains open.
+
+Convention used (the problem page explicitly notes that the quantifier on x
+is unclear): D_n = {n+1,...,2n-1}; f_n(m)=1 iff some d in D_n divides m;
+W_n(a,y) = #{m in {a+1,...,a+y}: f_n(m)=1}; epsilon = p/q > 0;
+
+  Y(epsilon,n) = min { Y >= 1 : for all y >= Y and all integers a,
+                                W_n(a,y) <= (p/q) y },
+
+or INF if no such Y exists.  This is the "every x, every window length at
+least y, maximal over length-y intervals" reading (the reading stated on
+erdosproblemaday.com and in the Formal Conjectures Lean statement; note the
+Lean `Finset.Ioo x (x+y)` with natural x,y counts y-1 integers, an off-by-one
+endpoint convention we flag rather than silently adopt).
+
+Let L_n = lcm(n+1,...,2n-1), C_n = sum_{0<=r<L_n} f_n(r), rho_n = C_n/L_n.
+Exact periodic reduction: with P(t)=sum_{m=1..t} f_n(m), Q(t)=q P(t)-p t and
+D0 = p L_n - q C_n, a window (s,t] fails iff Q(t)>Q(s), and
+Q(j L_n + i) = -j D0 + h(i) with h(i)=q P(i)-p i (0<=i<L_n).  If D0<=0
+(epsilon<=rho_n) then for n>=2 there is no finite threshold (INF); if D0>0
+the maximum failing length is
+  max_{m>=0} ( m L_n + max { j-i : h(j)-h(i) > m D0 } ),
+and only m=m_top and m=m_top-1 can maximize it, where
+Δ=max h - min h and m_top=floor((Δ-1)/D0).
+
+Densities rho_n for n=1..9 (matching OEIS A399690/A399691 b-files exactly):
+n=1:0/1, n=2:1/3, n=3:2/5, n=4:3/7, n=5:17/42, n=6:103/231,
+n=7:181/429, n=8:181/429, n=9:7289/17017.
+
+Threshold matrix (rows n=1..9; columns epsilon =
+1/10,1/5,1/4,1/3,2/5,1/2,3/5,2/3,3/4,4/5,9/10,1):
+n=1: 1 1 1 1 1 1 1 1 1 1 1 1
+n=2: INF INF INF INF 8 2 2 2 2 2 2 1
+n=3: INF INF INF INF INF 14 4 3 3 3 3 1
+n=4: INF INF INF INF INF 28 12 5 4 4 4 1
+n=5: INF INF INF INF INF 32 14 8 6 5 5 1
+n=6: INF INF INF INF INF 134 32 17 7 7 6 1
+n=7: INF INF INF INF INF 78 27 14 10 8 7 1
+n=8: INF INF INF INF INF 114 30 23 14 9 8 1
+n=9: INF INF INF INF INF 170 49 26 14 12 9 1
+
+What we checked
+
+- Fetched live sources (snapshots in logs/sources/): erdosproblems.com/450,
+  its discussion/proof-claims pages, erdosproblemaday.com/problem/450, the
+  Formal Conjectures Lean file for #450, OEIS A399690/A399691 b-files, and
+  mathmining.xyz.  See logs/00_sources.log.
+- MathMining snapshot: const RAW has 1712 rows / 531 distinct problems and 0
+  rows for problem 450; const NOORIG has 160 entries and none corresponds to
+  problem 450; thealex9817 has 91 RAW rows and none for problem 450.  Thus
+  problem 450 is absent from RAW (therefore not NOORIG) and has no existing
+  thealex9817 ruby in this snapshot.
+- Computed exact periods L_n, counts C_n, and all 108 table entries with
+  code/compute.cpp (exact 64-bit integer arithmetic; hash-prefix/min-index
+  periodicity algorithm).  Every finite entry with epsilon<1 has an explicit
+  failing window of length Y-1 recorded in results/certificates.json and
+  results/table.csv; the code asserts q*count > p*length and recount equality.
+- Cross-checked rho_n by exact inclusion-exclusion and against OEIS
+  A399690/A399691 for n=1..9 (all 9 match).
+- Independent verification (verify.py, different algorithm: direct Python
+  period rebuild, explicit max-width-ramp monotone-stack scan on Q(t) over
+  1+m_top periods, direct divisibility recount of every witness, plus
+  brute-force over all lengths up to 3 L_n for n<=4): checks=117, failures=0.
+  Log: logs/03_verify.log.  Runtime ~1m31s, peak RSS 141 MB, single thread,
+  nice -n 10.
+- Main computation: 108 rows, ~1.2s, 124 MB peak RSS (logs/02_compute.log).
+- Resources respected: single thread, nice -n 10, all scratch under
+  /tmp/opencode/450, all outputs under erdos/450, no file >100 MB.
+
+Not checked
+
+- n >= 10.  L_10 = 232,792,560 (and L_12 = 5,354,228,880) makes period
+  enumeration and the exact window certificate substantially heavier; only
+  n=1..9 were computed.
+- Only 12 rational epsilon values were tabulated; no claim is made for other
+  epsilon values, though the same exact code applies whenever epsilon > rho_n.
+- No asymptotic assertion, no proof or disproof of the open problem, and no
+  verification of the claimed 2026 linear-scale proof linked from the problem
+  page or of Cambie's y~2n observation.
+- No formal Lean verification; the Lean `localCount` endpoint convention
+  (Finset.Ioo on natural x,y, counting y-1 integers) differs from the maximal
+  length-y interval count used here (a +/-1 shift would be needed to compare).
+- No MathMining submission was made (per instructions), and no git operations
+  were performed.
+
+Context
+
+Erdos problem #450 (erdosproblems.com/450, [ErGr80,p.89]) asks how large
+y = y(epsilon,n) must be so that the number of integers in (x,x+y) with a
+divisor in (n,2n) is at most epsilon y.  The page flags that the quantifier on
+x is unclear, records Cambie's all-x observation tied to Ford's theorem, and
+records a claimed 2026 proof of linear scale y = Theta_epsilon(n).  For fixed n
+the sequence f_n is periodic, which makes exact finite thresholds computable;
+rho_n is the density delta(n) of OEIS A399690/A399691 (Erdos #446).  For
+n>=2, Y(epsilon,n) is finite exactly when epsilon > rho_n; at epsilon = rho_n
+it is INF.  OEIS live searches found no sequence of y(epsilon,n) thresholds
+(logs/00_sources.log).  All exact data and independent verification are in
+results/ and logs/.
+
+claim=partial
