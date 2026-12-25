@@ -1,0 +1,17 @@
+Claim: partial computational extension of Erdős problem #452 / OEIS A400378.
+
+Definition: a(n) = maximum run of consecutive integers in [n,2n] with omega(k) > ln(ln(k)) (natural log), strict inequality. omega(k) = number of distinct prime factors.
+
+Frontier: OEIS A400378 b-file covers n=2..101, a(101)=9 (checked 2026-12-25). No duplicate table extending further found.
+
+New exact results: a(n) for n=102..5000 (4899 values). Prefix n=2..101 matches b-file with 0 mismatches. In new range min a(n)=5, max a(n)=29 (n=680..1332, witness run [1332,1360]). Full table in repository results/a_values_102_5000.csv and results/witnesses.json.
+
+Threshold convention: strict >; nearest approach to equality in [2,10000] is k=1618 (omega=2 vs 1.9999851128, diff 1.4887e-05), so no boundary ambiguity.
+
+Verification: linear sieve omega; independent segmented sieve (0 mismatches over [2,10000]); per-integer factorization of witness runs and boundaries (0 mismatches); all n recomputed with segmented omega (0 mismatches); checkpoints n=102,200,500,1000,2500,5000 agree.
+
+Sources: https://oeis.org/A400378, https://oeis.org/A400378/b400378.txt, https://www.erdosproblems.com/452.
+
+Novelty: to our knowledge first exact extension of A400378 beyond n=101 to n=5000 with independently verified sieve and witness records.
+
+Limitations: computation only to n=5000; no asymptotic proof; first maximal witness per n recorded.

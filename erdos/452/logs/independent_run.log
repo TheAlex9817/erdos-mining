@@ -1,0 +1,9 @@
+segmented sieve mismatches vs factorization: 0
+checkpoint n=102: linear=9 segmented=9 match=True
+checkpoint n=200: linear=13 segmented=13 match=True
+checkpoint n=500: linear=19 segmented=19 match=True
+checkpoint n=1000: linear=29 segmented=29 match=True
+checkpoint n=2500: linear=5 segmented=5 match=True
+checkpoint n=5000: linear=7 segmented=7 match=True
+sample witness factorization done
+min boundary diff (factorization): 1.4887169558219782e-05 at k= 1618

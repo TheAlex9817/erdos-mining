@@ -1,0 +1,12 @@
+# Run log for Erdos 452 / A400378 extension
+
+Commands:
+1. mkdir -p erdos/452 "$SCRATCH_DIR"
+2. nice -n 10 env OMP_NUM_THREADS=2 python3 code/compute.py
+   Observed: min boundary diff 1.4887e-05 at k=1618 (omega=2, thr=1.999985); new range n=102..110 starts 9,11,...; max a in new range 29; value counts...
+3. python3 prefix check: mismatches 0 of 100 (n=2..101 vs b-file).
+4. nice -n 10 python3 code/witnesses.py -> witnesses saved 4999; max a 29 at n=680..684.
+5. nice -n 10 python3 code/independent_verify.py -> segmented sieve mismatches vs factorization 0; checkpoints all match; min boundary diff 1.4887e-05 at 1618.
+6. All-n segmented vs linear comparison: total mismatches 0.
+
+Environment: nice 10, at most 2 threads, under 4GB RAM. Scratch: temporary directory via SCRATCH_DIR.
