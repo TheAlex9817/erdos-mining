@@ -1,0 +1,21 @@
+$ curl -sS -L -o b387053.txt https://oeis.org/A387053/b387053.txt
+exit=0
+$ wc -l b387053.txt
+10000 b387053.txt
+$ head -5 b387053.txt
+2 0
+3 0
+4 1
+5 0
+6 1
+$ tail -5 b387053.txt
+9997 1
+9998 2
+9999 1
+10000 2
+10001 2
+URLs checked:
+https://oeis.org/A387053
+https://oeis.org/A387053/b387053.txt
+Observed OEIS b-file last data line: 10001 2
+Observed OEIS page b-file link: David A. Corneth, Table of n, a(n) for n = 2..10001

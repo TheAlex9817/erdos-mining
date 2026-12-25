@@ -1,0 +1,11 @@
+N=100000000 maxk=3 at n=906 first3=906
+count k=0: 5761455
+count k=1: 46473990
+count k=2: 44238537
+count k=3: 3526017
+count k=4: 0
+count k=5: 0
+count k=6: 0
+count k=7: 0
+unresolved=0
+elapsed=86.27 sec maxrss=243916 KB

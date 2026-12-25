@@ -1,0 +1,10 @@
+packed counts (n=2..1e8): {0: 5761455, 1: 46473990, 2: 44238537, 3: 3526017, 4: 0}
+packed max: 3 at 906
+packed values >=4: 0
+first a=3 in new range: 10000010
+num a=3 in new range: 3206777
+prefix vs OEIS b-file mismatches: 0
+prefix vs old 10M table mismatches: 0
+sample size: 786
+sample verification failures: 0
+ALL CHECKS PASSED
