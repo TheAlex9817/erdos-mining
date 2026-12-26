@@ -1,0 +1,44 @@
+The claim
+=========
+
+Finite partial result for Erdős problem #821 (g(n)=#{m:φ(m)=n}): the exact
+value of g(n) for every 1 ≤ n ≤ 10^7, plus the complete record table and
+argmax. Maximum g(n) on this range is 6311, attained uniquely at
+n = 9,676,800; there are 53 record values. For n ≤ 10^6 the maximum is
+2008 at n = 967,680. Full distribution in results/g_1e7.bin (uint16 LE,
+length 10,000,001). This extends OEIS A014197 (b-file: 10,000 terms) by a
+factor of 1000. No statement about the asymptotic question.
+
+What we checked
+===============
+
+- Classic totient sieve to M = 60,000,000; every m with φ(m) ≤ 10^7
+  satisfies m ≤ 58,198,140, so the sieve is complete.
+- g(n) counted for all n ≤ 10^7: 1,634,372 nonzero values; max 6311 at
+  9,676,800.
+- Prefix n ≤ 10,000 matches OEIS A014197 b-file byte-for-byte.
+- Independent linear-sieve recomputation (code/verify_sieve.c) agrees on
+  all 10,000,001 entries (0 mismatches).
+- Records file equals the running maxima (53 records).
+- 1e6 prefix text file matches the binary prefix.
+- Negative control: a tampered binary is detected.
+
+Not checked
+===========
+
+- No proof or disproof of the asymptotic statement; problem remains open
+  (Lean proof of the full theorem is separate).
+- No Lean formalization of this computation.
+- We did not recompute g(n) for n > 10^7.
+
+Context
+=======
+
+- Problem: https://erdosproblemaday.com/problem/821 (OPEN; Lean status open).
+- Prior verified submission 9l9yiq (David Balsa, 2026-12-24): max g(n)=6311
+  at 9,676,800 for n ≤ 10^7; records were terms 41-53 of OEIS A097942.
+- Prior partial 821 wave7n report: max for n ≤ 10^6 = 2008 at 967,680.
+- OEIS A014197: https://oeis.org/A014197 (b-file 10,000 terms).
+- MathMining: no thealex9817 row for 821 found; not NOORIG.
+
+claim=partial

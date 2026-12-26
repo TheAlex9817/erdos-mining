@@ -1,0 +1,10 @@
+OEIS prefix 1..10000: OK
+1e6 text prefix: OK
+records: OK (53 records)
+argmax 9676800 6311
+summary: OK
+mismatches=0
+argmax=9676800 value=6311
+Independent linear-sieve verifier: OK (0 mismatches)
+Negative control (tampered binary detected): OK
+ALL CHECKS PASSED

@@ -1,0 +1,5 @@
+M=60000000 N=10000000
+sieve done in 2.29 s
+maxm with phi<=N: 58198140
+argmax=9676800 value=6311
+records=53

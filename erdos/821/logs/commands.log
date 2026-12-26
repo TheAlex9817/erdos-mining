@@ -1,0 +1,8 @@
+2026-12-26 UTC
+mkdir -p /home/alexis/Documentos/git/General/erdos/821/{code,logs,results}
+gcc -O2 -o /tmp/opencode/821/sieve_phi code/sieve_phi.c
+nice -n 10 /tmp/opencode/821/sieve_phi --M 60000000 --N 10000000 --gout results/g_1e7.bin --records results/records_1e7.txt --summary results/summary_1e7.json
+python3 (generate g_1e6.txt from binary)
+gcc -O2 -o /tmp/opencode/821/verify_sieve code/verify_sieve.c
+nice -n 10 /tmp/opencode/821/verify_sieve --M 60000000 --N 10000000 --gpath results/g_1e7.bin
+python3 verify.py

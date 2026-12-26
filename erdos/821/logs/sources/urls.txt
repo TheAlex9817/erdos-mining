@@ -1,0 +1,7 @@
+Fetched 2026-12-26 UTC:
+- https://erdosproblemaday.com/problem/821 (OPEN; attempts xx3jbv Javi Lopez, 9l9yiq David Balsa)
+- https://erdosproblemaday.com/submission/9l9yiq (David Balsa, VERIFIED 2026-12-24, max g(n)=6311 at 9676800)
+- https://erdosproblemaday.com/submission/xx3jbv (Javi Lopez, PARTIAL 2026-12-24, Lean verification)
+- https://www.erdosproblems.com/821
+- https://oeis.org/A014197/b014197.txt (10000 terms, SHA256 006639050d4df33cec142ad8047765a5ed4efcaf369002e2144c5e8eb204ed4e)
+MathMining: no thealex9817 row found for 821; problem not in NOORIG (checked problem page attempts).
