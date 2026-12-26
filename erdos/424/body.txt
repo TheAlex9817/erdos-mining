@@ -1,0 +1,9 @@
+The claim: For the self-generating set A (OEIS A005244), starting with {2,3} and closed under (a,b)->a*b-1 for distinct a,b, the exact number of integers <=10^7 missing from A is 5,047,730 (attained 4,952,270; density 0.4952270). All 3,333,334 integers <=10^7 congruent to 1 mod 3 are missing (trivial mod-3 obstruction); first missing values are 1, 4, 6, 7, 8, 10, 11, 12, 13, 15, ... .
+
+What we checked: C++ dynamic programming up to 10^7 (single increasing pass using factorization of v+1); first 10,000 terms exactly match the OEIS A005244 b-file (diff empty); independent Python reference recomputes the closure up to 200,000 and matches counts (attained 83,779, missing 116,221) and first missing values; mod-3 obstruction verified computationally and by induction.
+
+Not checked: the open question of positive density for the infinite set; values beyond 10^7; a full independent recomputation at 10^7 with a second implementation; any human-reviewed proof of the density claim (Lean proof unreviewed).
+
+Context: OEIS A005244 b-file 10,000 terms (https://oeis.org/A005244/b005244.txt); Erdős #424 page (https://www.erdosproblems.com/424), open; erdosproblemaday submission nfa8a9 (2026-11-30, anonymous, VERIFIED partial, density 2/3 via Lean, 0.542940 at 4*10^9); MathMining has one partial/verified row, not NOORIG. Our aggregate counts extend the published finite data and do not resolve the open problem.
+
+claim=partial

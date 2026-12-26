@@ -1,0 +1,10 @@
+# Reproduction (single thread, nice -n 10)
+g++ -O2 -std=c++17 code/gen.cpp -o /tmp/opencode/424/gen
+nice -n 10 /tmp/opencode/424/gen 10000000   # -> logs/output/gen_1e7.txt
+nice -n 10 /tmp/opencode/424/gen 200000     # -> logs/output/gen_2e5.txt
+# independent verifier
+python3 verify.py
+# manifest
+cd /home/alexis/Documentos/git/General/erdos/424 && sha256sum ... > manifest.sha256
+# check
+sha256sum -c manifest.sha256

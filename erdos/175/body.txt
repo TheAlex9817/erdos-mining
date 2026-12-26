@@ -1,0 +1,18 @@
+The claim
+We computed, for every 1 <= n <= 10^6, f(n) = max_p v_p(C(2n,n)) and a witnessing prime p with v_p(C(2n,n)) = f(n). The data are finite; they do not prove or disprove Erdős Problem 175 (f(n) >> log n for all n). Within this range: max f(n) = 19, first at n = 524287 = 2^19 - 1 (witness 2); min_{5<=n<=10^6} f(n)/ln n = 3/ln(540928) ~ 0.2272548 at n = 540928. Records occur at n = 2^k - 1, f = k, for k = 1..19.
+
+What we checked
+- Full recurrence-based census for n = 1..10^6 (code/compute.py), maintaining prime exponents via an SPF sieve to 2*10^6.
+- Independent verification (code/verify.py) using Legendre's formula: witness valuation checked for all 1,000,000 rows; full Legendre recompute for n = 1..2000; 500 deterministic random full recomputes; running maxima and min-ratio consistency. All checks passed.
+- Source snapshots and SHA-256 recorded in logs/.
+
+Not checked
+- No proof of f(n) >> log n for all n; asymptotic question remains open.
+- No odd-prime-square census claim beyond known results (Granville-Ramaré covers n >= 2082).
+- No exhaustive Legendre recompute for all 10^6 n (spot-checked via witnesses + small range + random sample).
+- Witness tie-breaking is smallest prime; other witnesses may exist.
+
+Context
+Erdős Problem 175 asks whether binom(2n,n) is not squarefree for n >= 5 (proved) and, for the open remainder, whether f(n) >> log n for all n. Prior finite work (David Balsa, to 10^9) gave f <= 6 census and min ratio 4/ln(537927682). This package adds a complete f(n)/witness table to 10^6 with independent verification. MathMining/thealex9817 check: no existing thealex9817 package for problem 175 was found (GitHub 404), and no NOORIG status was found; this package is a rigorous new finite census. claim=partial
+PYEOF
+echo done

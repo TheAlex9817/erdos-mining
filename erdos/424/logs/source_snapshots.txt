@@ -1,0 +1,15 @@
+Source snapshots (fetched 2026-12-26 UTC)
+
+URLs:
+  https://oeis.org/A005244/b005244.txt  -> logs/sources/b005244.txt
+  https://www.erdosproblems.com/424  -> logs/sources/erdosproblems_424.html
+  https://erdosproblemaday.com/problem/424  -> logs/sources/erdosproblemaday_problem_424.html
+  https://erdosproblemaday.com/submission/nfa8a9  -> logs/sources/erdosproblemaday_submission_nfa8a9.html
+  https://mathmining.xyz/  -> logs/sources/mathmining_xyz.html
+
+SHA256:
+03ecb9baa19d1108a4534a0adbb1a0470011e9d630a756de3136448c5e721ed0  logs/sources/b005244.txt
+2acabc229cb68813d09f74f2609b72dca164593ecf14030eded32951405041fe  logs/sources/erdosproblemaday_problem_424.html
+58df0907d31f619e072a6ff6ebf777fdec4260c25990776fbecc0e5b2a9befd4  logs/sources/erdosproblemaday_submission_nfa8a9.html
+29a36a641e6def13151a5d2323c09d4dd3ad9708c92b29e6577792d56cd63474  logs/sources/erdosproblems_424.html
+75ace28099ae3ae4870a1805ec89a46b9a66245055e198e75cf300795b0db9a7  logs/sources/mathmining_xyz.html

@@ -1,0 +1,18 @@
+Live source snapshots (fetched 2026-12-26 UTC)
+
+src_epday_problem_175.html  sha256=35e10a1d8f4adea3ef9802a5925f219ce27bdd67bb3e5edfbe69f59cc400c355  size=55260
+src_epday_submission_8e3wx5.html  sha256=cb410bc17b8d1fa22a6278d8102c7f835a5794aaa9052ca40925340a674d2953  size=53256
+src_erdosproblems_175.html  sha256=3304a57ec32806cea90739d2824acb8d33baa0f448533df74812266d1c659623  size=31446
+src_mathmining.html  sha256=75ace28099ae3ae4870a1805ec89a46b9a66245055e198e75cf300795b0db9a7  size=490256
+src_oeis_A059097_b.txt  sha256=585acea16c130e0698f74d80ca5f20b3d6e14d333c33e672c780590282b749e0  size=200
+src_oeis_A292441_b.txt  sha256=9d81786239bdd34c98250db38693620f8aff0323ecddf6b76c085ff549d76aec  size=212299
+src_oeis_A292442_b.txt  sha256=f311749f153e20bdfc9e5c858537c67cfaa46f2c2f9051dbeb3ec87d50b2ccfe  size=418
+
+URLs:
+https://www.erdosproblems.com/175
+https://erdosproblemaday.com/problem/175
+https://erdosproblemaday.com/submission/8e3wx5
+https://mathmining.xyz/
+https://oeis.org/A059097/b059097.txt
+https://oeis.org/A292441/b292441.txt
+https://oeis.org/A292442/b292442.txt

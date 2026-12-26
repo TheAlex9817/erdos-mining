@@ -1,0 +1,12 @@
+compute.py:
+done N= 1000000 max_f= 19 min_ratio= 0.22725479717747668 at 540928
+
+verify.py:
+loaded 1000000 rows, N = 1000000
+primes up to 2000000 : 148933
+PASS: witness valuation matches recorded f for all 1000000 rows
+PASS: full Legendre recompute agrees for n=1..2000
+PASS: Legendre recompute agrees for 500 random n
+PASS: running maxima consistent, final max f = 19 at n = 524287
+min ratio n = 540928 f = 3 ratio = 0.22725479717747668
+ALL CHECKS PASSED
