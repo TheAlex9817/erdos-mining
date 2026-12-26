@@ -1,0 +1,21 @@
+Source snapshots (fetched 2026-12-26 UTC). SHA256 recorded in logs/source_snapshots.sha256.
+
+1. https://www.erdosproblems.com/711
+   file: logs/source_snapshots/erdosproblems_711.html
+2. https://www.erdosproblems.com/711/submissions (404 at fetch time)
+   file: logs/source_snapshots/erdosproblems_711_submissions.html
+3. https://www.erdosproblems.com/711/report (404 at fetch time)
+   file: logs/source_snapshots/erdosproblems_711_report.html
+4. https://mathmining.xyz/
+   file: logs/source_snapshots/mathmining_xyz.html
+5. https://erdosproblemaday.com/problem/711
+   file: logs/source_snapshots/erdosproblemaday_problem_711.html
+6. https://erdosproblemaday.com/report/711
+   file: logs/source_snapshots/erdosproblemaday_report_711.html
+7. https://erdosproblemaday.com/submission/vg1v6c (David Balsa M(27)>=64)
+   file: logs/source_snapshots/erdosproblemaday_submission_vg1v6c.html
+8. OEIS A390246 (referenced; not fetched as b-file in this package)
+   https://oeis.org/A390246
+   https://oeis.org/A390246/b390246.txt
+9. David Balsa repository (cloned for method reference, not part of package)
+   https://github.com/davidbp87-droid/erdos-711-m27-lower-bound

@@ -1,0 +1,19 @@
+The claim
+We prove a new lower bound M(28) >= 67 for Erdős problem #711, via an explicit deficient window of 65 consecutive integers starting at a = 57399520707. In that window the seven moduli {22,23,24,25,26,27,28} have multiples only at the six positions {17,18,21,43,44,45}, a Hall deficiency, so no system of distinct multiples exists for k = 1..28. An independent maximum matching has size 27 < 28. Thus f(28, 57399520707) >= 67 and M(28) >= 67.
+
+What we checked
+- Reproduced the SAT search for n=28, t=65: SAT in 20.35 s, yielding the witness (logs/output/sat_n28_t65.log).
+- Independent verification (verify.py, stdlib only): listed multiples match the definition; Hall deficiency |H|=6 < |S|=7; maximum bipartite matching size 27 < 28; negative control (window shifted by +1) fails the same Hall check. Result: ALL CHECKS PASSED.
+- Cross-checked method against the David Balsa M(27) package (encoding, verifier structure).
+- Recorded source snapshots and SHA256 for erdosproblems.com/711, mathmining.xyz, erdosproblemaday.com problem/report/submission pages.
+
+Not checked
+- M(28) = 67 is not established: the t = 66 UNSAT query did not finish within the time budget (logs/output/sat_n28_t66.log).
+- No values for n >= 29.
+- No OEIS submission or external validation.
+- The asymptotic bound max_m f(n,m) <= n^{1+o(1)} is not addressed.
+
+Context
+Erdős problem #711: https://www.erdosproblems.com/711. Prior certified exact M(n) values to n = 26; prior lower bound M(27) >= 64 (David Balsa, 2026-12-25, https://github.com/davidbp87-droid/erdos-711-m27-lower-bound). OEIS A390246 is the diagonal f(n,n) (problem #710), not M(n). MathMining: https://mathmining.xyz (problem 711 listed open, no thealex9817 row, not in NOORIG).
+
+claim=partial

@@ -1,0 +1,13 @@
+# Reproduction commands (run from erdos/711)
+
+# SAT search (optional; requires python-sat / pysat for python3.14):
+nice -n 10 python3.14 code/search.py 28 65
+
+# Independent verification (stdlib only):
+python3.14 verify.py
+
+# Build manifest:
+cd /home/alexis/Documentos/git/General/erdos/711
+find . -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > manifest.sha256
+# verify:
+sha256sum -c manifest.sha256
