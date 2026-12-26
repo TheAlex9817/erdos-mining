@@ -1,0 +1,11 @@
+The claim
+Exact census of f(n) = min_{1 < k <= n/2} gcd(n, C(n,k)) for all composite n <= 10^8, extending the published 10^7 frontier. Counts: composites 94,238,544; A402267 (f = n/Q, largest prime power) 44,569,176; Bloom reading (f = n/P, largest prime factor) 44,479,616; A402268 (f > sqrt(n)) 1,126,457; sum_f = 52,420,325,528. Extremals: max f = 453,238 at n = 81,129,602 (= 2*23*59*167*179); max f/sqrt(n) = 50.319538 at same n; max f*(log n)^2/n = 5.014001 at n = 172,550 unchanged.
+
+What we checked
+Dual independent C++20 engines (SPF+Legendre/Kummer and LPF+base-p carry Kummer) agree bit-for-bit on all 94,238,544 composites: identical counts and FNV-64 hash 46dc872f5ac5c7f7. Python verifier confirms direct math.comb definition matches Kummer engine for n <= 200, reproduces decade counts at 10^3 and 10^4, and independently certifies extremal witnesses including n = 81,129,602. OEIS b-file consistency at 10^3/10^4.
+
+Not checked
+Counts above 10^8; asymptotic constants and open questions (a) characterisation, (c) power-saving bound remain open. No statement about correctness of Lean formalization or recent preprints.
+
+Context
+Erdos Problem #700 (open). OEIS A091963, A402267, A402268. Published frontier 10^7 (Martini, verified 2026-12-25). MathMining: problem 700 has rows r3d4c8, yzwb6a, m39k45, mzpge1; none in NOORIG; no thealex9817 row. claim=partial

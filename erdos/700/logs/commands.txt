@@ -1,0 +1,11 @@
+# Engine A (primary)
+g++ -O3 -march=native -pthread -std=c++20 code/engine_a.cpp -o engine_a
+nice -n 10 ./engine_a 100000000 > logs/engine_a_1e8.log 2>&1   # elapsed 2580.985s
+
+# Engine B (independent)
+g++ -O3 -march=native -pthread -std=c++20 code/engine_b.cpp -o engine_b
+nice -n 10 ./engine_b 100000000 > logs/engine_b_1e8.log 2>&1   # elapsed 10223.685s
+
+# Verifier
+python3.14 verify.py
+python3.14 verify.py --self-test

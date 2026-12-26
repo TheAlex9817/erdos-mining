@@ -1,0 +1,12 @@
+Fetched 2026-12-26 UTC.
+URLs:
+- https://erdosproblems.com/700 (problem statement) sha256 9b22c251f9148ee489af2dd810049dddf29b0ae820e82bfaec017580522adbf0 (saved /tmp/opencode/700/erdos700.html)
+- https://www.erdosproblemaday.com/problem/700 (submissions/report) sha256 9b19b03e4bd05c61625eeb03f8a2da505af0605a8a03d10dd52bfecab82bece7
+- https://mathmining.xyz (RAW/SUBS/NOORIG snapshot) sha256 c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d
+- https://oeis.org/A091963/b91963.txt sha256 ec5ed5691d8667de95d6de3a9635b6a9caa3f311fb7e8d74dca4f4c8212b4ab7 (9999 lines, n=2..10000)
+- https://oeis.org/A402267/b402267.txt sha256 ff3ea4ce08ffbd77e667a013ad0dc6ab61d70535e545dd5bf56427babf45466c (10000 lines, indices 1..10000)
+- https://oeis.org/A402268/b402268.txt sha256 9daa561921b9db137194a9e35e43c6f11b117da3996384ca7a7cbc14dc50bd0d (3190 lines)
+- https://oeis.org/A091963 (page) sha256 3f835af0ebc6002dc97dd576b3d425a1636fdf5faff8cd8f74d7501e86d2028c
+- https://oeis.org/A402267 (page) sha256 f9d50ed29f1a5451c287c2428fe1cae7e46542a2059d4f5c60f3ed9325e3450b
+- https://oeis.org/A402268 (page) sha256 dbd661aa5a3bc87937bc2e3e6bb85a07c219598fbe93a94c0fd0e120c80bae21
+MathMining: problem 700 ids r3d4c8,yzwb6a,m39k45,mzpge1; none in NOORIG; no thealex9817 row for 700.
