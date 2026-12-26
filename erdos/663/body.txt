@@ -1,0 +1,52 @@
+The claim
+=========
+
+Partial computational result for Erdős problem #663 / OEIS A391668. Let
+q(n,k) be the least prime not dividing prod_{i=1}^k (n+i), and let
+M_k(Q) = min { n >= 1 : q(n,k) >= Q }. This package computes exact
+M_6(Q) for every prime Q with 7 <= Q <= 89, extending the previously
+verified k=6 table (which stopped at Q = 71) to Q = 89. In particular:
+M_6(73) = 2116472707959, M_6(79) = 17911698289340,
+M_6(83) = 45365834148268, M_6(89) = 791127570388229.
+Full table in results/k6_thresholds.tsv (21 rows). The asymptotic
+conjecture of Erdős/Pomerance remains open.
+
+What we checked
+===============
+
+- Live sources on 2026-12-26 (logs/source_checks.txt): OEIS A391668 b-file
+  (78 terms), erdosproblems.com/663 (last edited 02 Dec 2025),
+  erdosproblemaday.com/problem/663 (OPEN) and /report/663 (CRT reduction and
+  k=2 enumeration), mathmining.xyz (1712 RAW rows, 889 NOORIG; problem 663
+  has three RAW rows 4n2cif, 2csa97, 79tv6r; none in NOORIG; no
+  thealex9817 row for 663).
+- Primary computation code/census663.c (C, single thread, nice -n 10): CRT
+  meet-in-the-middle exhaustive enumeration to Q = 89. Full output in
+  logs/census_stdout.txt. Results in results/k6_thresholds.tsv.
+- Independent verifier verify.py (Python standard library, different
+  implementation) logged in logs/verify.log, ending OVERALL: PASS:
+  direct q(M,6) and q(M-1,6) checks for all 21 rows; independent Python
+  MITM recompute for Q <= 79 (all match); direct scan for Q <= 31 (all
+  match); negative controls.
+
+Not checked
+===========
+
+- k >= 7 tables are not computed here.
+- Q > 89 is not computed (would require 6^11-sized halves, > 4 GB).
+- No asymptotic proof or disproof of Erdős #663; the problem remains open.
+- No Lean formalization; no human refereeing.
+- Independent full recompute for Q = 83, 89 was not feasible in Python;
+  these rows rely on the C implementation plus q(M,6)/q(M-1,6) checks.
+
+Context
+=======
+
+Problem: https://www.erdosproblems.com/663 (Erdős-Pomerance: fixed k >= 2,
+q(n,k) < (1+o(1)) log n?). OEIS: https://oeis.org/A391668 (least prime
+not dividing product of k consecutive integers, table by antidiagonals).
+Working report: https://erdosproblemaday.com/report/663 (CRT reduction;
+k=2 enumeration R_2(199)). Submissions: 4n2cif (k=3/4/5), 79tv6r (k=6 to
+Q=71), all VERIFIED. This package extends the k=6 table to Q=89.
+
+claim=partial

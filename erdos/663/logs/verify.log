@@ -1,0 +1,63 @@
+Loaded 21 rows
+
+[1] Direct q(M,6) and q(M-1,6) checks
+  Q=7: M=1 q(M,6)=11 (recorded 11) q(M-1,6)=0 (recorded 7) -> OK
+  Q=11: M=1 q(M,6)=11 (recorded 11) q(M-1,6)=0 (recorded 7) -> OK
+  Q=13: M=5 q(M,6)=13 (recorded 13) q(M-1,6)=11 (recorded 11) -> OK
+  Q=17: M=8 q(M,6)=17 (recorded 17) q(M-1,6)=7 (recorded 7) -> OK
+  Q=19: M=50 q(M,6)=19 (recorded 19) q(M-1,6)=7 (recorded 7) -> OK
+  Q=23: M=150 q(M,6)=23 (recorded 23) q(M-1,6)=13 (recorded 13) -> OK
+  Q=29: M=436 q(M,6)=29 (recorded 29) q(M-1,6)=13 (recorded 13) -> OK
+  Q=31: M=778 q(M,6)=31 (recorded 31) q(M-1,6)=7 (recorded 7) -> OK
+  Q=37: M=1765 q(M,6)=37 (recorded 37) q(M-1,6)=7 (recorded 7) -> OK
+  Q=41: M=60604 q(M,6)=41 (recorded 41) q(M-1,6)=11 (recorded 11) -> OK
+  Q=43: M=324595 q(M,6)=43 (recorded 43) q(M-1,6)=31 (recorded 31) -> OK
+  Q=47: M=3555106 q(M,6)=47 (recorded 47) q(M-1,6)=11 (recorded 11) -> OK
+  Q=53: M=14511249 q(M,6)=53 (recorded 53) q(M-1,6)=11 (recorded 11) -> OK
+  Q=59: M=65209021 q(M,6)=59 (recorded 59) q(M-1,6)=13 (recorded 13) -> OK
+  Q=61: M=764050702 q(M,6)=61 (recorded 61) q(M-1,6)=23 (recorded 23) -> OK
+  Q=67: M=23067380269 q(M,6)=67 (recorded 67) q(M-1,6)=47 (recorded 47) -> OK
+  Q=71: M=134980230500 q(M,6)=71 (recorded 71) q(M-1,6)=11 (recorded 11) -> OK
+  Q=73: M=2116472707959 q(M,6)=73 (recorded 73) q(M-1,6)=7 (recorded 7) -> OK
+  Q=79: M=17911698289340 q(M,6)=79 (recorded 79) q(M-1,6)=17 (recorded 17) -> OK
+  Q=83: M=45365834148268 q(M,6)=83 (recorded 83) q(M-1,6)=41 (recorded 41) -> OK
+  Q=89: M=791127570388229 q(M,6)=89 (recorded 89) q(M-1,6)=23 (recorded 23) -> OK
+
+[2] Independent Python MITM recompute for Q<=79
+  Q=7: recomputed M=1 recorded M=1 -> OK (0.0s)
+  Q=11: recomputed M=1 recorded M=1 -> OK (0.0s)
+  Q=13: recomputed M=5 recorded M=5 -> OK (0.0s)
+  Q=17: recomputed M=8 recorded M=8 -> OK (0.0s)
+  Q=19: recomputed M=50 recorded M=50 -> OK (0.0s)
+  Q=23: recomputed M=150 recorded M=150 -> OK (0.0s)
+  Q=29: recomputed M=436 recorded M=436 -> OK (0.0s)
+  Q=31: recomputed M=778 recorded M=778 -> OK (0.0s)
+  Q=37: recomputed M=1765 recorded M=1765 -> OK (0.0s)
+  Q=41: recomputed M=60604 recorded M=60604 -> OK (0.0s)
+  Q=43: recomputed M=324595 recorded M=324595 -> OK (0.0s)
+  Q=47: recomputed M=3555106 recorded M=3555106 -> OK (0.1s)
+  Q=53: recomputed M=14511249 recorded M=14511249 -> OK (0.2s)
+  Q=59: recomputed M=65209021 recorded M=65209021 -> OK (0.9s)
+  Q=61: recomputed M=764050702 recorded M=764050702 -> OK (1.2s)
+  Q=67: recomputed M=23067380269 recorded M=23067380269 -> OK (4.7s)
+  Q=71: recomputed M=134980230500 recorded M=134980230500 -> OK (9.0s)
+  Q=73: recomputed M=2116472707959 recorded M=2116472707959 -> OK (50.4s)
+  Q=79: recomputed M=17911698289340 recorded M=17911698289340 -> OK (102.6s)
+  Q=83: skipped (MITM too large in Python); C verified
+  Q=89: skipped (MITM too large in Python); C verified
+
+[3] Direct scan confirmation for Q<=43
+  Q=7: direct scan M=1 recorded M=1 -> OK
+  Q=11: direct scan M=1 recorded M=1 -> OK
+  Q=13: direct scan M=5 recorded M=5 -> OK
+  Q=17: direct scan M=8 recorded M=8 -> OK
+  Q=19: direct scan M=50 recorded M=50 -> OK
+  Q=23: direct scan M=150 recorded M=150 -> OK
+  Q=29: direct scan M=436 recorded M=436 -> OK
+  Q=31: direct scan M=778 recorded M=778 -> OK
+
+[4] Negative controls
+  q(149,6)=13 < 23: True
+  Negative control: M-1 rejected as threshold: True
+
+OVERALL: PASS

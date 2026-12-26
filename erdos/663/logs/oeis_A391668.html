@@ -1,0 +1,465 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A391668 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A391668"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()"><a href="https://oeis.org/cdn-cgi/content?id=jFhtFedMSMDyVCiOVSlEdYjOI44OVDF53gBHmOhZ7Wo-1798243624.2551115-1.2.1.1-1NEePoR4BseH_zBpwFct1LHLGiuWmd8xNvBUoHDDE7nbRll5DyreJ_JiHPeMZXlL" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA391668" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A391668 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A391668
+                    
+                </div>
+                <div class=seqname>
+                    Table read by antidiagonals. T(n,k) is the least number coprime to all numbers in [n+1, n+k].
+                    
+                    
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        0
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>3, 5, 2, 5, 5, 3, 7, 7, 3, 2, 7, 7, 7, 7, 5, 11, 11, 11, 11, 5, 2, 11, 11, 11, 11, 5, 3, 3, 11, 11, 11, 11, 5, 5, 5, 2, 11, 11, 11, 11, 11, 11, 7, 7, 3, 13, 13, 13, 13, 13, 13, 7, 7, 3, 2, 13, 13, 13, 13, 13, 13, 7, 7, 7, 5, 5, 17, 17, 17, 17, 17, 17, 7, 7, 7, 5, 5, 2</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A391668/list">list</a>;
+                
+                    <a href="/A391668/table">table</a>;
+                
+                
+                
+                    <a href="/A391668/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A391668+-id:A391668">refs</a>;
+                <a href="/A391668/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A391668">history</a>;
+                
+                <a href="/search?q=id:A391668&fmt=text">text</a>;
+                <a href="/A391668/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,1</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>REFERENCES</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Paul Erdős, Some of my favourite unsolved problems. Math. Japon. (1997), 527-537.</div>
+                             
+                                 <div class=sectline>Paul Erdős and Ronald Graham, Old and new problems and results in combinatorial number theory. Monographies de L'Enseignement Mathématique (1980).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/A391668/b391668.txt">Table of n, a(n) for n=1..78.</a></div>
+                             
+                                 <div class=sectline>Thomas Bloom, <a href="https://www.erdosproblems.com/663">Problem #663</a>, Erdős Problems.</div>
+                             
+                                 <div class=sectline>Thomas Bloom, <a href="https://www.erdosproblems.com/457">Problem #457</a>, Erdős Problems.</div>
+                             
+                                 <div class=sectline>S. A. Burr, P. Erdős, R. L. Graham, and W. Wen-Ching Li, <a href="https://mathweb.ucsd.edu/~ronspubs/96_05_integer_powers.pdf">Complete sequences of sets of integer powers</a>, Acta Arith. (1996), 133-138.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>FORMULA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>T(n,k) &lt; (1 + o(1)) * k * log(n).</div>
+                             
+                                 <div class=sectline>T(n,k) = <a href="/A007918" title="Least prime &gt;= n (version 1 of the &quot;next prime&quot; function).">A007918</a>(n+k+1) for k &gt;= n.</div>
+                             
+                                 <div class=sectline>For all m &lt; k, T(m*k,k) - T(m*k,k-1) &gt; 0 iff k is prime.</div>
+                             
+                                 <div class=sectline>Conjecture of Erdős and Pomerance: T(n,k) &lt; (1+o(1)) * log(n), for fixed k &gt;= 2 and sufficiently large n.</div>
+                             
+                                 <div class=sectline>Conjecture of Erdős and Pomerance: there exists epsilon&gt;0, such that T(n,log(n)) &gt;= (2+epsilon)*log(n) infinitely often.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>The table begins:</div>
+                             
+                                 <div class=sectline>  3,  5,  5,  7,  7, 11, 11, 11, 11, 13...</div>
+                             
+                                 <div class=sectline>  2,  5,  7,  7, 11, 11, 11, 11, 13, 13...</div>
+                             
+                                 <div class=sectline>  3,  3,  7, 11, 11, 11, 11, 13, 13, 17...</div>
+                             
+                                 <div class=sectline>  2,  7, 11, 11, 11, 11, 13, 13, 17, 17...</div>
+                             
+                                 <div class=sectline>  5,  5,  5,  5, 11, 13, 13, 17, 17, 17...</div>
+                             
+                                 <div class=sectline>  2,  3,  5, 11, 13, 13, 17, 17, 17, 17...</div>
+                             
+                                 <div class=sectline>  3,  5,  7,  7,  7,  7, 17, 17, 17, 19...</div>
+                             
+                                 <div class=sectline>  2,  7,  7,  7,  7, 17, 17, 17, 19, 19...</div>
+                             
+                                 <div class=sectline>  3,  3,  7,  7, 17, 17, 17, 19, 19, 23...</div>
+                             
+                                 <div class=sectline>  2,  5,  5,  5, 17, 17, 19, 19, 23, 23...</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MATHEMATICA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>pr=Prime@Range[1000];</div>
+                             
+                                 <div class=sectline>q[n_, k_]:=Min[Complement[pr, Union@@Table[Divisors[n+i], {i, 1, k}]]];</div>
+                             
+                                 <div class=sectline>Table[q[n, k], {n, 1, 200}, {k, 1, 200}]</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Cf. <a href="/A053669" title="Smallest prime not dividing n.">A053669</a>, <a href="/A053670" title="Least number coprime to n and n+1.">A053670</a>, <a href="/A053671" title="Least number coprime to n, n+1 and n+2.">A053671</a>, <a href="/A053672" title="Least number coprime to n, n+1, n+2 and n+3.">A053672</a>, <a href="/A053673" title="Least number &gt; 1 coprime to n, n+1, n+2, n+3 and n+4.">A053673</a> (columns).</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A007918" title="Least prime &gt;= n (version 1 of the &quot;next prime&quot; function).">A007918</a> (rows), <a href="/A060264" title="First prime after 2n.">A060264</a> (main diagonal).</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A090396" title="Remainder when the sum of the first n primes is divided by n.">A090396</a> <a href="/A086387" title="Duplicate of A073264.">A086387</a> <a href="/A073264" title="Prime digits in the decimal expansion of Pi (with repetitions, in order of appearance).">A073264</a> * <a href="/A198099" title="Decimal expansion of greatest x having x^2-3x=-2*cos(x).">A198099</a> <a href="/A016657" title="Decimal expansion of log(34).">A016657</a> <a href="/A372143" title="Lexicographically earliest sequence of distinct nonnegative integers such that for any n &gt; 0, the binary expansions of a(n),...">A372143</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A391665" title="Decimal expansion of Sum_{k&gt;=1} k * zeta(2*k) * Fibonacci(2*k) / 5^k.">A391665</a> <a href="/A391666" title="Decimal expansion of Sum_{k&gt;=1} k * zeta(2*k) * Lucas(2*k) / 5^k.">A391666</a> <a href="/A391667" title="Numbers j such that the average of the first j+1 partition numbers (beginning with p(0)) is an integer.">A391667</a> * <a href="/A391669" title="Triangle read by rows: T(n,k) is the number of binary strings of length n that contain exactly k runs of 1's of even length,...">A391669</a> <a href="/A391670" title="Numbers of the form h^i + k^j where h,i,j,k are distinct positive integers and max{h,i,j,k} - min{h,i,j,k} = 3.">A391670</a> <a href="/A391671" title="Number of different pawn structures on an n X n chessboard.">A391671</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span>,<span title="typically a triangle of numbers, made into a sequence by reading it row by row"><a href="/A391668/table">tabl</a></span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:Elijah_Beregovsky">Elijah Beregovsky</a>, Dec 16 2025</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 25 18:47 EST 2026.  Contains 403139 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fbd7db98217591',t:'MTc5ODI0MzYyNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fbd7db98217591',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

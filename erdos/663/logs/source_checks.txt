@@ -1,0 +1,32 @@
+Live source checks (fetched 2026-12-26 UTC)
+
+1. OEIS A391668 page: https://oeis.org/A391668
+   snapshot: logs/oeis_A391668.html
+d47fc4d20675ed0630968389e44c21133e85254db71421836a667113c32fd2c4  oeis_A391668.html
+   page last modified (from HTML): (see file)
+
+2. OEIS A391668 b-file: https://oeis.org/A391668/b391668.txt
+   snapshot: logs/oeis_b391668.txt
+5c7955c0216dff652644a97f4c879e44b8b0788d6222e6ceaf1f3a4225670683  oeis_b391668.txt
+   lines: 79 (78 terms + header)
+
+3. erdosproblems.com/663: https://www.erdosproblems.com/663
+   snapshot: logs/erdosproblems_663.html
+33183b10766c26ecf442631083a3efb8c32a75a5ed8accdafdde830a2601e057  erdosproblems_663.html
+   last edited: 02 December 2025 (from page)
+
+4. erdosproblemaday.com/problem/663: https://erdosproblemaday.com/problem/663
+   snapshot: logs/erdosproblemaday_663.html
+844d432f5c1438d5820839a7b58f5bb43222eb32e89f5c9c3a72846b50b1860c  erdosproblemaday_663.html
+   database updated 2025-08-31; status OPEN
+
+5. erdosproblemaday.com/report/663: https://erdosproblemaday.com/report/663
+   snapshot: logs/erdosproblemaday_report_663.html
+ff7229f0b7070f37d838e87a61c08c2a51a5c7f92c17107d1ec1400d19dae0ef  erdosproblemaday_report_663.html
+
+6. mathmining.xyz (RAW/NOORIG): https://mathmining.xyz
+   snapshot: logs/mathmining.html
+c37ab0165e5604fc0e4e70a2d23c8e69b6358c331868dff9913878bc6826039d  mathmining.html
+   parsed: 1712 RAW rows, 889 NOORIG entries.
+   Problem 663 RAW rows: 4n2cif (David Balsa, 2026-12-23), 2csa97 (Nicolas F. Martini, 2026-12-18), 79tv6r (Aleznox, 2026-12-24).
+   NOORIG contains no 663 row; no thealex9817 row for 663. First-ruby condition holds.

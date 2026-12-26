@@ -1,0 +1,6 @@
+OS: Linux
+Python: 3.15.3
+GCC: available
+Threads: single (nice -n 10)
+Memory cap: <4 GB
+Max RSS observed: ~946 MB (Q=89)

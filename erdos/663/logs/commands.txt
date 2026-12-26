@@ -1,0 +1,12 @@
+# Environment
+date -u: 2026-12-26
+gcc -O2 -o code/census663 code/census663.c
+# Full sweep (all prime Q from 7 to 89):
+nice -n 10 bash run_all.sh > logs/census_stdout.txt 2>&1
+# Single Q:
+nice -n 10 ./code/census663 89
+# Independent verifier:
+python3 verify.py | tee logs/verify.log
+# Manifest:
+find . -type f ! -name manifest.sha256 | LC_ALL=C sort | xargs sha256sum > manifest.sha256
+sha256sum -c manifest.sha256
