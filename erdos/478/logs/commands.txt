@@ -1,0 +1,9 @@
+# Erdos #478 census commands (2026-12-26 UTC)
+# Compile:
+gcc -O2 -o /tmp/opencode/478/census478 code/census478.c
+# Compute primes <= 2,000,000:
+nice -n 10 /tmp/opencode/478/census478 2000000 /tmp/opencode/478/census_2e6.txt
+# Independent verification:
+python3 independent_verification/verify.py results/census_p_le_2e6.txt logs/oeis_b210184.txt
+# Manifest:
+cd /home/alexis/Documentos/git/General/erdos/478 && find . -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > manifest.sha256

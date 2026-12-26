@@ -1,0 +1,14 @@
+Partial computational extension for Erdős problem #478 / OEIS A210184.
+
+Definition: For prime p, A_p = {k! mod p : 1 <= k < p}; report |A_p|. OEIS A210184 counts one more (includes 0 from p!).
+
+Documented frontier verified 2026-12-26: OEIS A210184 b-file gives first 10,000 primes (p up to 104729) including 0. Verified census (David Balsa) reached p <= 300,000. Partial census (backlands420) reached p <= 10,000,000.
+
+New exact range: primes p <= 2,000,000. Independent verification: completeness vs sieve, prefix matches OEIS b-file with 0 mismatches (after -1), sample direct recomputation in Python with 0 mismatches.
+
+Method: exact Sieve of Eratosthenes to 2,000,000; for each prime p, count distinct residues of k! mod p for k=1..p-1. C implementation, independent Python verification.
+
+Sources: https://oeis.org/A210184, https://oeis.org/A210184/b210184.txt, https://www.erdosproblems.com/478, https://erdosproblemaday.com/problem/478.
+
+This is a finite computational extension, not a proof for all primes.
+claim=partial
