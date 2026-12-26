@@ -1,0 +1,5 @@
+OEIS prefix N=1..1000: mismatches=0
+Interval boundaries: bad=0
+Witnesses: count=73 bad=0
+construction_size(10000)= 105 g= 107
+ALL OK

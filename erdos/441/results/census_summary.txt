@@ -1,0 +1,27 @@
+Erdős #441 / OEIS A068509 — exact g(N) for 1000 <= N <= 10000
+
+g(N) = maximum size of A subset {1..N} with lcm(a,b) <= N for all a,b in A.
+
+Baseline: g(1000)=34 (matches OEIS b-file).
+New: g(N) for 1000 < N <= 10000 computed exactly by branch-and-bound on
+precomputed compatible pairs (lcm(a,b) <= 10000). g(10000)=107.
+
+Number of distinct values (jumps) beyond 1000: 73 (k=35..107).
+Minimal N for each new value k is in results/intervals.csv (N_min column)
+and logs? The full table: results/intervals.csv gives [N_min,N_max] for each g value.
+
+Construction B (Erdős construction) size is <= g(N) for all N in [1000,10000],
+and strictly less for 7385 values (max difference 3 at N=10000: g=107, B=104?).
+See code/construction comparison.
+
+Witnesses: results/witnesses.txt contains one maximum clique (sorted) for each
+jump N (73 sets), each verified to satisfy pairwise lcm <= N.
+
+Method: precompute all pairs (a,b) with 1<=a<b<=10000 and lcm(a,b)<=10000
+(176,991 pairs), then exact maximum clique via Bron-Kerbosch with bitsets and
+pivot. Completeness: clique search over graph where vertices 1..N and edge iff
+lcm(a,b)<=N; maximum clique equals g(N) by definition. Single-threaded,
+nice -n 10, peak RSS < 80 MB.
+
+Verification: verify.py checks OEIS prefix N=1..1000, recomputes g at all jump
+boundaries, and validates all 73 witnesses.

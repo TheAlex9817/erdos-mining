@@ -1,0 +1,5 @@
+Precompute compatible pairs up to 10000: 176991 pairs, 21.0 s, peak RSS ~80 MB.
+Binary search: 73 jumps k=35..107, all found within [1000,10000]; last jump g=107 at N=9940.
+Witness generation: 73 witnesses, all verified.
+verify.py: OEIS prefix 0 mismatches; interval boundaries 0 bad; witnesses 73/73 good.
+ALL OK.

@@ -1,0 +1,20 @@
+# Erdős #441 reproduction commands (single-threaded, nice -n 10)
+
+# Precompute compatible pairs (a,b) with lcm(a,b) <= 10000
+nice -n 10 python3 code/../tmp...  # see /tmp/opencode/441/precompute.py
+# Actually:
+nice -n 10 python3 /tmp/opencode/441/precompute.py 10000
+
+# Binary search minimal N for each g value k=35..107
+nice -n 10 python3 /tmp/opencode/441/binary_search.py
+
+# Generate witnesses
+nice -n 10 python3 /tmp/opencode/441/gen_witnesses.py
+
+# Verify package
+cd /home/alexis/Documentos/git/General/erdos/441
+nice -n 10 python3 verify.py
+
+# sha256 check
+cd /home/alexis/Documentos/git/General/erdos/441
+sha256sum -c manifest.sha256

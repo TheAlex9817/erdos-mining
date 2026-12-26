@@ -1,0 +1,9 @@
+Erdős #441 — exact g(N) for 1000 <= N <= 10000
+
+The claim: g(N) (OEIS A068509) for N in [1000,10000] is computed exactly by maximum clique on the graph with vertices 1..N and edge (a,b) iff lcm(a,b) <= N. Results: g(1000)=34 (OEIS match), g(10000)=107, with 73 jump points; minimal N for each value k=35..107 is in results/intervals.csv. Erdős' construction B is below g(N) for 7385 values (max excess 3, at N=1404). One extremal witness per jump N is in results/witnesses.txt. OEIS b-file prefix N=1..1000 matches exactly (0 mismatches).
+
+What we checked: precomputed 176,991 compatible pairs up to 10000; Bron-Kerbosch bitset max clique; binary search of 73 jump boundaries; all endpoints and transitions re-evaluated (0 bad); all 73 witnesses verified pairwise lcm <= N with size g(N); construction sizes compared. Single-threaded, nice -n 10, peak RSS < 80 MB.
+
+Not checked: N > 10000; no asymptotic proof; Erdős #441 remains open (finite computational partial result).
+
+Context: OEIS A068509 b-file covers N=1..1000; erdosproblemaday verified submission extended to 1104. This package extends exact values and witnesses to 10000. Sources fetched 2026-12-26 UTC with SHA snapshots in logs/. claim=partial
