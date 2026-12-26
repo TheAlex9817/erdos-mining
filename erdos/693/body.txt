@@ -1,0 +1,19 @@
+The claim:
+We extend the OEIS A391118 max-gap census for Erdos #693 (k=2): a(n)=max gap between consecutive integers in [n,n^2] having a divisor in (n,2n), from the published OEIS b-file range (n=3..1000) to n=25,000, with exact computed values and an independent verifier. This is a finite computational census only; it does not resolve the polylogarithmic question.
+
+What we checked:
+- a(n) for every n=3..25,000 computed by an exact block-sieved C program (mark multiples of each d in (n,2n), then max gap).
+- Cross-check of n=3..1,000 against the OEIS b-file (b391118.txt): all match.
+- Independent Python recomputation of a sample (all n<=300 plus 15 random n<=2000) against the C census: all match.
+- Source snapshots (erdosproblems.com, OEIS, erdosproblemaday) saved with SHA-256 in logs/sources.
+
+Not checked:
+- General k>2; only the k=2 census (OEIS A391118) is computed.
+- No proof or asymptotic bound; the polylogarithmic conjecture remains open.
+- Values n>25,000 not computed; witness endpoints for every record gap are not individually certified beyond the census scan.
+- No formal/Lean proof.
+
+Context:
+Erdos #693 asks whether max gaps are <= (log n)^{O(1)} for k>=2. OEIS A391118 records the k=2 case (n=3..1000). This package contributes a rigorous finite extension of the census to n=25,000 with exact data and independent verification, suitable as a first-ruby computational result.
+
+claim=partial

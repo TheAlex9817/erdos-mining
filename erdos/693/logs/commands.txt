@@ -1,0 +1,16 @@
+# Erdos #693 census commands (2026-12-26 UTC)
+# Fetch sources:
+curl -sS -L "https://www.erdosproblems.com/693" -o logs/sources/erdosproblems_693.html
+curl -sS -L "https://oeis.org/A391118" -o logs/sources/oeis_A391118.html
+curl -sS -L "https://oeis.org/A391118/b391118.txt" -o logs/sources/b391118.txt
+curl -sS -L "https://erdosproblemaday.com/problem/693" -o logs/sources/epd_693.html
+curl -sS -L "https://erdosproblemaday.com/day/693-divisor-in-n-2n-gaps-at-most-three-root-n" -o logs/sources/epd_day_693.html
+# Build:
+gcc -O2 -o code/census code/census.c
+# Run census (two parallel single-thread processes):
+nice -n 10 code/census 3 12500 results/part1.txt
+nice -n 10 code/census 12501 25000 results/part2.txt
+# Independent verification:
+python3 code/verify.py
+# Manifest:
+(cd . && find . -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > manifest.sha256)
