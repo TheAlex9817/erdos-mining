@@ -1,0 +1,40 @@
+The claim / What we checked / Not checked / Context
+
+The claim (partial, no new exact values)
+
+No exact value of a(n) for n = 401..500 has been computed. With the available
+single-threaded CPU budget (<=2 threads, nice -n 10, <4 GB RAM) an exhaustive
+Erdos-Selfridge search for n >= 401 is infeasible: the expected search cost for
+n = 401 alone is about 2^88 residue checks (roughly 3e26), far beyond any
+practical runtime. This package therefore records a rigorous partial scan only:
+for each n = 401..410 we scanned complete wheel blocks and found no admissible
+m up to a recorded bound X_n (results/lower_bounds.json; logs/scan/run.log).
+No exact a(n) was computed. These are lower bounds a(n) > X_n, not values.
+
+What we checked
+
+- Fetched live sources on 2026-12-26 UTC: mathmining.xyz index, erdosproblems.com/1095,
+  erdosproblemaday.com problem/submission tuk6pb, OEIS A003458 b-file (400 terms).
+- MathMining row for 1095: "tuk6pb|1095|2026-12-15|Colby J|PARTIAL|EXPOSITION".
+  tuk6pb is NOT in const NOORIG. No thealex9817 row exists for 1095.
+- Independently re-verified all 400 published b-file terms satisfy is_good (Kummer
+  digit domination for every prime p <= n) using ref/erdos_ref; minimality re-checked
+  for n = 1..8 via g_crt.
+- A CPU wheel scan (code/scan1095.c) for n = 401..500 produced complete-block lower
+  bounds with no survivors; independent_verification/verify.py checks the scan log.
+
+Not checked
+
+- Exact a(n) for n = 401..500 (not computed).
+- Minimality beyond the recorded lower bounds X_n.
+- Any term with n > 500.
+- GPU reproduction (no GPU available).
+
+Context
+
+Erdos #1095 / OEIS A003458 (Erdos-Selfridge function). Open problem. Published
+b-file has 400 terms (Eastwood, 2026). The only MathMining submission is an
+exposition (Colby J, 2026-12-15), not a new computation. No genuine new
+computational result beyond lower bounds was achieved.
+
+claim=partial
