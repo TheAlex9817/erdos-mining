@@ -1,0 +1,8 @@
+X=100000000
+num_powerful=21044
+max_r=89
+argmax_n=67076100
+enum_seconds=0.002
+count_seconds=2.721
+total_seconds=2.906
+command: nice -n 10 ./enum_powerful_sums 100000000 /tmp/opencode/943/run1e8

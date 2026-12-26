@@ -1,0 +1,37 @@
+The claim / What we checked / Not checked / Context
+
+The claim (partial, new reproducible census)
+
+We computed r(n) = #{(a,b) : a,b powerful, a+b=n} for every n <= 10^8 (unordered
+positive pairs). The maximum is r(67,076,100) = 89; 30 record-breaking values are
+listed in results/records.csv. This is a finite computational result, not a proof
+or disproof of r(n) = n^{o(1)}.
+
+What we checked
+
+- Fetched live sources on 2026-12-26 UTC: mathmining.xyz index, erdosproblems.com/943,
+  erdosproblemaday.com problem/submissions/report, OEIS A085252/A085253 b-files.
+- MathMining rows for 943: 6378u7, jpmk5u, vq6w5j. None in NOORIG. No thealex9817 row.
+- Enumerated 21044 powerful numbers up to 10^8 (unique a^2 b^3, b squarefree).
+- Counted all unordered pairs: max r = 89 at n = 67,076,100.
+- Independently verified: powerful list matches Python re-enumeration; records match
+  independent recompute up to 10^6; r(n) matches OEIS A085252 for n <= 10000.
+- Verification script prints RESULT: PASS.
+
+Not checked
+
+- n > 10^8.
+- Ordered pairs / zero-inclusive variants (Lean variant).
+- Minimality of records beyond enumeration.
+- GPU reproduction.
+
+Context
+
+Erdos #943 / OEIS A085252. Open problem. Published b-file 10000 terms. Prior
+computations: Adam Haytoumi to 10^7 (peak 124 ordered, ~61 unordered at
+7,452,900), Antoine MENAUGES to 10^9 (peak 152, unpublished code). This package
+provides a reproducible verified census to 10^8.
+
+claim=partial
+EOF
+echo done

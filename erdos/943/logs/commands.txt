@@ -1,0 +1,13 @@
+# Commands used (2026-12-26 UTC)
+mkdir -p /home/alexis/Documentos/git/General/erdos/943 /tmp/opencode/943/{code,logs,results}
+cd /home/alexis/Documentos/git/General/erdos/943/code
+gcc -O2 -o enum_powerful_sums enum_powerful_sums.c -lm
+mkdir -p /tmp/opencode/943/run1e8
+nice -n 10 ./enum_powerful_sums 100000000 /tmp/opencode/943/run1e8
+# independent verification
+cd /home/alexis/Documentos/git/General/erdos/943/independent_verification
+python3 verify.py
+# manifest
+cd /home/alexis/Documentos/git/General/erdos/943
+find . -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > manifest.sha256
+sha256sum -c manifest.sha256
