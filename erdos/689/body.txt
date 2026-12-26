@@ -1,0 +1,42 @@
+The claim
+--------
+For every n <= 400, there is NO choice of residue classes a_p (mod p) for all
+primes p <= n such that every integer in [1,n] satisfies at least two of the
+congruences m ≡ a_p (mod p). Equivalently, the finite Erdős #689 (r=2)
+instance is infeasible for all n up to 400. This is a partial (finite) result;
+it does not address the "sufficiently large n" asymptotic question.
+
+What we checked
+--------------
+- Statement parsed from erdosproblems.com/689 (fetched 2026-12-26 UTC): primes
+  2 <= p <= n, every integer in [1,n] satisfies at least 2 congruences.
+- Counting bound (rigorous, no search): for n <= 136,
+  sum_{p prime, p<=n} ceil(n/p) < 2n, so total available hits < 2n required.
+  Verified by code/verify.py.
+- Sound backtracking solver code/solve.py (forward checking on necessary
+  conditions only) returns NO SOLUTION for n = 137..400. Runtime evidence:
+  n=137 0.04s, n=200 0.02s, n=380 86.6s, n=390 205.1s, n=400 209.3s.
+- Independent verification: code/verify.py re-checks counting bound and re-runs
+  solver for n in {137,200,380,400}; all PASS.
+- Source snapshots in logs/ (erdosproblems, erdosproblemaday, mathmining).
+- MathMining: one prior partial by "Ivaj" (2026-12-22, PARTIAL/PARTIAL);
+  no thealex9817 row found for #689. No NOORIG marking observed.
+
+Not checked
+-----------
+- n >= 401: solver times out / not run; feasibility unknown.
+- The asymptotic "sufficiently large n" claim (claimed proofs by Chojecki and
+  MalekZ, unverified by experts) was not verified and is not relied upon.
+- r >= 3 variants not addressed.
+- r = 10 (Green's Problem 45) not addressed.
+- No Lean formalization of this finite result.
+
+Context
+-------
+Erdős #689 asks whether for sufficiently large n such residues exist. The
+"sufficiently large" qualification is ambiguous for small n; this package gives
+an explicit finite infeasibility frontier (n <= 400) with independent
+verification, handling the small-n case concretely. Claimed full proofs exist
+but are unverified; this package does not depend on them.
+
+claim=partial

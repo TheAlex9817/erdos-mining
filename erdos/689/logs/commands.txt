@@ -1,0 +1,15 @@
+# Commands used (2026-12-26 UTC)
+nice -n 10 python3 code/solve.py <n> <timeout>
+# Representative runs:
+nice -n 10 python3 code/solve.py 137 60   # 0.04s NO SOLUTION
+nice -n 10 python3 code/solve.py 200 60   # 0.02s NO SOLUTION
+nice -n 10 python3 code/solve.py 380 310  # 86.6s NO SOLUTION
+nice -n 10 python3 code/solve.py 390 390  # 205.1s NO SOLUTION
+nice -n 10 python3 code/solve.py 400 580  # 209.3s NO SOLUTION
+python3 code/verify.py
+sha256sum -c manifest.sha256
+# Source fetches:
+curl -s https://www.erdosproblems.com/689 -o logs/source_erdosproblems_689.html
+curl -s https://erdosproblemaday.com/problem/689 -o logs/source_erdosproblemaday_689.html
+curl -s https://erdosproblemaday.com/report/689 -o logs/source_erdosproblemaday_report_689.html
+curl -s https://mathmining.xyz/ -o logs/source_mathmining_home.html

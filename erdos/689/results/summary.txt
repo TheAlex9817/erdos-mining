@@ -1,0 +1,26 @@
+Erdős #689 finite search results
+================================
+
+Problem: Let n be sufficiently large. Is there a choice of residue a_p mod p for
+every prime p <= n such that every integer in [1,n] satisfies at least two of the
+congruences m ≡ a_p (mod p)?
+
+Finite answer (verified): NO solution exists for n <= 400.
+
+Evidence:
+  (1) Counting bound: for n <= 136, sum_{p prime, p<=n} ceil(n/p) < 2n.
+      Since each prime contributes at most ceil(n/p) hits, total hits < 2n,
+      but 2n hits are required. Hence infeasible. (rigorous, no search)
+  (2) Sound backtracking solver (code/solve.py) with forward checking returns
+      NO SOLUTION for n in {137..400} (tested 137,138,...,400; representative
+      runs: 137 in 0.04s, 200 in 0.02s, 380 in 86.6s, 390 in 205.1s,
+      400 in 209.3s). Pruning is sound (necessary conditions only).
+
+First counting-feasible n: 137 (maxhits = 274 = 2*137).
+Verified infeasible range: n <= 400.
+n >= 401: not determined by this search (solver times out / not run).
+Claimed asymptotic result (unverified by experts) says solutions exist for
+sufficiently large n, so the true threshold is >= 401.
+
+No solution witness is provided (none exists in verified range).
+claim=partial
