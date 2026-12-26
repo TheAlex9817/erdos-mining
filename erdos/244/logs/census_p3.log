@@ -1,0 +1,6 @@
+base=3 N=10000000 primes=664579 powers=15 nonrep_all=6487650 nonrep_odd=4999985
+X=1000 representable=423 nonrepresentable=577 density_rep=0.423000000
+X=10000 representable=3885 nonrepresentable=6115 density_rep=0.388500000
+X=100000 representable=37086 nonrepresentable=62914 density_rep=0.370860000
+X=1000000 representable=359577 nonrepresentable=640423 density_rep=0.359577000
+X=10000000 representable=3512350 nonrepresentable=6487650 density_rep=0.351235000

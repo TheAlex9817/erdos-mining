@@ -1,0 +1,22 @@
+The claim
+Partial computational census: exact count and list of integers n <= 10^7 not representable as p + 2^k, with p prime and k >= 0. There are 4,757,267 such integers; 421,863 are odd. The representable density at 10^7 is 5,242,733 / 10,000,000 = 0.5242733. Base 3 is also sieved for comparison: 6,487,650 nonrepresentable integers up to 10^7.
+
+What we checked
+- Sieved all 664,579 primes up to 10,000,000.
+- Marked p + 2^k for 24 powers of two.
+- Emitted the 4,757,267 nonrepresentable integers to results/nonrepresentable_p2_1e7.txt and the 421,863 odd values to results/nonrepresentable_odd_p2_1e7.txt.
+- Independently re-sieved and re-marked in verify.py; counts and both lists match.
+- First 10,000 odd nonrepresentable terms match OEIS A006285 b-file exactly.
+- Base 3 counts independently recomputed and verified.
+- Live sources fetched on 2026-12-26 UTC and snapshotted with SHA-256 hashes.
+
+Not checked
+- No values beyond 10^7.
+- No proof of density or resolution of Erdős problem 244.
+- Did not rerun the submitter's programs; only our own independent sieve.
+- Base 3 full nonrepresentable list is not included; only counts and density table.
+
+Context
+Erdős problem 244 asks whether {p + floor(C^k)} has positive density for every C > 1. Integer bases are covered by Romanoff's theorem. This package is a finite computational extension/census for C = 2 (and a comparison for C = 3), not a theorem. Problem 244 has a verified MathMining row for David Balsa (yfwhw6, 2026-12-24); no thealex9817 row and no NOORIG entry was found for that submission.
+
+claim=partial

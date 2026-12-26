@@ -1,0 +1,32 @@
+Source snapshot record - Erdős problem #244
+Fetch date (UTC): 2026-12-26T11:26:07Z
+
+URLs and SHA-256 of saved snapshots:
+40dd965296415b2114ca3a7e711a485c2bd362d99f70cb9606f6a7f6efd1f857  logs/snapshots/erdosproblemaday_problem_244.html  erdosproblemaday_problem_244.html
+3db7a27b9cb3c20d52822d502133a69ae2ad61e758f81a7b689fd6988d18a36f  logs/snapshots/erdosproblemaday_report_244.html  erdosproblemaday_report_244.html
+78a1b7b57b7919f91d524724edfd079c34e1b5e4f08befd5d247c68dde51ac15  logs/snapshots/erdosproblemaday_submission_yfwhw6.html  erdosproblemaday_submission_yfwhw6.html
+ebebfcefe03d43f76e3fef0f1d94fa4a5e01a07ffcb7faa079835ef332a771ea  logs/snapshots/erdosproblems_244.html  erdosproblems_244.html
+75ace28099ae3ae4870a1805ec89a46b9a66245055e198e75cf300795b0db9a7  logs/snapshots/mathmining_xyz.html  mathmining_xyz.html
+d41bdcb6528cfa49d47ec91e2e808045f9806a9f90c0fc9c512bb5066aa9438d  logs/snapshots/oeis_b006285.txt  oeis_b006285.txt
+
+Canonical URLs:
+https://mathmining.xyz (root; RAW/NOORIG embedded) -> logs/snapshots/mathmining_xyz.html
+https://www.erdosproblems.com/244 -> logs/snapshots/erdosproblems_244.html
+https://erdosproblemaday.com/problem/244 -> logs/snapshots/erdosproblemaday_problem_244.html
+https://erdosproblemaday.com/report/244 -> logs/snapshots/erdosproblemaday_report_244.html
+https://erdosproblemaday.com/submission/yfwhw6 -> logs/snapshots/erdosproblemaday_submission_yfwhw6.html
+https://oeis.org/A006285/b006285.txt -> logs/snapshots/oeis_b006285.txt
+
+MathMining check:
+problem 244 row found: yfwhw6|244|2026-12-24|David Balsa|PARTIAL|VERIFIED
+thealex9817 row for problem 244: none found in RAW snapshot
+NOORIG entry for yfwhw6: none found
+Verification greps on saved MathMining snapshot:
+row containing 244:
+yfwhw6|244|2026-12-24|David Balsa|PARTIAL|VERIFIED
+yfwhw6 row:
+yfwhw6|244|2026-12-24|David Balsa|PARTIAL|VERIFIED
+thealex9817 rows for problem 244 (should be empty):
+(none)
+NOORIG yfwhw6 (should be empty):
+(none)

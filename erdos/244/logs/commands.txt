@@ -1,0 +1,10 @@
+Commands used (2026-12-26 UTC):
+
+mkdir -p /home/alexis/Documentos/git/General/erdos/244/{code,logs,results,verify} /tmp/opencode/244
+gcc -O2 -o /tmp/opencode/244/census244 code/census244.c
+nice -n 10 /tmp/opencode/244/census244 2 10000000 results/nonrepresentable_p2_1e7.txt 2> logs/census_p2.log
+awk '$1 % 2 == 1' results/nonrepresentable_p2_1e7.txt > results/nonrepresentable_odd_p2_1e7.txt
+nice -n 10 /tmp/opencode/244/census244 3 10000000 /tmp/opencode/244/nonrep_p3_1e7.txt 2> logs/census_p3.log
+nice -n 10 python3 verify.py
+sha256sum -c manifest.sha256
+EOF
