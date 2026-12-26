@@ -1,0 +1,32 @@
+The claim
+--------
+We extend the exact A057561/A004059 smooth-prefix table from the published
+endpoint f(5000)=3335 through f(5100)=3400, adding 100 consecutive exact rows.
+Each row is supported by a constructive corner-free witness; selected flat
+steps have zero-gap SCIP minimum vertex-cover certificates. An independent
+verifier (code/verify.py) re-checks all 101 witnesses (497355 corner checks)
+and all SCIP transcripts.
+
+What we checked
+---------------
+- Reconstructed the 3-smooth prefix and all forbidden corners independently.
+- Reproduced the published endpoint f(5000)=3335 and the EPD frontier
+  f(5020)=3347.
+- Verified every witness is corner-free and has the claimed cardinality.
+- Verified logical propagation f(k) in {f(k-1), f(k-1)+1}.
+- Verified SCIP transcripts report optimal status with zero gap and primal=dual
+  at 36 flat steps.
+- Verified b-file SHA-256 matches the published A004059 file.
+
+Not checked
+-----------
+- No exact-arithmetic (rational/DRAT) proof; SCIP uses floating point.
+- No proof of the density constant or irrationality.
+- No values beyond k=5100.
+- Hostile/independent re-solve of every SCIP instance was not repeated here
+  (EPD's hostile audit covers the method through 5020).
+
+Context
+-------
+Erdős problem 168 asks for the limit F(N)/N and its irrationality. This
+package is a finite computational extension only. claim=partial

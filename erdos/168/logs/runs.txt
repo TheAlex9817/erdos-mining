@@ -1,0 +1,8 @@
+Engine: SCIP via PySCIPOpt 6.4.0, 2 threads, nice -n 10.
+Started from published endpoint k=5000, f=3335.
+Final: k=5100, f=3400.
+Rows: 101 (k=5000..5100).
+New beyond published OEIS endpoint (k=5000): 100 rows.
+New beyond EPD frontier (k=5020): 80 rows.
+Wall time: 5436.2 s (~1.51 hours).
+Peak RSS: < 100 MB (SCIP models ~80 MB).

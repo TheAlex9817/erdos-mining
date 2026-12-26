@@ -1,0 +1,1898 @@
+{
+  "problem": {
+    "definition": "maximum corner-free subset of first k 3-smooth numbers",
+    "corner": "(a,b),(a+1,b),(a,b+1)",
+    "oeis_bfile": "/tmp/opencode/168/b004059.txt",
+    "oeis_bfile_sha256": "bba41cd187052c20e638c539893f16f73d23956f9900caa882e06778256b15ea",
+    "published_endpoint": {
+      "k": 5000,
+      "f": 3335
+    }
+  },
+  "runtime": {
+    "python": "3.14.10",
+    "pyscipopt": "6.4.0",
+    "one_worker": true,
+    "seconds_per_flat_limit": 600.0,
+    "wall_seconds": 5436.228120320011
+  },
+  "solved_prefixes": [
+    5000,
+    5001,
+    5004,
+    5006,
+    5009,
+    5011,
+    5013,
+    5016,
+    5020,
+    5023,
+    5026,
+    5029,
+    5034,
+    5037,
+    5039,
+    5042,
+    5044,
+    5047,
+    5050,
+    5054,
+    5057,
+    5060,
+    5063,
+    5067,
+    5070,
+    5072,
+    5075,
+    5077,
+    5081,
+    5084,
+    5087,
+    5090,
+    5092,
+    5095,
+    5097,
+    5100
+  ],
+  "rows": [
+    {
+      "k": 5000,
+      "smooth_value": "32336712126522742145318853512074887168",
+      "exponents": [
+        104,
+        13
+      ],
+      "corners": 4875,
+      "f": 3335,
+      "increment": null,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3335,
+      "witness": "independent_k5000.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1665,
+        "dual_bound": 1665.0,
+        "gap": 0.0,
+        "nodes": 5,
+        "lp_iterations": 13826,
+        "seconds": 42.12967033497989,
+        "log": "scip_k5000.log"
+      }
+    },
+    {
+      "k": 5001,
+      "smooth_value": "32404306009923374140013298899777224704",
+      "exponents": [
+        20,
+        66
+      ],
+      "corners": 4876,
+      "f": 3335,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3335,
+      "witness": "independent_k5001.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1666,
+        "dual_bound": 1666.0,
+        "gap": 0.0,
+        "nodes": 27,
+        "lp_iterations": 16032,
+        "seconds": 167.67316249618307,
+        "log": "scip_k5001.log"
+      }
+    },
+    {
+      "k": 5002,
+      "smooth_value": "32777890451872582642460626276608638976",
+      "exponents": [
+        85,
+        25
+      ],
+      "corners": 4877,
+      "f": 3336,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3336,
+      "witness": "independent_k5002.txt",
+      "solver": null
+    },
+    {
+      "k": 5003,
+      "smooth_value": "32846406536521316292462935601418510578",
+      "exponents": [
+        1,
+        78
+      ],
+      "corners": 4878,
+      "f": 3337,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3337,
+      "witness": "independent_k5003.txt",
+      "solver": null
+    },
+    {
+      "k": 5004,
+      "smooth_value": "33225087889926180252250514391073554432",
+      "exponents": [
+        66,
+        37
+      ],
+      "corners": 4879,
+      "f": 3337,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3337,
+      "witness": "independent_k5004.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1667,
+        "dual_bound": 1667.0,
+        "gap": 0.0,
+        "nodes": 15,
+        "lp_iterations": 15251,
+        "seconds": 185.1572889550589,
+        "log": "scip_k5004.log"
+      }
+    },
+    {
+      "k": 5005,
+      "smooth_value": "33678386561031835860130816685689012224",
+      "exponents": [
+        47,
+        49
+      ],
+      "corners": 4880,
+      "f": 3338,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3338,
+      "witness": "independent_k5005.txt",
+      "solver": null
+    },
+    {
+      "k": 5006,
+      "smooth_value": "34066659688847004070788586416013049856",
+      "exponents": [
+        112,
+        8
+      ],
+      "corners": 4881,
+      "f": 3338,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3338,
+      "witness": "independent_k5006.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1668,
+        "dual_bound": 1668.0,
+        "gap": 0.0,
+        "nodes": 79,
+        "lp_iterations": 19536,
+        "seconds": 433.8472597328946,
+        "log": "scip_k5006.log"
+      }
+    },
+    {
+      "k": 5007,
+      "smooth_value": "34137869705927505266845286083715923968",
+      "exponents": [
+        28,
+        61
+      ],
+      "corners": 4882,
+      "f": 3339,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3339,
+      "witness": "independent_k5007.txt",
+      "solver": null
+    },
+    {
+      "k": 5008,
+      "smooth_value": "34531440146828729038970865542435438592",
+      "exponents": [
+        93,
+        20
+      ],
+      "corners": 4883,
+      "f": 3340,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3340,
+      "witness": "independent_k5008.txt",
+      "solver": null
+    },
+    {
+      "k": 5009,
+      "smooth_value": "34603621701026571896586467135650776576",
+      "exponents": [
+        9,
+        73
+      ],
+      "corners": 4884,
+      "f": 3340,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3340,
+      "witness": "independent_k5009.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1669,
+        "dual_bound": 1669.0,
+        "gap": 0.0,
+        "nodes": 9,
+        "lp_iterations": 15657,
+        "seconds": 131.66606114199385,
+        "log": "scip_k5009.log"
+      }
+    },
+    {
+      "k": 5010,
+      "smooth_value": "35002561727658856562041694173312057344",
+      "exponents": [
+        74,
+        32
+      ],
+      "corners": 4885,
+      "f": 3341,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3341,
+      "witness": "independent_k5010.txt",
+      "solver": null
+    },
+    {
+      "k": 5011,
+      "smooth_value": "35480110944955349712730407701795831808",
+      "exponents": [
+        55,
+        44
+      ],
+      "corners": 4886,
+      "f": 3341,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3341,
+      "witness": "independent_k5011.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1670,
+        "dual_bound": 1670.0,
+        "gap": 0.0,
+        "nodes": 77,
+        "lp_iterations": 19359,
+        "seconds": 364.22411156003363,
+        "log": "scip_k5011.log"
+      }
+    },
+    {
+      "k": 5012,
+      "smooth_value": "35889155886192728568402790627569303552",
+      "exponents": [
+        120,
+        3
+      ],
+      "corners": 4887,
+      "f": 3342,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3342,
+      "witness": "independent_k5012.txt",
+      "solver": null
+    },
+    {
+      "k": 5013,
+      "smooth_value": "35964175492664367688528367232227475456",
+      "exponents": [
+        36,
+        56
+      ],
+      "corners": 4888,
+      "f": 3342,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3342,
+      "witness": "independent_k5013.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1671,
+        "dual_bound": 1671.0,
+        "gap": 0.0,
+        "nodes": 13,
+        "lp_iterations": 15571,
+        "seconds": 114.46979313506745,
+        "log": "scip_k5013.log"
+      }
+    },
+    {
+      "k": 5014,
+      "smooth_value": "36378801142338084913483710201084248064",
+      "exponents": [
+        101,
+        15
+      ],
+      "corners": 4889,
+      "f": 3343,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3343,
+      "witness": "independent_k5014.txt",
+      "solver": null
+    },
+    {
+      "k": 5015,
+      "smooth_value": "36454844261163795907514961262249377792",
+      "exponents": [
+        17,
+        68
+      ],
+      "corners": 4890,
+      "f": 3344,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3344,
+      "witness": "independent_k5015.txt",
+      "solver": null
+    },
+    {
+      "k": 5016,
+      "smooth_value": "36875126758356655472768204561184718848",
+      "exponents": [
+        82,
+        27
+      ],
+      "corners": 4891,
+      "f": 3344,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3344,
+      "witness": "independent_k5016.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1672,
+        "dual_bound": 1672.0,
+        "gap": 0.0,
+        "nodes": 43,
+        "lp_iterations": 17489,
+        "seconds": 199.18424775404856,
+        "log": "scip_k5016.log"
+      }
+    },
+    {
+      "k": 5017,
+      "smooth_value": "37378223876166952783781828689957748736",
+      "exponents": [
+        63,
+        39
+      ],
+      "corners": 4892,
+      "f": 3345,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3345,
+      "witness": "independent_k5017.txt",
+      "solver": null
+    },
+    {
+      "k": 5018,
+      "smooth_value": "37888184881160815342647168771400138752",
+      "exponents": [
+        44,
+        51
+      ],
+      "corners": 4893,
+      "f": 3346,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3346,
+      "witness": "independent_k5018.txt",
+      "solver": null
+    },
+    {
+      "k": 5019,
+      "smooth_value": "38324992149952879579637159718014681088",
+      "exponents": [
+        109,
+        10
+      ],
+      "corners": 4894,
+      "f": 3347,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3347,
+      "witness": "independent_k5019.txt",
+      "solver": null
+    },
+    {
+      "k": 5020,
+      "smooth_value": "38405103419168443425200946844180414464",
+      "exponents": [
+        25,
+        63
+      ],
+      "corners": 4895,
+      "f": 3347,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3347,
+      "witness": "independent_k5020.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1673,
+        "dual_bound": 1673.0,
+        "gap": 0.0,
+        "nodes": 27,
+        "lp_iterations": 17251,
+        "seconds": 152.94586111418903,
+        "log": "scip_k5020.log"
+      }
+    },
+    {
+      "k": 5021,
+      "smooth_value": "38847870165182320168842223735239868416",
+      "exponents": [
+        90,
+        22
+      ],
+      "corners": 4896,
+      "f": 3348,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3348,
+      "witness": "independent_k5021.txt",
+      "solver": null
+    },
+    {
+      "k": 5022,
+      "smooth_value": "38929074413654893383659775527607123648",
+      "exponents": [
+        6,
+        75
+      ],
+      "corners": 4897,
+      "f": 3349,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3349,
+      "witness": "independent_k5022.txt",
+      "solver": null
+    },
+    {
+      "k": 5023,
+      "smooth_value": "39377881943616213632296905944976064512",
+      "exponents": [
+        71,
+        34
+      ],
+      "corners": 4898,
+      "f": 3349,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3349,
+      "witness": "independent_k5023.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1674,
+        "dual_bound": 1674.0,
+        "gap": 0.0,
+        "nodes": 17,
+        "lp_iterations": 16082,
+        "seconds": 119.25902087101713,
+        "log": "scip_k5023.log"
+      }
+    },
+    {
+      "k": 5024,
+      "smooth_value": "39915124813074768426821708664520310784",
+      "exponents": [
+        52,
+        46
+      ],
+      "corners": 4899,
+      "f": 3350,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3350,
+      "witness": "independent_k5024.txt",
+      "solver": null
+    },
+    {
+      "k": 5025,
+      "smooth_value": "40375300371966819639453139456015466496",
+      "exponents": [
+        117,
+        5
+      ],
+      "corners": 4900,
+      "f": 3351,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3351,
+      "witness": "independent_k5025.txt",
+      "solver": null
+    },
+    {
+      "k": 5026,
+      "smooth_value": "40459697429247413649594413136255909888",
+      "exponents": [
+        33,
+        58
+      ],
+      "corners": 4901,
+      "f": 3351,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3351,
+      "witness": "independent_k5026.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1675,
+        "dual_bound": 1675.0,
+        "gap": 0.0,
+        "nodes": 29,
+        "lp_iterations": 16197,
+        "seconds": 158.72403052914888,
+        "log": "scip_k5026.log"
+      }
+    },
+    {
+      "k": 5027,
+      "smooth_value": "40926151285130345527669173976219779072",
+      "exponents": [
+        98,
+        17
+      ],
+      "corners": 4902,
+      "f": 3352,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3352,
+      "witness": "independent_k5027.txt",
+      "solver": null
+    },
+    {
+      "k": 5028,
+      "smooth_value": "41011699793809270395954331420030550016",
+      "exponents": [
+        14,
+        70
+      ],
+      "corners": 4903,
+      "f": 3353,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3353,
+      "witness": "independent_k5028.txt",
+      "solver": null
+    },
+    {
+      "k": 5029,
+      "smooth_value": "41484517603151237406864230131332808704",
+      "exponents": [
+        79,
+        29
+      ],
+      "corners": 4904,
+      "f": 3353,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3353,
+      "witness": "independent_k5029.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1676,
+        "dual_bound": 1676.0,
+        "gap": 0.0,
+        "nodes": 15,
+        "lp_iterations": 15406,
+        "seconds": 125.13467886904255,
+        "log": "scip_k5029.log"
+      }
+    },
+    {
+      "k": 5030,
+      "smooth_value": "42050501860687821881754557276202467328",
+      "exponents": [
+        60,
+        41
+      ],
+      "corners": 4905,
+      "f": 3354,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3354,
+      "witness": "independent_k5030.txt",
+      "solver": null
+    },
+    {
+      "k": 5031,
+      "smooth_value": "42535295865117307932921825928971026432",
+      "exponents": [
+        125,
+        0
+      ],
+      "corners": 4905,
+      "f": 3355,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3355,
+      "witness": "independent_k5031.txt",
+      "solver": null
+    },
+    {
+      "k": 5032,
+      "smooth_value": "42624207991305917260478064867825156096",
+      "exponents": [
+        41,
+        53
+      ],
+      "corners": 4906,
+      "f": 3356,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3356,
+      "witness": "independent_k5032.txt",
+      "solver": null
+    },
+    {
+      "k": 5033,
+      "smooth_value": "43115616168696989527091804682766516224",
+      "exponents": [
+        106,
+        12
+      ],
+      "corners": 4907,
+      "f": 3357,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3357,
+      "witness": "independent_k5033.txt",
+      "solver": null
+    },
+    {
+      "k": 5034,
+      "smooth_value": "43205741346564498853351065199702966272",
+      "exponents": [
+        22,
+        65
+      ],
+      "corners": 4908,
+      "f": 3357,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3357,
+      "witness": "independent_k5034.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1677,
+        "dual_bound": 1677.0,
+        "gap": 0.0,
+        "nodes": 11,
+        "lp_iterations": 15454,
+        "seconds": 74.3715481820982,
+        "log": "scip_k5034.log"
+      }
+    },
+    {
+      "k": 5035,
+      "smooth_value": "43703853935830110189947501702144851968",
+      "exponents": [
+        87,
+        24
+      ],
+      "corners": 4909,
+      "f": 3358,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3358,
+      "witness": "independent_k5035.txt",
+      "solver": null
+    },
+    {
+      "k": 5036,
+      "smooth_value": "43795208715361755056617247468558014104",
+      "exponents": [
+        3,
+        77
+      ],
+      "corners": 4910,
+      "f": 3359,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3359,
+      "witness": "independent_k5036.txt",
+      "solver": null
+    },
+    {
+      "k": 5037,
+      "smooth_value": "44300117186568240336334019188098072576",
+      "exponents": [
+        68,
+        36
+      ],
+      "corners": 4911,
+      "f": 3359,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3359,
+      "witness": "independent_k5037.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1678,
+        "dual_bound": 1678.0,
+        "gap": 0.0,
+        "nodes": 11,
+        "lp_iterations": 15360,
+        "seconds": 88.44505002000369,
+        "log": "scip_k5037.log"
+      }
+    },
+    {
+      "k": 5038,
+      "smooth_value": "44904515414709114480174422247585349632",
+      "exponents": [
+        49,
+        48
+      ],
+      "corners": 4912,
+      "f": 3360,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3360,
+      "witness": "independent_k5038.txt",
+      "solver": null
+    },
+    {
+      "k": 5039,
+      "smooth_value": "45422212918462672094384781888017399808",
+      "exponents": [
+        114,
+        7
+      ],
+      "corners": 4913,
+      "f": 3360,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3360,
+      "witness": "independent_k5039.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1679,
+        "dual_bound": 1679.0,
+        "gap": 0.0,
+        "nodes": 93,
+        "lp_iterations": 19464,
+        "seconds": 267.34038829500787,
+        "log": "scip_k5039.log"
+      }
+    },
+    {
+      "k": 5040,
+      "smooth_value": "45517159607903340355793714778287898624",
+      "exponents": [
+        30,
+        60
+      ],
+      "corners": 4914,
+      "f": 3361,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3361,
+      "witness": "independent_k5040.txt",
+      "solver": null
+    },
+    {
+      "k": 5041,
+      "smooth_value": "46041920195771638718627820723247251456",
+      "exponents": [
+        95,
+        19
+      ],
+      "corners": 4915,
+      "f": 3362,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3362,
+      "witness": "independent_k5041.txt",
+      "solver": null
+    },
+    {
+      "k": 5042,
+      "smooth_value": "46138162268035429195448622847534368768",
+      "exponents": [
+        11,
+        72
+      ],
+      "corners": 4916,
+      "f": 3362,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3362,
+      "witness": "independent_k5042.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1680,
+        "dual_bound": 1680.0,
+        "gap": 0.0,
+        "nodes": 41,
+        "lp_iterations": 19048,
+        "seconds": 183.04766079992987,
+        "log": "scip_k5042.log"
+      }
+    },
+    {
+      "k": 5043,
+      "smooth_value": "46670082303545142082722258897749409792",
+      "exponents": [
+        76,
+        31
+      ],
+      "corners": 4917,
+      "f": 3363,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3363,
+      "witness": "independent_k5043.txt",
+      "solver": null
+    },
+    {
+      "k": 5044,
+      "smooth_value": "47306814593273799616973876935727775744",
+      "exponents": [
+        57,
+        43
+      ],
+      "corners": 4918,
+      "f": 3363,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3363,
+      "witness": "independent_k5044.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1681,
+        "dual_bound": 1681.0,
+        "gap": 0.0,
+        "nodes": 117,
+        "lp_iterations": 22464,
+        "seconds": 246.69721904792823,
+        "log": "scip_k5044.log"
+      }
+    },
+    {
+      "k": 5045,
+      "smooth_value": "47852207848256971424537054170092404736",
+      "exponents": [
+        122,
+        2
+      ],
+      "corners": 4919,
+      "f": 3364,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3364,
+      "witness": "independent_k5045.txt",
+      "solver": null
+    },
+    {
+      "k": 5046,
+      "smooth_value": "47952233990219156918037822976303300608",
+      "exponents": [
+        38,
+        55
+      ],
+      "corners": 4920,
+      "f": 3365,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3365,
+      "witness": "independent_k5046.txt",
+      "solver": null
+    },
+    {
+      "k": 5047,
+      "smooth_value": "48505068189784113217978280268112330752",
+      "exponents": [
+        103,
+        14
+      ],
+      "corners": 4921,
+      "f": 3365,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3365,
+      "witness": "independent_k5047.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1682,
+        "dual_bound": 1682.0,
+        "gap": 0.0,
+        "nodes": 55,
+        "lp_iterations": 19661,
+        "seconds": 217.6460144710727,
+        "log": "scip_k5047.log"
+      }
+    },
+    {
+      "k": 5048,
+      "smooth_value": "48606459014885061210019948349665837056",
+      "exponents": [
+        19,
+        67
+      ],
+      "corners": 4922,
+      "f": 3366,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3366,
+      "witness": "independent_k5048.txt",
+      "solver": null
+    },
+    {
+      "k": 5049,
+      "smooth_value": "49166835677808873963690939414912958464",
+      "exponents": [
+        84,
+        26
+      ],
+      "corners": 4923,
+      "f": 3367,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3367,
+      "witness": "independent_k5049.txt",
+      "solver": null
+    },
+    {
+      "k": 5050,
+      "smooth_value": "49269609804781974438694403402127765867",
+      "exponents": [
+        0,
+        79
+      ],
+      "corners": 4924,
+      "f": 3367,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3367,
+      "witness": "independent_k5050.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1683,
+        "dual_bound": 1683.0,
+        "gap": 0.0,
+        "nodes": 17,
+        "lp_iterations": 16304,
+        "seconds": 112.79498282494023,
+        "log": "scip_k5050.log"
+      }
+    },
+    {
+      "k": 5051,
+      "smooth_value": "49837631834889270378375771586610331648",
+      "exponents": [
+        65,
+        38
+      ],
+      "corners": 4925,
+      "f": 3368,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3368,
+      "witness": "independent_k5051.txt",
+      "solver": null
+    },
+    {
+      "k": 5052,
+      "smooth_value": "50517579841547753790196225028533518336",
+      "exponents": [
+        46,
+        50
+      ],
+      "corners": 4926,
+      "f": 3369,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3369,
+      "witness": "independent_k5052.txt",
+      "solver": null
+    },
+    {
+      "k": 5053,
+      "smooth_value": "51099989533270506106182879624019574784",
+      "exponents": [
+        111,
+        9
+      ],
+      "corners": 4927,
+      "f": 3370,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3370,
+      "witness": "independent_k5053.txt",
+      "solver": null
+    },
+    {
+      "k": 5054,
+      "smooth_value": "51206804558891257900267929125573885952",
+      "exponents": [
+        27,
+        62
+      ],
+      "corners": 4928,
+      "f": 3370,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3370,
+      "witness": "independent_k5054.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1684,
+        "dual_bound": 1684.0,
+        "gap": 0.0,
+        "nodes": 15,
+        "lp_iterations": 15557,
+        "seconds": 102.21009348286316,
+        "log": "scip_k5054.log"
+      }
+    },
+    {
+      "k": 5055,
+      "smooth_value": "51797160220243093558456298313653157888",
+      "exponents": [
+        92,
+        21
+      ],
+      "corners": 4929,
+      "f": 3371,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3371,
+      "witness": "independent_k5055.txt",
+      "solver": null
+    },
+    {
+      "k": 5056,
+      "smooth_value": "51905432551539857844879700703476164864",
+      "exponents": [
+        8,
+        74
+      ],
+      "corners": 4930,
+      "f": 3372,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3372,
+      "witness": "independent_k5056.txt",
+      "solver": null
+    },
+    {
+      "k": 5057,
+      "smooth_value": "52503842591488284843062541259968086016",
+      "exponents": [
+        73,
+        33
+      ],
+      "corners": 4931,
+      "f": 3372,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3372,
+      "witness": "independent_k5057.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1685,
+        "dual_bound": 1685.0,
+        "gap": 0.0,
+        "nodes": 13,
+        "lp_iterations": 14308,
+        "seconds": 82.75022866111249,
+        "log": "scip_k5057.log"
+      }
+    },
+    {
+      "k": 5058,
+      "smooth_value": "53220166417433024569095611552693747712",
+      "exponents": [
+        54,
+        45
+      ],
+      "corners": 4932,
+      "f": 3373,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3373,
+      "witness": "independent_k5058.txt",
+      "solver": null
+    },
+    {
+      "k": 5059,
+      "smooth_value": "53833733829289092852604185941353955328",
+      "exponents": [
+        119,
+        4
+      ],
+      "corners": 4933,
+      "f": 3374,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3374,
+      "witness": "independent_k5059.txt",
+      "solver": null
+    },
+    {
+      "k": 5060,
+      "smooth_value": "53946263238996551532792550848341213184",
+      "exponents": [
+        35,
+        57
+      ],
+      "corners": 4934,
+      "f": 3374,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3374,
+      "witness": "independent_k5060.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1686,
+        "dual_bound": 1686.0,
+        "gap": 0.0,
+        "nodes": 33,
+        "lp_iterations": 16100,
+        "seconds": 157.00052637397312,
+        "log": "scip_k5060.log"
+      }
+    },
+    {
+      "k": 5061,
+      "smooth_value": "54568201713507127370225565301626372096",
+      "exponents": [
+        100,
+        16
+      ],
+      "corners": 4935,
+      "f": 3375,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3375,
+      "witness": "independent_k5061.txt",
+      "solver": null
+    },
+    {
+      "k": 5062,
+      "smooth_value": "54682266391745693861272441893374066688",
+      "exponents": [
+        16,
+        69
+      ],
+      "corners": 4936,
+      "f": 3376,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3376,
+      "witness": "independent_k5062.txt",
+      "solver": null
+    },
+    {
+      "k": 5063,
+      "smooth_value": "55312690137534983209152306841777078272",
+      "exponents": [
+        81,
+        28
+      ],
+      "corners": 4937,
+      "f": 3376,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3376,
+      "witness": "independent_k5063.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1687,
+        "dual_bound": 1687.0,
+        "gap": 0.0,
+        "nodes": 15,
+        "lp_iterations": 15404,
+        "seconds": 82.44136530184187,
+        "log": "scip_k5063.log"
+      }
+    },
+    {
+      "k": 5064,
+      "smooth_value": "56067335814250429175672743034936623104",
+      "exponents": [
+        62,
+        40
+      ],
+      "corners": 4938,
+      "f": 3377,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3377,
+      "witness": "independent_k5064.txt",
+      "solver": null
+    },
+    {
+      "k": 5065,
+      "smooth_value": "56832277321741223013970753157100208128",
+      "exponents": [
+        43,
+        52
+      ],
+      "corners": 4939,
+      "f": 3378,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3378,
+      "witness": "independent_k5065.txt",
+      "solver": null
+    },
+    {
+      "k": 5066,
+      "smooth_value": "57487488224929319369455739577022021632",
+      "exponents": [
+        108,
+        11
+      ],
+      "corners": 4940,
+      "f": 3379,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3379,
+      "witness": "independent_k5066.txt",
+      "solver": null
+    },
+    {
+      "k": 5067,
+      "smooth_value": "57607655128752665137801420266270621696",
+      "exponents": [
+        24,
+        64
+      ],
+      "corners": 4941,
+      "f": 3379,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3379,
+      "witness": "independent_k5067.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1688,
+        "dual_bound": 1688.0,
+        "gap": 0.0,
+        "nodes": 23,
+        "lp_iterations": 15640,
+        "seconds": 110.50041770306416,
+        "log": "scip_k5067.log"
+      }
+    },
+    {
+      "k": 5068,
+      "smooth_value": "58271805247773480253263335602859802624",
+      "exponents": [
+        89,
+        23
+      ],
+      "corners": 4942,
+      "f": 3380,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3380,
+      "witness": "independent_k5068.txt",
+      "solver": null
+    },
+    {
+      "k": 5069,
+      "smooth_value": "58393611620482340075489663291410685472",
+      "exponents": [
+        5,
+        76
+      ],
+      "corners": 4943,
+      "f": 3381,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3381,
+      "witness": "independent_k5069.txt",
+      "solver": null
+    },
+    {
+      "k": 5070,
+      "smooth_value": "59066822915424320448445358917464096768",
+      "exponents": [
+        70,
+        35
+      ],
+      "corners": 4944,
+      "f": 3381,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3381,
+      "witness": "independent_k5070.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1689,
+        "dual_bound": 1689.0,
+        "gap": 0.0,
+        "nodes": 19,
+        "lp_iterations": 15366,
+        "seconds": 103.35440955404192,
+        "log": "scip_k5070.log"
+      }
+    },
+    {
+      "k": 5071,
+      "smooth_value": "59872687219612152640232562996780466176",
+      "exponents": [
+        51,
+        47
+      ],
+      "corners": 4945,
+      "f": 3382,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3382,
+      "witness": "independent_k5071.txt",
+      "solver": null
+    },
+    {
+      "k": 5072,
+      "smooth_value": "60562950557950229459179709184023199744",
+      "exponents": [
+        116,
+        6
+      ],
+      "corners": 4946,
+      "f": 3382,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3382,
+      "witness": "independent_k5072.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1690,
+        "dual_bound": 1690.0,
+        "gap": 0.0,
+        "nodes": 15,
+        "lp_iterations": 15292,
+        "seconds": 81.26011625304818,
+        "log": "scip_k5072.log"
+      }
+    },
+    {
+      "k": 5073,
+      "smooth_value": "60689546143871120474391619704383864832",
+      "exponents": [
+        32,
+        59
+      ],
+      "corners": 4947,
+      "f": 3383,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3383,
+      "witness": "independent_k5073.txt",
+      "solver": null
+    },
+    {
+      "k": 5074,
+      "smooth_value": "61389226927695518291503760964329668608",
+      "exponents": [
+        97,
+        18
+      ],
+      "corners": 4948,
+      "f": 3384,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3384,
+      "witness": "independent_k5074.txt",
+      "solver": null
+    },
+    {
+      "k": 5075,
+      "smooth_value": "61517549690713905593931497130045825024",
+      "exponents": [
+        13,
+        71
+      ],
+      "corners": 4949,
+      "f": 3384,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3384,
+      "witness": "independent_k5075.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1691,
+        "dual_bound": 1691.0,
+        "gap": 0.0,
+        "nodes": 13,
+        "lp_iterations": 15207,
+        "seconds": 76.60810604807921,
+        "log": "scip_k5075.log"
+      }
+    },
+    {
+      "k": 5076,
+      "smooth_value": "62226776404726856110296345196999213056",
+      "exponents": [
+        78,
+        30
+      ],
+      "corners": 4950,
+      "f": 3385,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3385,
+      "witness": "independent_k5076.txt",
+      "solver": null
+    },
+    {
+      "k": 5077,
+      "smooth_value": "63075752791031732822631835914303700992",
+      "exponents": [
+        59,
+        42
+      ],
+      "corners": 4951,
+      "f": 3385,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3385,
+      "witness": "independent_k5077.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1692,
+        "dual_bound": 1692.0,
+        "gap": 0.0,
+        "nodes": 35,
+        "lp_iterations": 19953,
+        "seconds": 185.6038371080067,
+        "log": "scip_k5077.log"
+      }
+    },
+    {
+      "k": 5078,
+      "smooth_value": "63802943797675961899382738893456539648",
+      "exponents": [
+        124,
+        1
+      ],
+      "corners": 4952,
+      "f": 3386,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3386,
+      "witness": "independent_k5078.txt",
+      "solver": null
+    },
+    {
+      "k": 5079,
+      "smooth_value": "63936311986958875890717097301737734144",
+      "exponents": [
+        40,
+        54
+      ],
+      "corners": 4953,
+      "f": 3387,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3387,
+      "witness": "independent_k5079.txt",
+      "solver": null
+    },
+    {
+      "k": 5080,
+      "smooth_value": "64673424253045484290637707024149774336",
+      "exponents": [
+        105,
+        13
+      ],
+      "corners": 4954,
+      "f": 3388,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3388,
+      "witness": "independent_k5080.txt",
+      "solver": null
+    },
+    {
+      "k": 5081,
+      "smooth_value": "64808612019846748280026597799554449408",
+      "exponents": [
+        21,
+        66
+      ],
+      "corners": 4955,
+      "f": 3388,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3388,
+      "witness": "independent_k5081.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1693,
+        "dual_bound": 1693.0,
+        "gap": 0.0,
+        "nodes": 21,
+        "lp_iterations": 15387,
+        "seconds": 101.25262716412544,
+        "log": "scip_k5081.log"
+      }
+    },
+    {
+      "k": 5082,
+      "smooth_value": "65555780903745165284921252553217277952",
+      "exponents": [
+        86,
+        25
+      ],
+      "corners": 4956,
+      "f": 3389,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3389,
+      "witness": "independent_k5082.txt",
+      "solver": null
+    },
+    {
+      "k": 5083,
+      "smooth_value": "65692813073042632584925871202837021156",
+      "exponents": [
+        2,
+        78
+      ],
+      "corners": 4957,
+      "f": 3390,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3390,
+      "witness": "independent_k5083.txt",
+      "solver": null
+    },
+    {
+      "k": 5084,
+      "smooth_value": "66450175779852360504501028782147108864",
+      "exponents": [
+        67,
+        37
+      ],
+      "corners": 4958,
+      "f": 3390,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3390,
+      "witness": "independent_k5084.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1694,
+        "dual_bound": 1694.0,
+        "gap": 0.0,
+        "nodes": 23,
+        "lp_iterations": 16915,
+        "seconds": 120.26108913403004,
+        "log": "scip_k5084.log"
+      }
+    },
+    {
+      "k": 5085,
+      "smooth_value": "67356773122063671720261633371378024448",
+      "exponents": [
+        48,
+        49
+      ],
+      "corners": 4959,
+      "f": 3391,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3391,
+      "witness": "independent_k5085.txt",
+      "solver": null
+    },
+    {
+      "k": 5086,
+      "smooth_value": "68133319377694008141577172832026099712",
+      "exponents": [
+        113,
+        8
+      ],
+      "corners": 4960,
+      "f": 3392,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3392,
+      "witness": "independent_k5086.txt",
+      "solver": null
+    },
+    {
+      "k": 5087,
+      "smooth_value": "68275739411855010533690572167431847936",
+      "exponents": [
+        29,
+        61
+      ],
+      "corners": 4961,
+      "f": 3392,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3392,
+      "witness": "independent_k5087.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1695,
+        "dual_bound": 1695.0,
+        "gap": 0.0,
+        "nodes": 15,
+        "lp_iterations": 15363,
+        "seconds": 79.84158205520362,
+        "log": "scip_k5087.log"
+      }
+    },
+    {
+      "k": 5088,
+      "smooth_value": "69062880293657458077941731084870877184",
+      "exponents": [
+        94,
+        20
+      ],
+      "corners": 4962,
+      "f": 3393,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3393,
+      "witness": "independent_k5088.txt",
+      "solver": null
+    },
+    {
+      "k": 5089,
+      "smooth_value": "69207243402053143793172934271301553152",
+      "exponents": [
+        10,
+        73
+      ],
+      "corners": 4963,
+      "f": 3394,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3394,
+      "witness": "independent_k5089.txt",
+      "solver": null
+    },
+    {
+      "k": 5090,
+      "smooth_value": "70005123455317713124083388346624114688",
+      "exponents": [
+        75,
+        32
+      ],
+      "corners": 4964,
+      "f": 3394,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3394,
+      "witness": "independent_k5090.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1696,
+        "dual_bound": 1696.0,
+        "gap": 0.0,
+        "nodes": 25,
+        "lp_iterations": 16473,
+        "seconds": 116.07355814706534,
+        "log": "scip_k5090.log"
+      }
+    },
+    {
+      "k": 5091,
+      "smooth_value": "70960221889910699425460815403591663616",
+      "exponents": [
+        56,
+        44
+      ],
+      "corners": 4965,
+      "f": 3395,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3395,
+      "witness": "independent_k5091.txt",
+      "solver": null
+    },
+    {
+      "k": 5092,
+      "smooth_value": "71778311772385457136805581255138607104",
+      "exponents": [
+        121,
+        3
+      ],
+      "corners": 4966,
+      "f": 3395,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3395,
+      "witness": "independent_k5092.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1697,
+        "dual_bound": 1697.0,
+        "gap": 0.0,
+        "nodes": 27,
+        "lp_iterations": 16286,
+        "seconds": 125.33459770702757,
+        "log": "scip_k5092.log"
+      }
+    },
+    {
+      "k": 5093,
+      "smooth_value": "71928350985328735377056734464454950912",
+      "exponents": [
+        37,
+        56
+      ],
+      "corners": 4967,
+      "f": 3396,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3396,
+      "witness": "independent_k5093.txt",
+      "solver": null
+    },
+    {
+      "k": 5094,
+      "smooth_value": "72757602284676169826967420402168496128",
+      "exponents": [
+        102,
+        15
+      ],
+      "corners": 4968,
+      "f": 3397,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3397,
+      "witness": "independent_k5094.txt",
+      "solver": null
+    },
+    {
+      "k": 5095,
+      "smooth_value": "72909688522327591815029922524498755584",
+      "exponents": [
+        18,
+        68
+      ],
+      "corners": 4969,
+      "f": 3397,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3397,
+      "witness": "independent_k5095.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1698,
+        "dual_bound": 1698.0,
+        "gap": 0.0,
+        "nodes": 29,
+        "lp_iterations": 17033,
+        "seconds": 110.9199015260674,
+        "log": "scip_k5095.log"
+      }
+    },
+    {
+      "k": 5096,
+      "smooth_value": "73750253516713310945536409122369437696",
+      "exponents": [
+        83,
+        27
+      ],
+      "corners": 4970,
+      "f": 3398,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3398,
+      "witness": "independent_k5096.txt",
+      "solver": null
+    },
+    {
+      "k": 5097,
+      "smooth_value": "74756447752333905567563657379915497472",
+      "exponents": [
+        64,
+        39
+      ],
+      "corners": 4971,
+      "f": 3398,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3398,
+      "witness": "independent_k5097.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1699,
+        "dual_bound": 1699.0,
+        "gap": 0.0,
+        "nodes": 29,
+        "lp_iterations": 17426,
+        "seconds": 141.68084570905194,
+        "log": "scip_k5097.log"
+      }
+    },
+    {
+      "k": 5098,
+      "smooth_value": "75776369762321630685294337542800277504",
+      "exponents": [
+        45,
+        51
+      ],
+      "corners": 4972,
+      "f": 3399,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3399,
+      "witness": "independent_k5098.txt",
+      "solver": null
+    },
+    {
+      "k": 5099,
+      "smooth_value": "76649984299905759159274319436029362176",
+      "exponents": [
+        110,
+        10
+      ],
+      "corners": 4973,
+      "f": 3400,
+      "increment": 1,
+      "method": "witness plus f(k)<=f(k-1)+1",
+      "constructive_lower_bound": 3400,
+      "witness": "independent_k5099.txt",
+      "solver": null
+    },
+    {
+      "k": 5100,
+      "smooth_value": "76810206838336886850401893688360828928",
+      "exponents": [
+        26,
+        63
+      ],
+      "corners": 4974,
+      "f": 3400,
+      "increment": 0,
+      "method": "SCIP optimal minimum vertex cover",
+      "constructive_lower_bound": 3400,
+      "witness": "independent_k5100.txt",
+      "solver": {
+        "status": "optimal",
+        "objective": 1700,
+        "dual_bound": 1700.0,
+        "gap": 0.0,
+        "nodes": 229,
+        "lp_iterations": 26264,
+        "seconds": 261.0245898051653,
+        "log": "scip_k5100.log"
+      }
+    }
+  ]
+}

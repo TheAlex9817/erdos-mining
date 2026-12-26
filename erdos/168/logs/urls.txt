@@ -1,0 +1,9 @@
+Fetched 2026-12-26 UTC
+- https://mathmining.xyz/ (RAW/NOORIG embedded) -> logs/source_snapshots/mathmining.html
+- https://www.erdosproblems.com/168 -> logs/source_snapshots/erdosproblems_168.html
+- https://erdosproblemaday.com/problem/168 -> logs/source_snapshots/epd_168.html
+- https://erdosproblemaday.com/day/168-smooth-prefix-frontier -> logs/source_snapshots/epd_day.html
+- https://oeis.org/A004059/b004059.txt -> results/b004059.txt (published frontier 3335 5000)
+- https://oeis.org/A057561 (definition)
+- https://github.com/pw/erdosproblemaday-verification/tree/main/168/frontier-5020 (author + hostile audit)
+- API: https://api.github.com/repos/pw/erdosproblemaday-verification/contents/168/frontier-5020

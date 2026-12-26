@@ -1,0 +1,8 @@
+# computation
+nice -n 10 /usr/bin/python3 code/compute.py --through 5100 --bfile code/b004059.txt --out-dir results --seconds-per-flat 600
+# verification
+/usr/bin/python3 code/verify.py --bfile code/b004059.txt --artifacts results
+# manifest
+cd /home/alexis/Documentos/git/General/erdos/168 && find . -type f ! -name manifest.sha256 -print0 | sort -z | xargs -0 sha256sum > manifest.sha256
+# check
+sha256sum -c manifest.sha256
