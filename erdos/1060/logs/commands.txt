@@ -1,0 +1,12 @@
+# Commands used (2026-12-26 UTC)
+mkdir -p 1060/{code,logs,results,verify} /tmp/opencode/1060
+cd 1060/logs && mkdir -p sources
+curl -sSL -o sources/erdosproblems_1060.html "https://www.erdosproblems.com/1060"
+curl -sSL -o sources/erdosproblemaday_1060.html "https://erdosproblemaday.com/problem/1060"
+curl -sSL -o sources/erdosproblemaday_report_1060.html "https://erdosproblemaday.com/report/1060"
+curl -sSL -o sources/oeis_A327153.html "https://oeis.org/A327153"
+curl -sSL -o sources/oeis_b327153.txt "https://oeis.org/A327153/b327153.txt"
+curl -sSL -o sources/mathmining_home.html "https://mathmining.xyz"
+nice -n 10 python3 code/erdos1060.py   # -> results/census_summary.txt, results/n_with_f_ge_2.txt
+nice -n 10 python3 /tmp/opencode/1060/compare_bfile.py
+nice -n 10 python3 verify.py

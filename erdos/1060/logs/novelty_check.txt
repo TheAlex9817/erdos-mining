@@ -1,0 +1,6 @@
+Novelty check (2026-12-26 UTC):
+- erdosproblems.com/1060: problem open, OEIS A327153.
+- erdosproblemaday.com/problem/1060: submissions by backlands420 (PARTIAL) and David Balsa (VERIFIED, claimed PARTIAL). No thealex9817 row.
+- erdosproblemaday.com/report/1060: partial working report (powerful-core bijection, odd-target bound, census through 10^14). Our package provides independent finite census through 10^12 with explicit witnesses.
+- mathmining.xyz: home page fetched; no per-problem NOORIG list located in fetched pages. No thealex9817 row found for #1060 in published submissions.
+Conclusion: genuine new finite computational result (complete list of n<=10^12 with f>=2 + census), not NOORIG.

@@ -1,0 +1,10 @@
+CHECK 1: sigma sieve vs trial division (k<=5000)
+  bad=0 (expect 0)
+CHECK 2: verify witnesses in n_with_f_ge_2.txt
+  n checked=23753 witnesses=48166 bad=0
+CHECK 3: divisor-enumeration f(n) for n<=65537 vs b-file
+  checked=65537 mismatches=0
+CHECK 4: census summary arithmetic
+  n_with_f_ge_2 lines: 23753
+  sum f over multi n: 48166
+ALL CHECKS DONE

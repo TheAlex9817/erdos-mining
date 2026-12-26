@@ -1,0 +1,9 @@
+sigma sieve done in 3.01s
+tally done in 2.43s; distinct n=785891
+histogram f(n): {1: 762138, 2: 23099, 3: 648, 4: 6}
+least n per f: {1: 1, 2: 336, 3: 333312, 4: 5418319872}
+max f in range: 4 count of such n: 6
+first few maxf n: [5418319872, 6499584000, 162549596160, 715218223104, 857945088000]
+records (n, new max f): [(1, 1), (336, 2), (333312, 3), (5418319872, 4)]
+n with f>=2: 23753
+total time 7.15s

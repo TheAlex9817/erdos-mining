@@ -1,0 +1,11 @@
+Erdős #1060 — census of f(n)=#{k: k*sigma(k)=n} for n<=10^12
+
+The claim: for n <= 10^12, enumerating k <= 10^6 via a divisor-sum sigma sieve gives f(n) (OEIS A327153) values: 785,891 distinct n with f(n)>=1; histogram f=1: 762,138; f=2: 23,099; f=3: 648; f=4: 6. Maximum f(n) for n <= 10^12 is 4, attained at 6 values (least 5,418,319,872). Least n with f=2 is 336, f=3 is 333,312, f=4 is 5,418,319,872. All 23,753 n with f(n)>=2 with witnesses are in results/n_with_f_ge_2.txt. OEIS A327153 b-file prefix n=1..65537 matches exactly (0 mismatches).
+
+What we checked: divisor-sum sieve sigma(k) for k<=1,000,000; tally n=k*sigma(k)<=10^12. Completeness: k*sigma(k)>=k(k+1) for k>=2, so k<=10^6 covers all preimages of n<=10^12. Independent verification: trial-division sigma for k<=5,000 (0 mismatches); divisor-enumeration f(n) for n<=65,537 vs b-file (0 mismatches); all 23,753 witnesses re-verified by trial division (0 bad). Sources fetched 2026-12-26 UTC with SHA snapshots in logs/.
+
+Not checked: n > 10^12; f(n)=0 not enumerated over all n<=10^12 (only represented n); no asymptotic proof; Erdős #1060 remains open.
+
+Context: OEIS A327153 b-file covers n=1..65537 only; erdosproblemaday report gives larger census through 10^14 but no full list of n with f>=2. This package provides explicit witnesses for n<=10^12. Sources: https://www.erdosproblems.com/1060, https://erdosproblemaday.com/problem/1060, https://erdosproblemaday.com/report/1060, https://oeis.org/A327153, https://mathmining.xyz.
+
+claim=partial

@@ -1,0 +1,22 @@
+LIMIT_K=1000000
+LIMIT_N=1000000000000
+distinct_n=785891
+total_preimages=810304
+max_n=999997972920
+k_with_n_over_limit=189696
+max_f=4
+histogram (f -> number of n):
+  1 762138
+  2 23099
+  3 648
+  4 6
+least_n_per_f:
+  1 1
+  2 336
+  3 333312
+  4 5418319872
+records (n new_max_f):
+  1 1
+  336 2
+  333312 3
+  5418319872 4
