@@ -1,0 +1,17 @@
+The claim
+
+Up to X=10^12, there are exactly 10 triples of consecutive powerful numbers (p|n => p^2|n) (n_k,n_{k+1},n_{k+2}) with 2*n_{k+1}=n_k+n_{k+2}. The first (smallest) is 1728, 1764, 1800. Counts: 3 APs by 10^6, 6 by 10^9, 6 by 10^10/10^11, 10 by 10^12. Powerful numbers checked: 2,158,391 at 10^12. New APs at 10^12: 149022674775 149022848000 149023021225; 260102040004 260102223752 260102407500; 348796224200 348796548100 348796872000; 697592448400 697593096200 697593744000.
+
+What we checked
+
+All powerful numbers <= 10^12 generated exactly by recursion over primes p <= X^(1/2) with exponent >=2; sorted; every consecutive triple tested for 2*b=a+c. Independent Python re-enumeration (different implementation) recomputed all 10 APs, verified consecutiveness by index, AP equation, and powerfulness by direct factorization; cross-check against a^2 b^3 method for small X. VERIFICATION: PASS.
+
+Not checked
+
+Bounds beyond 10^12; non-consecutive triples; 4-term progressions (Erdos #937); ordered triples (symmetric). No proof of finiteness.
+
+Context
+
+Erdős #938: Are there only finitely many 3-term progressions of consecutive powerful numbers? Problem page https://www.erdosproblems.com/938. MathMining submission rbk3h7 (Friedrich Eibl, 2026-12-16, PARTIAL/VERIFIED) exists; no thealex9817 row. OEIS A001694 (powerful numbers), A076446 (gaps). Fetched 2026-12-26 UTC. Snapshots in logs/source_snapshots.
+
+claim=partial

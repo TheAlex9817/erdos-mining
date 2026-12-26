@@ -1,0 +1,5 @@
+X=10^6 powerful_count=2027 ap_count=3
+X=10^9 powerful_count=67231 ap_count=6
+X=10^10 powerful_count=214122 ap_count=6
+X=10^11 powerful_count=680330 ap_count=6
+X=10^12 powerful_count=2158391 ap_count=10

@@ -1,0 +1,19 @@
+# Fetch sources (2026-12-26 UTC)
+curl -sL "https://www.erdosproblems.com/938" -o erdos938.html
+curl -sL "https://mathmining.xyz" -o mathmining.html
+curl -sL "https://oeis.org/A001694/b001694.txt" -o b001694.txt
+curl -sL "https://oeis.org/A076446/b076446.txt" -o b076446.txt
+curl -sL "https://oeis.org/A076446" -o A076446.html
+
+# Compile census
+g++ -O2 -std=c++17 code/census.cpp -o /tmp/opencode/938/census
+
+# Run census (single-threaded, nice -n 10)
+nice -n 10 /tmp/opencode/938/census 1000000 results not stored (scratch)
+nice -n 10 /tmp/opencode/938/census 1000000000 results/ap_1e9.txt
+nice -n 10 /tmp/opencode/938/census 10000000000 results/ap_1e10.txt
+nice -n 10 /tmp/opencode/938/census 100000000000 results/ap_1e11.txt
+nice -n 10 /tmp/opencode/938/census 1000000000000 results/ap_1e12.txt
+
+# Independent verification
+nice -n 10 python3 code/verify.py 1000000000000 results/ap_1e12.txt

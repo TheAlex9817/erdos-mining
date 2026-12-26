@@ -1,0 +1,6 @@
+X=1000000 powerful_count=2027 ap_count=3
+X=1000000000 powerful_count=67231 ap_count=6
+X=10000000000 powerful_count=214122 ap_count=6
+X=100000000000 powerful_count=680330 ap_count=6
+X=1000000000000 powerful_count=2158391 ap_count=10
+VERIFICATION: PASS (see verify.py output)
