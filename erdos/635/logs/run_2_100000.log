@@ -1,0 +1,24 @@
+FAILED at N=20
+FAILED at N=50
+progress N=5000 failures=2 elapsed=1.04054s
+progress N=10000 failures=2 elapsed=3.74026s
+progress N=15000 failures=2 elapsed=8.76857s
+progress N=20000 failures=2 elapsed=15.6041s
+progress N=25000 failures=2 elapsed=26.4651s
+progress N=30000 failures=2 elapsed=42.1708s
+progress N=35000 failures=2 elapsed=60.6397s
+progress N=40000 failures=2 elapsed=84.5698s
+progress N=45000 failures=2 elapsed=115.039s
+progress N=50000 failures=2 elapsed=156.498s
+progress N=55000 failures=2 elapsed=226.365s
+progress N=60000 failures=2 elapsed=301.543s
+progress N=65000 failures=2 elapsed=387.601s
+progress N=70000 failures=2 elapsed=483.702s
+progress N=75000 failures=2 elapsed=583.975s
+progress N=80000 failures=2 elapsed=707.304s
+progress N=85000 failures=2 elapsed=847.697s
+progress N=90000 failures=2 elapsed=972.361s
+progress N=95000 failures=2 elapsed=1124.32s
+progress N=100000 failures=2 elapsed=1272.92s
+ALL N in [2, 100000]: failures = 2 elapsed=1272.92s
+Failed Ns: 20 50

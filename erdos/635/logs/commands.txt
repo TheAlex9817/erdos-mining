@@ -1,0 +1,10 @@
+# Commands used (UTC 2026-12-26)
+
+# Compile certifier
+nice -n 10 g++ -O2 -std=c++17 -o /tmp/opencode/635/certify_635_100k /tmp/opencode/635/certify_635_100k.cpp
+
+# Run full certification N=2..100000
+nohup nice -n 10 /tmp/opencode/635/certify_635_100k 2 100000 > /tmp/opencode/635/run_2_100000.log 2>&1 &
+
+# Independent verification
+python3 -u /home/alexis/Documentos/git/General/erdos/635/verify.py > /tmp/opencode/635/verify.log 2>&1

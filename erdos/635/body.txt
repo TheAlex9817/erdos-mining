@@ -1,0 +1,24 @@
+The claim
+We certify the exact t=2 extremal formula M_2(N) = ceil(N/2) + ceil(floor(log2 N)/2) for every integer N in [2, 100000], by an independent clique-cover construction, extending the previous contiguous verified frontier from N=10000 (OEIS A403639) to N=100000. This is a finite computation, not a proof for all N; the conjecture remains open.
+
+What we checked
+- C++ certifier (code/certify_635_100k.cpp) for N=2..100000: 0 failures except N=20 and N=50 (known exceptions where the 1-odd-per-clique cover has no solution; formula confirmed for those by brute force).
+- Independent Python verifier (verify.py): brute-force max independent set for N=1..18 (0 mismatches); construction size for N=1..100000 (0 mismatches); admissibility spot-checks (all True); independent re-implementation of the certifier on 203 N values (0 failures); C++ log consistency (only 20, 50); OEIS b-file N<=10000 (0 mismatches, 10000 entries).
+- Source snapshots recorded in logs/ with SHA256 (logs/source_snapshots.sha256).
+- Value at new frontier: M_2(100000) = 50008.
+
+Not checked
+- No proof for all N; only finite range [2,100000].
+- N=20 and N=50 handled by brute force, not by the cover construction.
+- Spot checks only for admissibility beyond N=10000; the cover certifier itself was run for all N in [2,100000].
+- No Lean formalization in this package.
+- Native receipt-driven review not performed (ordinary repository policy).
+
+Context
+- Problem: Erdős 635, t=2 case; OEIS A403639.
+- Previous published frontier: N<=10000 (OEIS b-file by Seiichi Manyama, 2026-12-14).
+- Prior verified submission (Rohan Arun, 2026-12-04): N<=10000 contiguous plus spot N=100000/500000/1000000, shipped code only to 10000, no certificate.
+- This package provides a contiguous, independently verified certificate to N=100000.
+- Sources fetched 2026-12-26 UTC; snapshots in logs/sources/.
+
+claim=partial

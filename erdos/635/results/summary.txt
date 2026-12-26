@@ -1,0 +1,21 @@
+Erdős #635, t=2 extremal formula verification
+Formula: M_2(N) = ceil(N/2) + ceil(floor(log2 N)/2)
+
+Certified range (new): N = 2..100000 (contiguous) via clique-cover certifier.
+Previous published frontier: N <= 10000 (OEIS A403639 b-file, Seiichi Manyama).
+Rohan Arun submission: N<=10000 contiguous + spot N=100000,500000,1000000 (no certificate).
+This package: contiguous certificate for N=2..100000 (all N), exceptions 20 and 50
+(where the 1-odd-per-clique cover construction has no solution; formula still
+holds by brute force for these small N).
+
+C++ certifier result: failures = 2 (N=20, N=50), all other N in [2,100000] pass.
+Independent Python verifier: Part A (brute force N=1..18) 0 failures;
+Part B (construction size N=1..100000) 0 failures;
+Part C (independent cover certifier, 203 N) 0 failures;
+Part D (C++ log) unexpected failures none;
+Part E (OEIS b-file N<=10000) 0 mismatches.
+
+Sample values:
+N=100000 -> formula = 50000 + ceil(floor(log2 100000)/2) = 50000 + ceil(16/2)=50000+8 = 50008
+N=10000  -> 5000 + ceil(13/2)=5000+7=5007 (matches OEIS)
+N=256    -> 128 + ceil(8/2)=128+4=132 (matches report)

@@ -1,0 +1,40 @@
+Part A: brute-force M_2(N) for N=1..18
+  N=1: brute=1 formula=1 OK
+  N=2: brute=2 formula=2 OK
+  N=3: brute=3 formula=3 OK
+  N=4: brute=3 formula=3 OK
+  N=5: brute=4 formula=4 OK
+  N=6: brute=4 formula=4 OK
+  N=7: brute=5 formula=5 OK
+  N=8: brute=6 formula=6 OK
+  N=9: brute=7 formula=7 OK
+  N=10: brute=7 formula=7 OK
+  N=11: brute=8 formula=8 OK
+  N=12: brute=8 formula=8 OK
+  N=13: brute=9 formula=9 OK
+  N=14: brute=9 formula=9 OK
+  N=15: brute=10 formula=10 OK
+  N=16: brute=10 formula=10 OK
+  N=17: brute=11 formula=11 OK
+  N=18: brute=11 formula=11 OK
+Part A failures: 0
+Part B: construction size for N=1..100000; admissibility spot-check
+  admissibility N=1: size=1 formula=1 admissible=True
+  admissibility N=2: size=2 formula=2 admissible=True
+  admissibility N=3: size=3 formula=3 admissible=True
+  admissibility N=10: size=7 formula=7 admissible=True
+  admissibility N=100: size=53 formula=53 admissible=True
+  admissibility N=1000: size=505 formula=505 admissible=True
+  admissibility N=5000: size=2506 formula=2506 admissible=True
+  admissibility N=10000: size=5007 formula=5007 admissible=True
+Part B size failures: 0
+Part C: independent Python cover certifier
+Part C failures: 0 (tested 203 N)
+Part D: C++ run log
+  FAILED lines: 2
+  unexpected failures: []
+  contains ALL ... failures=2: True
+Part E: OEIS b-file vs formula (N<=10000)
+  checked 10000 entries, mismatches 0
+
+VERIFY DONE
