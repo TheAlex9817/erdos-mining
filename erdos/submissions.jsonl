@@ -103,3 +103,5 @@
 {"problem": 943, "slug": "sf27gc", "claimed": "Finite census of unordered sums of two positive powerful numbers up to 10^8; maximum 89 at 67,076,100.", "date": "2026-12-26", "status": "queued", "verdict": null, "files": ["943/response_accepted.html", "943/body.txt"]}
 {"problem": 1060, "slug": "b8yjf8", "claimed": "Census and explicit witnesses for k*sigma(k)=n up to 10^12, with maximum multiplicity 4.", "date": "2026-12-26", "status": "queued", "verdict": null, "files": ["1060/response_accepted.html", "1060/body.txt"]}
 {"problem": 821, "slug": "9ysmk2", "claimed": "Finite totient-valence census through 10^7, with maximum 6311 at n=9,676,800.", "date": "2026-12-26", "status": "queued", "verdict": null, "files": ["821/response_accepted.html", "821/body.txt"]}
+{"problem":128,"slug":"y6wvgj","description":"universal overlap obstruction"}
+{"problem":128,"slug":"yagjfx","description":"tripartite stability 399/1000"}
